@@ -16,6 +16,24 @@
       "revId": "9e859f488a9f4e2fb324cc18ab36ce35b6a5af3a",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "SlzSnVvw",
+        "filename": "vibrator/Android.mk",
+        "patchSetId": 2
+      },
+      "lineNbr": 24,
+      "author": {
+        "id": 1012411
+      },
+      "writtenOn": "2013-03-27T08:59:53Z",
+      "side": 1,
+      "message": "Yes, it is. (cf. commit message)",
+      "parentUuid": "Sk.ONmnw",
+      "revId": "9e859f488a9f4e2fb324cc18ab36ce35b6a5af3a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
