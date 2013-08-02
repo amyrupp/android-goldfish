@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "b804e402_bfcdf3a5",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 7,
+      "author": {
+        "id": 1020283
+      },
+      "writtenOn": "2013-08-02T06:20:19Z",
+      "side": 1,
+      "message": "follow : http://source.android.com/source/submit-patches.html#make-your-change\nfor git commit style guidelines",
+      "revId": "a63c597ed7a51f703cefa4d0a70ff0f9cdb03a77",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
