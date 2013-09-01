@@ -21,6 +21,7 @@ route add default gw 10.0.2.2 dev eth0
 # The following detects the latter case and sets up the
 # system for it.
 #
+
 qemud=`getprop ro.kernel.android.qemud`
 case "$qemud" in
     "")
@@ -34,6 +35,12 @@ case "$qemud" in
         ;;
     esac
     ;;
+esac
+
+multisim=`getprop persist.multisim.config`
+case "$multisim" in
+    "dsds")
+    start ril-daemon1
 esac
 
 # Setup additionnal DNS servers if needed
