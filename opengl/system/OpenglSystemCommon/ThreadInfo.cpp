@@ -22,8 +22,6 @@ static void tlsDestruct(void *ptr)
 {
     if (ptr) {
         EGLThreadInfo *ti = (EGLThreadInfo *)ptr;
-        delete ti->hostConn;
-        delete ti;
     }
 }
 

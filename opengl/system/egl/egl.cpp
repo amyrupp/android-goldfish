@@ -777,7 +777,10 @@ EGLBoolean eglReleaseThread()
 {
     EGLThreadInfo *tInfo = getEGLThreadInfo();
     if (tInfo && tInfo->currentContext) {
-        return eglMakeCurrent(&s_display, EGL_NO_CONTEXT, EGL_NO_SURFACE, EGL_NO_SURFACE);
+        EGLBoolean ret = eglMakeCurrent(&s_display, EGL_NO_CONTEXT, EGL_NO_SURFACE, EGL_NO_SURFACE);
+        delete tInfo->hostConn;
+        delete tInfo;
+        return ret;
     }
     return EGL_TRUE;
 }
