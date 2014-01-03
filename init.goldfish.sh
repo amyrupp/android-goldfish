@@ -21,6 +21,13 @@ route add default gw 10.0.2.2 dev eth0
 # The following detects the latter case and sets up the
 # system for it.
 #
+
+multisim=`getprop persist.radio.multisim.config`
+case "$multisim" in
+    "dsds")
+    start ril-daemon1
+esac
+
 qemud=`getprop ro.kernel.android.qemud`
 case "$qemud" in
     "")
@@ -31,6 +38,10 @@ case "$qemud" in
         # telephony is entirely emulated in Java
         setprop ro.radio.noril yes
         stop ril-daemon
+        case "$multisim" in
+            "dsds")
+            stop ril-daemon1
+        esac
         ;;
     esac
     ;;
