@@ -16,6 +16,24 @@
       "revId": "ec50506770eff2c646c783c9449e5312cdde9bdb",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "2dd43d2d_acaaec02",
+        "filename": "vibrator/vibrator_qemu.c",
+        "patchSetId": 5
+      },
+      "lineNbr": 31,
+      "author": {
+        "id": 1000413
+      },
+      "writtenOn": "2014-01-10T18:11:04Z",
+      "side": 1,
+      "message": "agreed, let\u0027s not modify errno here but just return -ENOSYS.\n\nAll the other HALs do the same, they return -E\u003cerror\u003e on various failures.",
+      "parentUuid": "ad33cd7d_0212eab2",
+      "revId": "ec50506770eff2c646c783c9449e5312cdde9bdb",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
