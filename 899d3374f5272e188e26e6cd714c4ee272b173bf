@@ -1,0 +1,38 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "ede2251a_cf8761b3",
+        "filename": "vibrator/vibrator_qemu.c",
+        "patchSetId": 4
+      },
+      "lineNbr": 28,
+      "author": {
+        "id": 1000411
+      },
+      "writtenOn": "2014-01-10T16:51:20Z",
+      "side": 1,
+      "message": "nit: use %u instead of %d here.",
+      "revId": "899d3374f5272e188e26e6cd714c4ee272b173bf",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "ede2251a_af7c1500",
+        "filename": "vibrator/vibrator_qemu.c",
+        "patchSetId": 4
+      },
+      "lineNbr": 30,
+      "author": {
+        "id": 1000411
+      },
+      "writtenOn": "2014-01-10T16:51:20Z",
+      "side": 1,
+      "message": "can I ask you to add \u0027errno \u003d ENOSYS\u0027 here. Thanks.",
+      "revId": "899d3374f5272e188e26e6cd714c4ee272b173bf",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
