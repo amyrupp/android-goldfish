@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "ad33cd7d_0212eab2",
+        "filename": "vibrator/vibrator_qemu.c",
+        "patchSetId": 5
+      },
+      "lineNbr": 31,
+      "author": {
+        "id": 1000411
+      },
+      "writtenOn": "2014-01-10T17:47:39Z",
+      "side": 1,
+      "message": "Thanks, I wonder if we don\u0027t want to simply return -ENOSYS here instead, and modify the code above to do:\n\n  if (qemu_control_command(\"vibrator:%u\", timeout_ms) \u003c 0)\n    return -errno;",
+      "revId": "ec50506770eff2c646c783c9449e5312cdde9bdb",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
