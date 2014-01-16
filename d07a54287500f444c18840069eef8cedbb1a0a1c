@@ -22,6 +22,30 @@
       "revId": "d07a54287500f444c18840069eef8cedbb1a0a1c",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "ed71458d_d4e5dc4f",
+        "filename": "opengl/system/egl/Android.mk",
+        "patchSetId": 3
+      },
+      "lineNbr": 29,
+      "author": {
+        "id": 1010077
+      },
+      "writtenOn": "2014-01-16T07:52:00Z",
+      "side": 1,
+      "message": "We noticed the issue with addons. Do you have other suggestions?",
+      "parentUuid": "4dd5f177_ea0767a9",
+      "range": {
+        "startLine": 29,
+        "startChar": 133,
+        "endLine": 29,
+        "endChar": 139
+      },
+      "revId": "d07a54287500f444c18840069eef8cedbb1a0a1c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
