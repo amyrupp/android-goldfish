@@ -46,6 +46,30 @@
       "revId": "d07a54287500f444c18840069eef8cedbb1a0a1c",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "ed1f8543_2718b4fc",
+        "filename": "opengl/system/egl/Android.mk",
+        "patchSetId": 3
+      },
+      "lineNbr": 29,
+      "author": {
+        "id": 1010465
+      },
+      "writtenOn": "2014-01-17T23:48:35Z",
+      "side": 1,
+      "message": "What I wonder is do we have any other addon than sdk_addon. At least I only see sdk_addon, and isn\u0027t adding sdk_addon instead of %_addon be enough?",
+      "parentUuid": "ed71458d_d4e5dc4f",
+      "range": {
+        "startLine": 29,
+        "startChar": 133,
+        "endLine": 29,
+        "endChar": 139
+      },
+      "revId": "d07a54287500f444c18840069eef8cedbb1a0a1c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
