@@ -70,6 +70,24 @@
       "revId": "d07a54287500f444c18840069eef8cedbb1a0a1c",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "721616de_0c71c766",
+        "filename": "opengl/system/egl/Android.mk",
+        "patchSetId": 3
+      },
+      "lineNbr": 29,
+      "author": {
+        "id": 1003981
+      },
+      "writtenOn": "2014-02-04T19:23:50Z",
+      "side": 1,
+      "message": "Perhaps it\u0027s more concise and complete to use just:\nifneq (,$(filter generic%, $(TARGET_DEVICE))\n?",
+      "parentUuid": "ed1f8543_2718b4fc",
+      "revId": "d07a54287500f444c18840069eef8cedbb1a0a1c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
