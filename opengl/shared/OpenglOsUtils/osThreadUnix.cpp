@@ -80,7 +80,7 @@ void *
 Thread::thread_main(void *p_arg)
 {
     Thread *self = (Thread *)p_arg;
-    int ret = self->Main();
+    intptr_t ret = self->Main();
 
     pthread_mutex_lock(&self->m_lock);
     self->m_isRunning = false;
