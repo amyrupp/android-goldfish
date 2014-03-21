@@ -152,7 +152,7 @@ EGLint rcChooseConfig_enc(void *self , EGLint* attribs, uint32_t attribs_size, u
 	IOStream *stream = ctx->m_stream;
 
 	const unsigned int __size_attribs =  attribs_size;
-	const unsigned int __size_configs = ((configs != NULL) ?  configs_size*sizeof(uint32_t) : 0);
+	const unsigned int __size_configs = ((configs != NULL) ?  configs_size*sizeof(unsigned long) : 0);
 	 unsigned char *ptr;
 	 const size_t packetSize = 8 + __size_attribs + 4 + __size_configs + 4 + 2*4;
 	ptr = stream->alloc(packetSize);
