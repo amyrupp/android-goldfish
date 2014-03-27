@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "19f8a337_63b916cc",
+        "filename": "opengl/system/gralloc/gralloc.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 879,
+      "author": {
+        "id": 1000411
+      },
+      "writtenOn": "2014-03-27T16:37:37Z",
+      "side": 0,
+      "message": "it\u0027s better to avoid adding / removing line space in patches to reduce opportunities for conflicts during merges and other similar operations.",
+      "revId": "aedf829a920c3100de5caa49b0dec02d66eed96b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}

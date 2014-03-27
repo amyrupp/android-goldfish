@@ -1,0 +1,55 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "f904af03_826f7e84",
+        "filename": "opengl/shared/OpenglOsUtils/osThreadUnix.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 87,
+      "author": {
+        "id": 1000411
+      },
+      "writtenOn": "2014-03-27T16:37:37Z",
+      "side": 1,
+      "message": "this truncates \u0027ret\u0027 to an int. Can you please update the type of m_exitStatus to intptr_t too in osThreadUnix.h ?",
+      "revId": "2068876e97ed88b276038fb52b9b7fc7d53ea45f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "f904af03_e2764262",
+        "filename": "opengl/system/gralloc/gralloc.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 656,
+      "author": {
+        "id": 1000411
+      },
+      "writtenOn": "2014-03-27T16:37:37Z",
+      "side": 1,
+      "message": "you probably need to change sizeof(int) into sizeof(intptr_t) because I\u0027m assuming this line is used to skip over the counter you just read.",
+      "revId": "2068876e97ed88b276038fb52b9b7fc7d53ea45f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "99ec937b_47be22b6",
+        "filename": "opengl/system/renderControl_enc/renderControl_enc.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 155,
+      "author": {
+        "id": 1000411
+      },
+      "writtenOn": "2014-03-27T16:37:37Z",
+      "side": 1,
+      "message": "I believe this is an auto-generated file, so maybe first upload a patch that actually updates the generator and/or spec file first, so this change isn\u0027t erased in the future when it is run again (e.g. to add support for new APIs or extensions) ?",
+      "revId": "2068876e97ed88b276038fb52b9b7fc7d53ea45f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
