@@ -50,6 +50,24 @@
       "revId": "2068876e97ed88b276038fb52b9b7fc7d53ea45f",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "b935d7d3_cc16c3a5",
+        "filename": "opengl/system/renderControl_enc/renderControl_enc.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 155,
+      "author": {
+        "id": 1042426
+      },
+      "writtenOn": "2014-03-28T06:27:54Z",
+      "side": 1,
+      "message": "I agree with you. But I find the file has already been updated manually,and the \"emugen\"tool cannot generate the same \"renderControl_enc.cpp\" as it is in the newest repo.",
+      "parentUuid": "99ec937b_47be22b6",
+      "revId": "2068876e97ed88b276038fb52b9b7fc7d53ea45f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
