@@ -19,6 +19,24 @@
     },
     {
       "key": {
+        "uuid": "19734325_98c13cd4",
+        "filename": "opengl/shared/OpenglOsUtils/osThreadUnix.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 87,
+      "author": {
+        "id": 1042426
+      },
+      "writtenOn": "2014-04-08T01:59:19Z",
+      "side": 1,
+      "message": "I find the files in OpenglOsUtils folder won\u0027t be used. So, I think it\u0027s better to remove them. Thank you for the comment.",
+      "parentUuid": "f904af03_826f7e84",
+      "revId": "2068876e97ed88b276038fb52b9b7fc7d53ea45f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "f904af03_e2764262",
         "filename": "opengl/system/gralloc/gralloc.cpp",
         "patchSetId": 2
