@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "b933177e_1606ac3c",
+        "filename": "opengl/system/egl/eglDisplay.cpp",
+        "patchSetId": 3
+      },
+      "lineNbr": 204,
+      "author": {
+        "id": 1000411
+      },
+      "writtenOn": "2014-04-09T17:32:03Z",
+      "side": 1,
+      "message": "I\u0027m not sure this cast is needed here, since the type of m_numConfigs and m_configs hasn\u0027t changed in this patch (i.e. still \u0027int\u0027 and \u0027GLint*\u0027 respectively).\n\nCan you clarify why it\u0027s needed? Maybe changes to eglDisplay.h are missing?",
+      "range": {
+        "startLine": 204,
+        "startChar": 9,
+        "endLine": 204,
+        "endChar": 17
+      },
+      "revId": "aedc716648071a1403f4ac92a380d1d4a5377052",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
