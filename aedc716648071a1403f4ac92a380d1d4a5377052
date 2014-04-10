@@ -22,6 +22,30 @@
       "revId": "aedc716648071a1403f4ac92a380d1d4a5377052",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "996f3376_f28a1e07",
+        "filename": "opengl/system/egl/eglDisplay.cpp",
+        "patchSetId": 3
+      },
+      "lineNbr": 204,
+      "author": {
+        "id": 1042426
+      },
+      "writtenOn": "2014-04-10T08:32:26Z",
+      "side": 1,
+      "message": "EGLConfig is defined as \"void *\". So in 64-bit emulator, the length of the EGLConfig is 64-bit. \nIf we use \"int i\", then the compiler will throw an error at \"EGLConfig config \u003d (EGLConfig)i\", like this:\n\"error: cast to pointer from integer of different size\".\nFor that reason, I think it\u0027s easy to just define \"intptr_t i\".",
+      "parentUuid": "b933177e_1606ac3c",
+      "range": {
+        "startLine": 204,
+        "startChar": 9,
+        "endLine": 204,
+        "endChar": 17
+      },
+      "revId": "aedc716648071a1403f4ac92a380d1d4a5377052",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
