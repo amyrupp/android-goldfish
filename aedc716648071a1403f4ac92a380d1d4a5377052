@@ -46,6 +46,30 @@
       "revId": "aedc716648071a1403f4ac92a380d1d4a5377052",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "996f3376_5dff7b7e",
+        "filename": "opengl/system/egl/eglDisplay.cpp",
+        "patchSetId": 3
+      },
+      "lineNbr": 204,
+      "author": {
+        "id": 1000411
+      },
+      "writtenOn": "2014-04-12T00:11:07Z",
+      "side": 1,
+      "message": "Thanks for the clarification, that makes complete sense, and I was slightly confused :)",
+      "parentUuid": "996f3376_f28a1e07",
+      "range": {
+        "startLine": 204,
+        "startChar": 9,
+        "endLine": 204,
+        "endChar": 17
+      },
+      "revId": "aedc716648071a1403f4ac92a380d1d4a5377052",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
