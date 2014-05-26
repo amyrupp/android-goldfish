@@ -96,7 +96,14 @@ struct cb_handle_t : public native_handle {
     int glType;             // OpenGL type enum used when uploading to host
     int ashmemSize;         // ashmem region size for the buffer (0 unless is HW_FB buffer or
                             //                                    s/w access is needed)
+#if __LP64__
     intptr_t ashmemBase;         // CPU address of the mapped ashmem region
+#else
+    int padding0;              //temp0 is used for keeping align
+    int ashmemBase;
+    int padding1;              //temp1 is used for keeping align
+#endif
+
     int ashmemBasePid;      // process id which mapped the ashmem region
     int mappedPid;          // process id which succeeded gralloc_register call
     int lockedLeft;         // region of buffer locked for s/w write
@@ -104,6 +111,7 @@ struct cb_handle_t : public native_handle {
     int lockedWidth;
     int lockedHeight;
     uint32_t hostHandle;
+    int padding2;              //temp2 is used for keeping align
 };
 
 
