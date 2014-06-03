@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "3f162cdd_5b6c57d8",
+        "filename": "opengl/system/OpenglSystemCommon/gralloc_cb.h",
+        "patchSetId": 1
+      },
+      "lineNbr": 99,
+      "author": {
+        "id": 1010672
+      },
+      "writtenOn": "2014-06-03T23:58:38Z",
+      "side": 1,
+      "message": "Rather than an #if and several padding fields, can\u0027t you do something like:\n\n    union {\n        intptr_t ashmemBase;    // CPU address of the mapped ashmem region\n        uint64_t padding;       // enforce same size on 32-bit/64-bit\n    } __attribute__((aligned(8)));",
+      "revId": "a8629d7e1284f03c0827cc8290d38b15ecabf8ea",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
