@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "44db1506_33fd928b",
+        "filename": "camera/Android.mk",
+        "patchSetId": 1
+      },
+      "lineNbr": 22,
+      "author": {
+        "id": 1015340
+      },
+      "writtenOn": "2014-06-18T17:53:12Z",
+      "side": 1,
+      "message": "I\u0027d like to keep this warning.  The emulator Camera2 code is cavalier about signed vs. unsigned types, and in a bunch of places it\u0027s feeding arrays with the wrong signedness into  core Camera2 code.  The values are small enough that it gets away with it, but I\u0027d rather keep the warnings around as a sign that somebody needs to fix this.",
+      "range": {
+        "startLine": 22,
+        "startChar": 70,
+        "endLine": 22,
+        "endChar": 84
+      },
+      "revId": "0a6c338124872ff5db66f42789f1c4b4998f7e8c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
