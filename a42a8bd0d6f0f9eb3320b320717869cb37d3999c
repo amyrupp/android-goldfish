@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "33b90dab_c7b79ed5",
+        "filename": "init.ranchu.rc",
+        "patchSetId": 1
+      },
+      "lineNbr": 21,
+      "author": {
+        "id": 1015340
+      },
+      "writtenOn": "2014-08-21T15:50:12Z",
+      "side": 1,
+      "message": "Testing code?",
+      "range": {
+        "startLine": 21,
+        "startChar": 4,
+        "endLine": 21,
+        "endChar": 21
+      },
+      "revId": "a42a8bd0d6f0f9eb3320b320717869cb37d3999c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
