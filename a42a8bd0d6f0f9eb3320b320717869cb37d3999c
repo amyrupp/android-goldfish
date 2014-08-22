@@ -22,6 +22,30 @@
       "revId": "a42a8bd0d6f0f9eb3320b320717869cb37d3999c",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "53b4c1af_4b12d92f",
+        "filename": "init.ranchu.rc",
+        "patchSetId": 1
+      },
+      "lineNbr": 21,
+      "author": {
+        "id": 1000411
+      },
+      "writtenOn": "2014-08-22T08:51:20Z",
+      "side": 1,
+      "message": "Comes directly from the init.goldfish.rc file. I guess we inherited it for historical reasons, and I don\u0027t see any code in AOSP that depends on it, so I\u0027ll remove it.\n\nI prefer to remove it from init.goldfish.rc in another patch though.",
+      "parentUuid": "33b90dab_c7b79ed5",
+      "range": {
+        "startLine": 21,
+        "startChar": 4,
+        "endLine": 21,
+        "endChar": 21
+      },
+      "revId": "a42a8bd0d6f0f9eb3320b320717869cb37d3999c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
