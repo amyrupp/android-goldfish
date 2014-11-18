@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "3afc83c4_47891083",
+        "filename": "opengl/system/GLESv2_enc/GL2Encoder.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 366,
+      "author": {
+        "id": 1000411
+      },
+      "writtenOn": "2014-11-18T19:30:10Z",
+      "side": 1,
+      "message": "nit: I\u0027d suggest using parens here, as in:\n\n  *ptr \u003d (*ptr !\u003d 0) ? GL_TRUE : GL_FALSE;",
+      "revId": "12b759cfdb58d79e23837d1623b39523afb75a5e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
