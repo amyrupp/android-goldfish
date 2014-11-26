@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "5fee89c7_3037a689",
+        "filename": "opengl/system/GLESv1_enc/GLEncoderUtils.h",
+        "patchSetId": 2
+      },
+      "lineNbr": 19,
+      "author": {
+        "id": 1051463
+      },
+      "writtenOn": "2014-11-26T21:09:44Z",
+      "side": 0,
+      "message": "Not sure if changing the calling convention is a good idea.  Can you change the function name instead?",
+      "range": {
+        "startLine": 19,
+        "startChar": 0,
+        "endLine": 19,
+        "endChar": 10
+      },
+      "revId": "c2f8474518a220b3c1b86b6d4f9fa28ed9bb734a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}

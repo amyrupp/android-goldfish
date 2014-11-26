@@ -1,0 +1,73 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "5fee89c7_1060aaa6",
+        "filename": "opengl/system/GLESv1_enc/gl_enc.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 2,
+      "author": {
+        "id": 1051463
+      },
+      "writtenOn": "2014-11-26T21:09:44Z",
+      "side": 1,
+      "message": "How easy is it to update the generating script?  If it\u0027s hard to update, please add a TODO: comment to your modification of this file.",
+      "range": {
+        "startLine": 2,
+        "startChar": 17,
+        "endLine": 2,
+        "endChar": 23
+      },
+      "revId": "365a338be1e13363c2064d20df61915168e4b8d6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "3ffb9587_cc0e8fa1",
+        "filename": "opengl/system/GLESv1_enc/gl_enc.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 13,
+      "author": {
+        "id": 1051463
+      },
+      "writtenOn": "2014-11-26T21:09:44Z",
+      "side": 1,
+      "message": "File-scoped using statements are discouraged.  Since it looks like it\u0027s only called once, please put the glesv1_enc:: prefix on the actual function call.",
+      "range": {
+        "startLine": 13,
+        "startChar": 16,
+        "endLine": 13,
+        "endChar": 26
+      },
+      "revId": "365a338be1e13363c2064d20df61915168e4b8d6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "3ffb9587_0cf41719",
+        "filename": "opengl/system/GLESv2_enc/gl2_enc.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 13,
+      "author": {
+        "id": 1051463
+      },
+      "writtenOn": "2014-11-26T21:09:44Z",
+      "side": 1,
+      "message": "Please move to function call.",
+      "range": {
+        "startLine": 13,
+        "startChar": 16,
+        "endLine": 13,
+        "endChar": 26
+      },
+      "revId": "365a338be1e13363c2064d20df61915168e4b8d6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
