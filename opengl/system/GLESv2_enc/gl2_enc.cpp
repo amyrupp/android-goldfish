@@ -10,6 +10,8 @@
 
 #include <stdio.h>
 
+using namespace glesv2_enc;
+
 namespace {
 
 void enc_unsupported()
