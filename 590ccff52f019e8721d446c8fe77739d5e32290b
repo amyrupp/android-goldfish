@@ -1,0 +1,136 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "9f572141_5aeeb14a",
+        "filename": "opengl/system/GLESv2_enc/GL2Encoder.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 1215,
+      "author": {
+        "id": 1051463
+      },
+      "writtenOn": "2014-11-26T01:50:56Z",
+      "side": 1,
+      "message": "Please wrap this line at 80 columns (here and below).",
+      "revId": "590ccff52f019e8721d446c8fe77739d5e32290b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "9f572141_1a3c3968",
+        "filename": "opengl/system/egl/egl.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 921,
+      "author": {
+        "id": 1051463
+      },
+      "writtenOn": "2014-11-26T01:50:56Z",
+      "side": 1,
+      "message": "What if getEGLThreadInfo()-\u003ecurrentContext is NULL?",
+      "range": {
+        "startLine": 921,
+        "startChar": 8,
+        "endLine": 921,
+        "endChar": 50
+      },
+      "revId": "590ccff52f019e8721d446c8fe77739d5e32290b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "ff581d71_00396a13",
+        "filename": "opengl/system/egl/egl.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 922,
+      "author": {
+        "id": 1051463
+      },
+      "writtenOn": "2014-11-26T01:50:56Z",
+      "side": 1,
+      "message": "I don\u0027t think it should be returning false here.  The call is succeeding--it\u0027s just that the resources aren\u0027t being destroyed right away, which is not an error condition according to the spec.",
+      "range": {
+        "startLine": 922,
+        "startChar": 15,
+        "endLine": 922,
+        "endChar": 24
+      },
+      "revId": "590ccff52f019e8721d446c8fe77739d5e32290b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "ff581d71_43d6cc08",
+        "filename": "opengl/system/egl/egl.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 957,
+      "author": {
+        "id": 1051463
+      },
+      "writtenOn": "2014-11-26T01:50:56Z",
+      "side": 1,
+      "message": "What happens if tInfo-\u003ecurrentContext \u003d\u003d context?  I couldn\u0027t tell from the spec if it is valid to pass a destroyed context to make current, but probably a good idea to handle it.  I think it will work to move this check to after line 972.",
+      "range": {
+        "startLine": 957,
+        "startChar": 4,
+        "endLine": 957,
+        "endChar": 65
+      },
+      "revId": "590ccff52f019e8721d446c8fe77739d5e32290b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "ff581d71_230478ef",
+        "filename": "opengl/system/egl/egl.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 964,
+      "author": {
+        "id": 1051463
+      },
+      "writtenOn": "2014-11-26T01:50:56Z",
+      "side": 1,
+      "message": "This code duplicates code from eglDestroyContext().  Can you set tInfo-\u003ecurrentContext to 0, and then call eglDestroyContext() to avoid duplicating the code?",
+      "range": {
+        "startLine": 958,
+        "startChar": 0,
+        "endLine": 964,
+        "endChar": 37
+      },
+      "revId": "590ccff52f019e8721d446c8fe77739d5e32290b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "5f692905_b540c031",
+        "filename": "opengl/system/egl/eglContext.h",
+        "patchSetId": 1
+      },
+      "lineNbr": 43,
+      "author": {
+        "id": 1051463
+      },
+      "writtenOn": "2014-11-26T01:50:56Z",
+      "side": 1,
+      "message": "Maybe use a more descriptive name (e.g. something like deletePending).",
+      "range": {
+        "startLine": 43,
+        "startChar": 24,
+        "endLine": 43,
+        "endChar": 30
+      },
+      "revId": "590ccff52f019e8721d446c8fe77739d5e32290b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
