@@ -140,7 +140,8 @@ EGLContext_t::EGLContext_t(EGLDisplay dpy, EGLConfig config, EGLContext_t* share
     versionString(NULL),
     vendorString(NULL),
     rendererString(NULL),
-    extensionString(NULL)
+    extensionString(NULL),
+    zombie(0)
 {
     flags = 0;
     version = 1;
@@ -917,7 +918,8 @@ EGLBoolean eglDestroyContext(EGLDisplay dpy, EGLContext ctx)
 
     if (getEGLThreadInfo()->currentContext == context)
     {
-        eglMakeCurrent(dpy, EGL_NO_CONTEXT, EGL_NO_SURFACE, EGL_NO_SURFACE);
+        getEGLThreadInfo()->currentContext->zombie = 1;
+        return EGL_FALSE;
     }
 
     if (context->rcContext) {
@@ -952,6 +954,17 @@ EGLBoolean eglMakeCurrent(EGLDisplay dpy, EGLSurface draw, EGLSurface read, EGLC
     // Nothing to do if no binding change has made
     //
     EGLThreadInfo *tInfo = getEGLThreadInfo();
+    if (tInfo->currentContext && tInfo->currentContext->zombie) {
+        if (tInfo->currentContext->rcContext) {
+            DEFINE_AND_VALIDATE_HOST_CONNECTION(EGL_FALSE);
+            rcEnc->rcDestroyContext(rcEnc, tInfo->currentContext->rcContext);
+            tInfo->currentContext->rcContext = 0;
+        }
+        tInfo->currentContext->zombie = 0;
+        delete tInfo->currentContext;
+        tInfo->currentContext = 0;
+    }
+
     if (tInfo->currentContext == context &&
         (context == NULL ||
         (context && context->draw == draw && context->read == read))) {
