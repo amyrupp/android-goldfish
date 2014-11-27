@@ -22,6 +22,30 @@
       "revId": "c2f8474518a220b3c1b86b6d4f9fa28ed9bb734a",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "3f147587_049516a2",
+        "filename": "opengl/system/GLESv1_enc/GLEncoderUtils.h",
+        "patchSetId": 2
+      },
+      "lineNbr": 19,
+      "author": {
+        "id": 1000411
+      },
+      "writtenOn": "2014-11-27T17:09:30Z",
+      "side": 0,
+      "message": "It\u0027s actually ok here, the function is not to be exported to external callers of the final GPU emulation libraries.",
+      "parentUuid": "5fee89c7_3037a689",
+      "range": {
+        "startLine": 19,
+        "startChar": 0,
+        "endLine": 19,
+        "endChar": 10
+      },
+      "revId": "c2f8474518a220b3c1b86b6d4f9fa28ed9bb734a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }

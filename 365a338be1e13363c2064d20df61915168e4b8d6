@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "3f147587_649a0ad2",
+        "filename": "opengl/system/GLESv1_enc/gl_enc.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 2,
+      "author": {
+        "id": 1000411
+      },
+      "writtenOn": "2014-11-27T17:09:30Z",
+      "side": 1,
+      "message": "I have uploaded a series of patches to update the \u0027emugen\u0027 tool accordingly, see https://android-review.googlesource.com/#/c/116644/\n\nGenerally speaking see device/generic/goldfish/opengl/README for insttructions on how to normally update the auto-generated files. We can\u0027t make these part of the platform build for several reasons, but that shoud be ok, such changes are pretty rare in practice.",
+      "parentUuid": "5fee89c7_1060aaa6",
+      "range": {
+        "startLine": 2,
+        "startChar": 17,
+        "endLine": 2,
+        "endChar": 23
+      },
+      "revId": "365a338be1e13363c2064d20df61915168e4b8d6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "3ffb9587_cc0e8fa1",
         "filename": "opengl/system/GLESv1_enc/gl_enc.cpp",
         "patchSetId": 2
@@ -48,6 +72,30 @@
     },
     {
       "key": {
+        "uuid": "5f17698b_656cc62a",
+        "filename": "opengl/system/GLESv1_enc/gl_enc.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 13,
+      "author": {
+        "id": 1000411
+      },
+      "writtenOn": "2014-11-27T17:09:30Z",
+      "side": 1,
+      "message": "Also fixed by the 116644 patches, but after you re-run the update-emugl-sources.sh, see https://android-review.googlesource.com/116637",
+      "parentUuid": "3ffb9587_cc0e8fa1",
+      "range": {
+        "startLine": 13,
+        "startChar": 16,
+        "endLine": 13,
+        "endChar": 26
+      },
+      "revId": "365a338be1e13363c2064d20df61915168e4b8d6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "3ffb9587_0cf41719",
         "filename": "opengl/system/GLESv2_enc/gl2_enc.cpp",
         "patchSetId": 2
@@ -59,6 +107,30 @@
       "writtenOn": "2014-11-26T21:09:44Z",
       "side": 1,
       "message": "Please move to function call.",
+      "range": {
+        "startLine": 13,
+        "startChar": 16,
+        "endLine": 13,
+        "endChar": 26
+      },
+      "revId": "365a338be1e13363c2064d20df61915168e4b8d6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "1f633129_b930b75b",
+        "filename": "opengl/system/GLESv2_enc/gl2_enc.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 13,
+      "author": {
+        "id": 1000411
+      },
+      "writtenOn": "2014-11-27T17:09:30Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "3ffb9587_0cf41719",
       "range": {
         "startLine": 13,
         "startChar": 16,
