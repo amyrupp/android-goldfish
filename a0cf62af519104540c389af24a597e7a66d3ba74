@@ -1,0 +1,38 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "3ffc75c4_04731656",
+        "filename": "opengl/shared/OpenglCodecCommon/GLSharedGroup.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1042426
+      },
+      "writtenOn": "2014-12-04T06:35:18Z",
+      "side": 1,
+      "message": "GLSharedGroup is the object which can be accessed by multi-threads. ShaderData is owned by the GLSharedGroup, and it also can be accessed by multi-threads. It\u0027s better to keep all accessing thing in the GLSharedGroup object where the mutex is used for the protecting.",
+      "revId": "a0cf62af519104540c389af24a597e7a66d3ba74",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "3ffc75c4_24761246",
+        "filename": "opengl/shared/OpenglCodecCommon/GLSharedGroup.h",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1042426
+      },
+      "writtenOn": "2014-12-04T06:35:18Z",
+      "side": 1,
+      "message": "Add some fields to save more information of the Shader object.",
+      "revId": "a0cf62af519104540c389af24a597e7a66d3ba74",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
