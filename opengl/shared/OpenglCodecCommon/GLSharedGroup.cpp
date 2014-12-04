@@ -15,6 +15,7 @@
 */
 
 #include "GLSharedGroup.h"
+#include <ctype.h>
 
 /**** KeyedVector utilities ****/
 
@@ -240,6 +241,12 @@ GLSharedGroup::~GLSharedGroup()
     clearObjectMap(m_shaders);
 }
 
+bool GLSharedGroup::isObject(GLuint obj)
+{
+    android::AutoMutex _lock(m_lock);
+    return ((m_shaders.valueFor(obj)!=NULL)||(m_programs.valueFor(obj)!=NULL));
+}
+
 BufferData * GLSharedGroup::getBufferData(GLuint bufferId)
 {
     android::AutoMutex _lock(m_lock);
@@ -323,6 +330,13 @@ void GLSharedGroup::deleteProgramData(GLuint program)
 {
     android::AutoMutex _lock(m_lock);
     ProgramData *pData = m_programs.valueFor(program);
+    size_t num = pData->getNumShaders();
+    ssize_t idx = 0;
+    for (size_t i = 0; i < num; i++) {
+        idx = m_shaders.indexOfKey(pData->getShader(i));
+        if (idx >=0 )
+            unrefShaderDataLocked(idx);
+    }
     if (pData)
         delete pData;
     m_programs.removeItem(program);
@@ -444,7 +458,7 @@ bool GLSharedGroup::setSamplerUniform(GLuint program, GLint appLoc, GLint val, G
     return pData ? pData->setSamplerUniform(appLoc, val, target) : false;
 }
 
-bool GLSharedGroup::addShaderData(GLuint shader)
+bool GLSharedGroup::addShaderData(GLuint shader, GLenum type)
 {
     android::AutoMutex _lock(m_lock);
     ShaderData* data = new ShaderData;
@@ -453,7 +467,10 @@ bool GLSharedGroup::addShaderData(GLuint shader)
             delete data;
             data = NULL;
         }
+        data->type = type;
         data->refcount = 1;
+        data->source = NULL;
+        data->length = 0;
     }
     return data != NULL;
 }
@@ -464,6 +481,147 @@ ShaderData* GLSharedGroup::getShaderData(GLuint shader)
     return m_shaders.valueFor(shader);
 }
 
+bool GLSharedGroup::isShader(GLuint shader)
+{
+    android::AutoMutex _lock(m_lock);
+    return (m_shaders.valueFor(shader)!=NULL);
+}
+
+void GLSharedGroup::setShaderSource(GLuint shader, GLchar *src)
+{
+    android::AutoMutex _lock(m_lock);
+    GLchar *tmp = m_shaders.valueFor(shader)->source;
+    if (tmp)
+        delete tmp;
+    m_shaders.valueFor(shader)->source = src;
+    m_shaders.valueFor(shader)->length = strlen(src);
+}
+
+void GLSharedGroup::getShaderSource(GLuint shader, GLsizei bufsize, GLsizei* length, GLchar* source)
+{
+    android::AutoMutex _lock(m_lock);
+    GLchar* tmpSrc = m_shaders.valueFor(shader)->source;
+    if (!tmpSrc) {
+        if (length) {
+            *length = 0;
+        }
+        return ;
+    }
+    GLint tmp = strlen(tmpSrc) + 1;
+    tmp = (bufsize <= tmp) ? bufsize : tmp;
+
+    if (source && (tmp > 0)) {
+        strncpy(source, tmpSrc, tmp);
+        source[tmp-1] = '\0';
+    }
+
+    if (tmp > 0) {
+        --tmp;
+    }
+
+    if (length) {
+        *length = tmp;
+    }
+}
+
+GLint GLSharedGroup::getShaderSourceLength(GLuint shader)
+{
+    android::AutoMutex _lock(m_lock);
+    return m_shaders.valueFor(shader)->length;
+}
+
+GLenum GLSharedGroup::getShaderType(GLuint shader)
+{
+    android::AutoMutex _lock(m_lock);
+    return m_shaders.valueFor(shader)->type;
+}
+
+// Replace uses of samplerExternalOES with sampler2D, recording the names of
+// modified shaders in data. Also remove
+//   #extension GL_OES_EGL_image_external : require
+// statements.
+//
+// This implementation assumes the input has already been pre-processed. If not,
+// a few cases will be mishandled:
+//
+// 1. "mySampler" will be incorrectly recorded as being a samplerExternalOES in
+//    the following code:
+//      #if 1
+//      uniform sampler2D mySampler;
+//      #else
+//      uniform samplerExternalOES mySampler;
+//      #endif
+//
+// 2. Comments that look like sampler declarations will be incorrectly modified
+//    and recorded:
+//      // samplerExternalOES hahaFooledYou
+//
+// 3. However, GLSL ES does not have a concatentation operator, so things like
+//    this (valid in C) are invalid and not a problem:
+//      #define SAMPLER(TYPE, NAME) uniform sampler#TYPE NAME
+//      SAMPLER(ExternalOES, mySampler);
+//
+bool GLSharedGroup::replaceSamplerExternalWith2D(char* const str, GLuint shader)
+{
+    static const char STR_HASH_EXTENSION[] = "#extension";
+    static const char STR_GL_OES_EGL_IMAGE_EXTERNAL[] = "GL_OES_EGL_image_external";
+    static const char STR_SAMPLER_EXTERNAL_OES[] = "samplerExternalOES";
+    static const char STR_SAMPLER2D_SPACE[]      = "sampler2D         ";
+
+    // -- overwrite all "#extension GL_OES_EGL_image_external : xxx" statements
+    char* c = str;
+    while ((c = strstr(c, STR_HASH_EXTENSION))) {
+        char* start = c;
+        c += sizeof(STR_HASH_EXTENSION)-1;
+        while (isspace(*c) && *c != '\0') {
+            c++;
+        }
+        if (strncmp(c, STR_GL_OES_EGL_IMAGE_EXTERNAL,
+                sizeof(STR_GL_OES_EGL_IMAGE_EXTERNAL)-1) == 0)
+        {
+            // #extension statements are terminated by end of line
+            c = start;
+            while (*c != '\0' && *c != '\r' && *c != '\n') {
+                *c++ = ' ';
+            }
+        }
+    }
+
+    // -- replace "samplerExternalOES" with "sampler2D" and record name
+    c = str;
+    while ((c = strstr(c, STR_SAMPLER_EXTERNAL_OES))) {
+        // Make sure "samplerExternalOES" isn't a substring of a larger token
+        if (c == str || !isspace(*(c-1))) {
+            c++;
+            continue;
+        }
+        char* sampler_start = c;
+        c += sizeof(STR_SAMPLER_EXTERNAL_OES)-1;
+        if (!isspace(*c) && *c != '\0') {
+            continue;
+        }
+
+        // capture sampler name
+        while (isspace(*c) && *c != '\0') {
+            c++;
+        }
+        if (!isalpha(*c) && *c != '_') {
+            // not an identifier
+            return false;
+        }
+        char* name_start = c;
+        do {
+            c++;
+        } while (isalnum(*c) || *c == '_');
+
+        m_shaders.valueFor(shader)->samplerExternalNames.push_back(
+                android::String8(name_start, c - name_start));
+        // memcpy instead of strcpy since we don't want the NUL terminator
+        memcpy(sampler_start, STR_SAMPLER2D_SPACE, sizeof(STR_SAMPLER2D_SPACE)-1);
+    }
+
+    return true;
+}
 void GLSharedGroup::unrefShaderData(GLuint shader)
 {
     android::AutoMutex _lock(m_lock);

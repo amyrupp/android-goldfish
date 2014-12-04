@@ -94,7 +94,10 @@ public:
 struct ShaderData {
     typedef android::List<android::String8> StringList;
     StringList samplerExternalNames;
+    GLenum type;
     int refcount;
+    GLchar *source;
+    GLint length;
 };
 
 class GLSharedGroup {
@@ -110,6 +113,7 @@ private:
 public:
     GLSharedGroup();
     ~GLSharedGroup();
+    bool isObject(GLuint obj);
     BufferData * getBufferData(GLuint bufferId);
     void    addBufferData(GLuint bufferId, GLsizeiptr size, void * data);
     void    updateBufferData(GLuint bufferId, GLsizeiptr size, void * data);
@@ -132,10 +136,16 @@ public:
     GLint   getNextSamplerUniform(GLuint program, GLint index, GLint* val, GLenum* target) const;
     bool    setSamplerUniform(GLuint program, GLint appLoc, GLint val, GLenum* target);
 
-    bool    addShaderData(GLuint shader);
+    bool    addShaderData(GLuint shader, GLenum type);
     // caller must hold a reference to the shader as long as it holds the pointer
     ShaderData* getShaderData(GLuint shader);
     void    unrefShaderData(GLuint shader);
+    bool isShader(GLuint shader);
+    void setShaderSource(GLuint shader, GLchar *src);
+    void getShaderSource(GLuint shader, GLsizei bufsize, GLsizei* length, GLchar* source);
+    GLint getShaderSourceLength(GLuint shader);
+    GLenum getShaderType(GLuint shader);
+    bool replaceSamplerExternalWith2D(char* const str, GLuint shader);
 };
 
 typedef SmartPtr<GLSharedGroup> GLSharedGroupPtr; 

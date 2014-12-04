@@ -40,6 +40,11 @@ static GLubyte *gExtensionsString= (GLubyte *) ""; // no extensions at this poin
         return ret;                                              \
     }
 
+#define SET_ERROR(err) {                                                         \
+        ALOGE("%s:%s:%d GL error 0x%x\n", __FILE__, __FUNCTION__, __LINE__, err); \
+        ctx->setError(err);                                      \
+        return;                                                 \
+    }
 
 GL2Encoder::GL2Encoder(IOStream *stream) : gl2_encoder_context_t(stream)
 {
@@ -121,6 +126,9 @@ GL2Encoder::GL2Encoder(IOStream *stream) : gl2_encoder_context_t(stream)
     OVERRIDE(glTexParameterfv);
     OVERRIDE(glTexParameteri);
     OVERRIDE(glTexParameteriv);
+    OVERRIDE(glCompileShader);
+    OVERRIDE(glGetShaderiv);
+    this->glIsShader = s_glIsShader;
     OVERRIDE(glTexImage2D);
 }
 
@@ -655,8 +663,9 @@ static bool replaceSamplerExternalWith2D(char* const str, ShaderData* const data
 void GL2Encoder::s_glShaderSource(void *self, GLuint shader, GLsizei count, const GLchar * const *string, const GLint *length)
 {
     GL2Encoder* ctx = (GL2Encoder*)self;
-    ShaderData* shaderData = ctx->m_shared->getShaderData(shader);
-    SET_ERROR_IF(!shaderData, GL_INVALID_VALUE);
+    SET_ERROR_IF(!ctx->m_shared->isObject(shader), GL_INVALID_VALUE);
+    SET_ERROR_IF(!ctx->m_shared->isShader(shader), GL_INVALID_OPERATION);
+    SET_ERROR_IF((count<0), GL_INVALID_VALUE);
 
     int len = glUtilsCalcShaderSourceLen((char**)string, (GLint*)length, count);
     char *str = new char[len + 1];
@@ -665,14 +674,14 @@ void GL2Encoder::s_glShaderSource(void *self, GLuint shader, GLsizei count, cons
     // TODO: pre-process str before calling replaceSamplerExternalWith2D().
     // Perhaps we can borrow Mesa's pre-processor?
 
-    if (!replaceSamplerExternalWith2D(str, shaderData)) {
+    if (!ctx->m_shared->replaceSamplerExternalWith2D(str, shader)) {
         delete str;
         ctx->setError(GL_OUT_OF_MEMORY);
         return;
     }
 
+    ctx->m_shared->setShaderSource(shader, str);
     ctx->glShaderString(ctx, shader, str, len + 1);
-    delete str;
 }
 
 void GL2Encoder::s_glFinish(void *self)
@@ -755,9 +764,10 @@ GLuint GL2Encoder::s_glCreateProgram(void * self)
 GLuint GL2Encoder::s_glCreateShader(void *self, GLenum shaderType)
 {
     GL2Encoder *ctx = (GL2Encoder*)self;
+    RET_AND_SET_ERROR_IF(!((shaderType==GL_VERTEX_SHADER)||(shaderType==GL_FRAGMENT_SHADER)), GL_INVALID_ENUM, 0);
     GLuint shader = ctx->m_glCreateShader_enc(self, shaderType);
     if (shader != 0) {
-        if (!ctx->m_shared->addShaderData(shader)) {
+        if (!ctx->m_shared->addShaderData(shader, shaderType)) {
             ctx->m_glDeleteShader_enc(self, shader);
             return 0;
         }
@@ -777,14 +787,18 @@ void GL2Encoder::s_glGetShaderSource(void *self, GLuint shader, GLsizei bufsize,
             GLsizei* length, GLchar* source)
 {
     GL2Encoder *ctx = (GL2Encoder*)self;
+    SET_ERROR_IF(!ctx->m_shared->isObject(shader), GL_INVALID_VALUE);
+    SET_ERROR_IF(!ctx->m_shared->isShader(shader), GL_INVALID_OPERATION);
     SET_ERROR_IF(bufsize < 0, GL_INVALID_VALUE);
-    ctx->m_glGetShaderSource_enc(self, shader, bufsize, length, source);
+    ctx->m_shared->getShaderSource(shader, bufsize, length, source);
 }
 
 void GL2Encoder::s_glGetShaderInfoLog(void *self, GLuint shader, GLsizei bufsize,
         GLsizei* length, GLchar* infolog)
 {
     GL2Encoder *ctx = (GL2Encoder*)self;
+    SET_ERROR_IF(!ctx->m_shared->isObject(shader), GL_INVALID_VALUE);
+    SET_ERROR_IF(!ctx->m_shared->isShader(shader), GL_INVALID_OPERATION);
     SET_ERROR_IF(bufsize < 0, GL_INVALID_VALUE);
     ctx->m_glGetShaderInfoLog_enc(self, shader, bufsize, length, infolog);
 }
@@ -794,12 +808,19 @@ void GL2Encoder::s_glGetProgramInfoLog(void *self, GLuint program, GLsizei bufsi
 {
     GL2Encoder *ctx = (GL2Encoder*)self;
     SET_ERROR_IF(bufsize < 0, GL_INVALID_VALUE);
+    SET_ERROR_IF(!ctx->m_shared->isProgram(program), GL_INVALID_VALUE);
     ctx->m_glGetProgramInfoLog_enc(self, program, bufsize, length, infolog);
 }
 
 void GL2Encoder::s_glDeleteShader(void *self, GLenum shader)
 {
+    if (shader == 0)
+        return;
     GL2Encoder *ctx = (GL2Encoder*)self;
+    SET_ERROR_IF(!ctx->m_shared->isObject(shader), GL_INVALID_VALUE);
+    if (!ctx->m_shared->isShader(shader)){
+        return;
+    }
     ctx->m_glDeleteShader_enc(self,shader);
     ctx->m_shared->unrefShaderData(shader);
 }
@@ -1262,4 +1283,42 @@ void GL2Encoder::restore2DTextureTarget()
     GLenum priorityTarget = m_state->getPriorityEnabledTarget(GL_TEXTURE_2D);
     m_glBindTexture_enc(this, GL_TEXTURE_2D,
             m_state->getBoundTexture(priorityTarget));
+}
+
+void GL2Encoder::s_glCompileShader(void *self, GLuint shader)
+{
+    GL2Encoder* ctx = (GL2Encoder*)self;
+    SET_ERROR_IF(!ctx->m_shared->isObject(shader), GL_INVALID_VALUE);
+    SET_ERROR_IF(!ctx->m_shared->isShader(shader), GL_INVALID_OPERATION);
+    ctx->m_glCompileShader_enc(self, shader);
+}
+
+void GL2Encoder::s_glGetShaderiv(void *self, GLuint shader, GLenum pname, GLint *params)
+{
+    GL2Encoder* ctx = (GL2Encoder*)self;
+    SET_ERROR_IF(!ctx->m_shared->isObject(shader), GL_INVALID_VALUE);
+    SET_ERROR_IF(!ctx->m_shared->isShader(shader), GL_INVALID_OPERATION);
+    switch (pname) {
+        case GL_SHADER_TYPE:
+            *params = ctx->m_shared->getShaderType(shader);
+        case GL_SHADER_SOURCE_LENGTH:
+            *params = ctx->m_shared->getShaderSourceLength(shader);
+        case GL_INFO_LOG_LENGTH:
+        case GL_DELETE_STATUS:
+        case GL_COMPILE_STATUS:
+            ctx->m_glGetShaderiv_enc(self, shader, pname, params);
+            break;
+        default:
+            SET_ERROR(GL_INVALID_ENUM);
+            break;
+    }
+}
+
+
+GLboolean GL2Encoder::s_glIsShader(void *self, GLuint shader)
+{
+    GLboolean res = GL_FALSE;
+    GL2Encoder* ctx = (GL2Encoder*)self;
+    res = ctx->m_shared->isShader(shader) ? GL_TRUE : GL_FALSE;
+    return res;
 }

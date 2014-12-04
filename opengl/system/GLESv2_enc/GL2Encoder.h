@@ -232,6 +232,11 @@ private:
     static void s_glTexImage2D(void* self, GLenum target, GLint level, GLint internalformat,
             GLsizei width, GLsizei height, GLint border, GLenum format, GLenum type,
             const GLvoid* pixels);
+    static void s_glCompileShader(void *self, GLuint shader);
+    glCompileShader_client_proc_t m_glCompileShader_enc;
+    static void s_glGetShaderiv(void *self, GLuint shader, GLenum pname, GLint *params);
+    glGetShaderiv_client_proc_t m_glGetShaderiv_enc;
 
+    static GLboolean s_glIsShader(void *self, GLuint shader);
 };
 #endif
