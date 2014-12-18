@@ -34,7 +34,6 @@
 #include <errno.h>
 #include <string.h>
 #include <cutils/log.h>
-#include <cutils/native_handle.h>
 #include <cutils/sockets.h>
 #include <hardware/sensors.h>
 
@@ -46,7 +45,7 @@
 
 #define  E(...)  ALOGE(__VA_ARGS__)
 
-#include <hardware/qemud.h>
+#include <hardware/qemu_pipe.h>
 
 /** SENSOR IDS AND NAMES
  **/
@@ -121,7 +120,6 @@ _sensorIdFromName( const char*  name )
 typedef struct SensorPoll {
     struct sensors_poll_device_1  device;
     sensors_event_t               sensors[MAX_NUM_SENSORS];
-    int                           events_fd;
     uint32_t                      pendingSensors;
     int64_t                       timeStart;
     int64_t                       timeOffset;
@@ -129,26 +127,25 @@ typedef struct SensorPoll {
     uint32_t                      active_sensors;
 } SensorPoll;
 
-/* this must return a file descriptor that will be used to read
- * the sensors data (it is passed to data__data_open() below
+/* this must set the file descriptor ont dev that will be used to read
+ * the sensors data (it is passed to data__data_open() below.
  */
-static native_handle_t*
-control__open_data_source(struct sensors_poll_device_1 *dev)
+static void
+control__open_data_source(struct sensors_poll_device_t *dev)
 {
     SensorPoll*  ctl = (void*)dev;
-    native_handle_t* handle;
 
-    if (ctl->fd < 0) {
-        ctl->fd = qemud_channel_open(SENSORS_SERVICE_NAME);
+    if (ctl->fd >= 0) {
+        E("Attempting to open data source that is already open\n");
+        return;
     }
+
+    ctl->fd = qemu_pipe_open(SENSORS_SERVICE_NAME);
     D("%s: fd=%d", __FUNCTION__, ctl->fd);
-    handle = native_handle_create(1, 0);
-    handle->data[0] = dup(ctl->fd);
-    return handle;
 }
 
 static int
-control__activate(struct sensors_poll_device_1 *dev,
+control__activate(struct sensors_poll_device_t *dev,
                   int handle,
                   int enabled)
 {
@@ -179,10 +176,11 @@ control__activate(struct sensors_poll_device_1 *dev,
                 _sensorIdToName(handle), enabled != 0);
 
     if (ctl->fd < 0) {
-        ctl->fd = qemud_channel_open(SENSORS_SERVICE_NAME);
+        E("No open file descriptor\n");
+        return -1;
     }
 
-    ret = qemud_channel_send(ctl->fd, command, -1);
+    ret = write(ctl->fd, command, strlen(command));
     if (ret < 0) {
         E("%s: when sending command errno=%d: %s", __FUNCTION__, errno, strerror(errno));
         return -1;
@@ -202,16 +200,7 @@ control__set_delay(struct sensors_poll_device_1 *dev, int32_t ms)
 
     snprintf(command, sizeof command, "set-delay:%d", ms);
 
-    return qemud_channel_send(ctl->fd, command, -1);
-}
-
-static int
-control__close(struct hw_device_t *dev)
-{
-    SensorPoll*  ctl = (void*)dev;
-    close(ctl->fd);
-    free(ctl);
-    return 0;
+    return write(ctl->fd, command, strlen(command));
 }
 
 /* return the current time in nanoseconds */
@@ -226,33 +215,18 @@ data__now_ns(void)
 }
 
 static int
-data__data_open(struct sensors_poll_device_1 *dev, native_handle_t* handle)
+data__data_open(struct sensors_poll_device_t *dev)
 {
     SensorPoll*  data = (void*)dev;
     int i;
-    D("%s: dev=%p fd=%d", __FUNCTION__, dev, handle->data[0]);
+    D("%s: dev=%p fd=%d", __FUNCTION__, dev, data->fd);
     memset(&data->sensors, 0, sizeof(data->sensors));
 
     data->pendingSensors = 0;
     data->timeStart      = 0;
     data->timeOffset     = 0;
 
-    data->events_fd = dup(handle->data[0]);
-    D("%s: dev=%p fd=%d (was %d)", __FUNCTION__, dev, data->events_fd, handle->data[0]);
-    native_handle_close(handle);
-    native_handle_delete(handle);
-    return 0;
-}
-
-static int
-data__data_close(struct sensors_poll_device_1 *dev)
-{
-    SensorPoll*  data = (void*)dev;
-    D("%s: dev=%p", __FUNCTION__, dev);
-    if (data->events_fd >= 0) {
-        close(data->events_fd);
-        data->events_fd = -1;
-    }
+    D("%s: dev=%p fd=%d", __FUNCTION__, dev, data->fd);
     return 0;
 }
 
@@ -285,10 +259,9 @@ pick_sensor(SensorPoll*       data,
 }
 
 static int
-data__poll(struct sensors_poll_device_1 *dev, sensors_event_t* values)
+data__poll(struct sensors_poll_device_t *dev, sensors_event_t* values)
 {
     SensorPoll*  data = (void*)dev;
-    int fd = data->events_fd;
 
     D("%s: data=%p", __FUNCTION__, dev);
 
@@ -303,9 +276,9 @@ data__poll(struct sensors_poll_device_1 *dev, sensors_event_t* values)
     while (1) {
         /* read the next event */
         char     buff[256];
-        int      len = qemud_channel_recv(data->events_fd, buff, sizeof buff-1);
+        int      len = read(data->fd, buff, sizeof buff-1);
         float    params[3];
-        int64_t  event_time;
+        long long int  event_time;
 
         if (len < 0) {
             E("%s: len=%d, errno=%d: %s", __FUNCTION__, len, errno, strerror(errno));
@@ -400,20 +373,6 @@ data__poll(struct sensors_poll_device_1 *dev, sensors_event_t* values)
     return -1;
 }
 
-static int
-data__close(struct hw_device_t *dev)
-{
-    SensorPoll* data = (SensorPoll*)dev;
-    if (data) {
-        if (data->events_fd >= 0) {
-            //ALOGD("(device close) about to close fd=%d", data->events_fd);
-            close(data->events_fd);
-        }
-        free(data);
-    }
-    return 0;
-}
-
 /** SENSORS POLL DEVICE FUNCTIONS **/
 
 static int poll__close(struct hw_device_t* dev)
@@ -423,14 +382,11 @@ static int poll__close(struct hw_device_t* dev)
     if (ctl->fd >= 0) {
         close(ctl->fd);
     }
-    if (ctl->events_fd >= 0) {
-        close(ctl->events_fd);
-    }
     free(ctl);
     return 0;
 }
 
-static int poll__poll(struct sensors_poll_device_1 *dev,
+static int poll__poll(struct sensors_poll_device_t *dev,
             sensors_event_t* data, int count)
 {
     SensorPoll*  datadev = (void*)dev;
@@ -451,24 +407,23 @@ static int poll__poll(struct sensors_poll_device_1 *dev,
     return count;
 }
 
-static int poll__activate(struct sensors_poll_device_1 *dev,
+static int poll__activate(struct sensors_poll_device_t *dev,
             int handle, int enabled)
 {
     int ret;
-    native_handle_t* hdl;
     SensorPoll*  ctl = (void*)dev;
     D("%s: dev=%p handle=%x enable=%d ", __FUNCTION__, dev, handle, enabled);
     if (ctl->fd < 0) {
         D("%s: OPEN CTRL and DATA ", __FUNCTION__);
-        hdl = control__open_data_source(dev);
-        ret = data__data_open(dev,hdl);
+        control__open_data_source(dev);
+        ret = data__data_open(dev);
     }
     ret = control__activate(dev, handle, enabled);
     return ret;
 }
 
-static int poll__setDelay(struct sensors_poll_device_1 *dev,
-            int handle, int64_t ns)
+static int poll__setDelay(struct sensors_poll_device_t *dev __unused,
+            int handle __unused, int64_t ns __unused)
 {
     // TODO
     return 0;
@@ -548,34 +503,33 @@ static const struct sensor_t sSensorListInit[] = {
 
 static struct sensor_t  sSensorList[MAX_NUM_SENSORS];
 
-static int sensors__get_sensors_list(struct sensors_module_t* module,
+static int sensors__get_sensors_list(struct sensors_module_t* module __unused,
         struct sensor_t const** list)
 {
-    int  fd = qemud_channel_open(SENSORS_SERVICE_NAME);
+    int  fd;
     char buffer[12];
     int  mask, nn, count;
+    int  ret = 0;
 
-    int  ret;
+    fd = qemu_pipe_open(SENSORS_SERVICE_NAME);
+
     if (fd < 0) {
         E("%s: no qemud connection", __FUNCTION__);
-        return 0;
+        goto out;
     }
-    ret = qemud_channel_send(fd, "list-sensors", -1);
+    ret = write(fd, "list-sensors", strlen("list-sensors"));
     if (ret < 0) {
         E("%s: could not query sensor list: %s", __FUNCTION__,
           strerror(errno));
-        close(fd);
-        return 0;
+        goto out;
     }
-    ret = qemud_channel_recv(fd, buffer, sizeof buffer-1);
+    ret = read(fd, buffer, sizeof buffer-1);
     if (ret < 0) {
         E("%s: could not receive sensor list: %s", __FUNCTION__,
           strerror(errno));
-        close(fd);
-        return 0;
+        goto out;
     }
     buffer[ret] = 0;
-    close(fd);
 
     /* the result is a integer used as a mask for available sensors */
     mask  = atoi(buffer);
@@ -588,7 +542,12 @@ static int sensors__get_sensors_list(struct sensors_module_t* module,
     }
     D("%s: returned %d sensors (mask=%d)", __FUNCTION__, count, mask);
     *list = sSensorList;
-    return count;
+
+    ret = count;
+out:
+    if (fd >= 0)
+        close(fd);
+    return ret;
 }
 
 
@@ -613,7 +572,6 @@ open_sensors(const struct hw_module_t* module,
         dev->device.poll           = poll__poll;
         dev->device.activate       = poll__activate;
         dev->device.setDelay       = poll__setDelay;
-        dev->events_fd             = -1;
         dev->fd                    = -1;
 
         *device = &dev->device.common;
