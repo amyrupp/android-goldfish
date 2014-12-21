@@ -258,6 +258,113 @@ pick_sensor(SensorPoll*       data,
     return -EINVAL;
 }
 
+/* Parse a chunk of data sent across the wire from the QEMU backend.  Note
+ * that multiple commands may be included in a single buffer entry so that we
+ * need to consume one after the other until we meet a 'sync:<ts>' message or
+ * a 'wake' message, in which case we throw away any potential extra data and
+ * return to the caller with the orientation data we have ready.
+ */
+static int
+data__parse_buff(const char *buff, SensorPoll *data,
+                 uint32_t *new_sensors, sensors_event_t* values)
+{
+    int c = 0; /* consumed */
+    float params[3];
+    long long int event_time;
+
+    while (*buff != '\0') {
+        buff += c;
+
+        /* "acceleration:<x>:<y>:<z>" corresponds to an acceleration event */
+        if (sscanf(buff, "acceleration:%g:%g:%g%n", params+0, params+1, params+2, &c) >= 3) {
+            *new_sensors |= SENSORS_ACCELERATION;
+            data->sensors[ID_ACCELERATION].acceleration.x = params[0];
+            data->sensors[ID_ACCELERATION].acceleration.y = params[1];
+            data->sensors[ID_ACCELERATION].acceleration.z = params[2];
+            data->sensors[ID_ACCELERATION].type = SENSOR_TYPE_ACCELEROMETER;
+            continue;
+        }
+
+        /* "orientation:<azimuth>:<pitch>:<roll>" is sent when orientation changes */
+        if (sscanf(buff, "orientation:%g:%g:%g%n", params+0, params+1, params+2, &c) >= 3) {
+            *new_sensors |= SENSORS_ORIENTATION;
+            data->sensors[ID_ORIENTATION].orientation.azimuth = params[0];
+            data->sensors[ID_ORIENTATION].orientation.pitch   = params[1];
+            data->sensors[ID_ORIENTATION].orientation.roll    = params[2];
+            data->sensors[ID_ORIENTATION].orientation.status  = SENSOR_STATUS_ACCURACY_HIGH;
+            data->sensors[ID_ACCELERATION].type = SENSOR_TYPE_ORIENTATION;
+            continue;
+        }
+
+        /* "magnetic:<x>:<y>:<z>" is sent for the params of the magnetic field */
+        if (sscanf(buff, "magnetic:%g:%g:%g%n", params+0, params+1, params+2, &c) == 3) {
+            *new_sensors |= SENSORS_MAGNETIC_FIELD;
+            data->sensors[ID_MAGNETIC_FIELD].magnetic.x = params[0];
+            data->sensors[ID_MAGNETIC_FIELD].magnetic.y = params[1];
+            data->sensors[ID_MAGNETIC_FIELD].magnetic.z = params[2];
+            data->sensors[ID_MAGNETIC_FIELD].magnetic.status = SENSOR_STATUS_ACCURACY_HIGH;
+            data->sensors[ID_ACCELERATION].type = SENSOR_TYPE_MAGNETIC_FIELD;
+            continue;
+        }
+
+        /* "temperature:<celsius>" */
+        if (sscanf(buff, "temperature:%g%n", params+0, &c) == 1) {
+            *new_sensors |= SENSORS_TEMPERATURE;
+            data->sensors[ID_TEMPERATURE].temperature = params[0];
+            data->sensors[ID_ACCELERATION].type = SENSOR_TYPE_TEMPERATURE;
+            continue;
+        }
+
+        /* "proximity:<value>" */
+        if (sscanf(buff, "proximity:%g%n", params+0, &c) == 1) {
+            *new_sensors |= SENSORS_PROXIMITY;
+            data->sensors[ID_PROXIMITY].distance = params[0];
+            data->sensors[ID_ACCELERATION].type = SENSOR_TYPE_PROXIMITY;
+            continue;
+        }
+
+        /* "sync:<time>" is sent after a series of sensor events.
+         * where 'time' is expressed in micro-seconds and corresponds
+         * to the VM time when the real poll occured.
+         */
+        if (sscanf(buff, "sync:%lld%n", &event_time, &c) >= 1) {
+            if (*new_sensors) {
+                data->pendingSensors = *new_sensors;
+                int64_t t = event_time * 1000LL;  /* convert to nano-seconds */
+
+                /* use the time at the first sync: as the base for later
+                 * time values */
+                if (data->timeStart == 0) {
+                    data->timeStart  = data__now_ns();
+                    data->timeOffset = data->timeStart - t;
+                }
+                t += data->timeOffset;
+
+                while (*new_sensors) {
+                    uint32_t i = 31 - __builtin_clz(*new_sensors);
+                    *new_sensors &= ~(1<<i);
+                    data->sensors[i].timestamp = t;
+                }
+
+                return pick_sensor(data, values);
+            } else {
+                D("huh ? sync without any sensor data ?");
+            }
+            continue;
+        }
+
+        /* "wake" is sent from the emulator to exit this loop. */
+        if (!strncmp((const char*)data, "wake", 4)) {
+            return 0x7FFFFFFF;
+        }
+
+        E("Unsupported command from hardware: %s", buff);
+        return -1;
+    }
+
+    return -EAGAIN;
+}
+
 static int
 data__poll(struct sensors_poll_device_t *dev, sensors_event_t* values)
 {
@@ -276,99 +383,21 @@ data__poll(struct sensors_poll_device_t *dev, sensors_event_t* values)
     while (1) {
         /* read the next event */
         char     buff[256];
-        int      len = read(data->fd, buff, sizeof buff-1);
-        float    params[3];
-        long long int  event_time;
+        int      ret;
 
-        if (len < 0) {
-            E("%s: len=%d, errno=%d: %s", __FUNCTION__, len, errno, strerror(errno));
+        /* blocking read on pipe until there's some data for us */
+        ret = TEMP_FAILURE_RETRY(read(data->fd, buff, sizeof buff-1));
+        if (ret < 0) {
+            E("%s: len=%d, errno=%d: %s", __FUNCTION__, ret, errno, strerror(errno));
             return -errno;
         }
 
-        buff[len] = 0;
+        /* Ensure we always have a null-terminated string */
+        buff[ret] = '\0';
 
-        /* "wake" is sent from the emulator to exit this loop. */
-        if (!strcmp((const char*)data, "wake")) {
-            return 0x7FFFFFFF;
-        }
-
-        /* "acceleration:<x>:<y>:<z>" corresponds to an acceleration event */
-        if (sscanf(buff, "acceleration:%g:%g:%g", params+0, params+1, params+2) == 3) {
-            new_sensors |= SENSORS_ACCELERATION;
-            data->sensors[ID_ACCELERATION].acceleration.x = params[0];
-            data->sensors[ID_ACCELERATION].acceleration.y = params[1];
-            data->sensors[ID_ACCELERATION].acceleration.z = params[2];
-            data->sensors[ID_ACCELERATION].type = SENSOR_TYPE_ACCELEROMETER;
-            continue;
-        }
-
-        /* "orientation:<azimuth>:<pitch>:<roll>" is sent when orientation changes */
-        if (sscanf(buff, "orientation:%g:%g:%g", params+0, params+1, params+2) == 3) {
-            new_sensors |= SENSORS_ORIENTATION;
-            data->sensors[ID_ORIENTATION].orientation.azimuth = params[0];
-            data->sensors[ID_ORIENTATION].orientation.pitch   = params[1];
-            data->sensors[ID_ORIENTATION].orientation.roll    = params[2];
-            data->sensors[ID_ORIENTATION].orientation.status  = SENSOR_STATUS_ACCURACY_HIGH;
-            data->sensors[ID_ACCELERATION].type = SENSOR_TYPE_ORIENTATION;
-            continue;
-        }
-
-        /* "magnetic:<x>:<y>:<z>" is sent for the params of the magnetic field */
-        if (sscanf(buff, "magnetic:%g:%g:%g", params+0, params+1, params+2) == 3) {
-            new_sensors |= SENSORS_MAGNETIC_FIELD;
-            data->sensors[ID_MAGNETIC_FIELD].magnetic.x = params[0];
-            data->sensors[ID_MAGNETIC_FIELD].magnetic.y = params[1];
-            data->sensors[ID_MAGNETIC_FIELD].magnetic.z = params[2];
-            data->sensors[ID_MAGNETIC_FIELD].magnetic.status = SENSOR_STATUS_ACCURACY_HIGH;
-            data->sensors[ID_ACCELERATION].type = SENSOR_TYPE_MAGNETIC_FIELD;
-            continue;
-        }
-
-        /* "temperature:<celsius>" */
-        if (sscanf(buff, "temperature:%g", params+0) == 1) {
-            new_sensors |= SENSORS_TEMPERATURE;
-            data->sensors[ID_TEMPERATURE].temperature = params[0];
-            data->sensors[ID_ACCELERATION].type = SENSOR_TYPE_TEMPERATURE;
-            continue;
-        }
-
-        /* "proximity:<value>" */
-        if (sscanf(buff, "proximity:%g", params+0) == 1) {
-            new_sensors |= SENSORS_PROXIMITY;
-            data->sensors[ID_PROXIMITY].distance = params[0];
-            data->sensors[ID_ACCELERATION].type = SENSOR_TYPE_PROXIMITY;
-            continue;
-        }
-
-        /* "sync:<time>" is sent after a series of sensor events.
-         * where 'time' is expressed in micro-seconds and corresponds
-         * to the VM time when the real poll occured.
-         */
-        if (sscanf(buff, "sync:%lld", &event_time) == 1) {
-            if (new_sensors) {
-                data->pendingSensors = new_sensors;
-                int64_t t = event_time * 1000LL;  /* convert to nano-seconds */
-
-                /* use the time at the first sync: as the base for later
-                 * time values */
-                if (data->timeStart == 0) {
-                    data->timeStart  = data__now_ns();
-                    data->timeOffset = data->timeStart - t;
-                }
-                t += data->timeOffset;
-
-                while (new_sensors) {
-                    uint32_t i = 31 - __builtin_clz(new_sensors);
-                    new_sensors &= ~(1<<i);
-                    data->sensors[i].timestamp = t;
-                }
-                return pick_sensor(data, values);
-            } else {
-                D("huh ? sync without any sensor data ?");
-            }
-            continue;
-        }
-        D("huh ? unsupported command");
+        ret = data__parse_buff(buff, data, &new_sensors, values);
+        if (ret != -EAGAIN)
+            return ret;
     }
     return -1;
 }
@@ -523,7 +552,7 @@ static int sensors__get_sensors_list(struct sensors_module_t* module __unused,
           strerror(errno));
         goto out;
     }
-    ret = read(fd, buffer, sizeof buffer-1);
+    ret = TEMP_FAILURE_RETRY(read(fd, buffer, sizeof buffer-1));
     if (ret < 0) {
         E("%s: could not receive sensor list: %s", __FUNCTION__,
           strerror(errno));
