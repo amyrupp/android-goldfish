@@ -37,6 +37,24 @@
     },
     {
       "key": {
+        "uuid": "eeb4f1df_3a63e1b0",
+        "filename": "sensors/sensors_qemu.c",
+        "patchSetId": 1
+      },
+      "lineNbr": 145,
+      "author": {
+        "id": 1057368
+      },
+      "writtenOn": "2015-01-08T11:37:26Z",
+      "side": 1,
+      "message": "That does indeed sound very brittle and indicates to me that the active/set_delay stuff should use a separate control pipe, just like the list-sensors.\n\nBut I still don\u0027t understand how dup()\u0027ing can prevent any problems in the future.  Dup\u0027ing a file descriptor just installs the same struct file pointer at a different offset in your fd table, so you get another integer, but with the same file offset, state, blocking semantics, etc.\n\n(admittedly, I suck at userspace programming, but from the kernel perspective I cannot see how this helps you, the only thing a dup typically gives you is a good way to avoid closing the wrong FDs on exec, close, exit, etc. and for setting up pipes).",
+      "parentUuid": "eeb4f1df_9a6a2d88",
+      "revId": "c5e0e90fd9ecab23167d8eed0c492b26ecd6f3f9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "8ea8d591_4f862dfc",
         "filename": "sensors/sensors_qemu.c",
         "patchSetId": 1
