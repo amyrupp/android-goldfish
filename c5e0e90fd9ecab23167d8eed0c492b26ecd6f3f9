@@ -1,0 +1,44 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "6e8d6144_0e5eebeb",
+        "filename": "sensors/sensors_qemu.c",
+        "patchSetId": 1
+      },
+      "lineNbr": 145,
+      "author": {
+        "id": 1057368
+      },
+      "writtenOn": "2015-01-08T11:14:02Z",
+      "side": 1,
+      "message": "I\u0027m confused why duplicating the file descriptor avoids a deadlock?  Is this because you\u0027re reading from the file descriptor and while you\u0027re doing this, other threads cannot send anything through the same file descriptor?\n\nI\u0027m a little skeptical that the pipe driver implementation carries those semantics exactly, but I may very likely be missing something here...\n\nI guess I\u0027m confused about the benefit of calling dup() here at all given that you operate on the same struct file* on the pipe itself.",
+      "revId": "c5e0e90fd9ecab23167d8eed0c492b26ecd6f3f9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "8ea8d591_4f862dfc",
+        "filename": "sensors/sensors_qemu.c",
+        "patchSetId": 1
+      },
+      "lineNbr": 236,
+      "author": {
+        "id": 1057368
+      },
+      "writtenOn": "2015-01-08T11:14:02Z",
+      "side": 1,
+      "message": "\"returns and updates\", or \"return and update\"",
+      "range": {
+        "startLine": 236,
+        "startChar": 13,
+        "endLine": 236,
+        "endChar": 14
+      },
+      "revId": "c5e0e90fd9ecab23167d8eed0c492b26ecd6f3f9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
