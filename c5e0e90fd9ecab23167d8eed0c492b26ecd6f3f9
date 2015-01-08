@@ -19,6 +19,24 @@
     },
     {
       "key": {
+        "uuid": "eeb4f1df_9a6a2d88",
+        "filename": "sensors/sensors_qemu.c",
+        "patchSetId": 1
+      },
+      "lineNbr": 145,
+      "author": {
+        "id": 1000411
+      },
+      "writtenOn": "2015-01-08T11:28:52Z",
+      "side": 1,
+      "message": "Ah good point. I need to update this comment.\n\nThe deadlock is actually not related to the dup()-ing itself. I had a previous version of this file that opened a new connection for each get_fd() call, and this didn\u0027t work in practice because:\n\n1) The thread that calls poll() first de-activates _all_ sensors before that, then waits.\n\n2) Slightly later during the boot, another thread (from the same process) calls set_delay() and activate().\n\nIn the current emulator implementation, each connection is a different client with its own set of activated sensors and delay, so this never unblocked the thread in 1).\n\nObviously, the system expects that the activate() call in 2) will ensure that the poll() call will return with results after that.\n\nI feel very uneasy about using the same file descriptor from two different threads concurrently. At the moment, only one thread reads from the fd, and another thread will write to it, so that would be safe (and probably why the current broken code works).\n\nBut this could change in the future with future evolutions of the HAL and/or the sensors pipe protocol. Hence the dup()-ing.",
+      "parentUuid": "6e8d6144_0e5eebeb",
+      "revId": "c5e0e90fd9ecab23167d8eed0c492b26ecd6f3f9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "8ea8d591_4f862dfc",
         "filename": "sensors/sensors_qemu.c",
         "patchSetId": 1
