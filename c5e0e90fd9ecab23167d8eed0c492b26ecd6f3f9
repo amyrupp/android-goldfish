@@ -55,6 +55,24 @@
     },
     {
       "key": {
+        "uuid": "8ea8d591_cfd69dd4",
+        "filename": "sensors/sensors_qemu.c",
+        "patchSetId": 1
+      },
+      "lineNbr": 145,
+      "author": {
+        "id": 1000411
+      },
+      "writtenOn": "2015-01-08T11:54:52Z",
+      "side": 1,
+      "message": "Yes, a separate control pipe is needed, but for now I\u0027d like to avoid modifying the emulator/qemu-android implementation, especially since we\u0027re going to modify it further in the future to handle the 1.3 HAL version.\n\nMmm, I thought a dup() would give you a file descriptor with its own file offset. If this isn\u0027t the case, there is probably no reason to use that. I\u0027ll remove it and check that things still work.",
+      "parentUuid": "eeb4f1df_3a63e1b0",
+      "revId": "c5e0e90fd9ecab23167d8eed0c492b26ecd6f3f9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "8ea8d591_4f862dfc",
         "filename": "sensors/sensors_qemu.c",
         "patchSetId": 1
