@@ -1,0 +1,44 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "6e1c811f_5616146c",
+        "filename": "sensors/sensors_qemu.c",
+        "patchSetId": 3
+      },
+      "lineNbr": 235,
+      "author": {
+        "id": 1057368
+      },
+      "writtenOn": "2015-01-11T09:27:45Z",
+      "side": 1,
+      "message": "may be worth noting that this function must be called with the dev-\u003elock mutex held",
+      "revId": "8b63ce54923bf66fff337b2495e73584bdfa91f8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "6e1c811f_7619909c",
+        "filename": "sensors/sensors_qemu.c",
+        "patchSetId": 3
+      },
+      "lineNbr": 240,
+      "author": {
+        "id": 1057368
+      },
+      "writtenOn": "2015-01-11T09:27:45Z",
+      "side": 1,
+      "message": "does Android really call this prior to activate()?  My initial testing with the other cleanup patch seemed to indicated that the system always activated the device before polling and thus this function could just assume (or assert) that the fd was already opened.\n\nNot tremendously important, but just wondering.",
+      "range": {
+        "startLine": 240,
+        "startChar": 13,
+        "endLine": 240,
+        "endChar": 40
+      },
+      "revId": "8b63ce54923bf66fff337b2495e73584bdfa91f8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
