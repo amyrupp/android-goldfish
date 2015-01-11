@@ -37,6 +37,24 @@
     },
     {
       "key": {
+        "uuid": "0e130513_f39f706b",
+        "filename": "sensors/sensors_qemu.c",
+        "patchSetId": 3
+      },
+      "lineNbr": 235,
+      "author": {
+        "id": 1057368
+      },
+      "writtenOn": "2015-01-11T18:02:57Z",
+      "side": 1,
+      "message": "duh, yeah, thanks",
+      "parentUuid": "8e07f5ca_77e870b7",
+      "revId": "8b63ce54923bf66fff337b2495e73584bdfa91f8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "6e1c811f_7619909c",
         "filename": "sensors/sensors_qemu.c",
         "patchSetId": 3
@@ -72,6 +90,30 @@
       "side": 1,
       "message": "Yes, here\u0027s the start of the debug output with enabling the traces (first number if the PID, second one if the TID):\n\n  1137  1137 D QemuSensors: open_sensors: name\u003dpoll\n  1137  1137 D QemuSensors: sensors__get_sensors_list: returned 5 sensors (mask\u003d31)\n  1137  1137 D QemuSensors: sensor_device_activate: handle\u003dacceleration (0) enabled\u003d0\n  1137  1137 D QemuSensors: sensor_device_activate: handle\u003dmagnetic-field (1) enabled\u003d0\n  1137  1137 D QemuSensors: sensor_device_activate: handle\u003dorientation (2) enabled\u003d0\n  1137  1137 D QemuSensors: sensor_device_activate: handle\u003dtemperature (3) enabled\u003d0\n  1137  1137 D QemuSensors: sensor_device_activate: handle\u003dproximity (4) enabled\u003d0\n  1137  1137 D QemuSensors: sensors__get_sensors_list: returned 5 sensors (mask\u003d31)\n  1137  1137 D QemuSensors: sensors__get_sensors_list: returned 5 sensors (mask\u003d31)\n  1137  1156 D QemuSensors: sensor_device_poll: dev\u003d0xb3c51a00 data\u003d0xb3f97000 count\u003d256 \n  1137  1156 D QemuSensors: sensor_device_poll_event_locked: dev\u003d0xb3c51a00\n  1137  1164 D QemuSensors: sensor_device_activate: handle\u003dacceleration (0) enabled\u003d1\n  1137  1156 D QemuSensors: sensor_device_poll_event_locked(fd\u003d22): received [acceleration:0:9.77622:0.813417]\n  1137  1156 D QemuSensors: sensor_device_poll_event_locked(fd\u003d22): received [sync:16755249]\n  1137  1156 D QemuSensors: sensor_device_pick_pending_event_locked: 0 [0.000000, 9.776220, 0.813417]\n  1137  1156 D QemuSensors: sensor_device_poll: result\u003d1\n\nAs you can see:\n\n1) The main thread (1137) deactivates all sensors\n2) A second thread (1156) calls \"poll\" after that, and blocks\n3) A third thread (1164) later calls activate() to enable the gravitation sensor, and the second thread begins to receive data.",
       "parentUuid": "6e1c811f_7619909c",
+      "range": {
+        "startLine": 240,
+        "startChar": 13,
+        "endLine": 240,
+        "endChar": 40
+      },
+      "revId": "8b63ce54923bf66fff337b2495e73584bdfa91f8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "0e130513_d3a4f4be",
+        "filename": "sensors/sensors_qemu.c",
+        "patchSetId": 3
+      },
+      "lineNbr": 240,
+      "author": {
+        "id": 1057368
+      },
+      "writtenOn": "2015-01-11T18:02:57Z",
+      "side": 1,
+      "message": "right, so since you only ever have one file descriptor (shared amongst multiple threads) you could simply open the FD in activate and just error if it\u0027s not already open in poll(), but I realize that I\u0027m not sure what the benefit would be or if it\u0027s semantically more correct, so the best thing to do is probably what you already did.\n\nthanks for taking the timer to answer it in completeness though!",
+      "parentUuid": "6e1c811f_d626a4a4",
       "range": {
         "startLine": 240,
         "startChar": 13,
