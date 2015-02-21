@@ -16,6 +16,24 @@
       "revId": "72c36ece210a21f2816ac91e9424006e0d11310f",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "28f0c60e_2044e43c",
+        "filename": "vibrator/vibrator_qemu.c",
+        "patchSetId": 1
+      },
+      "lineNbr": 23,
+      "author": {
+        "id": 1019050
+      },
+      "writtenOn": "2015-02-21T19:15:53Z",
+      "side": 1,
+      "message": "It looks like there is some code that behaves differently if compiled for the emulator, which I think is why this switch exists. Having the header do nothing without the define seems like a bad idea. It would have been better to have each place that included the header only do it if QEMU_HARDWARE is defined rather than behind the scenes.\n\nI don\u0027t know if it\u0027s worth fixing that though.",
+      "parentUuid": "68a8fe90_929afad2",
+      "revId": "72c36ece210a21f2816ac91e9424006e0d11310f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
