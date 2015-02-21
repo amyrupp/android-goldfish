@@ -34,6 +34,24 @@
       "revId": "72c36ece210a21f2816ac91e9424006e0d11310f",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "6869de73_c7b39e18",
+        "filename": "vibrator/vibrator_qemu.c",
+        "patchSetId": 1
+      },
+      "lineNbr": 23,
+      "author": {
+        "id": 1014443
+      },
+      "writtenOn": "2015-02-21T21:16:06Z",
+      "side": 1,
+      "message": ":(",
+      "parentUuid": "28f0c60e_2044e43c",
+      "revId": "72c36ece210a21f2816ac91e9424006e0d11310f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
