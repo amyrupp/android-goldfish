@@ -44,7 +44,7 @@ public:
 
     const char *queryString(EGLint name);
 
-    const EGLClient_glesInterface *gles_iface() const { return m_gles_iface; }
+    const EGLClient_glesInterface *gles_iface() const { return m_gles1_iface; }
     const EGLClient_glesInterface *gles2_iface() const { return m_gles2_iface; }
 
     int     getNumConfigs(){ return m_numConfigs; }
@@ -79,7 +79,7 @@ private:
      * v[m_numConfigs-1,0],..,v[m_numConfigs-1,m_numConfigAttribs-1]
      */
     EGLint *m_configs;
-    EGLClient_glesInterface *m_gles_iface;
+    EGLClient_glesInterface *m_gles1_iface;
     EGLClient_glesInterface *m_gles2_iface;
     char *m_versionString;
     char *m_vendorString;

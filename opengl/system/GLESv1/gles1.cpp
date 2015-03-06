@@ -16,21 +16,21 @@
 
 #include "EGLClientIface.h"
 #include "HostConnection.h"
-#include "GL2Encoder.h"
+#include "GLESv1Encoder.h"
 #include "GLES/gl.h"
 #include "GLES/glext.h"
 #include "ErrorLog.h"
 #include "gralloc_cb.h"
 #include "ThreadInfo.h"
 
-//XXX: fix this macro to get the context from fast tls path
-#define GET_CONTEXT GL2Encoder * ctx = getEGLThreadInfo()->hostConn->gl2Encoder();
 
-#include "gl2_entry.cpp"
+//XXX: fix this macro to get the context from fast tls path
+#define GET_CONTEXT GLESv1Encoder * ctx = getEGLThreadInfo()->hostConn->gles1Encoder();
+
+#include "gles1_entry.cpp"
 
 //The functions table
-#include "gl2_ftable.h"
-
+#include "gles1_ftable.h"
 
 static EGLClient_eglInterface * s_egl = NULL;
 static EGLClient_glesInterface * s_gl = NULL;
@@ -51,9 +51,8 @@ static EGLClient_glesInterface * s_gl = NULL;
 void glEGLImageTargetTexture2DOES(void * self, GLenum target, GLeglImageOES image)
 {
     (void)self;
-    (void)target;
 
-    DBG("glEGLImageTargetTexture2DOES v2 target=%#x img=%p\n", target, image);
+    DBG("glEGLImageTargetTexture2DOES v1 target=%#x image=%p", target, image);
     //TODO: check error - we don't have a way to set gl error
     android_native_buffer_t* native_buffer = (android_native_buffer_t*)image;
 
@@ -69,7 +68,8 @@ void glEGLImageTargetTexture2DOES(void * self, GLenum target, GLeglImageOES imag
     DEFINE_AND_VALIDATE_HOST_CONNECTION();
 
     ctx->override2DTextureTarget(target);
-    rcEnc->rcBindTexture(rcEnc, ((cb_handle_t *)(native_buffer->handle))->hostHandle);
+    rcEnc->rcBindTexture(rcEnc,
+            ((cb_handle_t *)(native_buffer->handle))->hostHandle);
     ctx->restore2DTextureTarget();
 
     return;
@@ -80,7 +80,8 @@ void glEGLImageTargetRenderbufferStorageOES(void *self, GLenum target, GLeglImag
     (void)self;
     (void)target;
 
-    DBG("glEGLImageTargetRenderbufferStorageOES v2 image=%p\n", image);
+    DBG("glEGLImageTargetRenderbufferStorageOES v1 target=%#x image=%p",
+            target, image);
     //TODO: check error - we don't have a way to set gl error
     android_native_buffer_t* native_buffer = (android_native_buffer_t*)image;
 
@@ -93,7 +94,8 @@ void glEGLImageTargetRenderbufferStorageOES(void *self, GLenum target, GLeglImag
     }
 
     DEFINE_AND_VALIDATE_HOST_CONNECTION();
-    rcEnc->rcBindRenderbuffer(rcEnc, ((cb_handle_t *)(native_buffer->handle))->hostHandle);
+    rcEnc->rcBindRenderbuffer(rcEnc,
+            ((cb_handle_t *)(native_buffer->handle))->hostHandle);
 
     return;
 }
@@ -101,9 +103,9 @@ void glEGLImageTargetRenderbufferStorageOES(void *self, GLenum target, GLeglImag
 void * getProcAddress(const char * procname)
 {
     // search in GL function table
-    for (int i=0; i<gl2_num_funcs; i++) {
-        if (!strcmp(gl2_funcs_by_name[i].name, procname)) {
-            return gl2_funcs_by_name[i].proc;
+    for (int i=0; i<gles1_num_funcs; i++) {
+        if (!strcmp(gles1_funcs_by_name[i].name, procname)) {
+            return gles1_funcs_by_name[i].proc;
         }
     }
     return NULL;
@@ -147,5 +149,3 @@ EGLClient_glesInterface * init_emul_gles(EGLClient_eglInterface *eglIface)
     return s_gl;
 }
 } //extern
-
-

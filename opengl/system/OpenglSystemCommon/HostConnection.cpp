@@ -18,8 +18,8 @@
 #include "QemuPipeStream.h"
 #include "ThreadInfo.h"
 #include <cutils/log.h>
-#include "GLEncoder.h"
-#include "GL2Encoder.h"
+#include "GLESv1Encoder.h"
+#include "GLESv2Encoder.h"
 
 #define STREAM_BUFFER_SIZE  4*1024*1024
 #define STREAM_PORT_NUM     22468
@@ -29,8 +29,8 @@
 
 HostConnection::HostConnection() :
     m_stream(NULL),
-    m_glEnc(NULL),
-    m_gl2Enc(NULL),
+    m_gles1Enc(NULL),
+    m_gles2Enc(NULL),
     m_rcEnc(NULL)
 {
 }
@@ -38,8 +38,8 @@ HostConnection::HostConnection() :
 HostConnection::~HostConnection()
 {
     delete m_stream;
-    delete m_glEnc;
-    delete m_gl2Enc;
+    delete m_gles1Enc;
+    delete m_gles2Enc;
     delete m_rcEnc;
 }
 
@@ -106,24 +106,24 @@ HostConnection *HostConnection::get()
     return tinfo->hostConn;
 }
 
-GLEncoder *HostConnection::glEncoder()
+GLESv1Encoder *HostConnection::gles1Encoder()
 {
-    if (!m_glEnc) {
-        m_glEnc = new GLEncoder(m_stream);
-        DBG("HostConnection::glEncoder new encoder %p, tid %d", m_glEnc, gettid());
-        m_glEnc->setContextAccessor(s_getGLContext);
+    if (!m_gles1Enc) {
+        m_gles1Enc = new GLESv1Encoder(m_stream);
+        DBG("HostConnection::glEncoder new encoder %p, tid %d", m_gles1Enc, gettid());
+        m_gles1Enc->setContextAccessor(s_getGLESv1Context);
     }
-    return m_glEnc;
+    return m_gles1Enc;
 }
 
-GL2Encoder *HostConnection::gl2Encoder()
+GLESv2Encoder *HostConnection::gles2Encoder()
 {
-    if (!m_gl2Enc) {
-        m_gl2Enc = new GL2Encoder(m_stream);
-        DBG("HostConnection::gl2Encoder new encoder %p, tid %d", m_gl2Enc, gettid());
-        m_gl2Enc->setContextAccessor(s_getGL2Context);
+    if (!m_gles2Enc) {
+        m_gles2Enc = new GLESv2Encoder(m_stream);
+        DBG("HostConnection::gl2Encoder new encoder %p, tid %d", m_gles2Enc, gettid());
+        m_gles2Enc->setContextAccessor(s_getGLESv2Context);
     }
-    return m_gl2Enc;
+    return m_gles2Enc;
 }
 
 renderControl_encoder_context_t *HostConnection::rcEncoder()
@@ -134,20 +134,20 @@ renderControl_encoder_context_t *HostConnection::rcEncoder()
     return m_rcEnc;
 }
 
-gl_client_context_t *HostConnection::s_getGLContext()
+gles1_client_context_t *HostConnection::s_getGLESv1Context()
 {
     EGLThreadInfo *ti = getEGLThreadInfo();
     if (ti->hostConn) {
-        return ti->hostConn->m_glEnc;
+        return ti->hostConn->m_gles1Enc;
     }
     return NULL;
 }
 
-gl2_client_context_t *HostConnection::s_getGL2Context()
+gles2_client_context_t *HostConnection::s_getGLESv2Context()
 {
     EGLThreadInfo *ti = getEGLThreadInfo();
     if (ti->hostConn) {
-        return ti->hostConn->m_gl2Enc;
+        return ti->hostConn->m_gles2Enc;
     }
     return NULL;
 }

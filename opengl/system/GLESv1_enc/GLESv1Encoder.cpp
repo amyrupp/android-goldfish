@@ -13,7 +13,7 @@
 * See the License for the specific language governing permissions and
 * limitations under the License.
 */
-#include "GLEncoder.h"
+#include "GLESv1Encoder.h"
 #include "glUtils.h"
 #include "FixedBuffer.h"
 #include <cutils/log.h>
@@ -41,9 +41,9 @@ static GLubyte *gExtensionsString= (GLubyte *) ""; // no extensions at this poin
         return ret;                                              \
     }
 
-GLenum GLEncoder::s_glGetError(void * self)
+GLenum GLESv1Encoder::s_glGetError(void * self)
 {
-    GLEncoder *ctx = (GLEncoder *)self;
+    GLESv1Encoder *ctx = (GLESv1Encoder *)self;
     GLenum err = ctx->getError();
     if(err != GL_NO_ERROR) {
         ctx->setError(GL_NO_ERROR);
@@ -54,7 +54,7 @@ GLenum GLEncoder::s_glGetError(void * self)
 
 }
 
-GLint * GLEncoder::getCompressedTextureFormats()
+GLint * GLESv1Encoder::getCompressedTextureFormats()
 {
     if (m_compressedTextureFormats == NULL) {
         this->glGetIntegerv(this, GL_NUM_COMPRESSED_TEXTURE_FORMATS,
@@ -68,9 +68,9 @@ GLint * GLEncoder::getCompressedTextureFormats()
     return m_compressedTextureFormats;
 }
 
-void GLEncoder::s_glGetIntegerv(void *self, GLenum param, GLint *ptr)
+void GLESv1Encoder::s_glGetIntegerv(void *self, GLenum param, GLint *ptr)
 {
-    GLEncoder *ctx = (GLEncoder *)self;
+    GLESv1Encoder *ctx = (GLESv1Encoder *)self;
     assert(ctx->m_state != NULL);
     GLClientState* state = ctx->m_state;
 
@@ -106,9 +106,9 @@ void GLEncoder::s_glGetIntegerv(void *self, GLenum param, GLint *ptr)
     }
 }
 
-void GLEncoder::s_glGetFloatv(void *self, GLenum param, GLfloat *ptr)
+void GLESv1Encoder::s_glGetFloatv(void *self, GLenum param, GLfloat *ptr)
 {
-    GLEncoder *ctx = (GLEncoder *)self;
+    GLESv1Encoder *ctx = (GLESv1Encoder *)self;
     assert(ctx->m_state != NULL);
     GLClientState* state = ctx->m_state;
 
@@ -145,9 +145,9 @@ void GLEncoder::s_glGetFloatv(void *self, GLenum param, GLfloat *ptr)
     }
 }
 
-void GLEncoder::s_glGetFixedv(void *self, GLenum param, GLfixed *ptr)
+void GLESv1Encoder::s_glGetFixedv(void *self, GLenum param, GLfixed *ptr)
 {
-    GLEncoder *ctx = (GLEncoder *)self;
+    GLESv1Encoder *ctx = (GLESv1Encoder *)self;
     assert(ctx->m_state != NULL);
     GLClientState* state = ctx->m_state;
 
@@ -184,9 +184,9 @@ void GLEncoder::s_glGetFixedv(void *self, GLenum param, GLfixed *ptr)
     }
 }
 
-void GLEncoder::s_glGetBooleanv(void *self, GLenum param, GLboolean *ptr)
+void GLESv1Encoder::s_glGetBooleanv(void *self, GLenum param, GLboolean *ptr)
 {
-    GLEncoder *ctx = (GLEncoder *)self;
+    GLESv1Encoder *ctx = (GLESv1Encoder *)self;
     assert(ctx->m_state != NULL);
     GLClientState* state = ctx->m_state;
 
@@ -219,21 +219,21 @@ void GLEncoder::s_glGetBooleanv(void *self, GLenum param, GLboolean *ptr)
     }
 }
 
-void GLEncoder::s_glGetPointerv(void * self, GLenum param, GLvoid **params)
+void GLESv1Encoder::s_glGetPointerv(void * self, GLenum param, GLvoid **params)
 {
-    GLEncoder * ctx = (GLEncoder *) self;
+    GLESv1Encoder * ctx = (GLESv1Encoder *) self;
     assert(ctx->m_state != NULL);
     ctx->m_state->getClientStatePointer(param,params);
 }
 
-void GLEncoder::s_glFlush(void *self)
+void GLESv1Encoder::s_glFlush(void *self)
 {
-    GLEncoder *ctx = (GLEncoder *)self;
+    GLESv1Encoder *ctx = (GLESv1Encoder *)self;
     ctx->m_glFlush_enc(self);
     ctx->m_stream->flush();
 }
 
-const GLubyte *GLEncoder::s_glGetString(void *self, GLenum name)
+const GLubyte *GLESv1Encoder::s_glGetString(void *self, GLenum name)
 {
     (void)self;
 
@@ -255,92 +255,92 @@ const GLubyte *GLEncoder::s_glGetString(void *self, GLenum name)
     return retval;
 }
 
-void GLEncoder::s_glPixelStorei(void *self, GLenum param, GLint value)
+void GLESv1Encoder::s_glPixelStorei(void *self, GLenum param, GLint value)
 {
-    GLEncoder *ctx = (GLEncoder *)self;
+    GLESv1Encoder *ctx = (GLESv1Encoder *)self;
     ctx->m_glPixelStorei_enc(ctx, param, value);
-    ALOG_ASSERT(ctx->m_state, "GLEncoder::s_glPixelStorei");
+    ALOG_ASSERT(ctx->m_state, "GLESv1Encoder::s_glPixelStorei");
     ctx->m_state->setPixelStore(param, value);
 }
 
-void GLEncoder::s_glVertexPointer(void *self, int size, GLenum type, GLsizei stride, const void *data)
+void GLESv1Encoder::s_glVertexPointer(void *self, int size, GLenum type, GLsizei stride, const void *data)
 {
-    GLEncoder *ctx = (GLEncoder *)self;
+    GLESv1Encoder *ctx = (GLESv1Encoder *)self;
     assert(ctx->m_state != NULL);
     ctx->m_state->setState(GLClientState::VERTEX_LOCATION, size, type, false, stride, data);
 }
 
-void GLEncoder::s_glNormalPointer(void *self, GLenum type, GLsizei stride, const void *data)
+void GLESv1Encoder::s_glNormalPointer(void *self, GLenum type, GLsizei stride, const void *data)
 {
-    GLEncoder *ctx = (GLEncoder *)self;
+    GLESv1Encoder *ctx = (GLESv1Encoder *)self;
     assert(ctx->m_state != NULL);
     ctx->m_state->setState(GLClientState::NORMAL_LOCATION, 3, type, false, stride, data);
 }
 
-void GLEncoder::s_glColorPointer(void *self, int size, GLenum type, GLsizei stride, const void *data)
+void GLESv1Encoder::s_glColorPointer(void *self, int size, GLenum type, GLsizei stride, const void *data)
 {
-    GLEncoder *ctx = (GLEncoder *)self;
+    GLESv1Encoder *ctx = (GLESv1Encoder *)self;
     assert(ctx->m_state != NULL);
     ctx->m_state->setState(GLClientState::COLOR_LOCATION, size, type, false, stride, data);
 }
 
-void GLEncoder::s_glPointSizePointerOES(void *self, GLenum type, GLsizei stride, const void *data)
+void GLESv1Encoder::s_glPointSizePointerOES(void *self, GLenum type, GLsizei stride, const void *data)
 {
-    GLEncoder *ctx = (GLEncoder *)self;
+    GLESv1Encoder *ctx = (GLESv1Encoder *)self;
     assert(ctx->m_state != NULL);
     ctx->m_state->setState(GLClientState::POINTSIZE_LOCATION, 1, type, false, stride, data);
 }
 
-void GLEncoder::s_glClientActiveTexture(void *self, GLenum texture)
+void GLESv1Encoder::s_glClientActiveTexture(void *self, GLenum texture)
 {
-    GLEncoder *ctx = (GLEncoder *)self;
+    GLESv1Encoder *ctx = (GLESv1Encoder *)self;
     assert(ctx->m_state != NULL);
     ctx->m_state->setActiveTexture(texture - GL_TEXTURE0);
 }
 
-void GLEncoder::s_glTexCoordPointer(void *self, int size, GLenum type, GLsizei stride, const void *data)
+void GLESv1Encoder::s_glTexCoordPointer(void *self, int size, GLenum type, GLsizei stride, const void *data)
 {
-    GLEncoder *ctx = (GLEncoder *)self;
+    GLESv1Encoder *ctx = (GLESv1Encoder *)self;
     assert(ctx->m_state != NULL);
     int loc = ctx->m_state->getLocation(GL_TEXTURE_COORD_ARRAY);
     ctx->m_state->setState(loc, size, type, false, stride, data);
 }
 
-void GLEncoder::s_glMatrixIndexPointerOES(void *self, int size, GLenum type, GLsizei stride, const void * data)
+void GLESv1Encoder::s_glMatrixIndexPointerOES(void *self, int size, GLenum type, GLsizei stride, const void * data)
 {
-    GLEncoder *ctx = (GLEncoder *)self;
+    GLESv1Encoder *ctx = (GLESv1Encoder *)self;
     assert(ctx->m_state != NULL);
     int loc = ctx->m_state->getLocation(GL_MATRIX_INDEX_ARRAY_OES);
     ctx->m_state->setState(loc, size, type, false, stride, data);
 }
 
-void GLEncoder::s_glWeightPointerOES(void * self, int size, GLenum type, GLsizei stride, const void * data)
+void GLESv1Encoder::s_glWeightPointerOES(void * self, int size, GLenum type, GLsizei stride, const void * data)
 {
-    GLEncoder *ctx = (GLEncoder *)self;
+    GLESv1Encoder *ctx = (GLESv1Encoder *)self;
     assert(ctx->m_state != NULL);
     int loc = ctx->m_state->getLocation(GL_WEIGHT_ARRAY_OES);
     ctx->m_state->setState(loc, size, type, false, stride, data);
 }
 
-void GLEncoder::s_glEnableClientState(void *self, GLenum state)
+void GLESv1Encoder::s_glEnableClientState(void *self, GLenum state)
 {
-    GLEncoder *ctx = (GLEncoder *) self;
+    GLESv1Encoder *ctx = (GLESv1Encoder *) self;
     assert(ctx->m_state != NULL);
     int loc = ctx->m_state->getLocation(state);
     ctx->m_state->enable(loc, 1);
 }
 
-void GLEncoder::s_glDisableClientState(void *self, GLenum state)
+void GLESv1Encoder::s_glDisableClientState(void *self, GLenum state)
 {
-    GLEncoder *ctx = (GLEncoder *) self;
+    GLESv1Encoder *ctx = (GLESv1Encoder *) self;
     assert(ctx->m_state != NULL);
     int loc = ctx->m_state->getLocation(state);
     ctx->m_state->enable(loc, 0);
 }
 
-GLboolean GLEncoder::s_glIsEnabled(void *self, GLenum cap)
+GLboolean GLESv1Encoder::s_glIsEnabled(void *self, GLenum cap)
 {
-    GLEncoder *ctx = (GLEncoder *) self;
+    GLESv1Encoder *ctx = (GLESv1Encoder *) self;
     assert(ctx->m_state != NULL);
     int loc = ctx->m_state->getLocation(cap);
     const GLClientState::VertexAttribState *state = ctx->m_state->getState(loc);
@@ -351,18 +351,18 @@ GLboolean GLEncoder::s_glIsEnabled(void *self, GLenum cap)
     return ctx->m_glIsEnabled_enc(self,cap);
 }
 
-void GLEncoder::s_glBindBuffer(void *self, GLenum target, GLuint id)
+void GLESv1Encoder::s_glBindBuffer(void *self, GLenum target, GLuint id)
 {
-    GLEncoder *ctx = (GLEncoder *) self;
+    GLESv1Encoder *ctx = (GLESv1Encoder *) self;
     assert(ctx->m_state != NULL);
     ctx->m_state->bindBuffer(target, id);
     // TODO set error state if needed;
     ctx->m_glBindBuffer_enc(self, target, id);
 }
 
-void GLEncoder::s_glBufferData(void * self, GLenum target, GLsizeiptr size, const GLvoid * data, GLenum usage)
+void GLESv1Encoder::s_glBufferData(void * self, GLenum target, GLsizeiptr size, const GLvoid * data, GLenum usage)
 {
-    GLEncoder *ctx = (GLEncoder *) self;
+    GLESv1Encoder *ctx = (GLESv1Encoder *) self;
     GLuint bufferId = ctx->m_state->getBuffer(target);
     SET_ERROR_IF(bufferId==0, GL_INVALID_OPERATION);
     SET_ERROR_IF(size<0, GL_INVALID_VALUE);
@@ -371,9 +371,9 @@ void GLEncoder::s_glBufferData(void * self, GLenum target, GLsizeiptr size, cons
     ctx->m_glBufferData_enc(self, target, size, data, usage);
 }
 
-void GLEncoder::s_glBufferSubData(void * self, GLenum target, GLintptr offset, GLsizeiptr size, const GLvoid * data)
+void GLESv1Encoder::s_glBufferSubData(void * self, GLenum target, GLintptr offset, GLsizeiptr size, const GLvoid * data)
 {
-    GLEncoder *ctx = (GLEncoder *) self;
+    GLESv1Encoder *ctx = (GLESv1Encoder *) self;
     GLuint bufferId = ctx->m_state->getBuffer(target);
     SET_ERROR_IF(bufferId==0, GL_INVALID_OPERATION);
 
@@ -383,9 +383,9 @@ void GLEncoder::s_glBufferSubData(void * self, GLenum target, GLintptr offset, G
     ctx->m_glBufferSubData_enc(self, target, offset, size, data);
 }
 
-void GLEncoder::s_glDeleteBuffers(void * self, GLsizei n, const GLuint * buffers)
+void GLESv1Encoder::s_glDeleteBuffers(void * self, GLsizei n, const GLuint * buffers)
 {
-    GLEncoder *ctx = (GLEncoder *) self;
+    GLESv1Encoder *ctx = (GLESv1Encoder *) self;
     SET_ERROR_IF(n<0, GL_INVALID_VALUE);
     for (int i=0; i<n; i++) {
         ctx->m_shared->deleteBufferData(buffers[i]);
@@ -393,7 +393,7 @@ void GLEncoder::s_glDeleteBuffers(void * self, GLsizei n, const GLuint * buffers
     }
 }
 
-void GLEncoder::sendVertexData(unsigned int first, unsigned int count)
+void GLESv1Encoder::sendVertexData(unsigned int first, unsigned int count)
 {
     assert(m_state != NULL);
     for (int i = 0; i < GLClientState::LAST_LOCATION; i++) {
@@ -508,18 +508,18 @@ void GLEncoder::sendVertexData(unsigned int first, unsigned int count)
     }
 }
 
-void GLEncoder::s_glDrawArrays(void *self, GLenum mode, GLint first, GLsizei count)
+void GLESv1Encoder::s_glDrawArrays(void *self, GLenum mode, GLint first, GLsizei count)
 {
-    GLEncoder *ctx = (GLEncoder *)self;
+    GLESv1Encoder *ctx = (GLESv1Encoder *)self;
 
     ctx->sendVertexData(first, count);
     ctx->m_glDrawArrays_enc(ctx, mode, /*first*/ 0, count);
 }
 
-void GLEncoder::s_glDrawElements(void *self, GLenum mode, GLsizei count, GLenum type, const void *indices)
+void GLESv1Encoder::s_glDrawElements(void *self, GLenum mode, GLsizei count, GLenum type, const void *indices)
 {
 
-    GLEncoder *ctx = (GLEncoder *)self;
+    GLESv1Encoder *ctx = (GLESv1Encoder *)self;
     assert(ctx->m_state != NULL);
     SET_ERROR_IF(count<0, GL_INVALID_VALUE);
 
@@ -599,9 +599,9 @@ void GLEncoder::s_glDrawElements(void *self, GLenum mode, GLsizei count, GLenum 
     }
 }
 
-void GLEncoder::s_glActiveTexture(void* self, GLenum texture)
+void GLESv1Encoder::s_glActiveTexture(void* self, GLenum texture)
 {
-    GLEncoder* ctx = (GLEncoder*)self;
+    GLESv1Encoder* ctx = (GLESv1Encoder*)self;
     GLClientState* state = ctx->m_state;
     GLenum err;
 
@@ -614,9 +614,9 @@ void GLEncoder::s_glActiveTexture(void* self, GLenum texture)
     ctx->m_glActiveTexture_enc(ctx, texture);
 }
 
-void GLEncoder::s_glBindTexture(void* self, GLenum target, GLuint texture)
+void GLESv1Encoder::s_glBindTexture(void* self, GLenum target, GLuint texture)
 {
-    GLEncoder* ctx = (GLEncoder*)self;
+    GLESv1Encoder* ctx = (GLESv1Encoder*)self;
     GLClientState* state = ctx->m_state;
     GLenum err;
 
@@ -655,18 +655,18 @@ void GLEncoder::s_glBindTexture(void* self, GLenum target, GLuint texture)
     }
 }
 
-void GLEncoder::s_glDeleteTextures(void* self, GLsizei n, const GLuint* textures)
+void GLESv1Encoder::s_glDeleteTextures(void* self, GLsizei n, const GLuint* textures)
 {
-    GLEncoder* ctx = (GLEncoder*)self;
+    GLESv1Encoder* ctx = (GLESv1Encoder*)self;
     GLClientState* state = ctx->m_state;
 
     state->deleteTextures(n, textures);
     ctx->m_glDeleteTextures_enc(ctx, n, textures);
 }
 
-void GLEncoder::s_glDisable(void* self, GLenum cap)
+void GLESv1Encoder::s_glDisable(void* self, GLenum cap)
 {
-    GLEncoder* ctx = (GLEncoder*)self;
+    GLESv1Encoder* ctx = (GLESv1Encoder*)self;
     GLClientState* state = ctx->m_state;
 
     if (cap == GL_TEXTURE_2D || cap == GL_TEXTURE_EXTERNAL_OES) {
@@ -691,9 +691,9 @@ void GLEncoder::s_glDisable(void* self, GLenum cap)
     }
 }
 
-void GLEncoder::s_glEnable(void* self, GLenum cap)
+void GLESv1Encoder::s_glEnable(void* self, GLenum cap)
 {
-    GLEncoder* ctx = (GLEncoder*)self;
+    GLESv1Encoder* ctx = (GLESv1Encoder*)self;
     GLClientState* state = ctx->m_state;
 
     if (cap == GL_TEXTURE_2D || cap == GL_TEXTURE_EXTERNAL_OES) {
@@ -716,10 +716,10 @@ void GLEncoder::s_glEnable(void* self, GLenum cap)
     }
 }
 
-void GLEncoder::s_glGetTexParameterfv(void* self,
+void GLESv1Encoder::s_glGetTexParameterfv(void* self,
         GLenum target, GLenum pname, GLfloat* params)
 {
-    GLEncoder* ctx = (GLEncoder*)self;
+    GLESv1Encoder* ctx = (GLESv1Encoder*)self;
     const GLClientState* state = ctx->m_state;
 
     if (target == GL_TEXTURE_2D || target == GL_TEXTURE_EXTERNAL_OES) {
@@ -731,10 +731,10 @@ void GLEncoder::s_glGetTexParameterfv(void* self,
     }
 }
 
-void GLEncoder::s_glGetTexParameteriv(void* self,
+void GLESv1Encoder::s_glGetTexParameteriv(void* self,
         GLenum target, GLenum pname, GLint* params)
 {
-    GLEncoder* ctx = (GLEncoder*)self;
+    GLESv1Encoder* ctx = (GLESv1Encoder*)self;
     const GLClientState* state = ctx->m_state;
 
     switch (pname) {
@@ -754,10 +754,10 @@ void GLEncoder::s_glGetTexParameteriv(void* self,
     }
 }
 
-void GLEncoder::s_glGetTexParameterxv(void* self,
+void GLESv1Encoder::s_glGetTexParameterxv(void* self,
         GLenum target, GLenum pname, GLfixed* params)
 {
-    GLEncoder* ctx = (GLEncoder*)self;
+    GLESv1Encoder* ctx = (GLESv1Encoder*)self;
     const GLClientState* state = ctx->m_state;
 
     if (target == GL_TEXTURE_2D || target == GL_TEXTURE_EXTERNAL_OES) {
@@ -788,10 +788,10 @@ static bool isValidTextureExternalParam(GLenum pname, GLenum param)
     }
 }
 
-void GLEncoder::s_glTexParameterf(void* self,
+void GLESv1Encoder::s_glTexParameterf(void* self,
         GLenum target, GLenum pname, GLfloat param)
 {
-    GLEncoder* ctx = (GLEncoder*)self;
+    GLESv1Encoder* ctx = (GLESv1Encoder*)self;
     const GLClientState* state = ctx->m_state;
 
     SET_ERROR_IF((target == GL_TEXTURE_EXTERNAL_OES &&
@@ -807,10 +807,10 @@ void GLEncoder::s_glTexParameterf(void* self,
     }
 }
 
-void GLEncoder::s_glTexParameterfv(void* self,
+void GLESv1Encoder::s_glTexParameterfv(void* self,
         GLenum target, GLenum pname, const GLfloat* params)
 {
-    GLEncoder* ctx = (GLEncoder*)self;
+    GLESv1Encoder* ctx = (GLESv1Encoder*)self;
     const GLClientState* state = ctx->m_state;
 
     SET_ERROR_IF((target == GL_TEXTURE_EXTERNAL_OES &&
@@ -826,10 +826,10 @@ void GLEncoder::s_glTexParameterfv(void* self,
     }
 }
 
-void GLEncoder::s_glTexParameteri(void* self,
+void GLESv1Encoder::s_glTexParameteri(void* self,
         GLenum target, GLenum pname, GLint param)
 {
-    GLEncoder* ctx = (GLEncoder*)self;
+    GLESv1Encoder* ctx = (GLESv1Encoder*)self;
     const GLClientState* state = ctx->m_state;
 
     SET_ERROR_IF((target == GL_TEXTURE_EXTERNAL_OES &&
@@ -845,10 +845,10 @@ void GLEncoder::s_glTexParameteri(void* self,
     }
 }
 
-void GLEncoder::s_glTexParameterx(void* self,
+void GLESv1Encoder::s_glTexParameterx(void* self,
         GLenum target, GLenum pname, GLfixed param)
 {
-    GLEncoder* ctx = (GLEncoder*)self;
+    GLESv1Encoder* ctx = (GLESv1Encoder*)self;
     const GLClientState* state = ctx->m_state;
 
     SET_ERROR_IF((target == GL_TEXTURE_EXTERNAL_OES &&
@@ -864,10 +864,10 @@ void GLEncoder::s_glTexParameterx(void* self,
     }
 }
 
-void GLEncoder::s_glTexParameteriv(void* self,
+void GLESv1Encoder::s_glTexParameteriv(void* self,
         GLenum target, GLenum pname, const GLint* params)
 {
-    GLEncoder* ctx = (GLEncoder*)self;
+    GLESv1Encoder* ctx = (GLESv1Encoder*)self;
     const GLClientState* state = ctx->m_state;
 
     SET_ERROR_IF((target == GL_TEXTURE_EXTERNAL_OES &&
@@ -883,10 +883,10 @@ void GLEncoder::s_glTexParameteriv(void* self,
     }
 }
 
-void GLEncoder::s_glTexParameterxv(void* self,
+void GLESv1Encoder::s_glTexParameterxv(void* self,
         GLenum target, GLenum pname, const GLfixed* params)
 {
-    GLEncoder* ctx = (GLEncoder*)self;
+    GLESv1Encoder* ctx = (GLESv1Encoder*)self;
     const GLClientState* state = ctx->m_state;
 
     SET_ERROR_IF((target == GL_TEXTURE_EXTERNAL_OES &&
@@ -902,7 +902,7 @@ void GLEncoder::s_glTexParameterxv(void* self,
     }
 }
 
-void GLEncoder::override2DTextureTarget(GLenum target)
+void GLESv1Encoder::override2DTextureTarget(GLenum target)
 {
     if ((target == GL_TEXTURE_2D || target == GL_TEXTURE_EXTERNAL_OES) &&
         target != m_state->getPriorityEnabledTarget(GL_TEXTURE_2D)) {
@@ -911,14 +911,14 @@ void GLEncoder::override2DTextureTarget(GLenum target)
     }
 }
 
-void GLEncoder::restore2DTextureTarget()
+void GLESv1Encoder::restore2DTextureTarget()
 {
     GLenum priorityTarget = m_state->getPriorityEnabledTarget(GL_TEXTURE_2D);
     m_glBindTexture_enc(this, GL_TEXTURE_2D,
             m_state->getBoundTexture(priorityTarget));
 }
 
-GLEncoder::GLEncoder(IOStream *stream) : gl_encoder_context_t(stream)
+GLESv1Encoder::GLESv1Encoder(IOStream *stream) : gles1_encoder_context_t(stream)
 {
     m_initialized = false;
     m_state = NULL;
@@ -978,19 +978,19 @@ GLEncoder::GLEncoder(IOStream *stream) : gl_encoder_context_t(stream)
     OVERRIDE(glTexParameterxv);
 }
 
-GLEncoder::~GLEncoder()
+GLESv1Encoder::~GLESv1Encoder()
 {
     delete [] m_compressedTextureFormats;
 }
 
-size_t GLEncoder::pixelDataSize(GLsizei width, GLsizei height, GLenum format, GLenum type, int pack)
+size_t GLESv1Encoder::pixelDataSize(GLsizei width, GLsizei height, GLenum format, GLenum type, int pack)
 {
     assert(m_state != NULL);
     return m_state->pixelDataSize(width, height, format, type, pack);
 }
 
-void GLEncoder::s_glFinish(void *self)
+void GLESv1Encoder::s_glFinish(void *self)
 {
-    GLEncoder *ctx = (GLEncoder *)self;
+    GLESv1Encoder *ctx = (GLESv1Encoder *)self;
     ctx->glFinishRoundTrip(self);
 }

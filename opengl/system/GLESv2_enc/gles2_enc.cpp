@@ -3,9 +3,9 @@
 
 
 #include <string.h>
-#include "gl2_opcodes.h"
+#include "gles2_opcodes.h"
 
-#include "gl2_enc.h"
+#include "gles2_enc.h"
 
 
 #include <stdio.h>
@@ -20,7 +20,7 @@ void enc_unsupported()
 void glActiveTexture_enc(void *self , GLenum texture)
 {
 
-	gl2_encoder_context_t *ctx = (gl2_encoder_context_t *)self;
+	gles2_encoder_context_t *ctx = (gles2_encoder_context_t *)self;
 	IOStream *stream = ctx->m_stream;
 
 	 unsigned char *ptr;
@@ -35,7 +35,7 @@ void glActiveTexture_enc(void *self , GLenum texture)
 void glAttachShader_enc(void *self , GLuint program, GLuint shader)
 {
 
-	gl2_encoder_context_t *ctx = (gl2_encoder_context_t *)self;
+	gles2_encoder_context_t *ctx = (gles2_encoder_context_t *)self;
 	IOStream *stream = ctx->m_stream;
 
 	 unsigned char *ptr;
@@ -51,7 +51,7 @@ void glAttachShader_enc(void *self , GLuint program, GLuint shader)
 void glBindAttribLocation_enc(void *self , GLuint program, GLuint index, const GLchar* name)
 {
 
-	gl2_encoder_context_t *ctx = (gl2_encoder_context_t *)self;
+	gles2_encoder_context_t *ctx = (gles2_encoder_context_t *)self;
 	IOStream *stream = ctx->m_stream;
 
 	const unsigned int __size_name =  (strlen(name) + 1);
@@ -70,7 +70,7 @@ void glBindAttribLocation_enc(void *self , GLuint program, GLuint index, const G
 void glBindBuffer_enc(void *self , GLenum target, GLuint buffer)
 {
 
-	gl2_encoder_context_t *ctx = (gl2_encoder_context_t *)self;
+	gles2_encoder_context_t *ctx = (gles2_encoder_context_t *)self;
 	IOStream *stream = ctx->m_stream;
 
 	 unsigned char *ptr;
@@ -86,7 +86,7 @@ void glBindBuffer_enc(void *self , GLenum target, GLuint buffer)
 void glBindFramebuffer_enc(void *self , GLenum target, GLuint framebuffer)
 {
 
-	gl2_encoder_context_t *ctx = (gl2_encoder_context_t *)self;
+	gles2_encoder_context_t *ctx = (gles2_encoder_context_t *)self;
 	IOStream *stream = ctx->m_stream;
 
 	 unsigned char *ptr;
@@ -102,7 +102,7 @@ void glBindFramebuffer_enc(void *self , GLenum target, GLuint framebuffer)
 void glBindRenderbuffer_enc(void *self , GLenum target, GLuint renderbuffer)
 {
 
-	gl2_encoder_context_t *ctx = (gl2_encoder_context_t *)self;
+	gles2_encoder_context_t *ctx = (gles2_encoder_context_t *)self;
 	IOStream *stream = ctx->m_stream;
 
 	 unsigned char *ptr;
@@ -118,7 +118,7 @@ void glBindRenderbuffer_enc(void *self , GLenum target, GLuint renderbuffer)
 void glBindTexture_enc(void *self , GLenum target, GLuint texture)
 {
 
-	gl2_encoder_context_t *ctx = (gl2_encoder_context_t *)self;
+	gles2_encoder_context_t *ctx = (gles2_encoder_context_t *)self;
 	IOStream *stream = ctx->m_stream;
 
 	 unsigned char *ptr;
@@ -134,7 +134,7 @@ void glBindTexture_enc(void *self , GLenum target, GLuint texture)
 void glBlendColor_enc(void *self , GLclampf red, GLclampf green, GLclampf blue, GLclampf alpha)
 {
 
-	gl2_encoder_context_t *ctx = (gl2_encoder_context_t *)self;
+	gles2_encoder_context_t *ctx = (gles2_encoder_context_t *)self;
 	IOStream *stream = ctx->m_stream;
 
 	 unsigned char *ptr;
@@ -152,7 +152,7 @@ void glBlendColor_enc(void *self , GLclampf red, GLclampf green, GLclampf blue, 
 void glBlendEquation_enc(void *self , GLenum mode)
 {
 
-	gl2_encoder_context_t *ctx = (gl2_encoder_context_t *)self;
+	gles2_encoder_context_t *ctx = (gles2_encoder_context_t *)self;
 	IOStream *stream = ctx->m_stream;
 
 	 unsigned char *ptr;
@@ -167,7 +167,7 @@ void glBlendEquation_enc(void *self , GLenum mode)
 void glBlendEquationSeparate_enc(void *self , GLenum modeRGB, GLenum modeAlpha)
 {
 
-	gl2_encoder_context_t *ctx = (gl2_encoder_context_t *)self;
+	gles2_encoder_context_t *ctx = (gles2_encoder_context_t *)self;
 	IOStream *stream = ctx->m_stream;
 
 	 unsigned char *ptr;
@@ -183,7 +183,7 @@ void glBlendEquationSeparate_enc(void *self , GLenum modeRGB, GLenum modeAlpha)
 void glBlendFunc_enc(void *self , GLenum sfactor, GLenum dfactor)
 {
 
-	gl2_encoder_context_t *ctx = (gl2_encoder_context_t *)self;
+	gles2_encoder_context_t *ctx = (gles2_encoder_context_t *)self;
 	IOStream *stream = ctx->m_stream;
 
 	 unsigned char *ptr;
@@ -199,7 +199,7 @@ void glBlendFunc_enc(void *self , GLenum sfactor, GLenum dfactor)
 void glBlendFuncSeparate_enc(void *self , GLenum srcRGB, GLenum dstRGB, GLenum srcAlpha, GLenum dstAlpha)
 {
 
-	gl2_encoder_context_t *ctx = (gl2_encoder_context_t *)self;
+	gles2_encoder_context_t *ctx = (gles2_encoder_context_t *)self;
 	IOStream *stream = ctx->m_stream;
 
 	 unsigned char *ptr;
@@ -217,7 +217,7 @@ void glBlendFuncSeparate_enc(void *self , GLenum srcRGB, GLenum dstRGB, GLenum s
 void glBufferData_enc(void *self , GLenum target, GLsizeiptr size, const GLvoid* data, GLenum usage)
 {
 
-	gl2_encoder_context_t *ctx = (gl2_encoder_context_t *)self;
+	gles2_encoder_context_t *ctx = (gles2_encoder_context_t *)self;
 	IOStream *stream = ctx->m_stream;
 
 	const unsigned int __size_data = ((data != NULL) ?  size : 0);
@@ -239,7 +239,7 @@ void glBufferData_enc(void *self , GLenum target, GLsizeiptr size, const GLvoid*
 void glBufferSubData_enc(void *self , GLenum target, GLintptr offset, GLsizeiptr size, const GLvoid* data)
 {
 
-	gl2_encoder_context_t *ctx = (gl2_encoder_context_t *)self;
+	gles2_encoder_context_t *ctx = (gles2_encoder_context_t *)self;
 	IOStream *stream = ctx->m_stream;
 
 	const unsigned int __size_data =  size;
@@ -260,7 +260,7 @@ void glBufferSubData_enc(void *self , GLenum target, GLintptr offset, GLsizeiptr
 GLenum glCheckFramebufferStatus_enc(void *self , GLenum target)
 {
 
-	gl2_encoder_context_t *ctx = (gl2_encoder_context_t *)self;
+	gles2_encoder_context_t *ctx = (gles2_encoder_context_t *)self;
 	IOStream *stream = ctx->m_stream;
 
 	 unsigned char *ptr;
@@ -279,7 +279,7 @@ GLenum glCheckFramebufferStatus_enc(void *self , GLenum target)
 void glClear_enc(void *self , GLbitfield mask)
 {
 
-	gl2_encoder_context_t *ctx = (gl2_encoder_context_t *)self;
+	gles2_encoder_context_t *ctx = (gles2_encoder_context_t *)self;
 	IOStream *stream = ctx->m_stream;
 
 	 unsigned char *ptr;
@@ -294,7 +294,7 @@ void glClear_enc(void *self , GLbitfield mask)
 void glClearColor_enc(void *self , GLclampf red, GLclampf green, GLclampf blue, GLclampf alpha)
 {
 
-	gl2_encoder_context_t *ctx = (gl2_encoder_context_t *)self;
+	gles2_encoder_context_t *ctx = (gles2_encoder_context_t *)self;
 	IOStream *stream = ctx->m_stream;
 
 	 unsigned char *ptr;
@@ -312,7 +312,7 @@ void glClearColor_enc(void *self , GLclampf red, GLclampf green, GLclampf blue, 
 void glClearDepthf_enc(void *self , GLclampf depth)
 {
 
-	gl2_encoder_context_t *ctx = (gl2_encoder_context_t *)self;
+	gles2_encoder_context_t *ctx = (gles2_encoder_context_t *)self;
 	IOStream *stream = ctx->m_stream;
 
 	 unsigned char *ptr;
@@ -327,7 +327,7 @@ void glClearDepthf_enc(void *self , GLclampf depth)
 void glClearStencil_enc(void *self , GLint s)
 {
 
-	gl2_encoder_context_t *ctx = (gl2_encoder_context_t *)self;
+	gles2_encoder_context_t *ctx = (gles2_encoder_context_t *)self;
 	IOStream *stream = ctx->m_stream;
 
 	 unsigned char *ptr;
@@ -342,7 +342,7 @@ void glClearStencil_enc(void *self , GLint s)
 void glColorMask_enc(void *self , GLboolean red, GLboolean green, GLboolean blue, GLboolean alpha)
 {
 
-	gl2_encoder_context_t *ctx = (gl2_encoder_context_t *)self;
+	gles2_encoder_context_t *ctx = (gles2_encoder_context_t *)self;
 	IOStream *stream = ctx->m_stream;
 
 	 unsigned char *ptr;
@@ -360,7 +360,7 @@ void glColorMask_enc(void *self , GLboolean red, GLboolean green, GLboolean blue
 void glCompileShader_enc(void *self , GLuint shader)
 {
 
-	gl2_encoder_context_t *ctx = (gl2_encoder_context_t *)self;
+	gles2_encoder_context_t *ctx = (gles2_encoder_context_t *)self;
 	IOStream *stream = ctx->m_stream;
 
 	 unsigned char *ptr;
@@ -375,7 +375,7 @@ void glCompileShader_enc(void *self , GLuint shader)
 void glCompressedTexImage2D_enc(void *self , GLenum target, GLint level, GLenum internalformat, GLsizei width, GLsizei height, GLint border, GLsizei imageSize, const GLvoid* data)
 {
 
-	gl2_encoder_context_t *ctx = (gl2_encoder_context_t *)self;
+	gles2_encoder_context_t *ctx = (gles2_encoder_context_t *)self;
 	IOStream *stream = ctx->m_stream;
 
 	const unsigned int __size_data = ((data != NULL) ?  imageSize : 0);
@@ -400,7 +400,7 @@ void glCompressedTexImage2D_enc(void *self , GLenum target, GLint level, GLenum 
 void glCompressedTexSubImage2D_enc(void *self , GLenum target, GLint level, GLint xoffset, GLint yoffset, GLsizei width, GLsizei height, GLenum format, GLsizei imageSize, const GLvoid* data)
 {
 
-	gl2_encoder_context_t *ctx = (gl2_encoder_context_t *)self;
+	gles2_encoder_context_t *ctx = (gles2_encoder_context_t *)self;
 	IOStream *stream = ctx->m_stream;
 
 	const unsigned int __size_data =  imageSize;
@@ -426,7 +426,7 @@ void glCompressedTexSubImage2D_enc(void *self , GLenum target, GLint level, GLin
 void glCopyTexImage2D_enc(void *self , GLenum target, GLint level, GLenum internalformat, GLint x, GLint y, GLsizei width, GLsizei height, GLint border)
 {
 
-	gl2_encoder_context_t *ctx = (gl2_encoder_context_t *)self;
+	gles2_encoder_context_t *ctx = (gles2_encoder_context_t *)self;
 	IOStream *stream = ctx->m_stream;
 
 	 unsigned char *ptr;
@@ -448,7 +448,7 @@ void glCopyTexImage2D_enc(void *self , GLenum target, GLint level, GLenum intern
 void glCopyTexSubImage2D_enc(void *self , GLenum target, GLint level, GLint xoffset, GLint yoffset, GLint x, GLint y, GLsizei width, GLsizei height)
 {
 
-	gl2_encoder_context_t *ctx = (gl2_encoder_context_t *)self;
+	gles2_encoder_context_t *ctx = (gles2_encoder_context_t *)self;
 	IOStream *stream = ctx->m_stream;
 
 	 unsigned char *ptr;
@@ -470,7 +470,7 @@ void glCopyTexSubImage2D_enc(void *self , GLenum target, GLint level, GLint xoff
 GLuint glCreateProgram_enc(void *self )
 {
 
-	gl2_encoder_context_t *ctx = (gl2_encoder_context_t *)self;
+	gles2_encoder_context_t *ctx = (gles2_encoder_context_t *)self;
 	IOStream *stream = ctx->m_stream;
 
 	 unsigned char *ptr;
@@ -488,7 +488,7 @@ GLuint glCreateProgram_enc(void *self )
 GLuint glCreateShader_enc(void *self , GLenum type)
 {
 
-	gl2_encoder_context_t *ctx = (gl2_encoder_context_t *)self;
+	gles2_encoder_context_t *ctx = (gles2_encoder_context_t *)self;
 	IOStream *stream = ctx->m_stream;
 
 	 unsigned char *ptr;
@@ -507,7 +507,7 @@ GLuint glCreateShader_enc(void *self , GLenum type)
 void glCullFace_enc(void *self , GLenum mode)
 {
 
-	gl2_encoder_context_t *ctx = (gl2_encoder_context_t *)self;
+	gles2_encoder_context_t *ctx = (gles2_encoder_context_t *)self;
 	IOStream *stream = ctx->m_stream;
 
 	 unsigned char *ptr;
@@ -522,7 +522,7 @@ void glCullFace_enc(void *self , GLenum mode)
 void glDeleteBuffers_enc(void *self , GLsizei n, const GLuint* buffers)
 {
 
-	gl2_encoder_context_t *ctx = (gl2_encoder_context_t *)self;
+	gles2_encoder_context_t *ctx = (gles2_encoder_context_t *)self;
 	IOStream *stream = ctx->m_stream;
 
 	const unsigned int __size_buffers =  (n * sizeof(GLuint));
@@ -540,7 +540,7 @@ void glDeleteBuffers_enc(void *self , GLsizei n, const GLuint* buffers)
 void glDeleteFramebuffers_enc(void *self , GLsizei n, const GLuint* framebuffers)
 {
 
-	gl2_encoder_context_t *ctx = (gl2_encoder_context_t *)self;
+	gles2_encoder_context_t *ctx = (gles2_encoder_context_t *)self;
 	IOStream *stream = ctx->m_stream;
 
 	const unsigned int __size_framebuffers =  (n * sizeof(GLuint));
@@ -558,7 +558,7 @@ void glDeleteFramebuffers_enc(void *self , GLsizei n, const GLuint* framebuffers
 void glDeleteProgram_enc(void *self , GLuint program)
 {
 
-	gl2_encoder_context_t *ctx = (gl2_encoder_context_t *)self;
+	gles2_encoder_context_t *ctx = (gles2_encoder_context_t *)self;
 	IOStream *stream = ctx->m_stream;
 
 	 unsigned char *ptr;
@@ -573,7 +573,7 @@ void glDeleteProgram_enc(void *self , GLuint program)
 void glDeleteRenderbuffers_enc(void *self , GLsizei n, const GLuint* renderbuffers)
 {
 
-	gl2_encoder_context_t *ctx = (gl2_encoder_context_t *)self;
+	gles2_encoder_context_t *ctx = (gles2_encoder_context_t *)self;
 	IOStream *stream = ctx->m_stream;
 
 	const unsigned int __size_renderbuffers =  (n * sizeof(GLuint));
@@ -591,7 +591,7 @@ void glDeleteRenderbuffers_enc(void *self , GLsizei n, const GLuint* renderbuffe
 void glDeleteShader_enc(void *self , GLuint shader)
 {
 
-	gl2_encoder_context_t *ctx = (gl2_encoder_context_t *)self;
+	gles2_encoder_context_t *ctx = (gles2_encoder_context_t *)self;
 	IOStream *stream = ctx->m_stream;
 
 	 unsigned char *ptr;
@@ -606,7 +606,7 @@ void glDeleteShader_enc(void *self , GLuint shader)
 void glDeleteTextures_enc(void *self , GLsizei n, const GLuint* textures)
 {
 
-	gl2_encoder_context_t *ctx = (gl2_encoder_context_t *)self;
+	gles2_encoder_context_t *ctx = (gles2_encoder_context_t *)self;
 	IOStream *stream = ctx->m_stream;
 
 	const unsigned int __size_textures =  (n * sizeof(GLuint));
@@ -624,7 +624,7 @@ void glDeleteTextures_enc(void *self , GLsizei n, const GLuint* textures)
 void glDepthFunc_enc(void *self , GLenum func)
 {
 
-	gl2_encoder_context_t *ctx = (gl2_encoder_context_t *)self;
+	gles2_encoder_context_t *ctx = (gles2_encoder_context_t *)self;
 	IOStream *stream = ctx->m_stream;
 
 	 unsigned char *ptr;
@@ -639,7 +639,7 @@ void glDepthFunc_enc(void *self , GLenum func)
 void glDepthMask_enc(void *self , GLboolean flag)
 {
 
-	gl2_encoder_context_t *ctx = (gl2_encoder_context_t *)self;
+	gles2_encoder_context_t *ctx = (gles2_encoder_context_t *)self;
 	IOStream *stream = ctx->m_stream;
 
 	 unsigned char *ptr;
@@ -654,7 +654,7 @@ void glDepthMask_enc(void *self , GLboolean flag)
 void glDepthRangef_enc(void *self , GLclampf zNear, GLclampf zFar)
 {
 
-	gl2_encoder_context_t *ctx = (gl2_encoder_context_t *)self;
+	gles2_encoder_context_t *ctx = (gles2_encoder_context_t *)self;
 	IOStream *stream = ctx->m_stream;
 
 	 unsigned char *ptr;
@@ -670,7 +670,7 @@ void glDepthRangef_enc(void *self , GLclampf zNear, GLclampf zFar)
 void glDetachShader_enc(void *self , GLuint program, GLuint shader)
 {
 
-	gl2_encoder_context_t *ctx = (gl2_encoder_context_t *)self;
+	gles2_encoder_context_t *ctx = (gles2_encoder_context_t *)self;
 	IOStream *stream = ctx->m_stream;
 
 	 unsigned char *ptr;
@@ -686,7 +686,7 @@ void glDetachShader_enc(void *self , GLuint program, GLuint shader)
 void glDisable_enc(void *self , GLenum cap)
 {
 
-	gl2_encoder_context_t *ctx = (gl2_encoder_context_t *)self;
+	gles2_encoder_context_t *ctx = (gles2_encoder_context_t *)self;
 	IOStream *stream = ctx->m_stream;
 
 	 unsigned char *ptr;
@@ -701,7 +701,7 @@ void glDisable_enc(void *self , GLenum cap)
 void glDisableVertexAttribArray_enc(void *self , GLuint index)
 {
 
-	gl2_encoder_context_t *ctx = (gl2_encoder_context_t *)self;
+	gles2_encoder_context_t *ctx = (gles2_encoder_context_t *)self;
 	IOStream *stream = ctx->m_stream;
 
 	 unsigned char *ptr;
@@ -716,7 +716,7 @@ void glDisableVertexAttribArray_enc(void *self , GLuint index)
 void glDrawArrays_enc(void *self , GLenum mode, GLint first, GLsizei count)
 {
 
-	gl2_encoder_context_t *ctx = (gl2_encoder_context_t *)self;
+	gles2_encoder_context_t *ctx = (gles2_encoder_context_t *)self;
 	IOStream *stream = ctx->m_stream;
 
 	 unsigned char *ptr;
@@ -733,7 +733,7 @@ void glDrawArrays_enc(void *self , GLenum mode, GLint first, GLsizei count)
 void glEnable_enc(void *self , GLenum cap)
 {
 
-	gl2_encoder_context_t *ctx = (gl2_encoder_context_t *)self;
+	gles2_encoder_context_t *ctx = (gles2_encoder_context_t *)self;
 	IOStream *stream = ctx->m_stream;
 
 	 unsigned char *ptr;
@@ -748,7 +748,7 @@ void glEnable_enc(void *self , GLenum cap)
 void glEnableVertexAttribArray_enc(void *self , GLuint index)
 {
 
-	gl2_encoder_context_t *ctx = (gl2_encoder_context_t *)self;
+	gles2_encoder_context_t *ctx = (gles2_encoder_context_t *)self;
 	IOStream *stream = ctx->m_stream;
 
 	 unsigned char *ptr;
@@ -763,7 +763,7 @@ void glEnableVertexAttribArray_enc(void *self , GLuint index)
 void glFinish_enc(void *self )
 {
 
-	gl2_encoder_context_t *ctx = (gl2_encoder_context_t *)self;
+	gles2_encoder_context_t *ctx = (gles2_encoder_context_t *)self;
 	IOStream *stream = ctx->m_stream;
 
 	 unsigned char *ptr;
@@ -777,7 +777,7 @@ void glFinish_enc(void *self )
 void glFlush_enc(void *self )
 {
 
-	gl2_encoder_context_t *ctx = (gl2_encoder_context_t *)self;
+	gles2_encoder_context_t *ctx = (gles2_encoder_context_t *)self;
 	IOStream *stream = ctx->m_stream;
 
 	 unsigned char *ptr;
@@ -791,7 +791,7 @@ void glFlush_enc(void *self )
 void glFramebufferRenderbuffer_enc(void *self , GLenum target, GLenum attachment, GLenum renderbuffertarget, GLuint renderbuffer)
 {
 
-	gl2_encoder_context_t *ctx = (gl2_encoder_context_t *)self;
+	gles2_encoder_context_t *ctx = (gles2_encoder_context_t *)self;
 	IOStream *stream = ctx->m_stream;
 
 	 unsigned char *ptr;
@@ -809,7 +809,7 @@ void glFramebufferRenderbuffer_enc(void *self , GLenum target, GLenum attachment
 void glFramebufferTexture2D_enc(void *self , GLenum target, GLenum attachment, GLenum textarget, GLuint texture, GLint level)
 {
 
-	gl2_encoder_context_t *ctx = (gl2_encoder_context_t *)self;
+	gles2_encoder_context_t *ctx = (gles2_encoder_context_t *)self;
 	IOStream *stream = ctx->m_stream;
 
 	 unsigned char *ptr;
@@ -828,7 +828,7 @@ void glFramebufferTexture2D_enc(void *self , GLenum target, GLenum attachment, G
 void glFrontFace_enc(void *self , GLenum mode)
 {
 
-	gl2_encoder_context_t *ctx = (gl2_encoder_context_t *)self;
+	gles2_encoder_context_t *ctx = (gles2_encoder_context_t *)self;
 	IOStream *stream = ctx->m_stream;
 
 	 unsigned char *ptr;
@@ -843,7 +843,7 @@ void glFrontFace_enc(void *self , GLenum mode)
 void glGenBuffers_enc(void *self , GLsizei n, GLuint* buffers)
 {
 
-	gl2_encoder_context_t *ctx = (gl2_encoder_context_t *)self;
+	gles2_encoder_context_t *ctx = (gles2_encoder_context_t *)self;
 	IOStream *stream = ctx->m_stream;
 
 	const unsigned int __size_buffers =  (n * sizeof(GLuint));
@@ -861,7 +861,7 @@ void glGenBuffers_enc(void *self , GLsizei n, GLuint* buffers)
 void glGenerateMipmap_enc(void *self , GLenum target)
 {
 
-	gl2_encoder_context_t *ctx = (gl2_encoder_context_t *)self;
+	gles2_encoder_context_t *ctx = (gles2_encoder_context_t *)self;
 	IOStream *stream = ctx->m_stream;
 
 	 unsigned char *ptr;
@@ -876,7 +876,7 @@ void glGenerateMipmap_enc(void *self , GLenum target)
 void glGenFramebuffers_enc(void *self , GLsizei n, GLuint* framebuffers)
 {
 
-	gl2_encoder_context_t *ctx = (gl2_encoder_context_t *)self;
+	gles2_encoder_context_t *ctx = (gles2_encoder_context_t *)self;
 	IOStream *stream = ctx->m_stream;
 
 	const unsigned int __size_framebuffers =  (n * sizeof(GLuint));
@@ -894,7 +894,7 @@ void glGenFramebuffers_enc(void *self , GLsizei n, GLuint* framebuffers)
 void glGenRenderbuffers_enc(void *self , GLsizei n, GLuint* renderbuffers)
 {
 
-	gl2_encoder_context_t *ctx = (gl2_encoder_context_t *)self;
+	gles2_encoder_context_t *ctx = (gles2_encoder_context_t *)self;
 	IOStream *stream = ctx->m_stream;
 
 	const unsigned int __size_renderbuffers =  (n * sizeof(GLuint));
@@ -912,7 +912,7 @@ void glGenRenderbuffers_enc(void *self , GLsizei n, GLuint* renderbuffers)
 void glGenTextures_enc(void *self , GLsizei n, GLuint* textures)
 {
 
-	gl2_encoder_context_t *ctx = (gl2_encoder_context_t *)self;
+	gles2_encoder_context_t *ctx = (gles2_encoder_context_t *)self;
 	IOStream *stream = ctx->m_stream;
 
 	const unsigned int __size_textures =  (n * sizeof(GLuint));
@@ -930,7 +930,7 @@ void glGenTextures_enc(void *self , GLsizei n, GLuint* textures)
 void glGetActiveAttrib_enc(void *self , GLuint program, GLuint index, GLsizei bufsize, GLsizei* length, GLint* size, GLenum* type, GLchar* name)
 {
 
-	gl2_encoder_context_t *ctx = (gl2_encoder_context_t *)self;
+	gles2_encoder_context_t *ctx = (gles2_encoder_context_t *)self;
 	IOStream *stream = ctx->m_stream;
 
 	const unsigned int __size_length = ((length != NULL) ?  (sizeof(GLsizei)) : 0);
@@ -959,7 +959,7 @@ void glGetActiveAttrib_enc(void *self , GLuint program, GLuint index, GLsizei bu
 void glGetActiveUniform_enc(void *self , GLuint program, GLuint index, GLsizei bufsize, GLsizei* length, GLint* size, GLenum* type, GLchar* name)
 {
 
-	gl2_encoder_context_t *ctx = (gl2_encoder_context_t *)self;
+	gles2_encoder_context_t *ctx = (gles2_encoder_context_t *)self;
 	IOStream *stream = ctx->m_stream;
 
 	const unsigned int __size_length = ((length != NULL) ?  (sizeof(GLsizei)) : 0);
@@ -988,7 +988,7 @@ void glGetActiveUniform_enc(void *self , GLuint program, GLuint index, GLsizei b
 void glGetAttachedShaders_enc(void *self , GLuint program, GLsizei maxcount, GLsizei* count, GLuint* shaders)
 {
 
-	gl2_encoder_context_t *ctx = (gl2_encoder_context_t *)self;
+	gles2_encoder_context_t *ctx = (gles2_encoder_context_t *)self;
 	IOStream *stream = ctx->m_stream;
 
 	const unsigned int __size_count = ((count != NULL) ?  (sizeof(GLsizei)) : 0);
@@ -1010,7 +1010,7 @@ void glGetAttachedShaders_enc(void *self , GLuint program, GLsizei maxcount, GLs
 int glGetAttribLocation_enc(void *self , GLuint program, const GLchar* name)
 {
 
-	gl2_encoder_context_t *ctx = (gl2_encoder_context_t *)self;
+	gles2_encoder_context_t *ctx = (gles2_encoder_context_t *)self;
 	IOStream *stream = ctx->m_stream;
 
 	const unsigned int __size_name =  (strlen(name) + 1);
@@ -1032,7 +1032,7 @@ int glGetAttribLocation_enc(void *self , GLuint program, const GLchar* name)
 void glGetBooleanv_enc(void *self , GLenum pname, GLboolean* params)
 {
 
-	gl2_encoder_context_t *ctx = (gl2_encoder_context_t *)self;
+	gles2_encoder_context_t *ctx = (gles2_encoder_context_t *)self;
 	IOStream *stream = ctx->m_stream;
 
 	const unsigned int __size_params =  (glUtilsParamSize(pname) * sizeof(GLboolean));
@@ -1050,7 +1050,7 @@ void glGetBooleanv_enc(void *self , GLenum pname, GLboolean* params)
 void glGetBufferParameteriv_enc(void *self , GLenum target, GLenum pname, GLint* params)
 {
 
-	gl2_encoder_context_t *ctx = (gl2_encoder_context_t *)self;
+	gles2_encoder_context_t *ctx = (gles2_encoder_context_t *)self;
 	IOStream *stream = ctx->m_stream;
 
 	const unsigned int __size_params =  (sizeof(GLint));
@@ -1069,7 +1069,7 @@ void glGetBufferParameteriv_enc(void *self , GLenum target, GLenum pname, GLint*
 GLenum glGetError_enc(void *self )
 {
 
-	gl2_encoder_context_t *ctx = (gl2_encoder_context_t *)self;
+	gles2_encoder_context_t *ctx = (gles2_encoder_context_t *)self;
 	IOStream *stream = ctx->m_stream;
 
 	 unsigned char *ptr;
@@ -1087,7 +1087,7 @@ GLenum glGetError_enc(void *self )
 void glGetFloatv_enc(void *self , GLenum pname, GLfloat* params)
 {
 
-	gl2_encoder_context_t *ctx = (gl2_encoder_context_t *)self;
+	gles2_encoder_context_t *ctx = (gles2_encoder_context_t *)self;
 	IOStream *stream = ctx->m_stream;
 
 	const unsigned int __size_params =  (glUtilsParamSize(pname) * sizeof(GLfloat));
@@ -1105,7 +1105,7 @@ void glGetFloatv_enc(void *self , GLenum pname, GLfloat* params)
 void glGetFramebufferAttachmentParameteriv_enc(void *self , GLenum target, GLenum attachment, GLenum pname, GLint* params)
 {
 
-	gl2_encoder_context_t *ctx = (gl2_encoder_context_t *)self;
+	gles2_encoder_context_t *ctx = (gles2_encoder_context_t *)self;
 	IOStream *stream = ctx->m_stream;
 
 	const unsigned int __size_params =  (sizeof(GLint));
@@ -1125,7 +1125,7 @@ void glGetFramebufferAttachmentParameteriv_enc(void *self , GLenum target, GLenu
 void glGetIntegerv_enc(void *self , GLenum pname, GLint* params)
 {
 
-	gl2_encoder_context_t *ctx = (gl2_encoder_context_t *)self;
+	gles2_encoder_context_t *ctx = (gles2_encoder_context_t *)self;
 	IOStream *stream = ctx->m_stream;
 
 	const unsigned int __size_params =  (glUtilsParamSize(pname) * sizeof(GLint));
@@ -1143,7 +1143,7 @@ void glGetIntegerv_enc(void *self , GLenum pname, GLint* params)
 void glGetProgramiv_enc(void *self , GLuint program, GLenum pname, GLint* params)
 {
 
-	gl2_encoder_context_t *ctx = (gl2_encoder_context_t *)self;
+	gles2_encoder_context_t *ctx = (gles2_encoder_context_t *)self;
 	IOStream *stream = ctx->m_stream;
 
 	const unsigned int __size_params =  sizeof(GLint);
@@ -1162,7 +1162,7 @@ void glGetProgramiv_enc(void *self , GLuint program, GLenum pname, GLint* params
 void glGetProgramInfoLog_enc(void *self , GLuint program, GLsizei bufsize, GLsizei* length, GLchar* infolog)
 {
 
-	gl2_encoder_context_t *ctx = (gl2_encoder_context_t *)self;
+	gles2_encoder_context_t *ctx = (gles2_encoder_context_t *)self;
 	IOStream *stream = ctx->m_stream;
 
 	const unsigned int __size_length = ((length != NULL) ?  sizeof(GLsizei) : 0);
@@ -1184,7 +1184,7 @@ void glGetProgramInfoLog_enc(void *self , GLuint program, GLsizei bufsize, GLsiz
 void glGetRenderbufferParameteriv_enc(void *self , GLenum target, GLenum pname, GLint* params)
 {
 
-	gl2_encoder_context_t *ctx = (gl2_encoder_context_t *)self;
+	gles2_encoder_context_t *ctx = (gles2_encoder_context_t *)self;
 	IOStream *stream = ctx->m_stream;
 
 	const unsigned int __size_params =  sizeof(GLint);
@@ -1203,7 +1203,7 @@ void glGetRenderbufferParameteriv_enc(void *self , GLenum target, GLenum pname, 
 void glGetShaderiv_enc(void *self , GLuint shader, GLenum pname, GLint* params)
 {
 
-	gl2_encoder_context_t *ctx = (gl2_encoder_context_t *)self;
+	gles2_encoder_context_t *ctx = (gles2_encoder_context_t *)self;
 	IOStream *stream = ctx->m_stream;
 
 	const unsigned int __size_params =  sizeof(GLint);
@@ -1222,7 +1222,7 @@ void glGetShaderiv_enc(void *self , GLuint shader, GLenum pname, GLint* params)
 void glGetShaderInfoLog_enc(void *self , GLuint shader, GLsizei bufsize, GLsizei* length, GLchar* infolog)
 {
 
-	gl2_encoder_context_t *ctx = (gl2_encoder_context_t *)self;
+	gles2_encoder_context_t *ctx = (gles2_encoder_context_t *)self;
 	IOStream *stream = ctx->m_stream;
 
 	const unsigned int __size_length = ((length != NULL) ?  (sizeof(GLsizei)) : 0);
@@ -1244,7 +1244,7 @@ void glGetShaderInfoLog_enc(void *self , GLuint shader, GLsizei bufsize, GLsizei
 void glGetShaderPrecisionFormat_enc(void *self , GLenum shadertype, GLenum precisiontype, GLint* range, GLint* precision)
 {
 
-	gl2_encoder_context_t *ctx = (gl2_encoder_context_t *)self;
+	gles2_encoder_context_t *ctx = (gles2_encoder_context_t *)self;
 	IOStream *stream = ctx->m_stream;
 
 	const unsigned int __size_range =  (2 * sizeof(GLint));
@@ -1266,7 +1266,7 @@ void glGetShaderPrecisionFormat_enc(void *self , GLenum shadertype, GLenum preci
 void glGetShaderSource_enc(void *self , GLuint shader, GLsizei bufsize, GLsizei* length, GLchar* source)
 {
 
-	gl2_encoder_context_t *ctx = (gl2_encoder_context_t *)self;
+	gles2_encoder_context_t *ctx = (gles2_encoder_context_t *)self;
 	IOStream *stream = ctx->m_stream;
 
 	const unsigned int __size_length = ((length != NULL) ?  (sizeof(GLsizei)) : 0);
@@ -1288,7 +1288,7 @@ void glGetShaderSource_enc(void *self , GLuint shader, GLsizei bufsize, GLsizei*
 void glGetTexParameterfv_enc(void *self , GLenum target, GLenum pname, GLfloat* params)
 {
 
-	gl2_encoder_context_t *ctx = (gl2_encoder_context_t *)self;
+	gles2_encoder_context_t *ctx = (gles2_encoder_context_t *)self;
 	IOStream *stream = ctx->m_stream;
 
 	const unsigned int __size_params =  (glUtilsParamSize(pname) * sizeof(GLfloat));
@@ -1307,7 +1307,7 @@ void glGetTexParameterfv_enc(void *self , GLenum target, GLenum pname, GLfloat* 
 void glGetTexParameteriv_enc(void *self , GLenum target, GLenum pname, GLint* params)
 {
 
-	gl2_encoder_context_t *ctx = (gl2_encoder_context_t *)self;
+	gles2_encoder_context_t *ctx = (gles2_encoder_context_t *)self;
 	IOStream *stream = ctx->m_stream;
 
 	const unsigned int __size_params =  (glUtilsParamSize(pname) * sizeof(GLint));
@@ -1326,7 +1326,7 @@ void glGetTexParameteriv_enc(void *self , GLenum target, GLenum pname, GLint* pa
 void glGetUniformfv_enc(void *self , GLuint program, GLint location, GLfloat* params)
 {
 
-	gl2_encoder_context_t *ctx = (gl2_encoder_context_t *)self;
+	gles2_encoder_context_t *ctx = (gles2_encoder_context_t *)self;
 	IOStream *stream = ctx->m_stream;
 
 	const unsigned int __size_params =  glSizeof(glesv2_enc::uniformType(self, program, location));
@@ -1345,7 +1345,7 @@ void glGetUniformfv_enc(void *self , GLuint program, GLint location, GLfloat* pa
 void glGetUniformiv_enc(void *self , GLuint program, GLint location, GLint* params)
 {
 
-	gl2_encoder_context_t *ctx = (gl2_encoder_context_t *)self;
+	gles2_encoder_context_t *ctx = (gles2_encoder_context_t *)self;
 	IOStream *stream = ctx->m_stream;
 
 	const unsigned int __size_params =  glSizeof(glesv2_enc::uniformType(self, program, location));
@@ -1364,7 +1364,7 @@ void glGetUniformiv_enc(void *self , GLuint program, GLint location, GLint* para
 int glGetUniformLocation_enc(void *self , GLuint program, const GLchar* name)
 {
 
-	gl2_encoder_context_t *ctx = (gl2_encoder_context_t *)self;
+	gles2_encoder_context_t *ctx = (gles2_encoder_context_t *)self;
 	IOStream *stream = ctx->m_stream;
 
 	const unsigned int __size_name =  (strlen(name) + 1);
@@ -1386,7 +1386,7 @@ int glGetUniformLocation_enc(void *self , GLuint program, const GLchar* name)
 void glGetVertexAttribfv_enc(void *self , GLuint index, GLenum pname, GLfloat* params)
 {
 
-	gl2_encoder_context_t *ctx = (gl2_encoder_context_t *)self;
+	gles2_encoder_context_t *ctx = (gles2_encoder_context_t *)self;
 	IOStream *stream = ctx->m_stream;
 
 	const unsigned int __size_params =  (glUtilsParamSize(pname) * sizeof(GLfloat));
@@ -1405,7 +1405,7 @@ void glGetVertexAttribfv_enc(void *self , GLuint index, GLenum pname, GLfloat* p
 void glGetVertexAttribiv_enc(void *self , GLuint index, GLenum pname, GLint* params)
 {
 
-	gl2_encoder_context_t *ctx = (gl2_encoder_context_t *)self;
+	gles2_encoder_context_t *ctx = (gles2_encoder_context_t *)self;
 	IOStream *stream = ctx->m_stream;
 
 	const unsigned int __size_params =  (glUtilsParamSize(pname) * sizeof(GLint));
@@ -1424,7 +1424,7 @@ void glGetVertexAttribiv_enc(void *self , GLuint index, GLenum pname, GLint* par
 void glHint_enc(void *self , GLenum target, GLenum mode)
 {
 
-	gl2_encoder_context_t *ctx = (gl2_encoder_context_t *)self;
+	gles2_encoder_context_t *ctx = (gles2_encoder_context_t *)self;
 	IOStream *stream = ctx->m_stream;
 
 	 unsigned char *ptr;
@@ -1440,7 +1440,7 @@ void glHint_enc(void *self , GLenum target, GLenum mode)
 GLboolean glIsBuffer_enc(void *self , GLuint buffer)
 {
 
-	gl2_encoder_context_t *ctx = (gl2_encoder_context_t *)self;
+	gles2_encoder_context_t *ctx = (gles2_encoder_context_t *)self;
 	IOStream *stream = ctx->m_stream;
 
 	 unsigned char *ptr;
@@ -1459,7 +1459,7 @@ GLboolean glIsBuffer_enc(void *self , GLuint buffer)
 GLboolean glIsEnabled_enc(void *self , GLenum cap)
 {
 
-	gl2_encoder_context_t *ctx = (gl2_encoder_context_t *)self;
+	gles2_encoder_context_t *ctx = (gles2_encoder_context_t *)self;
 	IOStream *stream = ctx->m_stream;
 
 	 unsigned char *ptr;
@@ -1478,7 +1478,7 @@ GLboolean glIsEnabled_enc(void *self , GLenum cap)
 GLboolean glIsFramebuffer_enc(void *self , GLuint framebuffer)
 {
 
-	gl2_encoder_context_t *ctx = (gl2_encoder_context_t *)self;
+	gles2_encoder_context_t *ctx = (gles2_encoder_context_t *)self;
 	IOStream *stream = ctx->m_stream;
 
 	 unsigned char *ptr;
@@ -1497,7 +1497,7 @@ GLboolean glIsFramebuffer_enc(void *self , GLuint framebuffer)
 GLboolean glIsProgram_enc(void *self , GLuint program)
 {
 
-	gl2_encoder_context_t *ctx = (gl2_encoder_context_t *)self;
+	gles2_encoder_context_t *ctx = (gles2_encoder_context_t *)self;
 	IOStream *stream = ctx->m_stream;
 
 	 unsigned char *ptr;
@@ -1516,7 +1516,7 @@ GLboolean glIsProgram_enc(void *self , GLuint program)
 GLboolean glIsRenderbuffer_enc(void *self , GLuint renderbuffer)
 {
 
-	gl2_encoder_context_t *ctx = (gl2_encoder_context_t *)self;
+	gles2_encoder_context_t *ctx = (gles2_encoder_context_t *)self;
 	IOStream *stream = ctx->m_stream;
 
 	 unsigned char *ptr;
@@ -1535,7 +1535,7 @@ GLboolean glIsRenderbuffer_enc(void *self , GLuint renderbuffer)
 GLboolean glIsShader_enc(void *self , GLuint shader)
 {
 
-	gl2_encoder_context_t *ctx = (gl2_encoder_context_t *)self;
+	gles2_encoder_context_t *ctx = (gles2_encoder_context_t *)self;
 	IOStream *stream = ctx->m_stream;
 
 	 unsigned char *ptr;
@@ -1554,7 +1554,7 @@ GLboolean glIsShader_enc(void *self , GLuint shader)
 GLboolean glIsTexture_enc(void *self , GLuint texture)
 {
 
-	gl2_encoder_context_t *ctx = (gl2_encoder_context_t *)self;
+	gles2_encoder_context_t *ctx = (gles2_encoder_context_t *)self;
 	IOStream *stream = ctx->m_stream;
 
 	 unsigned char *ptr;
@@ -1573,7 +1573,7 @@ GLboolean glIsTexture_enc(void *self , GLuint texture)
 void glLineWidth_enc(void *self , GLfloat width)
 {
 
-	gl2_encoder_context_t *ctx = (gl2_encoder_context_t *)self;
+	gles2_encoder_context_t *ctx = (gles2_encoder_context_t *)self;
 	IOStream *stream = ctx->m_stream;
 
 	 unsigned char *ptr;
@@ -1588,7 +1588,7 @@ void glLineWidth_enc(void *self , GLfloat width)
 void glLinkProgram_enc(void *self , GLuint program)
 {
 
-	gl2_encoder_context_t *ctx = (gl2_encoder_context_t *)self;
+	gles2_encoder_context_t *ctx = (gles2_encoder_context_t *)self;
 	IOStream *stream = ctx->m_stream;
 
 	 unsigned char *ptr;
@@ -1603,7 +1603,7 @@ void glLinkProgram_enc(void *self , GLuint program)
 void glPixelStorei_enc(void *self , GLenum pname, GLint param)
 {
 
-	gl2_encoder_context_t *ctx = (gl2_encoder_context_t *)self;
+	gles2_encoder_context_t *ctx = (gles2_encoder_context_t *)self;
 	IOStream *stream = ctx->m_stream;
 
 	 unsigned char *ptr;
@@ -1619,7 +1619,7 @@ void glPixelStorei_enc(void *self , GLenum pname, GLint param)
 void glPolygonOffset_enc(void *self , GLfloat factor, GLfloat units)
 {
 
-	gl2_encoder_context_t *ctx = (gl2_encoder_context_t *)self;
+	gles2_encoder_context_t *ctx = (gles2_encoder_context_t *)self;
 	IOStream *stream = ctx->m_stream;
 
 	 unsigned char *ptr;
@@ -1635,7 +1635,7 @@ void glPolygonOffset_enc(void *self , GLfloat factor, GLfloat units)
 void glReadPixels_enc(void *self , GLint x, GLint y, GLsizei width, GLsizei height, GLenum format, GLenum type, GLvoid* pixels)
 {
 
-	gl2_encoder_context_t *ctx = (gl2_encoder_context_t *)self;
+	gles2_encoder_context_t *ctx = (gles2_encoder_context_t *)self;
 	IOStream *stream = ctx->m_stream;
 
 	const unsigned int __size_pixels =  glesv2_enc::pixelDataSize(self, width, height, format, type, 1);
@@ -1658,7 +1658,7 @@ void glReadPixels_enc(void *self , GLint x, GLint y, GLsizei width, GLsizei heig
 void glReleaseShaderCompiler_enc(void *self )
 {
 
-	gl2_encoder_context_t *ctx = (gl2_encoder_context_t *)self;
+	gles2_encoder_context_t *ctx = (gles2_encoder_context_t *)self;
 	IOStream *stream = ctx->m_stream;
 
 	 unsigned char *ptr;
@@ -1672,7 +1672,7 @@ void glReleaseShaderCompiler_enc(void *self )
 void glRenderbufferStorage_enc(void *self , GLenum target, GLenum internalformat, GLsizei width, GLsizei height)
 {
 
-	gl2_encoder_context_t *ctx = (gl2_encoder_context_t *)self;
+	gles2_encoder_context_t *ctx = (gles2_encoder_context_t *)self;
 	IOStream *stream = ctx->m_stream;
 
 	 unsigned char *ptr;
@@ -1690,7 +1690,7 @@ void glRenderbufferStorage_enc(void *self , GLenum target, GLenum internalformat
 void glSampleCoverage_enc(void *self , GLclampf value, GLboolean invert)
 {
 
-	gl2_encoder_context_t *ctx = (gl2_encoder_context_t *)self;
+	gles2_encoder_context_t *ctx = (gles2_encoder_context_t *)self;
 	IOStream *stream = ctx->m_stream;
 
 	 unsigned char *ptr;
@@ -1706,7 +1706,7 @@ void glSampleCoverage_enc(void *self , GLclampf value, GLboolean invert)
 void glScissor_enc(void *self , GLint x, GLint y, GLsizei width, GLsizei height)
 {
 
-	gl2_encoder_context_t *ctx = (gl2_encoder_context_t *)self;
+	gles2_encoder_context_t *ctx = (gles2_encoder_context_t *)self;
 	IOStream *stream = ctx->m_stream;
 
 	 unsigned char *ptr;
@@ -1724,7 +1724,7 @@ void glScissor_enc(void *self , GLint x, GLint y, GLsizei width, GLsizei height)
 void glStencilFunc_enc(void *self , GLenum func, GLint ref, GLuint mask)
 {
 
-	gl2_encoder_context_t *ctx = (gl2_encoder_context_t *)self;
+	gles2_encoder_context_t *ctx = (gles2_encoder_context_t *)self;
 	IOStream *stream = ctx->m_stream;
 
 	 unsigned char *ptr;
@@ -1741,7 +1741,7 @@ void glStencilFunc_enc(void *self , GLenum func, GLint ref, GLuint mask)
 void glStencilFuncSeparate_enc(void *self , GLenum face, GLenum func, GLint ref, GLuint mask)
 {
 
-	gl2_encoder_context_t *ctx = (gl2_encoder_context_t *)self;
+	gles2_encoder_context_t *ctx = (gles2_encoder_context_t *)self;
 	IOStream *stream = ctx->m_stream;
 
 	 unsigned char *ptr;
@@ -1759,7 +1759,7 @@ void glStencilFuncSeparate_enc(void *self , GLenum face, GLenum func, GLint ref,
 void glStencilMask_enc(void *self , GLuint mask)
 {
 
-	gl2_encoder_context_t *ctx = (gl2_encoder_context_t *)self;
+	gles2_encoder_context_t *ctx = (gles2_encoder_context_t *)self;
 	IOStream *stream = ctx->m_stream;
 
 	 unsigned char *ptr;
@@ -1774,7 +1774,7 @@ void glStencilMask_enc(void *self , GLuint mask)
 void glStencilMaskSeparate_enc(void *self , GLenum face, GLuint mask)
 {
 
-	gl2_encoder_context_t *ctx = (gl2_encoder_context_t *)self;
+	gles2_encoder_context_t *ctx = (gles2_encoder_context_t *)self;
 	IOStream *stream = ctx->m_stream;
 
 	 unsigned char *ptr;
@@ -1790,7 +1790,7 @@ void glStencilMaskSeparate_enc(void *self , GLenum face, GLuint mask)
 void glStencilOp_enc(void *self , GLenum fail, GLenum zfail, GLenum zpass)
 {
 
-	gl2_encoder_context_t *ctx = (gl2_encoder_context_t *)self;
+	gles2_encoder_context_t *ctx = (gles2_encoder_context_t *)self;
 	IOStream *stream = ctx->m_stream;
 
 	 unsigned char *ptr;
@@ -1807,7 +1807,7 @@ void glStencilOp_enc(void *self , GLenum fail, GLenum zfail, GLenum zpass)
 void glStencilOpSeparate_enc(void *self , GLenum face, GLenum fail, GLenum zfail, GLenum zpass)
 {
 
-	gl2_encoder_context_t *ctx = (gl2_encoder_context_t *)self;
+	gles2_encoder_context_t *ctx = (gles2_encoder_context_t *)self;
 	IOStream *stream = ctx->m_stream;
 
 	 unsigned char *ptr;
@@ -1825,7 +1825,7 @@ void glStencilOpSeparate_enc(void *self , GLenum face, GLenum fail, GLenum zfail
 void glTexImage2D_enc(void *self , GLenum target, GLint level, GLint internalformat, GLsizei width, GLsizei height, GLint border, GLenum format, GLenum type, const GLvoid* pixels)
 {
 
-	gl2_encoder_context_t *ctx = (gl2_encoder_context_t *)self;
+	gles2_encoder_context_t *ctx = (gles2_encoder_context_t *)self;
 	IOStream *stream = ctx->m_stream;
 
 	const unsigned int __size_pixels = ((pixels != NULL) ?  glesv2_enc::pixelDataSize(self, width, height, format, type, 0) : 0);
@@ -1851,7 +1851,7 @@ void glTexImage2D_enc(void *self , GLenum target, GLint level, GLint internalfor
 void glTexParameterf_enc(void *self , GLenum target, GLenum pname, GLfloat param)
 {
 
-	gl2_encoder_context_t *ctx = (gl2_encoder_context_t *)self;
+	gles2_encoder_context_t *ctx = (gles2_encoder_context_t *)self;
 	IOStream *stream = ctx->m_stream;
 
 	 unsigned char *ptr;
@@ -1868,7 +1868,7 @@ void glTexParameterf_enc(void *self , GLenum target, GLenum pname, GLfloat param
 void glTexParameterfv_enc(void *self , GLenum target, GLenum pname, const GLfloat* params)
 {
 
-	gl2_encoder_context_t *ctx = (gl2_encoder_context_t *)self;
+	gles2_encoder_context_t *ctx = (gles2_encoder_context_t *)self;
 	IOStream *stream = ctx->m_stream;
 
 	const unsigned int __size_params =  (glUtilsParamSize(pname) * sizeof(GLfloat));
@@ -1887,7 +1887,7 @@ void glTexParameterfv_enc(void *self , GLenum target, GLenum pname, const GLfloa
 void glTexParameteri_enc(void *self , GLenum target, GLenum pname, GLint param)
 {
 
-	gl2_encoder_context_t *ctx = (gl2_encoder_context_t *)self;
+	gles2_encoder_context_t *ctx = (gles2_encoder_context_t *)self;
 	IOStream *stream = ctx->m_stream;
 
 	 unsigned char *ptr;
@@ -1904,7 +1904,7 @@ void glTexParameteri_enc(void *self , GLenum target, GLenum pname, GLint param)
 void glTexParameteriv_enc(void *self , GLenum target, GLenum pname, const GLint* params)
 {
 
-	gl2_encoder_context_t *ctx = (gl2_encoder_context_t *)self;
+	gles2_encoder_context_t *ctx = (gles2_encoder_context_t *)self;
 	IOStream *stream = ctx->m_stream;
 
 	const unsigned int __size_params =  (glUtilsParamSize(pname) * sizeof(GLint));
@@ -1923,7 +1923,7 @@ void glTexParameteriv_enc(void *self , GLenum target, GLenum pname, const GLint*
 void glTexSubImage2D_enc(void *self , GLenum target, GLint level, GLint xoffset, GLint yoffset, GLsizei width, GLsizei height, GLenum format, GLenum type, const GLvoid* pixels)
 {
 
-	gl2_encoder_context_t *ctx = (gl2_encoder_context_t *)self;
+	gles2_encoder_context_t *ctx = (gles2_encoder_context_t *)self;
 	IOStream *stream = ctx->m_stream;
 
 	const unsigned int __size_pixels = ((pixels != NULL) ?  glesv2_enc::pixelDataSize(self, width, height, format, type, 0) : 0);
@@ -1949,7 +1949,7 @@ void glTexSubImage2D_enc(void *self , GLenum target, GLint level, GLint xoffset,
 void glUniform1f_enc(void *self , GLint location, GLfloat x)
 {
 
-	gl2_encoder_context_t *ctx = (gl2_encoder_context_t *)self;
+	gles2_encoder_context_t *ctx = (gles2_encoder_context_t *)self;
 	IOStream *stream = ctx->m_stream;
 
 	 unsigned char *ptr;
@@ -1965,7 +1965,7 @@ void glUniform1f_enc(void *self , GLint location, GLfloat x)
 void glUniform1fv_enc(void *self , GLint location, GLsizei count, const GLfloat* v)
 {
 
-	gl2_encoder_context_t *ctx = (gl2_encoder_context_t *)self;
+	gles2_encoder_context_t *ctx = (gles2_encoder_context_t *)self;
 	IOStream *stream = ctx->m_stream;
 
 	const unsigned int __size_v =  (count * sizeof(GLfloat));
@@ -1984,7 +1984,7 @@ void glUniform1fv_enc(void *self , GLint location, GLsizei count, const GLfloat*
 void glUniform1i_enc(void *self , GLint location, GLint x)
 {
 
-	gl2_encoder_context_t *ctx = (gl2_encoder_context_t *)self;
+	gles2_encoder_context_t *ctx = (gles2_encoder_context_t *)self;
 	IOStream *stream = ctx->m_stream;
 
 	 unsigned char *ptr;
@@ -2000,7 +2000,7 @@ void glUniform1i_enc(void *self , GLint location, GLint x)
 void glUniform1iv_enc(void *self , GLint location, GLsizei count, const GLint* v)
 {
 
-	gl2_encoder_context_t *ctx = (gl2_encoder_context_t *)self;
+	gles2_encoder_context_t *ctx = (gles2_encoder_context_t *)self;
 	IOStream *stream = ctx->m_stream;
 
 	const unsigned int __size_v =  (count * sizeof(GLint));
@@ -2019,7 +2019,7 @@ void glUniform1iv_enc(void *self , GLint location, GLsizei count, const GLint* v
 void glUniform2f_enc(void *self , GLint location, GLfloat x, GLfloat y)
 {
 
-	gl2_encoder_context_t *ctx = (gl2_encoder_context_t *)self;
+	gles2_encoder_context_t *ctx = (gles2_encoder_context_t *)self;
 	IOStream *stream = ctx->m_stream;
 
 	 unsigned char *ptr;
@@ -2036,7 +2036,7 @@ void glUniform2f_enc(void *self , GLint location, GLfloat x, GLfloat y)
 void glUniform2fv_enc(void *self , GLint location, GLsizei count, const GLfloat* v)
 {
 
-	gl2_encoder_context_t *ctx = (gl2_encoder_context_t *)self;
+	gles2_encoder_context_t *ctx = (gles2_encoder_context_t *)self;
 	IOStream *stream = ctx->m_stream;
 
 	const unsigned int __size_v =  (count * 2 * sizeof(GLfloat));
@@ -2055,7 +2055,7 @@ void glUniform2fv_enc(void *self , GLint location, GLsizei count, const GLfloat*
 void glUniform2i_enc(void *self , GLint location, GLint x, GLint y)
 {
 
-	gl2_encoder_context_t *ctx = (gl2_encoder_context_t *)self;
+	gles2_encoder_context_t *ctx = (gles2_encoder_context_t *)self;
 	IOStream *stream = ctx->m_stream;
 
 	 unsigned char *ptr;
@@ -2072,7 +2072,7 @@ void glUniform2i_enc(void *self , GLint location, GLint x, GLint y)
 void glUniform2iv_enc(void *self , GLint location, GLsizei count, const GLint* v)
 {
 
-	gl2_encoder_context_t *ctx = (gl2_encoder_context_t *)self;
+	gles2_encoder_context_t *ctx = (gles2_encoder_context_t *)self;
 	IOStream *stream = ctx->m_stream;
 
 	const unsigned int __size_v =  (count * 2 * sizeof(GLint));
@@ -2091,7 +2091,7 @@ void glUniform2iv_enc(void *self , GLint location, GLsizei count, const GLint* v
 void glUniform3f_enc(void *self , GLint location, GLfloat x, GLfloat y, GLfloat z)
 {
 
-	gl2_encoder_context_t *ctx = (gl2_encoder_context_t *)self;
+	gles2_encoder_context_t *ctx = (gles2_encoder_context_t *)self;
 	IOStream *stream = ctx->m_stream;
 
 	 unsigned char *ptr;
@@ -2109,7 +2109,7 @@ void glUniform3f_enc(void *self , GLint location, GLfloat x, GLfloat y, GLfloat 
 void glUniform3fv_enc(void *self , GLint location, GLsizei count, const GLfloat* v)
 {
 
-	gl2_encoder_context_t *ctx = (gl2_encoder_context_t *)self;
+	gles2_encoder_context_t *ctx = (gles2_encoder_context_t *)self;
 	IOStream *stream = ctx->m_stream;
 
 	const unsigned int __size_v =  (count * 3 * sizeof(GLfloat));
@@ -2128,7 +2128,7 @@ void glUniform3fv_enc(void *self , GLint location, GLsizei count, const GLfloat*
 void glUniform3i_enc(void *self , GLint location, GLint x, GLint y, GLint z)
 {
 
-	gl2_encoder_context_t *ctx = (gl2_encoder_context_t *)self;
+	gles2_encoder_context_t *ctx = (gles2_encoder_context_t *)self;
 	IOStream *stream = ctx->m_stream;
 
 	 unsigned char *ptr;
@@ -2146,7 +2146,7 @@ void glUniform3i_enc(void *self , GLint location, GLint x, GLint y, GLint z)
 void glUniform3iv_enc(void *self , GLint location, GLsizei count, const GLint* v)
 {
 
-	gl2_encoder_context_t *ctx = (gl2_encoder_context_t *)self;
+	gles2_encoder_context_t *ctx = (gles2_encoder_context_t *)self;
 	IOStream *stream = ctx->m_stream;
 
 	const unsigned int __size_v =  (3 * count * sizeof(GLint));
@@ -2165,7 +2165,7 @@ void glUniform3iv_enc(void *self , GLint location, GLsizei count, const GLint* v
 void glUniform4f_enc(void *self , GLint location, GLfloat x, GLfloat y, GLfloat z, GLfloat w)
 {
 
-	gl2_encoder_context_t *ctx = (gl2_encoder_context_t *)self;
+	gles2_encoder_context_t *ctx = (gles2_encoder_context_t *)self;
 	IOStream *stream = ctx->m_stream;
 
 	 unsigned char *ptr;
@@ -2184,7 +2184,7 @@ void glUniform4f_enc(void *self , GLint location, GLfloat x, GLfloat y, GLfloat 
 void glUniform4fv_enc(void *self , GLint location, GLsizei count, const GLfloat* v)
 {
 
-	gl2_encoder_context_t *ctx = (gl2_encoder_context_t *)self;
+	gles2_encoder_context_t *ctx = (gles2_encoder_context_t *)self;
 	IOStream *stream = ctx->m_stream;
 
 	const unsigned int __size_v =  (4 * count * sizeof(GLfloat));
@@ -2203,7 +2203,7 @@ void glUniform4fv_enc(void *self , GLint location, GLsizei count, const GLfloat*
 void glUniform4i_enc(void *self , GLint location, GLint x, GLint y, GLint z, GLint w)
 {
 
-	gl2_encoder_context_t *ctx = (gl2_encoder_context_t *)self;
+	gles2_encoder_context_t *ctx = (gles2_encoder_context_t *)self;
 	IOStream *stream = ctx->m_stream;
 
 	 unsigned char *ptr;
@@ -2222,7 +2222,7 @@ void glUniform4i_enc(void *self , GLint location, GLint x, GLint y, GLint z, GLi
 void glUniform4iv_enc(void *self , GLint location, GLsizei count, const GLint* v)
 {
 
-	gl2_encoder_context_t *ctx = (gl2_encoder_context_t *)self;
+	gles2_encoder_context_t *ctx = (gles2_encoder_context_t *)self;
 	IOStream *stream = ctx->m_stream;
 
 	const unsigned int __size_v =  (4 * count * sizeof(GLint));
@@ -2241,7 +2241,7 @@ void glUniform4iv_enc(void *self , GLint location, GLsizei count, const GLint* v
 void glUniformMatrix2fv_enc(void *self , GLint location, GLsizei count, GLboolean transpose, const GLfloat* value)
 {
 
-	gl2_encoder_context_t *ctx = (gl2_encoder_context_t *)self;
+	gles2_encoder_context_t *ctx = (gles2_encoder_context_t *)self;
 	IOStream *stream = ctx->m_stream;
 
 	const unsigned int __size_value =  (count * 4 * sizeof(GLfloat));
@@ -2261,7 +2261,7 @@ void glUniformMatrix2fv_enc(void *self , GLint location, GLsizei count, GLboolea
 void glUniformMatrix3fv_enc(void *self , GLint location, GLsizei count, GLboolean transpose, const GLfloat* value)
 {
 
-	gl2_encoder_context_t *ctx = (gl2_encoder_context_t *)self;
+	gles2_encoder_context_t *ctx = (gles2_encoder_context_t *)self;
 	IOStream *stream = ctx->m_stream;
 
 	const unsigned int __size_value =  (count * 9 * sizeof(GLfloat));
@@ -2281,7 +2281,7 @@ void glUniformMatrix3fv_enc(void *self , GLint location, GLsizei count, GLboolea
 void glUniformMatrix4fv_enc(void *self , GLint location, GLsizei count, GLboolean transpose, const GLfloat* value)
 {
 
-	gl2_encoder_context_t *ctx = (gl2_encoder_context_t *)self;
+	gles2_encoder_context_t *ctx = (gles2_encoder_context_t *)self;
 	IOStream *stream = ctx->m_stream;
 
 	const unsigned int __size_value =  (count * 16 * sizeof(GLfloat));
@@ -2301,7 +2301,7 @@ void glUniformMatrix4fv_enc(void *self , GLint location, GLsizei count, GLboolea
 void glUseProgram_enc(void *self , GLuint program)
 {
 
-	gl2_encoder_context_t *ctx = (gl2_encoder_context_t *)self;
+	gles2_encoder_context_t *ctx = (gles2_encoder_context_t *)self;
 	IOStream *stream = ctx->m_stream;
 
 	 unsigned char *ptr;
@@ -2316,7 +2316,7 @@ void glUseProgram_enc(void *self , GLuint program)
 void glValidateProgram_enc(void *self , GLuint program)
 {
 
-	gl2_encoder_context_t *ctx = (gl2_encoder_context_t *)self;
+	gles2_encoder_context_t *ctx = (gles2_encoder_context_t *)self;
 	IOStream *stream = ctx->m_stream;
 
 	 unsigned char *ptr;
@@ -2331,7 +2331,7 @@ void glValidateProgram_enc(void *self , GLuint program)
 void glVertexAttrib1f_enc(void *self , GLuint indx, GLfloat x)
 {
 
-	gl2_encoder_context_t *ctx = (gl2_encoder_context_t *)self;
+	gles2_encoder_context_t *ctx = (gles2_encoder_context_t *)self;
 	IOStream *stream = ctx->m_stream;
 
 	 unsigned char *ptr;
@@ -2347,7 +2347,7 @@ void glVertexAttrib1f_enc(void *self , GLuint indx, GLfloat x)
 void glVertexAttrib1fv_enc(void *self , GLuint indx, const GLfloat* values)
 {
 
-	gl2_encoder_context_t *ctx = (gl2_encoder_context_t *)self;
+	gles2_encoder_context_t *ctx = (gles2_encoder_context_t *)self;
 	IOStream *stream = ctx->m_stream;
 
 	const unsigned int __size_values =  (sizeof(GLfloat));
@@ -2365,7 +2365,7 @@ void glVertexAttrib1fv_enc(void *self , GLuint indx, const GLfloat* values)
 void glVertexAttrib2f_enc(void *self , GLuint indx, GLfloat x, GLfloat y)
 {
 
-	gl2_encoder_context_t *ctx = (gl2_encoder_context_t *)self;
+	gles2_encoder_context_t *ctx = (gles2_encoder_context_t *)self;
 	IOStream *stream = ctx->m_stream;
 
 	 unsigned char *ptr;
@@ -2382,7 +2382,7 @@ void glVertexAttrib2f_enc(void *self , GLuint indx, GLfloat x, GLfloat y)
 void glVertexAttrib2fv_enc(void *self , GLuint indx, const GLfloat* values)
 {
 
-	gl2_encoder_context_t *ctx = (gl2_encoder_context_t *)self;
+	gles2_encoder_context_t *ctx = (gles2_encoder_context_t *)self;
 	IOStream *stream = ctx->m_stream;
 
 	const unsigned int __size_values =  (2 * sizeof(GLfloat));
@@ -2400,7 +2400,7 @@ void glVertexAttrib2fv_enc(void *self , GLuint indx, const GLfloat* values)
 void glVertexAttrib3f_enc(void *self , GLuint indx, GLfloat x, GLfloat y, GLfloat z)
 {
 
-	gl2_encoder_context_t *ctx = (gl2_encoder_context_t *)self;
+	gles2_encoder_context_t *ctx = (gles2_encoder_context_t *)self;
 	IOStream *stream = ctx->m_stream;
 
 	 unsigned char *ptr;
@@ -2418,7 +2418,7 @@ void glVertexAttrib3f_enc(void *self , GLuint indx, GLfloat x, GLfloat y, GLfloa
 void glVertexAttrib3fv_enc(void *self , GLuint indx, const GLfloat* values)
 {
 
-	gl2_encoder_context_t *ctx = (gl2_encoder_context_t *)self;
+	gles2_encoder_context_t *ctx = (gles2_encoder_context_t *)self;
 	IOStream *stream = ctx->m_stream;
 
 	const unsigned int __size_values =  (3 * sizeof(GLfloat));
@@ -2436,7 +2436,7 @@ void glVertexAttrib3fv_enc(void *self , GLuint indx, const GLfloat* values)
 void glVertexAttrib4f_enc(void *self , GLuint indx, GLfloat x, GLfloat y, GLfloat z, GLfloat w)
 {
 
-	gl2_encoder_context_t *ctx = (gl2_encoder_context_t *)self;
+	gles2_encoder_context_t *ctx = (gles2_encoder_context_t *)self;
 	IOStream *stream = ctx->m_stream;
 
 	 unsigned char *ptr;
@@ -2455,7 +2455,7 @@ void glVertexAttrib4f_enc(void *self , GLuint indx, GLfloat x, GLfloat y, GLfloa
 void glVertexAttrib4fv_enc(void *self , GLuint indx, const GLfloat* values)
 {
 
-	gl2_encoder_context_t *ctx = (gl2_encoder_context_t *)self;
+	gles2_encoder_context_t *ctx = (gles2_encoder_context_t *)self;
 	IOStream *stream = ctx->m_stream;
 
 	const unsigned int __size_values =  (4 * sizeof(GLfloat));
@@ -2473,7 +2473,7 @@ void glVertexAttrib4fv_enc(void *self , GLuint indx, const GLfloat* values)
 void glViewport_enc(void *self , GLint x, GLint y, GLsizei width, GLsizei height)
 {
 
-	gl2_encoder_context_t *ctx = (gl2_encoder_context_t *)self;
+	gles2_encoder_context_t *ctx = (gles2_encoder_context_t *)self;
 	IOStream *stream = ctx->m_stream;
 
 	 unsigned char *ptr;
@@ -2491,7 +2491,7 @@ void glViewport_enc(void *self , GLint x, GLint y, GLsizei width, GLsizei height
 void glEGLImageTargetTexture2DOES_enc(void *self , GLenum target, GLeglImageOES image)
 {
 
-	gl2_encoder_context_t *ctx = (gl2_encoder_context_t *)self;
+	gles2_encoder_context_t *ctx = (gles2_encoder_context_t *)self;
 	IOStream *stream = ctx->m_stream;
 
 	 unsigned char *ptr;
@@ -2507,7 +2507,7 @@ void glEGLImageTargetTexture2DOES_enc(void *self , GLenum target, GLeglImageOES 
 void glEGLImageTargetRenderbufferStorageOES_enc(void *self , GLenum target, GLeglImageOES image)
 {
 
-	gl2_encoder_context_t *ctx = (gl2_encoder_context_t *)self;
+	gles2_encoder_context_t *ctx = (gles2_encoder_context_t *)self;
 	IOStream *stream = ctx->m_stream;
 
 	 unsigned char *ptr;
@@ -2523,7 +2523,7 @@ void glEGLImageTargetRenderbufferStorageOES_enc(void *self , GLenum target, GLeg
 GLboolean glUnmapBufferOES_enc(void *self , GLenum target)
 {
 
-	gl2_encoder_context_t *ctx = (gl2_encoder_context_t *)self;
+	gles2_encoder_context_t *ctx = (gles2_encoder_context_t *)self;
 	IOStream *stream = ctx->m_stream;
 
 	 unsigned char *ptr;
@@ -2542,7 +2542,7 @@ GLboolean glUnmapBufferOES_enc(void *self , GLenum target)
 void glTexImage3DOES_enc(void *self , GLenum target, GLint level, GLenum internalformat, GLsizei width, GLsizei height, GLsizei depth, GLint border, GLenum format, GLenum type, const GLvoid* pixels)
 {
 
-	gl2_encoder_context_t *ctx = (gl2_encoder_context_t *)self;
+	gles2_encoder_context_t *ctx = (gles2_encoder_context_t *)self;
 	IOStream *stream = ctx->m_stream;
 
 	const unsigned int __size_pixels = ((pixels != NULL) ?  glesv2_enc::pixelDataSize3D(self, width, height, depth, format, type, 0) : 0);
@@ -2569,7 +2569,7 @@ void glTexImage3DOES_enc(void *self , GLenum target, GLint level, GLenum interna
 void glTexSubImage3DOES_enc(void *self , GLenum target, GLint level, GLint xoffset, GLint yoffset, GLint zoffset, GLsizei width, GLsizei height, GLsizei depth, GLenum format, GLenum type, const GLvoid* pixels)
 {
 
-	gl2_encoder_context_t *ctx = (gl2_encoder_context_t *)self;
+	gles2_encoder_context_t *ctx = (gles2_encoder_context_t *)self;
 	IOStream *stream = ctx->m_stream;
 
 	const unsigned int __size_pixels =  glesv2_enc::pixelDataSize3D(self, width, height, depth, format, type, 0);
@@ -2597,7 +2597,7 @@ void glTexSubImage3DOES_enc(void *self , GLenum target, GLint level, GLint xoffs
 void glCopyTexSubImage3DOES_enc(void *self , GLenum target, GLint level, GLint xoffset, GLint yoffset, GLint zoffset, GLint x, GLint y, GLsizei width, GLsizei height)
 {
 
-	gl2_encoder_context_t *ctx = (gl2_encoder_context_t *)self;
+	gles2_encoder_context_t *ctx = (gles2_encoder_context_t *)self;
 	IOStream *stream = ctx->m_stream;
 
 	 unsigned char *ptr;
@@ -2620,7 +2620,7 @@ void glCopyTexSubImage3DOES_enc(void *self , GLenum target, GLint level, GLint x
 void glCompressedTexImage3DOES_enc(void *self , GLenum target, GLint level, GLenum internalformat, GLsizei width, GLsizei height, GLsizei depth, GLint border, GLsizei imageSize, const GLvoid* data)
 {
 
-	gl2_encoder_context_t *ctx = (gl2_encoder_context_t *)self;
+	gles2_encoder_context_t *ctx = (gles2_encoder_context_t *)self;
 	IOStream *stream = ctx->m_stream;
 
 	const unsigned int __size_data =  imageSize;
@@ -2646,7 +2646,7 @@ void glCompressedTexImage3DOES_enc(void *self , GLenum target, GLint level, GLen
 void glCompressedTexSubImage3DOES_enc(void *self , GLenum target, GLint level, GLint xoffset, GLint yoffset, GLint zoffset, GLsizei width, GLsizei height, GLsizei depth, GLenum format, GLsizei imageSize, const GLvoid* data)
 {
 
-	gl2_encoder_context_t *ctx = (gl2_encoder_context_t *)self;
+	gles2_encoder_context_t *ctx = (gles2_encoder_context_t *)self;
 	IOStream *stream = ctx->m_stream;
 
 	const unsigned int __size_data =  imageSize;
@@ -2674,7 +2674,7 @@ void glCompressedTexSubImage3DOES_enc(void *self , GLenum target, GLint level, G
 void glFramebufferTexture3DOES_enc(void *self , GLenum target, GLenum attachment, GLenum textarget, GLuint texture, GLint level, GLint zoffset)
 {
 
-	gl2_encoder_context_t *ctx = (gl2_encoder_context_t *)self;
+	gles2_encoder_context_t *ctx = (gles2_encoder_context_t *)self;
 	IOStream *stream = ctx->m_stream;
 
 	 unsigned char *ptr;
@@ -2694,7 +2694,7 @@ void glFramebufferTexture3DOES_enc(void *self , GLenum target, GLenum attachment
 void glBindVertexArrayOES_enc(void *self , GLuint array)
 {
 
-	gl2_encoder_context_t *ctx = (gl2_encoder_context_t *)self;
+	gles2_encoder_context_t *ctx = (gles2_encoder_context_t *)self;
 	IOStream *stream = ctx->m_stream;
 
 	 unsigned char *ptr;
@@ -2709,7 +2709,7 @@ void glBindVertexArrayOES_enc(void *self , GLuint array)
 void glDeleteVertexArraysOES_enc(void *self , GLsizei n, const GLuint* arrays)
 {
 
-	gl2_encoder_context_t *ctx = (gl2_encoder_context_t *)self;
+	gles2_encoder_context_t *ctx = (gles2_encoder_context_t *)self;
 	IOStream *stream = ctx->m_stream;
 
 	const unsigned int __size_arrays =  (n * sizeof(GLuint));
@@ -2727,7 +2727,7 @@ void glDeleteVertexArraysOES_enc(void *self , GLsizei n, const GLuint* arrays)
 void glGenVertexArraysOES_enc(void *self , GLsizei n, GLuint* arrays)
 {
 
-	gl2_encoder_context_t *ctx = (gl2_encoder_context_t *)self;
+	gles2_encoder_context_t *ctx = (gles2_encoder_context_t *)self;
 	IOStream *stream = ctx->m_stream;
 
 	const unsigned int __size_arrays =  (n * sizeof(GLuint));
@@ -2745,7 +2745,7 @@ void glGenVertexArraysOES_enc(void *self , GLsizei n, GLuint* arrays)
 GLboolean glIsVertexArrayOES_enc(void *self , GLuint array)
 {
 
-	gl2_encoder_context_t *ctx = (gl2_encoder_context_t *)self;
+	gles2_encoder_context_t *ctx = (gles2_encoder_context_t *)self;
 	IOStream *stream = ctx->m_stream;
 
 	 unsigned char *ptr;
@@ -2764,7 +2764,7 @@ GLboolean glIsVertexArrayOES_enc(void *self , GLuint array)
 void glDiscardFramebufferEXT_enc(void *self , GLenum target, GLsizei numAttachments, const GLenum* attachments)
 {
 
-	gl2_encoder_context_t *ctx = (gl2_encoder_context_t *)self;
+	gles2_encoder_context_t *ctx = (gles2_encoder_context_t *)self;
 	IOStream *stream = ctx->m_stream;
 
 	const unsigned int __size_attachments =  (numAttachments * sizeof(GLenum));
@@ -2783,7 +2783,7 @@ void glDiscardFramebufferEXT_enc(void *self , GLenum target, GLsizei numAttachme
 void glVertexAttribPointerData_enc(void *self , GLuint indx, GLint size, GLenum type, GLboolean normalized, GLsizei stride, void* data, GLuint datalen)
 {
 
-	gl2_encoder_context_t *ctx = (gl2_encoder_context_t *)self;
+	gles2_encoder_context_t *ctx = (gles2_encoder_context_t *)self;
 	IOStream *stream = ctx->m_stream;
 
 	const unsigned int __size_data =  datalen;
@@ -2806,7 +2806,7 @@ void glVertexAttribPointerData_enc(void *self , GLuint indx, GLint size, GLenum 
 void glVertexAttribPointerOffset_enc(void *self , GLuint indx, GLint size, GLenum type, GLboolean normalized, GLsizei stride, GLuint offset)
 {
 
-	gl2_encoder_context_t *ctx = (gl2_encoder_context_t *)self;
+	gles2_encoder_context_t *ctx = (gles2_encoder_context_t *)self;
 	IOStream *stream = ctx->m_stream;
 
 	 unsigned char *ptr;
@@ -2826,7 +2826,7 @@ void glVertexAttribPointerOffset_enc(void *self , GLuint indx, GLint size, GLenu
 void glDrawElementsOffset_enc(void *self , GLenum mode, GLsizei count, GLenum type, GLuint offset)
 {
 
-	gl2_encoder_context_t *ctx = (gl2_encoder_context_t *)self;
+	gles2_encoder_context_t *ctx = (gles2_encoder_context_t *)self;
 	IOStream *stream = ctx->m_stream;
 
 	 unsigned char *ptr;
@@ -2844,7 +2844,7 @@ void glDrawElementsOffset_enc(void *self , GLenum mode, GLsizei count, GLenum ty
 void glDrawElementsData_enc(void *self , GLenum mode, GLsizei count, GLenum type, void* data, GLuint datalen)
 {
 
-	gl2_encoder_context_t *ctx = (gl2_encoder_context_t *)self;
+	gles2_encoder_context_t *ctx = (gles2_encoder_context_t *)self;
 	IOStream *stream = ctx->m_stream;
 
 	const unsigned int __size_data =  datalen;
@@ -2865,7 +2865,7 @@ void glDrawElementsData_enc(void *self , GLenum mode, GLsizei count, GLenum type
 void glGetCompressedTextureFormats_enc(void *self , int count, GLint* formats)
 {
 
-	gl2_encoder_context_t *ctx = (gl2_encoder_context_t *)self;
+	gles2_encoder_context_t *ctx = (gles2_encoder_context_t *)self;
 	IOStream *stream = ctx->m_stream;
 
 	const unsigned int __size_formats =  (count * sizeof(GLint));
@@ -2883,7 +2883,7 @@ void glGetCompressedTextureFormats_enc(void *self , int count, GLint* formats)
 void glShaderString_enc(void *self , GLuint shader, const GLchar* string, GLsizei len)
 {
 
-	gl2_encoder_context_t *ctx = (gl2_encoder_context_t *)self;
+	gles2_encoder_context_t *ctx = (gles2_encoder_context_t *)self;
 	IOStream *stream = ctx->m_stream;
 
 	const unsigned int __size_string =  len;
@@ -2902,7 +2902,7 @@ void glShaderString_enc(void *self , GLuint shader, const GLchar* string, GLsize
 int glFinishRoundTrip_enc(void *self )
 {
 
-	gl2_encoder_context_t *ctx = (gl2_encoder_context_t *)self;
+	gles2_encoder_context_t *ctx = (gles2_encoder_context_t *)self;
 	IOStream *stream = ctx->m_stream;
 
 	 unsigned char *ptr;
@@ -2919,7 +2919,7 @@ int glFinishRoundTrip_enc(void *self )
 
 }  // namespace
 
-gl2_encoder_context_t::gl2_encoder_context_t(IOStream *stream)
+gles2_encoder_context_t::gles2_encoder_context_t(IOStream *stream)
 {
 	m_stream = stream;
 

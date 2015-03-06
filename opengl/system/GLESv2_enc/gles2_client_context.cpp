@@ -3,12 +3,12 @@
 
 
 #include <string.h>
-#include "gl2_client_context.h"
+#include "gles2_client_context.h"
 
 
 #include <stdio.h>
 
-int gl2_client_context_t::initDispatchByName(void *(*getProc)(const char *, void *userData), void *userData)
+int gles2_client_context_t::initDispatchByName(void *(*getProc)(const char *, void *userData), void *userData)
 {
 	glActiveTexture = (glActiveTexture_client_proc_t) getProc("glActiveTexture", userData);
 	glAttachShader = (glAttachShader_client_proc_t) getProc("glAttachShader", userData);

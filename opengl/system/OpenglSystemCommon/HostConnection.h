@@ -19,10 +19,10 @@
 #include "IOStream.h"
 #include "renderControl_enc.h"
 
-class GLEncoder;
-class gl_client_context_t;
-class GL2Encoder;
-class gl2_client_context_t;
+class GLESv1Encoder;
+class gles1_client_context_t;
+class GLESv2Encoder;
+class gles2_client_context_t;
 
 class HostConnection
 {
@@ -30,8 +30,8 @@ public:
     static HostConnection *get();
     ~HostConnection();
 
-    GLEncoder *glEncoder();
-    GL2Encoder *gl2Encoder();
+    GLESv1Encoder *gles1Encoder();
+    GLESv2Encoder *gles2Encoder();
     renderControl_encoder_context_t *rcEncoder();
 
     void flush() {
@@ -42,13 +42,13 @@ public:
 
 private:
     HostConnection();
-    static gl_client_context_t  *s_getGLContext();
-    static gl2_client_context_t *s_getGL2Context();
+    static gles1_client_context_t *s_getGLESv1Context();
+    static gles2_client_context_t *s_getGLESv2Context();
 
 private:
     IOStream *m_stream;
-    GLEncoder   *m_glEnc;
-    GL2Encoder  *m_gl2Enc;
+    GLESv1Encoder  *m_gles1Enc;
+    GLESv2Encoder  *m_gles2Enc;
     renderControl_encoder_context_t *m_rcEnc;
 };
 

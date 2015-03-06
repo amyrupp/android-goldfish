@@ -16,21 +16,20 @@
 
 #include "EGLClientIface.h"
 #include "HostConnection.h"
-#include "GLEncoder.h"
+#include "GLESv2Encoder.h"
 #include "GLES/gl.h"
 #include "GLES/glext.h"
 #include "ErrorLog.h"
 #include "gralloc_cb.h"
 #include "ThreadInfo.h"
 
-
 //XXX: fix this macro to get the context from fast tls path
-#define GET_CONTEXT GLEncoder * ctx = getEGLThreadInfo()->hostConn->glEncoder();
+#define GET_CONTEXT GLESv2Encoder * ctx = getEGLThreadInfo()->hostConn->gles2Encoder();
 
-#include "gl_entry.cpp"
+#include "gles2_entry.cpp"
 
 //The functions table
-#include "gl_ftable.h"
+#include "gles2_ftable.h"
 
 static EGLClient_eglInterface * s_egl = NULL;
 static EGLClient_glesInterface * s_gl = NULL;
@@ -51,8 +50,9 @@ static EGLClient_glesInterface * s_gl = NULL;
 void glEGLImageTargetTexture2DOES(void * self, GLenum target, GLeglImageOES image)
 {
     (void)self;
+    (void)target;
 
-    DBG("glEGLImageTargetTexture2DOES v1 target=%#x image=%p", target, image);
+    DBG("glEGLImageTargetTexture2DOES v2 target=%#x img=%p\n", target, image);
     //TODO: check error - we don't have a way to set gl error
     android_native_buffer_t* native_buffer = (android_native_buffer_t*)image;
 
@@ -68,8 +68,7 @@ void glEGLImageTargetTexture2DOES(void * self, GLenum target, GLeglImageOES imag
     DEFINE_AND_VALIDATE_HOST_CONNECTION();
 
     ctx->override2DTextureTarget(target);
-    rcEnc->rcBindTexture(rcEnc,
-            ((cb_handle_t *)(native_buffer->handle))->hostHandle);
+    rcEnc->rcBindTexture(rcEnc, ((cb_handle_t *)(native_buffer->handle))->hostHandle);
     ctx->restore2DTextureTarget();
 
     return;
@@ -80,8 +79,7 @@ void glEGLImageTargetRenderbufferStorageOES(void *self, GLenum target, GLeglImag
     (void)self;
     (void)target;
 
-    DBG("glEGLImageTargetRenderbufferStorageOES v1 target=%#x image=%p",
-            target, image);
+    DBG("glEGLImageTargetRenderbufferStorageOES v2 image=%p\n", image);
     //TODO: check error - we don't have a way to set gl error
     android_native_buffer_t* native_buffer = (android_native_buffer_t*)image;
 
@@ -94,8 +92,7 @@ void glEGLImageTargetRenderbufferStorageOES(void *self, GLenum target, GLeglImag
     }
 
     DEFINE_AND_VALIDATE_HOST_CONNECTION();
-    rcEnc->rcBindRenderbuffer(rcEnc,
-            ((cb_handle_t *)(native_buffer->handle))->hostHandle);
+    rcEnc->rcBindRenderbuffer(rcEnc, ((cb_handle_t *)(native_buffer->handle))->hostHandle);
 
     return;
 }
@@ -103,9 +100,9 @@ void glEGLImageTargetRenderbufferStorageOES(void *self, GLenum target, GLeglImag
 void * getProcAddress(const char * procname)
 {
     // search in GL function table
-    for (int i=0; i<gl_num_funcs; i++) {
-        if (!strcmp(gl_funcs_by_name[i].name, procname)) {
-            return gl_funcs_by_name[i].proc;
+    for (int i=0; i<gles2_num_funcs; i++) {
+        if (!strcmp(gles2_funcs_by_name[i].name, procname)) {
+            return gles2_funcs_by_name[i].proc;
         }
     }
     return NULL;
@@ -149,5 +146,3 @@ EGLClient_glesInterface * init_emul_gles(EGLClient_eglInterface *eglIface)
     return s_gl;
 }
 } //extern
-
-
