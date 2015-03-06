@@ -25,9 +25,9 @@
 #include "eglContext.h"
 #include "ClientAPIExts.h"
 
-#include "GLEncoder.h"
+#include "GLESv1Encoder.h"
 #ifdef WITH_GLES2
-#include "GL2Encoder.h"
+#include "GLESv2Encoder.h"
 #endif
 
 #include <system/window.h>
@@ -994,23 +994,23 @@ EGLBoolean eglMakeCurrent(EGLDisplay dpy, EGLSurface draw, EGLSurface read, EGLC
         context->flags |= EGLContext_t::IS_CURRENT;
         //set the client state
         if (context->version == 2) {
-            hostCon->gl2Encoder()->setClientState(context->getClientState());
-            hostCon->gl2Encoder()->setSharedGroup(context->getSharedGroup());
+            hostCon->gles2Encoder()->setClientState(context->getClientState());
+            hostCon->gles2Encoder()->setSharedGroup(context->getSharedGroup());
         }
         else {
-            hostCon->glEncoder()->setClientState(context->getClientState());
-            hostCon->glEncoder()->setSharedGroup(context->getSharedGroup());
+            hostCon->gles1Encoder()->setClientState(context->getClientState());
+            hostCon->gles1Encoder()->setSharedGroup(context->getSharedGroup());
         }
     } 
     else if (tInfo->currentContext) {
         //release ClientState & SharedGroup
         if (tInfo->currentContext->version == 2) {
-            hostCon->gl2Encoder()->setClientState(NULL);
-            hostCon->gl2Encoder()->setSharedGroup(GLSharedGroupPtr(NULL));
+            hostCon->gles2Encoder()->setClientState(NULL);
+            hostCon->gles2Encoder()->setSharedGroup(GLSharedGroupPtr(NULL));
         }
         else {
-            hostCon->glEncoder()->setClientState(NULL);
-            hostCon->glEncoder()->setSharedGroup(GLSharedGroupPtr(NULL));
+            hostCon->gles1Encoder()->setClientState(NULL);
+            hostCon->gles1Encoder()->setSharedGroup(GLSharedGroupPtr(NULL));
         }
 
     }
@@ -1024,16 +1024,16 @@ EGLBoolean eglMakeCurrent(EGLDisplay dpy, EGLSurface draw, EGLSurface read, EGLC
     //Check maybe we need to init the encoder, if it's first eglMakeCurrent
     if (tInfo->currentContext) {
         if (tInfo->currentContext->version == 2) {
-            if (!hostCon->gl2Encoder()->isInitialized()) {
+            if (!hostCon->gles2Encoder()->isInitialized()) {
                 s_display.gles2_iface()->init();
-                hostCon->gl2Encoder()->setInitialized();
+                hostCon->gles2Encoder()->setInitialized();
                 ClientAPIExts::initClientFuncs(s_display.gles2_iface(), 1);
             }
         }
         else {
-            if (!hostCon->glEncoder()->isInitialized()) {
+            if (!hostCon->gles1Encoder()->isInitialized()) {
                 s_display.gles_iface()->init();
-                hostCon->glEncoder()->setInitialized();
+                hostCon->gles1Encoder()->setInitialized();
                 ClientAPIExts::initClientFuncs(s_display.gles_iface(), 0);
             }
         }

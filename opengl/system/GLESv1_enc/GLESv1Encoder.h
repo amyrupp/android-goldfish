@@ -13,19 +13,19 @@
 * See the License for the specific language governing permissions and
 * limitations under the License.
 */
-#ifndef _GL_ENCODER_H_
-#define _GL_ENCODER_H_
+#ifndef _GLESV1_ENCODER_H_
+#define _GLESV1_ENCODER_H_
 
-#include "gl_enc.h"
+#include "gles1_enc.h"
 #include "GLClientState.h"
 #include "GLSharedGroup.h"
 #include "FixedBuffer.h"
 
-class GLEncoder : public gl_encoder_context_t {
+class GLESv1Encoder : public gles1_encoder_context_t {
 
 public:
-    GLEncoder(IOStream *stream);
-    virtual ~GLEncoder();
+    GLESv1Encoder(IOStream *stream);
+    virtual ~GLESv1Encoder();
     void setClientState(GLClientState *state) {
         m_state = state;
     }

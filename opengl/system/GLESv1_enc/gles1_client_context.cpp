@@ -3,12 +3,12 @@
 
 
 #include <string.h>
-#include "gl_client_context.h"
+#include "gles1_client_context.h"
 
 
 #include <stdio.h>
 
-int gl_client_context_t::initDispatchByName(void *(*getProc)(const char *, void *userData), void *userData)
+int gles1_client_context_t::initDispatchByName(void *(*getProc)(const char *, void *userData), void *userData)
 {
 	glAlphaFunc = (glAlphaFunc_client_proc_t) getProc("glAlphaFunc", userData);
 	glClearColor = (glClearColor_client_proc_t) getProc("glClearColor", userData);

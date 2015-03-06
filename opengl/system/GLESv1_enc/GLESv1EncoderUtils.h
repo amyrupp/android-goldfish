@@ -13,8 +13,8 @@
 * See the License for the specific language governing permissions and
 * limitations under the License.
 */
-#ifndef GL_ENCODER_UTILS_H
-#define GL_ENCLODER_UTILS_H
+#ifndef GLESV1_ENCODER_UTILS_H
+#define GLESV1_ENCLODER_UTILS_H
 
 namespace glesv1_enc {
     size_t pixelDataSize(void *self, GLsizei width, GLsizei height, GLenum format, GLenum type, int pack);

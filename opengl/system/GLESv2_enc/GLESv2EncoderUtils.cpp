@@ -15,14 +15,29 @@
 */
 #include <stdio.h>
 #include <stdlib.h>
-#include "GLEncoder.h"
+#include "GLESv2Encoder.h"
+#include <assert.h>
 
-namespace glesv1_enc {
+namespace glesv2_enc {
 
 size_t pixelDataSize(void *self, GLsizei width, GLsizei height, GLenum format, GLenum type, int pack)
 {
-    GLEncoder *ctx = (GLEncoder *)self;
-    return ctx->pixelDataSize(width, height, format, type, pack);
+    GLESv2Encoder *ctx = (GLESv2Encoder *)self;
+    assert (ctx->state() != NULL);
+    return ctx->state()->pixelDataSize(width, height, format, type, pack);
 }
 
-}  // namespace glesv1_enc
+size_t pixelDataSize3D(void *self, GLsizei width, GLsizei height, GLsizei depth, GLenum format, GLenum type, int pack)
+{
+    size_t layerSize = pixelDataSize(self, width, height, format, type, pack);
+    return layerSize * depth;
+}
+
+GLenum uniformType(void * self, GLuint program, GLint location)
+{
+    GLESv2Encoder * ctx = (GLESv2Encoder *) self;
+    assert (ctx->shared() != NULL);
+    return ctx->shared()->getProgramUniformType(program, location);
+}
+
+}  // namespace glesv2_enc

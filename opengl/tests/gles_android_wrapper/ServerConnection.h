@@ -16,8 +16,8 @@
 #ifndef _SERVER_CONNECTION_H
 #define _SERVER_CONNECTION_H
 
-#include "GLEncoder.h"
-#include "GL2Encoder.h"
+#include "GLESv1Encoder.h"
+#include "GLESv2Encoder.h"
 #include "IOStream.h"
 #include "codec_defs.h"
 #include "ut_rendercontrol_enc.h"
@@ -33,8 +33,8 @@ public:
     static gl_client_context_t *s_getGlContext();
     static ServerConnection *s_getServerConnection();
     static gl2_client_context_t *s_getGl2Context();
-    GLEncoder *glEncoder() { return m_glEnc; }
-    GL2Encoder *gl2Encoder() { return m_gl2Enc; }
+    GLESv1Encoder *gles1Encoder() { return m_glEnc; }
+    GLESv2Encoder *gles2Encoder() { return m_gl2Enc; }
     ut_rendercontrol_encoder_context_t * utEnc() { return m_ut_enc; }
 
 private:
@@ -45,8 +45,8 @@ private:
     static pthread_key_t s_connectionKey;
     static void s_initKeys();
     IOStream *m_stream;
-    GLEncoder *m_glEnc;
-    GL2Encoder *m_gl2Enc;
+    GLESv1Encoder *m_glEnc;
+    GLESv2Encoder *m_gl2Enc;
     ut_rendercontrol_encoder_context_t *m_ut_enc;
 
 };

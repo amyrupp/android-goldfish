@@ -4,11 +4,11 @@ LOCAL_PATH := $(call my-dir)
 $(call emugl-begin-shared-library,libGLESv2_enc)
 
 LOCAL_SRC_FILES := \
-    GL2EncoderUtils.cpp \
-    GL2Encoder.cpp \
-    gl2_client_context.cpp \
-    gl2_enc.cpp \
-    gl2_entry.cpp
+    GLESv2EncoderUtils.cpp \
+    GLESv2Encoder.cpp \
+    gles2_client_context.cpp \
+    gles2_enc.cpp \
+    gles2_entry.cpp
 
 LOCAL_CFLAGS += -DLOG_TAG=\"emuglGLESv2_enc\"
 

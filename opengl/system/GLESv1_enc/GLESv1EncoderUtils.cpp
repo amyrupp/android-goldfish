@@ -13,15 +13,16 @@
 * See the License for the specific language governing permissions and
 * limitations under the License.
 */
-#ifndef GL2_ENCODER_UTILS_H
-#define GL2_ENCLODER_UTILS_H
+#include <stdio.h>
+#include <stdlib.h>
+#include "GLESv1Encoder.h"
 
-namespace glesv2_enc {
+namespace glesv1_enc {
 
-size_t pixelDataSize(void *self, GLsizei width, GLsizei height, GLenum format, GLenum type, int pack);
-size_t pixelDataSize3D(void *self, GLsizei width, GLsizei height, GLsizei depth, GLenum format, GLenum type, int pack);
-GLenum uniformType(void * self, GLuint program, GLint location);
+size_t pixelDataSize(void *self, GLsizei width, GLsizei height, GLenum format, GLenum type, int pack)
+{
+    GLESv1Encoder *ctx = (GLESv1Encoder *)self;
+    return ctx->pixelDataSize(width, height, format, type, pack);
+}
 
-}  // namespace glesv2_enc
-
-#endif
+}  // namespace glesv1_enc

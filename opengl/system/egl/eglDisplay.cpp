@@ -35,7 +35,7 @@ static const char systemDynamicEGLExtensions[] =
             "EGL_KHR_gl_texture_2d_image ";
 
 
-static void *s_gles_lib = NULL;
+static void *s_gles1_lib = NULL;
 static void *s_gles2_lib = NULL;
 
 // The following function will be called when we (libEGL)
@@ -44,8 +44,8 @@ static void *s_gles2_lib = NULL;
 // might have loaded during initialization
 static void __attribute__ ((destructor)) do_on_unload(void)
 {
-    if (s_gles_lib) {
-        dlclose(s_gles_lib);
+    if (s_gles1_lib) {
+        dlclose(s_gles1_lib);
     }
 
     if (s_gles2_lib) {
@@ -62,7 +62,7 @@ eglDisplay::eglDisplay() :
     m_numConfigAttribs(0),
     m_attribs(DefaultKeyedVector<EGLint, EGLint>(ATTRIBUTE_NONE)),
     m_configs(NULL),
-    m_gles_iface(NULL),
+    m_gles1_iface(NULL),
     m_gles2_iface(NULL),
     m_versionString(NULL),
     m_vendorString(NULL),
@@ -85,15 +85,15 @@ bool eglDisplay::initialize(EGLClient_eglInterface *eglIface)
         // load GLES client API
         //
 #if __LP64__
-        m_gles_iface = loadGLESClientAPI("/system/lib64/egl/libGLESv1_CM_emulation.so",
+        m_gles1_iface = loadGLESClientAPI("/system/lib64/egl/libGLESv1_CM_emulation.so",
                                          eglIface,
-                                         &s_gles_lib);
+                                         &s_gles1_lib);
 #else
-        m_gles_iface = loadGLESClientAPI("/system/lib/egl/libGLESv1_CM_emulation.so",
+        m_gles1_iface = loadGLESClientAPI("/system/lib/egl/libGLESv1_CM_emulation.so",
                                          eglIface,
-                                         &s_gles_lib);
+                                         &s_gles1_lib);
 #endif
-        if (!m_gles_iface) {
+        if (!m_gles1_iface) {
             pthread_mutex_unlock(&m_lock);
             ALOGE("Failed to load gles1 iface");
             return false;
