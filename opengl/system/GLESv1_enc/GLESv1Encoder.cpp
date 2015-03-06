@@ -523,6 +523,13 @@ void GLESv1Encoder::s_glDrawElements(void *self, GLenum mode, GLsizei count, GLe
     assert(ctx->m_state != NULL);
     SET_ERROR_IF(count<0, GL_INVALID_VALUE);
 
+    if (count == 0) {
+      // Count of zero is technically valid, however would crash if allowed
+      // to proceed, as minIndex becomes -1 and results in invalid offset
+      // in array of data. Zero triangles do not need to be drawn.
+      return;
+    }
+
     bool has_immediate_arrays = false;
     bool has_indirect_arrays = false;
 

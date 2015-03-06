@@ -676,13 +676,13 @@ void GLESv2Encoder::s_glShaderSource(void *self, GLuint shader, GLsizei count, c
     // Perhaps we can borrow Mesa's pre-processor?
 
     if (!replaceSamplerExternalWith2D(str, shaderData)) {
-        delete str;
+        delete[] str;
         ctx->setError(GL_OUT_OF_MEMORY);
         return;
     }
 
     ctx->glShaderString(ctx, shader, str, len + 1);
-    delete str;
+    delete[] str;
 }
 
 void GLESv2Encoder::s_glFinish(void *self)
@@ -841,7 +841,7 @@ int GLESv2Encoder::s_glGetUniformLocation(void *self, GLuint program, const GLch
     if (needLocationWAR) {
         int namelen = strlen(name);
         if (name[namelen-1] == ']') {
-            char *brace = strrchr(name,'[');
+            const char *brace = strrchr(name,'[');
             if (!brace || sscanf(brace+1,"%d",&arrIndex) != 1) {
                 return -1;
             }
