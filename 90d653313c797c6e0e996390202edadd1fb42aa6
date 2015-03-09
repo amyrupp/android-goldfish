@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "17b16857_d104e415",
+        "filename": "camera/EmulatedCameraDevice.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 319,
+      "author": {
+        "id": 1010050
+      },
+      "writtenOn": "2015-03-09T18:23:39Z",
+      "side": 1,
+      "message": "you\u0027ll hold this lock for the remainder of the method, which is new behavior. not sure this is an issue, but there is a requestExitAndWait() which could trigger deadlocks depending on what WorkerThread is otherwise doing.\n\nyou could simply add a level of braces around the Autolock to limit its scope to just the conditional check and wait.",
+      "range": {
+        "startLine": 319,
+        "startChar": 0,
+        "endLine": 319,
+        "endChar": 53
+      },
+      "revId": "90d653313c797c6e0e996390202edadd1fb42aa6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
