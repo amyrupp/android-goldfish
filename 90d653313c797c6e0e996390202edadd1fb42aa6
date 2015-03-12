@@ -22,6 +22,30 @@
       "revId": "90d653313c797c6e0e996390202edadd1fb42aa6",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "01f046db_30dac865",
+        "filename": "camera/EmulatedCameraDevice.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 319,
+      "author": {
+        "id": 1010669
+      },
+      "writtenOn": "2015-03-12T00:00:03Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "17b16857_d104e415",
+      "range": {
+        "startLine": 319,
+        "startChar": 0,
+        "endLine": 319,
+        "endChar": 53
+      },
+      "revId": "90d653313c797c6e0e996390202edadd1fb42aa6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
