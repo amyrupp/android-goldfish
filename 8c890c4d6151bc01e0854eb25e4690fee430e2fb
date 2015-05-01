@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "f06142bc_e6aeb0e6",
+        "filename": "fstab.ranchu",
+        "patchSetId": 1
+      },
+      "lineNbr": 8,
+      "author": {
+        "id": 1006166
+      },
+      "writtenOn": "2015-05-01T21:54:52Z",
+      "side": 1,
+      "message": "From your commit message, this seems too generic.  It should probably be:\n\n  /devices/*/block/vdd",
+      "range": {
+        "startLine": 8,
+        "startChar": 0,
+        "endLine": 8,
+        "endChar": 15
+      },
+      "revId": "8c890c4d6151bc01e0854eb25e4690fee430e2fb",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
