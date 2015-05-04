@@ -22,6 +22,30 @@
       "revId": "8c890c4d6151bc01e0854eb25e4690fee430e2fb",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "b0734a93_b8a935e2",
+        "filename": "fstab.ranchu",
+        "patchSetId": 1
+      },
+      "lineNbr": 8,
+      "author": {
+        "id": 1057369
+      },
+      "writtenOn": "2015-05-04T05:38:38Z",
+      "side": 1,
+      "message": "You\u0027re right. I went for the generic pattern string because I wanted it to match /dev/block/vdd as well. But of course, that path is never going to be presented to vold... I\u0027ll make the change as you suggested.",
+      "parentUuid": "f06142bc_e6aeb0e6",
+      "range": {
+        "startLine": 8,
+        "startChar": 0,
+        "endLine": 8,
+        "endChar": 15
+      },
+      "revId": "8c890c4d6151bc01e0854eb25e4690fee430e2fb",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
