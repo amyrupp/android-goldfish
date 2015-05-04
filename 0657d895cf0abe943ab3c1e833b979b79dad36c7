@@ -16,6 +16,24 @@
       "revId": "0657d895cf0abe943ab3c1e833b979b79dad36c7",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "b0734a93_b8fe95e4",
+        "filename": "init.ranchu.rc",
+        "patchSetId": 1
+      },
+      "lineNbr": 27,
+      "author": {
+        "id": 1057369
+      },
+      "writtenOn": "2015-05-04T04:05:21Z",
+      "side": 1,
+      "message": "We could. However, there hasn\u0027t been any change to the goldfish audio HAL code (device/generic/goldfish/audio/audio_hw.c) yet, so we would end up getting an audio.primary.ranchu.so identical to the current audio.primary.goldfish.so.\n\nWe could also symlink the .goldfish.so to .ranchu.so, either by\n\n1) Modifying the system image, or\n\n2) Adding a symlink command to this script, similar to line 38.\n\nWhat do you think? I wanted to avoid modifying the system image so that I could always test against the officially released images.",
+      "parentUuid": "300cbaed_9f1540c4",
+      "revId": "0657d895cf0abe943ab3c1e833b979b79dad36c7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
