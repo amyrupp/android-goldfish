@@ -118,8 +118,13 @@ const GLubyte *my_glGetString (void *self, GLenum name)
 {
     (void)self;
 
-    if (s_egl) {
-        return (const GLubyte*)s_egl->getGLString(name);
+    if (name == GL_VERSION || name == GL_VENDOR || name == GL_RENDERER || name == GL_EXTENSIONS) {
+        if (s_egl) {
+        return  (const GLubyte*)s_egl->getGLString(name);
+        }
+    } else {
+        GET_CONTEXT;
+        ctx->setError(GL_INVALID_ENUM);
     }
     return NULL;
 }
