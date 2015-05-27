@@ -43,6 +43,12 @@ public:
     void override2DTextureTarget(GLenum target);
     void restore2DTextureTarget();
 
+    GLint getMaxCubeMapTexture() {return m_max_cubeMapTextureSize;}
+    GLint getMaxRenderBuffer() { return m_max_renderBufferSize;}
+    GLint getMaxTexture() {return m_max_textureSize;}
+    void setMaxCubeMapTexture(GLint maxSize) { m_max_cubeMapTextureSize = maxSize;}
+    void setMaxRenderBuffer(GLint maxSize) { m_max_renderBufferSize = maxSize;}
+    void setMaxTexture(GLint maxSize) {m_max_textureSize = maxSize;}
 private:
 
     bool    m_initialized;
@@ -54,6 +60,9 @@ private:
     GLint m_num_compressedTextureFormats;
     GLint *getCompressedTextureFormats();
 
+    GLint m_max_cubeMapTextureSize;
+    GLint m_max_renderBufferSize;
+    GLint m_max_textureSize;
     FixedBuffer m_fixedBuffer;
 
     void sendVertexAttributes(GLint first, GLsizei count);

@@ -47,6 +47,9 @@ GL2Encoder::GL2Encoder(IOStream *stream) : gl2_encoder_context_t(stream)
     m_state = NULL;
     m_error = GL_NO_ERROR;
     m_num_compressedTextureFormats = 0;
+    m_max_cubeMapTextureSize = 0;
+    m_max_renderBufferSize = 0;
+    m_max_textureSize = 0;
     m_compressedTextureFormats = NULL;
 
     //overrides
@@ -233,6 +236,49 @@ void GL2Encoder::s_glVertexAttribPointer(void *self, GLuint indx, GLint size, GL
     ctx->m_state->setState(indx, size, type, normalized, stride, ptr);
 }
 
+static bool getMaxSize(GL2Encoder *ctx, GLenum param, GLint *ptr)
+{
+    GLint maxSize = 0;
+
+    switch (param) {
+    case GL_MAX_CUBE_MAP_TEXTURE_SIZE:
+        maxSize = ctx->getMaxCubeMapTexture();
+        break;
+    case GL_MAX_RENDERBUFFER_SIZE:
+        maxSize = ctx->getMaxRenderBuffer();
+        break;
+    case GL_MAX_TEXTURE_SIZE:
+        maxSize = ctx->getMaxTexture();
+        break;
+    default:
+        break;
+    }
+
+    if (maxSize != 0) {
+        *ptr = maxSize;
+        return true;
+    }
+    return false;
+}
+
+void setMaxSize(GL2Encoder *ctx, GLenum param, GLint *ptr)
+{
+
+    switch (param) {
+    case GL_MAX_CUBE_MAP_TEXTURE_SIZE:
+        ctx->setMaxCubeMapTexture(*ptr);
+        break;
+    case GL_MAX_RENDERBUFFER_SIZE:
+        ctx->setMaxRenderBuffer(*ptr);
+        break;
+    case GL_MAX_TEXTURE_SIZE:
+        ctx->setMaxTexture(*ptr);
+        break;
+    default:
+        break;
+    }
+}
+
 void GL2Encoder::s_glGetIntegerv(void *self, GLenum param, GLint *ptr)
 {
     GL2Encoder *ctx = (GL2Encoder *) self;
@@ -271,6 +317,14 @@ void GL2Encoder::s_glGetIntegerv(void *self, GLenum param, GLint *ptr)
         *ptr = state->getBoundTexture(GL_TEXTURE_EXTERNAL_OES);
         break;
 
+    case GL_MAX_CUBE_MAP_TEXTURE_SIZE:
+    case GL_MAX_RENDERBUFFER_SIZE:
+    case GL_MAX_TEXTURE_SIZE:
+        if (!getMaxSize(ctx, param, ptr)) {
+            ctx->m_glGetIntegerv_enc(self, param, ptr);
+            setMaxSize(ctx, param, ptr);
+        }
+        break;
     default:
         if (!ctx->m_state->getClientStateParameter<GLint>(param, ptr)) {
             ctx->m_glGetIntegerv_enc(self, param, ptr);
