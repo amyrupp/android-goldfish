@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "7eca863a_0e35cb06",
+        "filename": "opengl/system/GLESv2_enc/GL2Encoder.cpp",
+        "patchSetId": 3
+      },
+      "lineNbr": 975,
+      "author": {
+        "id": 1046320
+      },
+      "writtenOn": "2015-06-18T14:58:43Z",
+      "side": 1,
+      "message": "nit: put space around \"\u003d\u003d\", same for \"!\u003d\"",
+      "revId": "ca251276731754a807c6ff5c07861147191f4343",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
