@@ -73,6 +73,7 @@ GL2Encoder::GL2Encoder(IOStream *stream) : gl2_encoder_context_t(stream)
     OVERRIDE(glGetVertexAttribiv);
     OVERRIDE(glGetVertexAttribfv);
     OVERRIDE(glGetVertexAttribPointerv);
+    OVERRIDE(glRenderbufferStorage);
 
     this->glShaderBinary = &s_glShaderBinary;
     this->glShaderSource = &s_glShaderSource;
@@ -427,7 +428,23 @@ void GL2Encoder::s_glDisableVertexAttribArray(void *self, GLuint index)
     ctx->m_state->enable(index, 0);
 }
 
+void GL2Encoder::s_glRenderbufferStorage(void *self, GLenum target, GLenum internalformat, GLsizei width, GLsizei height)
+{
+    GL2Encoder *ctx = (GL2Encoder *)self;
+    SET_ERROR_IF((width<0 || height<0),GL_INVALID_VALUE);
+    switch (internalformat) {
+    case GL_RGB565:
+    case GL_RGB5_A1:
+    case GL_RGBA4:
+    case GL_DEPTH_COMPONENT16:
+    case GL_STENCIL_INDEX8:
+        break;
+    default:
+        SET_ERROR_IF(1, GL_INVALID_ENUM);
+    }
 
+    ctx->m_glRenderbufferStorage_enc(self, target, internalformat, width, height);
+}
 void GL2Encoder::s_glGetVertexAttribiv(void *self, GLuint index, GLenum pname, GLint *params)
 {
     GL2Encoder *ctx = (GL2Encoder *)self;

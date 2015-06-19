@@ -126,6 +126,9 @@ private:
 
     static void s_glFinish(void *self);
 
+    glRenderbufferStorage_client_proc_t m_glRenderbufferStorage_enc;
+    static void s_glRenderbufferStorage(void *self, GLenum target, GLenum internalformat, GLsizei width, GLsizei height);
+
     glLinkProgram_client_proc_t m_glLinkProgram_enc;
     static void s_glLinkProgram(void *self, GLuint program);
 
