@@ -16,6 +16,24 @@
       "revId": "ca251276731754a807c6ff5c07861147191f4343",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "feb756b3_0d7dd565",
+        "filename": "opengl/system/GLESv2_enc/GL2Encoder.cpp",
+        "patchSetId": 3
+      },
+      "lineNbr": 975,
+      "author": {
+        "id": 1071636
+      },
+      "writtenOn": "2015-06-19T01:22:22Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "7eca863a_0e35cb06",
+      "revId": "ca251276731754a807c6ff5c07861147191f4343",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
