@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "b8fdf6c1_8b2dd1ce",
+        "filename": "opengl/system/OpenglSystemCommon/QemuPipeStream.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 132,
+      "author": {
+        "id": 1000411
+      },
+      "writtenOn": "2015-07-16T10:21:48Z",
+      "side": 1,
+      "message": "*Ouch*, thanks for spotting this. This is quite significant and will have to be back-ported to previous SDK system images.",
+      "revId": "4a7e93da06394c40f5ca7e7ca44603857f32b01b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
