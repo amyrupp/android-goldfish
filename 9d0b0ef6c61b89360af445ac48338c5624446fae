@@ -1,0 +1,38 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "eadf9421_de33bafa",
+        "filename": "init.ranchu.rc",
+        "patchSetId": 1
+      },
+      "lineNbr": 49,
+      "author": {
+        "id": 1000411
+      },
+      "writtenOn": "2015-08-04T23:37:46Z",
+      "side": 1,
+      "message": "Not sure if we need this, because I\u0027m pretty sure we don\u0027 use the qemud daemon anymore, which was used to multiplex data channels through a single serial device, it has been replaced by named Android pipe services instead.",
+      "revId": "9d0b0ef6c61b89360af445ac48338c5624446fae",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "0ad9483e_88ebb69b",
+        "filename": "init.ranchu.rc",
+        "patchSetId": 1
+      },
+      "lineNbr": 68,
+      "author": {
+        "id": 1000411
+      },
+      "writtenOn": "2015-08-04T23:37:46Z",
+      "side": 1,
+      "message": "On the other hand, qemu-props is still needed.",
+      "revId": "9d0b0ef6c61b89360af445ac48338c5624446fae",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
