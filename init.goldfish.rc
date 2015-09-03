@@ -7,7 +7,7 @@ on init
     mkdir /mnt/media_rw/sdcard 0700 media_rw media_rw
     mkdir /storage/sdcard 0700 root root
 
-    export EXTERNAL_STORAGE /storage/sdcard
+    export EXTERNAL_STORAGE /storage/self/primary
 
     # Support legacy paths
     symlink /storage/sdcard /sdcard
