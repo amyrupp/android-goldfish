@@ -1007,6 +1007,11 @@ void GL2Encoder::s_glUniform1f(void *self , GLint location, GLfloat x)
     GL2Encoder *ctx = (GL2Encoder*)self;
     GLint hostLoc;
 
+    SET_ERROR_IF(!ctx->m_state->currentProgram(), GL_INVALID_OPERATION);
+    if (location == -1)
+        return;
+    SET_ERROR_IF((location < 0), GL_INVALID_OPERATION);
+
     ctx->getHostLocation(self, location, &hostLoc);
     ctx->m_glUniform1f_enc(self, hostLoc, x);
 }
@@ -1015,6 +1020,12 @@ void GL2Encoder::s_glUniform1fv(void *self , GLint location, GLsizei count, cons
 {
     GL2Encoder *ctx = (GL2Encoder*)self;
     GLint hostLoc;
+
+    SET_ERROR_IF(!ctx->m_state->currentProgram(), GL_INVALID_OPERATION);
+    SET_ERROR_IF((count < 0), GL_INVALID_VALUE);
+    if (location == -1)
+        return;
+    SET_ERROR_IF((location < 0), GL_INVALID_OPERATION);
 
     ctx->getHostLocation(self, location, &hostLoc);
     ctx->m_glUniform1fv_enc(self, hostLoc, count, v);
@@ -1026,6 +1037,11 @@ void GL2Encoder::s_glUniform1i(void *self , GLint location, GLint x)
     GLClientState* state = ctx->m_state;
     GLSharedGroupPtr shared = ctx->m_shared;
     GLint hostLoc;
+
+    SET_ERROR_IF(!ctx->m_state->currentProgram(), GL_INVALID_OPERATION);
+    if (location == -1)
+        return;
+    SET_ERROR_IF((location < 0), GL_INVALID_OPERATION);
 
     ctx->getHostLocation(self, location, &hostLoc);
     ctx->m_glUniform1i_enc(self, hostLoc, x);
@@ -1045,6 +1061,12 @@ void GL2Encoder::s_glUniform1iv(void *self , GLint location, GLsizei count, cons
     GL2Encoder *ctx = (GL2Encoder*)self;
     GLint hostLoc;
 
+    SET_ERROR_IF(!ctx->m_state->currentProgram(), GL_INVALID_OPERATION);
+    SET_ERROR_IF((count < 0), GL_INVALID_VALUE);
+    if (location == -1)
+        return;
+    SET_ERROR_IF((location < 0), GL_INVALID_OPERATION);
+
     ctx->getHostLocation(self, location, &hostLoc);
     ctx->m_glUniform1iv_enc(self, hostLoc, count, v);
 }
@@ -1053,6 +1075,11 @@ void GL2Encoder::s_glUniform2f(void *self , GLint location, GLfloat x, GLfloat y
 {
     GL2Encoder *ctx = (GL2Encoder*)self;
     GLint hostLoc;
+
+    SET_ERROR_IF(!ctx->m_state->currentProgram(), GL_INVALID_OPERATION);
+    if (location == -1)
+        return;
+    SET_ERROR_IF((location < 0), GL_INVALID_OPERATION);
 
     ctx->getHostLocation(self, location, &hostLoc);
     ctx->m_glUniform2f_enc(self, hostLoc, x, y);
@@ -1063,6 +1090,12 @@ void GL2Encoder::s_glUniform2fv(void *self , GLint location, GLsizei count, cons
     GL2Encoder *ctx = (GL2Encoder*)self;
     GLint hostLoc;
 
+    SET_ERROR_IF(!ctx->m_state->currentProgram(), GL_INVALID_OPERATION);
+    SET_ERROR_IF((count < 0), GL_INVALID_VALUE);
+    if (location == -1)
+        return;
+    SET_ERROR_IF((location < 0), GL_INVALID_OPERATION);
+
     ctx->getHostLocation(self, location, &hostLoc);
     ctx->m_glUniform2fv_enc(self, hostLoc, count, v);
 }
@@ -1071,6 +1104,11 @@ void GL2Encoder::s_glUniform2i(void *self , GLint location, GLint x, GLint y)
 {
     GL2Encoder *ctx = (GL2Encoder*)self;
     GLint hostLoc;
+
+    SET_ERROR_IF(!ctx->m_state->currentProgram(), GL_INVALID_OPERATION);
+    if (location == -1)
+        return;
+    SET_ERROR_IF((location < 0), GL_INVALID_OPERATION);
 
     ctx->getHostLocation(self, location, &hostLoc);
     ctx->m_glUniform2i_enc(self, hostLoc, x, y);
@@ -1081,6 +1119,12 @@ void GL2Encoder::s_glUniform2iv(void *self , GLint location, GLsizei count, cons
     GL2Encoder *ctx = (GL2Encoder*)self;
     GLint hostLoc;
 
+    SET_ERROR_IF(!ctx->m_state->currentProgram(), GL_INVALID_OPERATION);
+    SET_ERROR_IF((count < 0), GL_INVALID_VALUE);
+    if (location == -1)
+        return;
+    SET_ERROR_IF((location < 0), GL_INVALID_OPERATION);
+
     ctx->getHostLocation(self, location, &hostLoc);
     ctx->m_glUniform2iv_enc(self, hostLoc, count, v);
 }
@@ -1089,6 +1133,11 @@ void GL2Encoder::s_glUniform3f(void *self , GLint location, GLfloat x, GLfloat y
 {
     GL2Encoder *ctx = (GL2Encoder*)self;
     GLint hostLoc;
+
+    SET_ERROR_IF(!ctx->m_state->currentProgram(), GL_INVALID_OPERATION);
+    if (location == -1)
+        return;
+    SET_ERROR_IF((location < 0), GL_INVALID_OPERATION);
 
     ctx->getHostLocation(self, location, &hostLoc);
     ctx->m_glUniform3f_enc(self, hostLoc, x, y, z);
@@ -1099,6 +1148,12 @@ void GL2Encoder::s_glUniform3fv(void *self , GLint location, GLsizei count, cons
     GL2Encoder *ctx = (GL2Encoder*)self;
     GLint hostLoc;
 
+    SET_ERROR_IF(!ctx->m_state->currentProgram(), GL_INVALID_OPERATION);
+    SET_ERROR_IF((count < 0), GL_INVALID_VALUE);
+    if (location == -1)
+        return;
+    SET_ERROR_IF((location < 0), GL_INVALID_OPERATION);
+
     ctx->getHostLocation(self, location, &hostLoc);
     ctx->m_glUniform3fv_enc(self, hostLoc, count, v);
 }
@@ -1107,6 +1162,11 @@ void GL2Encoder::s_glUniform3i(void *self , GLint location, GLint x, GLint y, GL
 {
     GL2Encoder *ctx = (GL2Encoder*)self;
     GLint hostLoc;
+
+    SET_ERROR_IF(!ctx->m_state->currentProgram(), GL_INVALID_OPERATION);
+    if (location == -1)
+        return;
+    SET_ERROR_IF((location < 0), GL_INVALID_OPERATION);
 
     ctx->getHostLocation(self, location, &hostLoc);
     ctx->m_glUniform3i_enc(self, hostLoc, x, y, z);
@@ -1117,6 +1177,12 @@ void GL2Encoder::s_glUniform3iv(void *self , GLint location, GLsizei count, cons
     GL2Encoder *ctx = (GL2Encoder*)self;
     GLint hostLoc;
 
+    SET_ERROR_IF(!ctx->m_state->currentProgram(), GL_INVALID_OPERATION);
+    SET_ERROR_IF((count < 0), GL_INVALID_VALUE);
+    if (location == -1)
+        return;
+    SET_ERROR_IF((location < 0), GL_INVALID_OPERATION);
+
     ctx->getHostLocation(self, location, &hostLoc);
     ctx->m_glUniform3iv_enc(self, hostLoc, count, v);
 }
@@ -1125,6 +1191,11 @@ void GL2Encoder::s_glUniform4f(void *self , GLint location, GLfloat x, GLfloat y
 {
     GL2Encoder *ctx = (GL2Encoder*)self;
     GLint hostLoc;
+
+    SET_ERROR_IF(!ctx->m_state->currentProgram(), GL_INVALID_OPERATION);
+    if (location == -1)
+        return;
+    SET_ERROR_IF((location < 0), GL_INVALID_OPERATION);
 
     ctx->getHostLocation(self, location, &hostLoc);
     ctx->m_glUniform4f_enc(self, hostLoc, x, y, z, w);
@@ -1135,6 +1206,12 @@ void GL2Encoder::s_glUniform4fv(void *self , GLint location, GLsizei count, cons
     GL2Encoder *ctx = (GL2Encoder*)self;
     GLint hostLoc;
 
+    SET_ERROR_IF(!ctx->m_state->currentProgram(), GL_INVALID_OPERATION);
+    SET_ERROR_IF((count < 0), GL_INVALID_VALUE);
+    if (location == -1)
+        return;
+    SET_ERROR_IF((location < 0), GL_INVALID_OPERATION);
+
     ctx->getHostLocation(self, location, &hostLoc);
     ctx->m_glUniform4fv_enc(self, hostLoc, count, v);
 }
@@ -1143,6 +1220,11 @@ void GL2Encoder::s_glUniform4i(void *self , GLint location, GLint x, GLint y, GL
 {
     GL2Encoder *ctx = (GL2Encoder*)self;
     GLint hostLoc;
+
+    SET_ERROR_IF(!ctx->m_state->currentProgram(), GL_INVALID_OPERATION);
+    if (location == -1)
+        return;
+    SET_ERROR_IF((location < 0), GL_INVALID_OPERATION);
 
     ctx->getHostLocation(self, location, &hostLoc);
     ctx->m_glUniform4i_enc(self, hostLoc, x, y, z, w);
@@ -1153,6 +1235,12 @@ void GL2Encoder::s_glUniform4iv(void *self , GLint location, GLsizei count, cons
     GL2Encoder *ctx = (GL2Encoder*)self;
     GLint hostLoc;
 
+    SET_ERROR_IF(!ctx->m_state->currentProgram(), GL_INVALID_OPERATION);
+    SET_ERROR_IF((count < 0), GL_INVALID_VALUE);
+    if (location == -1)
+        return;
+    SET_ERROR_IF((location < 0), GL_INVALID_OPERATION);
+
     ctx->getHostLocation(self, location, &hostLoc);
     ctx->m_glUniform4iv_enc(self, hostLoc, count, v);
 }
@@ -1161,6 +1249,13 @@ void GL2Encoder::s_glUniformMatrix2fv(void *self , GLint location, GLsizei count
 {
     GL2Encoder *ctx = (GL2Encoder*)self;
     GLint hostLoc;
+
+    SET_ERROR_IF(!ctx->m_state->currentProgram(), GL_INVALID_OPERATION);
+    SET_ERROR_IF((count < 0), GL_INVALID_VALUE);
+    SET_ERROR_IF((transpose==GL_TRUE), GL_INVALID_VALUE);
+    if (location == -1)
+        return;
+    SET_ERROR_IF((location < 0), GL_INVALID_OPERATION);
 
     ctx->getHostLocation(self, location, &hostLoc);
     ctx->m_glUniformMatrix2fv_enc(self, hostLoc, count, transpose, value);
@@ -1171,6 +1266,13 @@ void GL2Encoder::s_glUniformMatrix3fv(void *self , GLint location, GLsizei count
     GL2Encoder *ctx = (GL2Encoder*)self;
     GLint hostLoc;
 
+    SET_ERROR_IF(!ctx->m_state->currentProgram(), GL_INVALID_OPERATION);
+    SET_ERROR_IF((count < 0), GL_INVALID_VALUE);
+    SET_ERROR_IF((transpose==GL_TRUE), GL_INVALID_VALUE);
+    if (location == -1)
+        return;
+    SET_ERROR_IF((location < 0), GL_INVALID_OPERATION);
+
     ctx->getHostLocation(self, location, &hostLoc);
     ctx->m_glUniformMatrix3fv_enc(self, hostLoc, count, transpose, value);
 }
@@ -1179,6 +1281,13 @@ void GL2Encoder::s_glUniformMatrix4fv(void *self , GLint location, GLsizei count
 {
     GL2Encoder *ctx = (GL2Encoder*)self;
     GLint hostLoc;
+
+    SET_ERROR_IF(!ctx->m_state->currentProgram(), GL_INVALID_OPERATION);
+    SET_ERROR_IF((count < 0), GL_INVALID_VALUE);
+    SET_ERROR_IF((transpose==GL_TRUE), GL_INVALID_VALUE);
+    if (location == -1)
+        return;
+    SET_ERROR_IF((location < 0), GL_INVALID_OPERATION);
 
     ctx->getHostLocation(self, location, &hostLoc);
     ctx->m_glUniformMatrix4fv_enc(self, hostLoc, count, transpose, value);
