@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "8497f201_9d31e622",
+        "filename": "opengl/system/GLESv2_enc/GL2Encoder.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 138,
+      "author": {
+        "id": 1042426
+      },
+      "writtenOn": "2015-09-08T08:48:58Z",
+      "side": 1,
+      "message": "Some GL parameters\u0027 value are static. If we get the static values during the initial time, we can save the time during running.",
+      "range": {
+        "startLine": 138,
+        "startChar": 0,
+        "endLine": 138,
+        "endChar": 33
+      },
+      "revId": "b37e75f33afe3134c48d18e04cd3dfbe139c697b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
