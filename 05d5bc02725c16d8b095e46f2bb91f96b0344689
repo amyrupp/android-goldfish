@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "a47f96e5_c7967e3a",
+        "filename": "init.goldfish.rc",
+        "patchSetId": 2
+      },
+      "lineNbr": 10,
+      "author": {
+        "id": 1013508
+      },
+      "writtenOn": "2015-09-08T17:20:04Z",
+      "side": 1,
+      "message": "Hmm, are you sure this isn\u0027t already defined by the rootdir init.rc?",
+      "range": {
+        "startLine": 10,
+        "startChar": 0,
+        "endLine": 10,
+        "endChar": 49
+      },
+      "revId": "05d5bc02725c16d8b095e46f2bb91f96b0344689",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
