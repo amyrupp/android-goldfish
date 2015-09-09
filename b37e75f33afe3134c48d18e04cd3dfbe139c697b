@@ -22,6 +22,23 @@
       "revId": "b37e75f33afe3134c48d18e04cd3dfbe139c697b",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "04c1426c_00df6ace",
+        "filename": "opengl/system/GLESv2_enc/GL2Encoder.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 144,
+      "author": {
+        "id": 1046320
+      },
+      "writtenOn": "2015-09-09T00:10:58Z",
+      "side": 1,
+      "message": "nit: make this one-line please",
+      "revId": "b37e75f33afe3134c48d18e04cd3dfbe139c697b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
