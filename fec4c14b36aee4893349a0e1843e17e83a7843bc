@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "04c1426c_a0367ec7",
+        "filename": "opengl/system/GLESv2_enc/GL2Encoder.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 1028,
+      "author": {
+        "id": 1046320
+      },
+      "writtenOn": "2015-09-09T00:08:51Z",
+      "side": 1,
+      "message": "Tina, \n  can we make a helper method for error checking? \nthey are very similar to each other (except some slight\ndifferences)?",
+      "revId": "fec4c14b36aee4893349a0e1843e17e83a7843bc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
