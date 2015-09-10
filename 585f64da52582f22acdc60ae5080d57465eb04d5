@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "44cedaa4_697bad89",
+        "filename": "opengl/system/GLESv2_enc/GL2Encoder.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 1025,
+      "author": {
+        "id": 1046320
+      },
+      "writtenOn": "2015-09-10T21:09:23Z",
+      "side": 1,
+      "message": "should we use GL_FALSE ?",
+      "revId": "585f64da52582f22acdc60ae5080d57465eb04d5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
