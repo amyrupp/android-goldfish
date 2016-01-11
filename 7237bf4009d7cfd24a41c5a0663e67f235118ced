@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "ca4d875b_71aa78ee",
+        "filename": "opengl/system/OpenglSystemCommon/EGLImage.h",
+        "patchSetId": 2
+      },
+      "lineNbr": 24,
+      "author": {
+        "id": 1000411
+      },
+      "writtenOn": "2016-01-11T16:54:20Z",
+      "side": 1,
+      "message": "nit: A little bit of documentation would help understand what this is all about.",
+      "revId": "7237bf4009d7cfd24a41c5a0663e67f235118ced",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
