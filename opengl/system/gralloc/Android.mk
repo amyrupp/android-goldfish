@@ -21,5 +21,8 @@ endef  # define gralloc_recipe
 
 $(eval $(call gralloc_recipe,goldfish))
 $(eval $(call gralloc_recipe,ranchu))
+ifdef BRILLO
+$(eval $(call gralloc_recipe,brilloemulator))
+endif  # defined(BRILLO)
 
 endif # BUILD_EMULATOR_OPENGL_DRIVER != false
