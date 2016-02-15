@@ -1,0 +1,38 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "7daf0c90_ccceaf7a",
+        "filename": "camera/Android.mk",
+        "patchSetId": 1
+      },
+      "lineNbr": 68,
+      "author": {
+        "id": 1000411
+      },
+      "writtenOn": "2016-02-15T09:19:22Z",
+      "side": 1,
+      "message": "I\u0027d prefer camera.brillo in this case, \u0027qemu\u0027 is just too specific imho.",
+      "revId": "9b103fc05f3c66857b2540b092ce50ed4449b5b8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "1dc45060_be7a7d4a",
+        "filename": "opengl/system/gralloc/Android.mk",
+        "patchSetId": 1
+      },
+      "lineNbr": 25,
+      "author": {
+        "id": 1000411
+      },
+      "writtenOn": "2016-02-15T09:19:22Z",
+      "side": 1,
+      "message": "same here.",
+      "revId": "9b103fc05f3c66857b2540b092ce50ed4449b5b8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
