@@ -16,6 +16,24 @@
       "revId": "621fddaa5362a2b03b7a7be37903afde52255b2d",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "1d71b053_9084facc",
+        "filename": "camera/Android.mk",
+        "patchSetId": 2
+      },
+      "lineNbr": 67,
+      "author": {
+        "id": 1057759
+      },
+      "writtenOn": "2016-02-16T19:02:11Z",
+      "side": 1,
+      "message": "We have brillo emulators for arm/arm64/x86/x86_64 today.  I think those would be all different products.\n\nI\u0027ve done something like what you suggest by setting TARGET_BOARD_PLATFORM :\u003d brilloemulator in a shared .mk.  I could check for that here?\n\nI meant do ask, do you even want the vbox target any more?  I can come back in a separate CL and remove it?",
+      "parentUuid": "3de034e0_723d8016",
+      "revId": "621fddaa5362a2b03b7a7be37903afde52255b2d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
