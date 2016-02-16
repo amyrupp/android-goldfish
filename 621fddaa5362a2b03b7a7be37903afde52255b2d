@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "3de034e0_723d8016",
+        "filename": "camera/Android.mk",
+        "patchSetId": 2
+      },
+      "lineNbr": 67,
+      "author": {
+        "id": 1000411
+      },
+      "writtenOn": "2016-02-16T17:31:33Z",
+      "side": 1,
+      "message": "can\u0027t this be a TARGET_PRODUCT check? Adding someone from the build team who might know about this.",
+      "revId": "621fddaa5362a2b03b7a7be37903afde52255b2d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
