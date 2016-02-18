@@ -34,6 +34,41 @@
       "revId": "621fddaa5362a2b03b7a7be37903afde52255b2d",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "fdabfced_4c197f59",
+        "filename": "camera/Android.mk",
+        "patchSetId": 2
+      },
+      "lineNbr": 67,
+      "author": {
+        "id": 1000411
+      },
+      "writtenOn": "2016-02-18T15:47:07Z",
+      "side": 1,
+      "message": "You could just use a filter, as in:\n\n  ifneq (,$(filter brilloemulator_%,$(TARGET_PRODUCT)))\n      LOCAL_MODULE :\u003d camera.brilloemulator\n  else\n      ...\n\nWe don\u0027t care for the vbox products anymore, so getting rid of this one is ok, but for a different patch of course.",
+      "parentUuid": "1d71b053_9084facc",
+      "revId": "621fddaa5362a2b03b7a7be37903afde52255b2d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "fdabfced_8c39a7be",
+        "filename": "camera/Android.mk",
+        "patchSetId": 2
+      },
+      "lineNbr": 69,
+      "author": {
+        "id": 1000411
+      },
+      "writtenOn": "2016-02-18T15:47:07Z",
+      "side": 1,
+      "message": "\u0027else ifeq\u0027 doesn\u0027t work in Makefiles as far as I understand, see https://www.gnu.org/software/make/manual/html_node/Conditional-Syntax.html\n\nI\u0027m surprised this works at all for you :-/",
+      "revId": "621fddaa5362a2b03b7a7be37903afde52255b2d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
