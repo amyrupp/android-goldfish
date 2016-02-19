@@ -69,6 +69,24 @@
       "revId": "621fddaa5362a2b03b7a7be37903afde52255b2d",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "62b849a7_f0d4d605",
+        "filename": "camera/Android.mk",
+        "patchSetId": 2
+      },
+      "lineNbr": 69,
+      "author": {
+        "id": 1057759
+      },
+      "writtenOn": "2016-02-19T18:59:43Z",
+      "side": 1,
+      "message": "Wouldn\u0027t this fall under:\n\nconditional-directive-one\ntext-if-one-is-true\nelse conditional-directive-two\ntext-if-two-is-true\nelse\ntext-if-one-and-two-are-false\nendif\n\nsince I would guess conditional-directive-{one,two} allows this syntax?",
+      "parentUuid": "fdabfced_8c39a7be",
+      "revId": "621fddaa5362a2b03b7a7be37903afde52255b2d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
