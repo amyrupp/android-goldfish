@@ -87,6 +87,24 @@
       "revId": "621fddaa5362a2b03b7a7be37903afde52255b2d",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "a2b881d5_399bef90",
+        "filename": "camera/Android.mk",
+        "patchSetId": 2
+      },
+      "lineNbr": 69,
+      "author": {
+        "id": 1000411
+      },
+      "writtenOn": "2016-02-19T19:12:13Z",
+      "side": 1,
+      "message": "oh my, you\u0027re right, when did they add this :) this will simplify my life a little in the future. thanks",
+      "parentUuid": "62b849a7_f0d4d605",
+      "revId": "621fddaa5362a2b03b7a7be37903afde52255b2d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
