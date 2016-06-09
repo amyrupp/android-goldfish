@@ -303,7 +303,8 @@ extern "C" {
 #ifndef GET_CONTEXT
 static gl_client_context_t::CONTEXT_ACCESSOR_TYPE *getCurrentContext = NULL;
 void gl_client_context_t::setContextAccessor(CONTEXT_ACCESSOR_TYPE *f) { getCurrentContext = f; }
-#define GET_CONTEXT gl_client_context_t * ctx = getCurrentContext()
+// NOLINT: clang-tidy adds parentheses around a statement.
+#define GET_CONTEXT gl_client_context_t * ctx = getCurrentContext()  // NOLINT
 #endif
 
 void glAlphaFunc(GLenum func, GLclampf ref)

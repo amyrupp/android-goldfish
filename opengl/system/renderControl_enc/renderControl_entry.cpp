@@ -38,7 +38,8 @@ extern "C" {
 #ifndef GET_CONTEXT
 static renderControl_client_context_t::CONTEXT_ACCESSOR_TYPE *getCurrentContext = NULL;
 void renderControl_client_context_t::setContextAccessor(CONTEXT_ACCESSOR_TYPE *f) { getCurrentContext = f; }
-#define GET_CONTEXT renderControl_client_context_t * ctx = getCurrentContext()
+// NOLINT: clang-tidy adds parentheses around a statement.
+#define GET_CONTEXT renderControl_client_context_t * ctx = getCurrentContext()  // NOLINT
 #endif
 
 GLint rcGetRendererVersion()
