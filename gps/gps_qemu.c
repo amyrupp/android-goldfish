@@ -34,10 +34,10 @@
 #include <cutils/log.h>
 #include <cutils/sockets.h>
 #include <hardware/gps.h>
-#include <hardware/qemud.h>
+#include <system/qemu_pipe.h>
 
-/* the name of the qemud-controlled socket */
-#define  QEMU_CHANNEL_NAME  "gps"
+/* the name of the qemu-controlled pipe */
+#define  QEMU_CHANNEL_NAME  "pipe:qemud:gps"
 
 #define  GPS_DEBUG  0
 
@@ -779,14 +779,14 @@ gps_state_init( GpsState*  state, GpsCallbacks* callbacks )
     state->control[1] = -1;
     state->fd         = -1;
 
-    state->fd = qemud_channel_open(QEMU_CHANNEL_NAME);
+    state->fd = qemu_pipe_open(QEMU_CHANNEL_NAME);
 
     if (state->fd < 0) {
         D("no gps emulation detected");
         return;
     }
 
-    D("gps emulation will read from '%s' qemud channel", QEMU_CHANNEL_NAME );
+    D("gps emulation will read from '%s' qemu pipe", QEMU_CHANNEL_NAME );
 
     if ( socketpair( AF_LOCAL, SOCK_STREAM, 0, state->control ) < 0 ) {
         ALOGE("could not create thread control socket pair: %s", strerror(errno));
