@@ -102,12 +102,14 @@ static gl2_wrapper_context_t *getGL2Context()
 
 const char *getProcName()
 {
-    static const char *procname = NULL;
+    static constexpr size_t kMaxProcessNameLength = 40;
+    static const char procname[kMaxProcessNameLength]{0};
+    const char *retName;
 
-    if (procname == NULL) {
-        const char *str = get_process_name();
-        if (strcmp(str, "unknown") != 0) {
-            procname = str;
+    if (strlen(procname) == 0) {
+        int rc = pthread_getname_np(pthread_self(), procname, kMaxProcessNameLength);
+        if (rc == 0 && strcmp(procname, "unknown") != 0) {
+            retName = procname;
         } else {
             // we need to obtain our process name from the command line;
             FILE *fp = fopen("/proc/self/cmdline", "rt");
@@ -142,11 +144,11 @@ const char *getProcName()
             *p = '\0'; p--;
             while (p > line && *p != '/') p--;
             if (*p == '/') p++;
-            procname = strdup(p);
+            retName = strdup(p);
         }
     }
 
-    return procname;
+    return retName;
 }
 
 
