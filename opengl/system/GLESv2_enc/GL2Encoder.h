@@ -29,7 +29,7 @@ public:
     void setClientState(GLClientState *state) {
         m_state = state;
     }
-    void setSharedGroup(GLSharedGroupPtr shared){ m_shared = shared; }
+    void setSharedGroup(const GLSharedGroupPtr& shared){ m_shared = shared; }
     const GLClientState *state() { return m_state; }
     const GLSharedGroupPtr shared() { return m_shared; }
     void flush() { m_stream->flush(); }
