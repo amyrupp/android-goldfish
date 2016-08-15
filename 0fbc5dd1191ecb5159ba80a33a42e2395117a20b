@@ -16,6 +16,24 @@
       "revId": "0fbc5dd1191ecb5159ba80a33a42e2395117a20b",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "1b42b74c_237b22ef",
+        "filename": "opengl/tests/gles_android_wrapper/egl.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 115,
+      "author": {
+        "id": 1112968
+      },
+      "writtenOn": "2016-08-15T22:17:01Z",
+      "side": 1,
+      "message": "I think some native processes don\u0027t have any arguments in the command line. In those cases, we can still use pthread_getname_np() to grab their name.",
+      "parentUuid": "da881439_c58d95f5",
+      "revId": "0fbc5dd1191ecb5159ba80a33a42e2395117a20b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
