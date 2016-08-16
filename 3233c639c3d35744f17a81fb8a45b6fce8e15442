@@ -19,6 +19,24 @@
     },
     {
       "key": {
+        "uuid": "dbc3bf20_d3a76cb6",
+        "filename": "opengl/tests/gles_android_wrapper/egl.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 110,
+      "author": {
+        "id": 1112968
+      },
+      "writtenOn": "2016-08-16T16:57:31Z",
+      "side": 1,
+      "message": "You\u0027re right, \"unknown\" was never set and used to come from get_process_name(). Removed.",
+      "parentUuid": "dbc3bf20_3354b059",
+      "revId": "3233c639c3d35744f17a81fb8a45b6fce8e15442",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "dbc3bf20_d348ccbb",
         "filename": "opengl/tests/gles_android_wrapper/egl.cpp",
         "patchSetId": 2
@@ -30,6 +48,24 @@
       "writtenOn": "2016-08-16T05:46:35Z",
       "side": 1,
       "message": "when will this ever succeed if pthread_getname_np failed?",
+      "revId": "3233c639c3d35744f17a81fb8a45b6fce8e15442",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "dbc3bf20_73a238a4",
+        "filename": "opengl/tests/gles_android_wrapper/egl.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 113,
+      "author": {
+        "id": 1112968
+      },
+      "writtenOn": "2016-08-16T16:57:31Z",
+      "side": 1,
+      "message": "Looking at pthread_getname_np() implementation, the answer is never. Unless /proc/self/cmdline is accessible and the rest of /proc/self/ isn\u0027t. Removing this as well.",
+      "parentUuid": "dbc3bf20_d348ccbb",
       "revId": "3233c639c3d35744f17a81fb8a45b6fce8e15442",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
