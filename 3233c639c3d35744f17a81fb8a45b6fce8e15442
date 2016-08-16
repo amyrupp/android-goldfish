@@ -1,0 +1,38 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "dbc3bf20_3354b059",
+        "filename": "opengl/tests/gles_android_wrapper/egl.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 110,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2016-08-16T05:46:35Z",
+      "side": 1,
+      "message": "pthread_getname_np never returns \"unknown\". if you haven\u0027t called pthread_setname_np, you\u0027ll get the process name.",
+      "revId": "3233c639c3d35744f17a81fb8a45b6fce8e15442",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "dbc3bf20_d348ccbb",
+        "filename": "opengl/tests/gles_android_wrapper/egl.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 113,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2016-08-16T05:46:35Z",
+      "side": 1,
+      "message": "when will this ever succeed if pthread_getname_np failed?",
+      "revId": "3233c639c3d35744f17a81fb8a45b6fce8e15442",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
