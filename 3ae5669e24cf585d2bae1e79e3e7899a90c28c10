@@ -22,6 +22,30 @@
       "revId": "3ae5669e24cf585d2bae1e79e3e7899a90c28c10",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "55be7247_366da271",
+        "filename": "camera/Android.mk",
+        "patchSetId": 1
+      },
+      "lineNbr": 39,
+      "author": {
+        "id": 1046320
+      },
+      "writtenOn": "2017-03-02T00:22:44Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "0feddd98_0735b8e8",
+      "range": {
+        "startLine": 39,
+        "startChar": 0,
+        "endLine": 39,
+        "endChar": 4
+      },
+      "revId": "3ae5669e24cf585d2bae1e79e3e7899a90c28c10",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
