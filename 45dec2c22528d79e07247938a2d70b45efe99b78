@@ -22,6 +22,30 @@
       "revId": "45dec2c22528d79e07247938a2d70b45efe99b78",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "79b00245_9576749c",
+        "filename": "init.goldfish.rc",
+        "patchSetId": 2
+      },
+      "lineNbr": 102,
+      "author": {
+        "id": 1046320
+      },
+      "writtenOn": "2017-03-08T17:55:56Z",
+      "side": 1,
+      "message": "is it ok that I add a  ro.qemu.cmdline property in the init and let\nlogcat -Q to read it ? I assume that should not need to change anything\nabout security; just need to add one more emulator specific property \nin init (it already does so for some other qemu properties)",
+      "parentUuid": "8c27d324_6648465b",
+      "range": {
+        "startLine": 102,
+        "startChar": 14,
+        "endLine": 102,
+        "endChar": 19
+      },
+      "revId": "45dec2c22528d79e07247938a2d70b45efe99b78",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
