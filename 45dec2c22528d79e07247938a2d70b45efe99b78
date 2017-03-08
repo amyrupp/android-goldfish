@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "8c27d324_6648465b",
+        "filename": "init.goldfish.rc",
+        "patchSetId": 2
+      },
+      "lineNbr": 102,
+      "author": {
+        "id": 1054468
+      },
+      "writtenOn": "2017-03-08T17:52:09Z",
+      "side": 1,
+      "message": "I am opposed to granting radio group just to read cmdline. Radio grants the ability to read and write files that logcat should not be able to access.",
+      "range": {
+        "startLine": 102,
+        "startChar": 14,
+        "endLine": 102,
+        "endChar": 19
+      },
+      "revId": "45dec2c22528d79e07247938a2d70b45efe99b78",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
