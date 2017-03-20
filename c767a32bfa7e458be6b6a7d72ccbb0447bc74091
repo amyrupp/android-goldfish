@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "aa0e0eeb_a0d49a33",
+        "filename": "fstab.ranchu",
+        "patchSetId": 1
+      },
+      "lineNbr": 5,
+      "author": {
+        "id": 1054390
+      },
+      "writtenOn": "2017-03-20T13:30:07Z",
+      "side": 1,
+      "message": "tab?",
+      "revId": "c767a32bfa7e458be6b6a7d72ccbb0447bc74091",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
