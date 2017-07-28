@@ -45,6 +45,30 @@
       "revId": "5f996b91cc142bdb0bcea1a1dd16529673f2097c",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "a432264f_5d4e3b81",
+        "filename": "tools/mk_qemu_image.sh",
+        "patchSetId": 1
+      },
+      "lineNbr": 18,
+      "author": {
+        "id": 1074628
+      },
+      "writtenOn": "2017-07-28T19:40:59Z",
+      "side": 1,
+      "message": "We do appear to have a `sgdisk_host` in our tree, so you could use that (with the proper paths and dependencies)",
+      "parentUuid": "a67b49a2_d5282165",
+      "range": {
+        "startLine": 18,
+        "startChar": 0,
+        "endLine": 18,
+        "endChar": 6
+      },
+      "revId": "5f996b91cc142bdb0bcea1a1dd16529673f2097c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
     }
   ]
 }
