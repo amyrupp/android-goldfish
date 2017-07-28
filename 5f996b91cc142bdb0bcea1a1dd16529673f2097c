@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "2da70fa7_a00bc633",
+        "filename": "tools/mk_qemu_image.sh",
+        "patchSetId": 1
+      },
+      "lineNbr": 16,
+      "author": {
+        "id": 1074628
+      },
+      "writtenOn": "2017-07-28T19:38:32Z",
+      "side": 1,
+      "message": "This doesn\u0027t work on mac.",
+      "range": {
+        "startLine": 16,
+        "startChar": 11,
+        "endLine": 16,
+        "endChar": 18
+      },
+      "revId": "5f996b91cc142bdb0bcea1a1dd16529673f2097c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "a67b49a2_d5282165",
+        "filename": "tools/mk_qemu_image.sh",
+        "patchSetId": 1
+      },
+      "lineNbr": 18,
+      "author": {
+        "id": 1074628
+      },
+      "writtenOn": "2017-07-28T19:38:32Z",
+      "side": 1,
+      "message": "We should be using tools that are in the tree -- this won\u0027t work on mac either.",
+      "range": {
+        "startLine": 18,
+        "startChar": 0,
+        "endLine": 18,
+        "endChar": 6
+      },
+      "revId": "5f996b91cc142bdb0bcea1a1dd16529673f2097c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
