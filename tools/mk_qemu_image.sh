@@ -1,0 +1,31 @@
+#!/bin/bash
+
+set -e
+
+if [ "$#" -ne 1 ]; then
+    echo "$0 path-to-system.img | path-to-vendor.img" >&2
+    exit 1
+fi
+
+srcimg=$1
+base_srcimg=`basename $srcimg`
+label="${base_srcimg%.*}"
+dir_name=$(dirname $srcimg)
+target=${dir_name}/$label-qemu.img
+
+dd if=/dev/zero of=$target ibs=1024k count=1
+dd if=$srcimg of=$target conv=notrunc,sync oflag=append ibs=1024k
+dd if=/dev/zero of=$target conv=notrunc bs=1024k count=1 oflag=append
+sgdisk --clear $target
+unamestr=`uname`
+if [[ "$unamestr" == 'Linux' ]]; then
+disksize=$(stat -c %s $target)
+elif [[ "$unamestr" == 'Darwin' ]]; then
+disksize=$(stat -f %z $target)
+else
+echo "Cannot determine OS type, quit"
+exit 1
+fi
+
+end=`expr $disksize \/ 512 - 2048 - 1`
+sgdisk --new=1:2048:$end --type=1:8300 --change-name=1:$label $target
