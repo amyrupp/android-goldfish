@@ -46,6 +46,30 @@
       "revId": "54fa45fa4893960a507a119817a556b0202548ff",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "cf5708fe_e87205c4",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 7,
+      "author": {
+        "id": 1046320
+      },
+      "writtenOn": "2017-09-01T21:52:32Z",
+      "side": 1,
+      "message": "is it \"DO NOT MERGE ANYWHERE\"",
+      "parentUuid": "af4b095f_89e24197",
+      "range": {
+        "startLine": 7,
+        "startChar": 0,
+        "endLine": 7,
+        "endChar": 8
+      },
+      "revId": "54fa45fa4893960a507a119817a556b0202548ff",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
     }
   ]
 }
