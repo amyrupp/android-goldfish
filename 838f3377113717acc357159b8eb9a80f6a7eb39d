@@ -22,6 +22,30 @@
       "revId": "838f3377113717acc357159b8eb9a80f6a7eb39d",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "363c515e_cde8923e",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 18,
+      "author": {
+        "id": 1146974
+      },
+      "writtenOn": "2017-10-01T20:33:45Z",
+      "side": 1,
+      "message": "I am out of office, so I cannot check the boot.\nBut this CL is not related to boot. Without this, the build may have problem if BOARD_VNDK_VERSION is defined. The VNDK-SP may installed twice and will cause the build fail.\nWith BOARD_VNDK_VERSION, each VNDK-SP libraries will install on its build time. No need to copy with the list here.",
+      "parentUuid": "06bc4e20_2bb41c01",
+      "range": {
+        "startLine": 18,
+        "startChar": 6,
+        "endLine": 18,
+        "endChar": 20
+      },
+      "revId": "838f3377113717acc357159b8eb9a80f6a7eb39d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
