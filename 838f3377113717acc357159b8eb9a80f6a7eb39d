@@ -94,6 +94,30 @@
       "revId": "838f3377113717acc357159b8eb9a80f6a7eb39d",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "deff36b7_493b98f5",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 18,
+      "author": {
+        "id": 1046320
+      },
+      "writtenOn": "2017-10-02T14:15:12Z",
+      "side": 1,
+      "message": "Justin:\n  you could use chrome remote desktop; let me know if you \nrun into problem.",
+      "parentUuid": "078a5e99_01be6722",
+      "range": {
+        "startLine": 18,
+        "startChar": 6,
+        "endLine": 18,
+        "endChar": 20
+      },
+      "revId": "838f3377113717acc357159b8eb9a80f6a7eb39d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
