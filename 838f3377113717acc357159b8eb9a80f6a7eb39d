@@ -70,6 +70,30 @@
       "revId": "838f3377113717acc357159b8eb9a80f6a7eb39d",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "078a5e99_01be6722",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 18,
+      "author": {
+        "id": 1146974
+      },
+      "writtenOn": "2017-10-02T07:39:09Z",
+      "side": 1,
+      "message": "I already tried it, but it showed error from X11 because I did not enabled remote X11 on my W/S. Are there any way to relay the x11 to null screen and just see the adb log?",
+      "parentUuid": "ac481b7d_88de1833",
+      "range": {
+        "startLine": 18,
+        "startChar": 6,
+        "endLine": 18,
+        "endChar": 20
+      },
+      "revId": "838f3377113717acc357159b8eb9a80f6a7eb39d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
