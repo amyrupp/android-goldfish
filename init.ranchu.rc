@@ -16,7 +16,7 @@ on post-fs-data
 on boot
     setprop net.eth0.gw 10.0.2.2
     setprop net.eth0.dns1 10.0.2.3
-    setprop net.gprs.local-ip 10.0.2.15
+    setprop net.gprs.local-ip 10.0.2.2
     setprop ro.radio.use-ppp no
     setprop ro.build.product generic
     setprop ro.product.device generic
