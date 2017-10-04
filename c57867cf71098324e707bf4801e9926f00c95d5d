@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "72afdfde_80aef18c",
+        "filename": "init.ranchu-net.sh",
+        "patchSetId": 1
+      },
+      "lineNbr": 5,
+      "author": {
+        "id": 1046320
+      },
+      "writtenOn": "2017-10-04T14:24:35Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "a0ff4b63_7599bbd7",
+      "range": {
+        "startLine": 5,
+        "startChar": 0,
+        "endLine": 5,
+        "endChar": 38
+      },
+      "revId": "c57867cf71098324e707bf4801e9926f00c95d5d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "d252040b_8873912c",
         "filename": "init.ranchu.rc",
         "patchSetId": 1
@@ -36,6 +60,30 @@
       "writtenOn": "2017-10-04T07:57:11Z",
       "side": 1,
       "message": "This is not necessary and should be deleted.",
+      "range": {
+        "startLine": 17,
+        "startChar": 4,
+        "endLine": 17,
+        "endChar": 32
+      },
+      "revId": "c57867cf71098324e707bf4801e9926f00c95d5d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "31ef2dc2_2543e7c5",
+        "filename": "init.ranchu.rc",
+        "patchSetId": 1
+      },
+      "lineNbr": 17,
+      "author": {
+        "id": 1046320
+      },
+      "writtenOn": "2017-10-04T14:24:35Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "d252040b_8873912c",
       "range": {
         "startLine": 17,
         "startChar": 4,
