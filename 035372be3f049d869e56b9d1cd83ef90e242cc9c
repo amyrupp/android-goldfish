@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "a00e15a1_38e663a2",
+        "filename": "init.ranchu-net.sh",
+        "patchSetId": 2
+      },
+      "lineNbr": 28,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2017-10-04T14:32:20Z",
+      "side": 1,
+      "message": "Unrelated to this change, but this might be broken as well. Do you have a way to test it?",
+      "range": {
+        "startLine": 28,
+        "startChar": 4,
+        "endLine": 28,
+        "endChar": 54
+      },
+      "revId": "035372be3f049d869e56b9d1cd83ef90e242cc9c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
