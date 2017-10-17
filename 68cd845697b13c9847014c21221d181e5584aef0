@@ -1,0 +1,10 @@
+Verified+1: Dan Albert <danalbert@google.com>
+Code-Review+2: Dan Albert <danalbert@google.com>
+Autosubmit+1: Dan Albert <danalbert@google.com>
+Build-Cop-Override+1: Dan Albert <danalbert@google.com>
+Presubmit-Verified+1: Treehugger Robot <treehugger-gerrit@google.com>
+Submitted-by: Treehugger Robot <treehugger-gerrit@google.com>
+Submitted-at: Tue, 17 Oct 2017 09:43:36 +0000
+Reviewed-on: https://android-review.googlesource.com/512745
+Project: device/generic/goldfish
+Branch: refs/heads/master
