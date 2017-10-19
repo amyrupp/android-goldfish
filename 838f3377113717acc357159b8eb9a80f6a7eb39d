@@ -118,6 +118,30 @@
       "revId": "838f3377113717acc357159b8eb9a80f6a7eb39d",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "a1fc8092_bcee4230",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 18,
+      "author": {
+        "id": 1146974
+      },
+      "writtenOn": "2017-10-19T05:35:02Z",
+      "side": 1,
+      "message": "I returned to office and checked the emulator boot. The emulator boot is verified now.",
+      "parentUuid": "deff36b7_493b98f5",
+      "range": {
+        "startLine": 18,
+        "startChar": 6,
+        "endLine": 18,
+        "endChar": 20
+      },
+      "revId": "838f3377113717acc357159b8eb9a80f6a7eb39d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
