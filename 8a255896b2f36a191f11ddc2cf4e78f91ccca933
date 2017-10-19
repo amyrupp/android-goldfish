@@ -22,6 +22,30 @@
       "revId": "8a255896b2f36a191f11ddc2cf4e78f91ccca933",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "ec055ec6_47b0e8f4",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 15,
+      "author": {
+        "id": 1121388
+      },
+      "writtenOn": "2017-10-19T23:09:48Z",
+      "side": 1,
+      "message": "Do you mean by the change ID of the CL in internal master?",
+      "parentUuid": "65dea475_b908fd4e",
+      "range": {
+        "startLine": 15,
+        "startChar": 0,
+        "endLine": 15,
+        "endChar": 52
+      },
+      "revId": "8a255896b2f36a191f11ddc2cf4e78f91ccca933",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
