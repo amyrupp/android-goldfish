@@ -1,0 +1,10 @@
+Code-Review+2: Bo Hu <bohu@google.com>
+Code-Review+2: Andrew Hsieh <andrewhsieh@google.com>
+Presubmit-Verified+1: Treehugger Robot <treehugger-gerrit@google.com>
+Verified+1: Justin Yun <justinyun@google.com>
+Autosubmit+1: Justin Yun <justinyun@google.com>
+Submitted-by: Treehugger Robot <treehugger-gerrit@google.com>
+Submitted-at: Fri, 20 Oct 2017 02:05:59 +0000
+Reviewed-on: https://android-review.googlesource.com/496650
+Project: device/generic/goldfish
+Branch: refs/heads/master
