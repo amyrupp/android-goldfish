@@ -30,7 +30,8 @@
 #  define  D(...)   do{}while(0)
 #endif
 
-static bool ReadFully(int fd, void* data, size_t byte_count) {
+/* Static functions might be unused. */
+__unused static bool ReadFully(int fd, void* data, size_t byte_count) {
   uint8_t* p = (uint8_t*)(data);
   size_t remaining = byte_count;
   while (remaining > 0) {
@@ -42,7 +43,7 @@ static bool ReadFully(int fd, void* data, size_t byte_count) {
   return true;
 }
 
-static bool WriteFully(int fd, const void* data, size_t byte_count) {
+__unused static bool WriteFully(int fd, const void* data, size_t byte_count) {
   const uint8_t* p = (const uint8_t*)(data);
   size_t remaining = byte_count;
   while (remaining > 0) {
@@ -76,7 +77,7 @@ static bool WriteFully(int fd, const void* data, size_t byte_count) {
  * except for a few special cases (e.g. GSM modem), where EBUSY will be
  * returned if more than one client tries to connect to it.
  */
-static __inline__ int
+__unused static __inline__ int
 qemu_pipe_open(const char*  pipeName)
 {
     char  buff[256];
