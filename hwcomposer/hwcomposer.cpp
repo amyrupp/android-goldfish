@@ -268,7 +268,7 @@ static void* hwc_vsync_thread(void* data) {
         int64_t timestamp = int64_t(rt.tv_sec) * 1e9 + rt.tv_nsec;
         pdev->procs->vsync(pdev->procs, 0, timestamp);
         if (rt.tv_sec - last_logged >= log_interval) {
-            ALOGD("hw_composer sent %d syncs in %ds", sent - last_sent, rt.tv_sec - last_logged);
+            ALOGD("hw_composer sent %d syncs in %llds", sent - last_sent, rt.tv_sec - last_logged);
             last_logged = rt.tv_sec;
             last_sent = sent;
         }

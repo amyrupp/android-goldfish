@@ -20,13 +20,19 @@
 
 LOCAL_PATH := $(call my-dir)
 
+# Some warnings should be investigated by owners.
+gps_qemu_cflags := \
+    -DQEMU_HARDWARE \
+    -Wno-error=\#warnings \
+    -Wno-error=const-conversion \
+
 # HAL module implemenation stored in
 # hw/<GPS_HARDWARE_MODULE_ID>.<ro.hardware>.so
 include $(CLEAR_VARS)
 
 LOCAL_VENDOR_MODULE := true
 LOCAL_MODULE_RELATIVE_PATH := hw
-LOCAL_CFLAGS += -DQEMU_HARDWARE
+LOCAL_CFLAGS += $(gps_qemu_cflags)
 LOCAL_SHARED_LIBRARIES := liblog libcutils libhardware
 LOCAL_C_INCLUDES += $(LOCAL_PATH)/../include
 LOCAL_SRC_FILES := gps_qemu.c
@@ -42,7 +48,7 @@ include $(CLEAR_VARS)
 
 LOCAL_VENDOR_MODULE := true
 LOCAL_MODULE_RELATIVE_PATH := hw
-LOCAL_CFLAGS += -DQEMU_HARDWARE
+LOCAL_CFLAGS += $(gps_qemu_cflags)
 LOCAL_SHARED_LIBRARIES := liblog libcutils libhardware
 LOCAL_C_INCLUDES += $(LOCAL_PATH)/../include
 LOCAL_SRC_FILES := gps_qemu.c
