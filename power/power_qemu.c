@@ -25,7 +25,7 @@
 
 static int qemud_fd;
 
-static void power_qemu_init(struct power_module *module)
+static void power_qemu_init(struct power_module *module __unused)
 {
     qemud_fd = qemud_channel_open("hw-control");
 
@@ -33,7 +33,7 @@ static void power_qemu_init(struct power_module *module)
         ALOGE("Error connecting to qemud hw-control service\n");
 }
 
-static void power_qemu_set_interactive(struct power_module *module, int on)
+static void power_qemu_set_interactive(struct power_module *module __unused, int on)
 {
     int r;
 

@@ -22,7 +22,15 @@ include $(CLEAR_VARS)
 
 emulator_camera_module_relative_path := hw
 emulator_camera_cflags := -fno-short-enums -DQEMU_HARDWARE
-emulator_camera_cflags += -Wno-unused-parameter -Wno-missing-field-initializers
+emulator_camera_cflags += \
+    -Wno-gnu-designator \
+    -Wno-missing-field-initializers \
+    -Wno-overloaded-virtual \
+    -Wno-sign-compare \
+    -Wno-unused-function \
+    -Wno-unused-parameter \
+    -Wno-unused-variable \
+
 emulator_camera_clang_flags := -Wno-c++11-narrowing
 emulator_camera_shared_libraries := \
     libbinder \
@@ -75,7 +83,6 @@ emulator_camera_src := \
 	Exif.cpp \
 	Thumbnail.cpp \
 	WorkerThread.cpp \
-
 
 # Emulated camera - goldfish / vbox_x86 build###################################
 

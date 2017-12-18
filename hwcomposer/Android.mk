@@ -32,7 +32,8 @@ emulator_hwcomposer_src_files := \
     hwcomposer.cpp
 
 emulator_hwcomposer_cflags += \
-    -DLOG_TAG=\"hwcomposer\"
+    -DLOG_TAG=\"hwcomposer\" \
+    -Wno-gnu-designator \
 
 emulator_hwcomposer_c_includes += \
     system/core/libsync \

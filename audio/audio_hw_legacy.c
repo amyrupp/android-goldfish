@@ -617,9 +617,6 @@ static int adev_dump(const audio_hw_device_t *dev, int fd)
 {
     struct generic_audio_device *adev = (struct generic_audio_device *)dev;
 
-    const size_t SIZE = 256;
-    char buffer[SIZE];
-
     dprintf(fd, "\nadev_dump:\n"
                 "\tfd: %d\n"
                 "\tmic_mute: %s\n"
