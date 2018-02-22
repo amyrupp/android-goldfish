@@ -1,0 +1,11 @@
+Verified+1: Weilun Du <wdu@google.com>
+Verified+1: Bo Hu <bohu@google.com>
+Code-Review+1: Weilun Du <wdu@google.com>
+Code-Review+2: Bo Hu <bohu@google.com>
+Autosubmit+1: Bo Hu <bohu@google.com>
+Presubmit-Verified+1: Treehugger Robot <treehugger-gerrit@google.com>
+Submitted-by: Treehugger Robot <treehugger-gerrit@google.com>
+Submitted-at: Thu, 22 Feb 2018 03:53:24 +0000
+Reviewed-on: https://android-review.googlesource.com/623368
+Project: device/generic/goldfish
+Branch: refs/heads/master
