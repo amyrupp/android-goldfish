@@ -24,7 +24,7 @@
 #define ALOGVV(...) ((void)0)
 #endif
 
-#include <utils/Log.h>
+#include <log/log.h>
 
 #include "../EmulatedFakeCamera2.h"
 #include "Sensor.h"
