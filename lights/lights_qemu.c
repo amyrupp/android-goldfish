@@ -29,7 +29,7 @@
 /* we connect with the emulator through the "hw-control" qemud service */
 #define  LIGHTS_SERVICE_NAME "hw-control"
 
-#include <cutils/log.h>
+#include <log/log.h>
 #include <stdint.h>
 #include <string.h>
 #include <unistd.h>

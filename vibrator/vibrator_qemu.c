@@ -17,7 +17,7 @@
 #include <errno.h>
 #include <stdlib.h>
 
-#include <cutils/log.h>
+#include <log/log.h>
 
 #define QEMU_HARDWARE
 #include "qemu.h"

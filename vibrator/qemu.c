@@ -19,7 +19,7 @@
  */
 #include "qemu.h"
 #define  LOG_TAG  "hardware-qemu"
-#include <cutils/log.h>
+#include <log/log.h>
 #include <cutils/properties.h>
 #include <cutils/sockets.h>
 #include <errno.h>
