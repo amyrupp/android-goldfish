@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "2cc453de_549774f7",
+        "filename": "tools/mk_combined_img.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 29,
+      "author": {
+        "id": 1336478
+      },
+      "writtenOn": "2018-07-20T08:39:07Z",
+      "side": 1,
+      "message": "should be `not line or line[0] \u003d\u003d \"#\"` if checking blank or commented lines",
+      "range": {
+        "startLine": 29,
+        "startChar": 11,
+        "endLine": 29,
+        "endChar": 34
+      },
+      "revId": "5c497f837a493920d4cf40a2126452423b10058c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
