@@ -1,0 +1,13 @@
+Autosubmit+1: Andy Yu <chingtangyu@google.com>
+Autosubmit+1: Isaac Chen <ycchen@google.com>
+Verified+1: Isaac Chen <ycchen@google.com>
+Verified+1: Andy Yu <chingtangyu@google.com>
+Code-Review+1: Isaac Chen <ycchen@google.com>
+Code-Review+2: Bo Hu <bohu@google.com>
+Code-Review+2: SzuWei Lin <szuweilin@google.com>
+Presubmit-Verified+1: Treehugger Robot <treehugger-gerrit@google.com>
+Submitted-by: Treehugger Robot <treehugger-gerrit@google.com>
+Submitted-at: Tue, 24 Jul 2018 07:34:50 +0000
+Reviewed-on: https://android-review.googlesource.com/719235
+Project: device/generic/goldfish
+Branch: refs/heads/master
