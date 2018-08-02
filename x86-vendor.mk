@@ -1,4 +1,10 @@
 
+# Enable system.img secure boot via AVB.
+# See https://android.googlesource.com/platform/external/avb/+/master/README.md#Build-System-Integration
+# For docs on this feature.
+BOARD_AVB_ENABLE := true
+BOARD_BOOTIMAGE_PARTITION_SIZE :=  0x02000000
+
 PRODUCT_PROPERTY_OVERRIDES += \
        vendor.rild.libpath=/vendor/lib/libreference-ril.so
 
