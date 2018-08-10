@@ -22,6 +22,30 @@
       "revId": "78719afed265b676dedad0569fe6f9c538228883",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "df39daf2_1751f107",
+        "filename": "tools/mk_qemu_image.sh",
+        "patchSetId": 1
+      },
+      "lineNbr": 22,
+      "author": {
+        "id": 1139803
+      },
+      "writtenOn": "2018-08-10T05:52:03Z",
+      "side": 1,
+      "message": "\u003e Mac doesn\u0027t do quite the right thing.\n\nWe found \"mktemp -t\" behave differently on Linux and Mac. But since we don\u0027t really care if the actual name is \"unsparse_image.UNIQUE\" or \"unsparse_image.XXXXXX.UNIQUE\" so we chose to simplify the code here.",
+      "parentUuid": "f6718616_9ba075c2",
+      "range": {
+        "startLine": 22,
+        "startChar": 10,
+        "endLine": 22,
+        "endChar": 41
+      },
+      "revId": "78719afed265b676dedad0569fe6f9c538228883",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
     }
   ]
 }
