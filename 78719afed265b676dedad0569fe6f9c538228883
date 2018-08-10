@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "f6718616_9ba075c2",
+        "filename": "tools/mk_qemu_image.sh",
+        "patchSetId": 1
+      },
+      "lineNbr": 22,
+      "author": {
+        "id": 1042828
+      },
+      "writtenOn": "2018-08-10T05:08:49Z",
+      "side": 1,
+      "message": "AFAICT on my Mac, it doesn\u0027t do quite the right thing. The six X\u0027s are not replaced; the string including the Xs is prepended to a random string. It\u0027s probably better to use the version that tries it the Linux way, and if that fails, does it the Mac way. But as you said, this is probably good enough.\n\nMy main concern is that this works well enough on the build server, so that we can tell if there are other build breaks. The build break is currently interfering with other development.\n\nIt should presumably work on my Macbook, too. But I won\u0027t actually build or use it there.",
+      "range": {
+        "startLine": 22,
+        "startChar": 10,
+        "endLine": 22,
+        "endChar": 41
+      },
+      "revId": "78719afed265b676dedad0569fe6f9c538228883",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
