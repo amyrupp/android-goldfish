@@ -1,0 +1,9 @@
+Verified+1: Anton Hansson <hansson@google.com>
+Code-Review+2: Nandana Dutt <nandana@google.com>
+Code-Review+2: Bo Hu <bohu@google.com>
+Presubmit-Verified+1: Treehugger Robot <treehugger-gerrit@google.com>
+Submitted-by: Anton Hansson <hansson@google.com>
+Submitted-at: Wed, 22 Aug 2018 14:13:11 +0000
+Reviewed-on: https://android-review.googlesource.com/736221
+Project: device/generic/goldfish
+Branch: refs/heads/master
