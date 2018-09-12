@@ -1,0 +1,96 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "8d0a572a_01864d46",
+        "filename": "tools/mk_verified_boot_params.sh",
+        "patchSetId": 2
+      },
+      "lineNbr": 59,
+      "author": {
+        "id": 1056365
+      },
+      "writtenOn": "2018-09-12T20:13:52Z",
+      "side": 1,
+      "message": "nit: these variables can be marked as readonly",
+      "range": {
+        "startLine": 59,
+        "startChar": 0,
+        "endLine": 59,
+        "endChar": 7
+      },
+      "revId": "e673551eefab75e2c0d8bff08cdc7481506c48ad",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "8f6ddff0_5d02c857",
+        "filename": "tools/mk_verified_boot_params.sh",
+        "patchSetId": 2
+      },
+      "lineNbr": 60,
+      "author": {
+        "id": 1056365
+      },
+      "writtenOn": "2018-09-12T20:13:52Z",
+      "side": 1,
+      "message": "Not sure if https://android-review.googlesource.com/c/platform/build/+/745691 affects all the emulator targets. But if so, vbmeta.img will not contain the kernel command line from system.img, because the latter has been set up as a chained partition. I think it\u0027d be more safe to parse from system.img instead (since we have system-as-root enabled).",
+      "range": {
+        "startLine": 60,
+        "startChar": 7,
+        "endLine": 60,
+        "endChar": 26
+      },
+      "revId": "e673551eefab75e2c0d8bff08cdc7481506c48ad",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "71cdbfd4_3515e1ee",
+        "filename": "tools/mk_verified_boot_params.sh",
+        "patchSetId": 2
+      },
+      "lineNbr": 73,
+      "author": {
+        "id": 1056365
+      },
+      "writtenOn": "2018-09-12T20:13:52Z",
+      "side": 1,
+      "message": "There\u0027re actually two \"Kernel Cmdline\" lines in your example output (L41 and L44). Is it safe to expect the dm strings always come first?",
+      "range": {
+        "startLine": 73,
+        "startChar": 53,
+        "endLine": 73,
+        "endChar": 60
+      },
+      "revId": "e673551eefab75e2c0d8bff08cdc7481506c48ad",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "bab842a0_8d63df20",
+        "filename": "tools/mk_verified_boot_params.sh",
+        "patchSetId": 2
+      },
+      "lineNbr": 134,
+      "author": {
+        "id": 1056365
+      },
+      "writtenOn": "2018-09-12T20:13:52Z",
+      "side": 1,
+      "message": "nit: typo",
+      "range": {
+        "startLine": 134,
+        "startChar": 48,
+        "endLine": 134,
+        "endChar": 57
+      },
+      "revId": "e673551eefab75e2c0d8bff08cdc7481506c48ad",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
