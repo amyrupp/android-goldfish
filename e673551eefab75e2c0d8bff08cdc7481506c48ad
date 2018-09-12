@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "7d4fd481_5dd7328a",
+        "filename": "tools/mk_verified_boot_params.sh",
+        "patchSetId": 2
+      },
+      "lineNbr": 59,
+      "author": {
+        "id": 1342319
+      },
+      "writtenOn": "2018-09-12T20:59:37Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "8d0a572a_01864d46",
+      "range": {
+        "startLine": 59,
+        "startChar": 0,
+        "endLine": 59,
+        "endChar": 7
+      },
+      "revId": "e673551eefab75e2c0d8bff08cdc7481506c48ad",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "8f6ddff0_5d02c857",
         "filename": "tools/mk_verified_boot_params.sh",
         "patchSetId": 2
@@ -45,6 +69,30 @@
       "revId": "e673551eefab75e2c0d8bff08cdc7481506c48ad",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "77d6e363_2a25aff2",
+        "filename": "tools/mk_verified_boot_params.sh",
+        "patchSetId": 2
+      },
+      "lineNbr": 60,
+      "author": {
+        "id": 1342319
+      },
+      "writtenOn": "2018-09-12T20:59:37Z",
+      "side": 1,
+      "message": "Yes, I discovered this is the case in my testing but thanks for pointing it out.  I think that once \"avbtool calc_kernel_cmdline\" is ready we can use it with vbmeta.img as it\u0027s supposed to follow the chained partitions but it\u0027s not available yet.",
+      "parentUuid": "8f6ddff0_5d02c857",
+      "range": {
+        "startLine": 60,
+        "startChar": 7,
+        "endLine": 60,
+        "endChar": 26
+      },
+      "revId": "e673551eefab75e2c0d8bff08cdc7481506c48ad",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     },
     {
       "key": {
@@ -71,6 +119,30 @@
     },
     {
       "key": {
+        "uuid": "100b03c4_628e2034",
+        "filename": "tools/mk_verified_boot_params.sh",
+        "patchSetId": 2
+      },
+      "lineNbr": 73,
+      "author": {
+        "id": 1342319
+      },
+      "writtenOn": "2018-09-12T20:59:37Z",
+      "side": 1,
+      "message": "I strengthened the match to handle the case of the \"Kernel Cmdline:\" being swapped.  It won\u0027t handle a case where there are multiple \"Kernel Cmdline:  \u0027dm\u003d...\", but as the script is currently using system.img, it should be ok for the short term.",
+      "parentUuid": "71cdbfd4_3515e1ee",
+      "range": {
+        "startLine": 73,
+        "startChar": 53,
+        "endLine": 73,
+        "endChar": 60
+      },
+      "revId": "e673551eefab75e2c0d8bff08cdc7481506c48ad",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "bab842a0_8d63df20",
         "filename": "tools/mk_verified_boot_params.sh",
         "patchSetId": 2
@@ -91,6 +163,30 @@
       "revId": "e673551eefab75e2c0d8bff08cdc7481506c48ad",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "88d2d021_c47c0c80",
+        "filename": "tools/mk_verified_boot_params.sh",
+        "patchSetId": 2
+      },
+      "lineNbr": 134,
+      "author": {
+        "id": 1342319
+      },
+      "writtenOn": "2018-09-12T20:59:37Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "bab842a0_8d63df20",
+      "range": {
+        "startLine": 134,
+        "startChar": 48,
+        "endLine": 134,
+        "endChar": 57
+      },
+      "revId": "e673551eefab75e2c0d8bff08cdc7481506c48ad",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
