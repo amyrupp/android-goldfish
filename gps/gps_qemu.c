@@ -71,7 +71,6 @@ static int
 nmea_tokenizer_init( NmeaTokenizer*  t, const char*  p, const char*  end )
 {
     int    count = 0;
-    char*  q;
 
     // the initial '$' is optional
     if (p < end && p[0] == '$')
@@ -154,7 +153,6 @@ Fail:
 static double
 str2float( const char*  p, const char*  end )
 {
-    int   result = 0;
     int   len    = end - p;
     char  temp[16];
 
@@ -366,7 +364,6 @@ nmea_reader_update_altitude( NmeaReader* r,
                              Token altitude,
                              Token __unused units )
 {
-    double  alt;
     Token   tok = altitude;
 
     if (tok.p >= tok.end)
@@ -382,7 +379,6 @@ static int
 nmea_reader_update_bearing( NmeaReader*  r,
                             Token        bearing )
 {
-    double  alt;
     Token   tok = bearing;
 
     if (tok.p >= tok.end)
@@ -398,7 +394,6 @@ static int
 nmea_reader_update_speed( NmeaReader*  r,
                           Token        speed )
 {
-    double  alt;
     Token   tok = speed;
 
     if (tok.p >= tok.end)
@@ -738,7 +733,7 @@ gps_state_thread( void*  arg )
 
                 if (fd == control_fd)
                 {
-                    char  cmd = 255;
+                    char  cmd = -1;
                     int   ret;
                     D("gps control fd event");
                     do {
