@@ -27,6 +27,8 @@ static int qemud_fd;
 
 static void power_qemu_init(struct power_module *module)
 {
+    (void)module;
+
     qemud_fd = qemud_channel_open("hw-control");
 
     if (qemud_fd < 0)
@@ -35,6 +37,7 @@ static void power_qemu_init(struct power_module *module)
 
 static void power_qemu_set_interactive(struct power_module *module, int on)
 {
+    (void)module;
     int r;
 
     r = qemud_channel_send(qemud_fd, on ? "power:screen_state:wake"
