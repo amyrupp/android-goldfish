@@ -41,6 +41,10 @@
 
 #define  GPS_DEBUG  0
 
+#ifdef D
+#undef D
+#endif
+
 #if GPS_DEBUG
 #  define  D(...)   ALOGD(__VA_ARGS__)
 #else
