@@ -53,7 +53,6 @@ namespace android {
 
 const int64_t USEC = 1000LL;
 const int64_t MSEC = USEC * 1000LL;
-const int64_t SEC = MSEC * 1000LL;
 
 const int32_t EmulatedQemuCamera3::kAvailableFormats[] = {
     HAL_PIXEL_FORMAT_BLOB,
@@ -1143,7 +1142,6 @@ status_t EmulatedQemuCamera3::constructStaticInfo() {
                 &minFocusDistance, 1);
 
         // (fixed focus)
-        const float hyperFocalDistance = 0.0;
         ADD_STATIC_ENTRY(ANDROID_LENS_INFO_HYPERFOCAL_DISTANCE,
                 &minFocusDistance, 1);
 
@@ -1612,8 +1610,6 @@ status_t EmulatedQemuCamera3::process3A(CameraMetadata &settings) {
      * Extract top-level 3A controls
      */
     status_t res;
-
-    bool facePriority = false;
 
     camera_metadata_entry e;
 
