@@ -1,0 +1,8 @@
+Code-Review+2: Bo Hu <bohu@google.com>
+Verified+1: Matt Wachowski <mattwach@google.com>
+Presubmit-Verified+1: Treehugger Robot <treehugger-gerrit@google.com>
+Submitted-by: Matt Wachowski <mattwach@google.com>
+Submitted-at: Wed, 26 Sep 2018 17:15:10 +0000
+Reviewed-on: https://android-review.googlesource.com/754010
+Project: device/generic/goldfish
+Branch: refs/heads/master
