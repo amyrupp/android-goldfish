@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "1dfd66ff_d20e6f71",
+        "filename": "sepolicy/common/goldfish_setup.te",
+        "patchSetId": 1
+      },
+      "lineNbr": 34,
+      "author": {
+        "id": 1208973
+      },
+      "writtenOn": "2018-10-02T15:27:35Z",
+      "side": 1,
+      "message": "rx_file_perms",
+      "revId": "8a034925cfa8933aaac0af3390383da88060b918",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
