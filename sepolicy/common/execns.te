@@ -6,7 +6,7 @@ init_daemon_domain(execns)
 
 allow execns varrun_file:dir search;
 allow execns varrun_file:file r_file_perms;
-allow execns self:capability { sys_admin setuid setgid };
+allow execns self:capability { sys_admin setuid setgid net_admin net_raw };
 allow execns nsfs:file { open read };
 
 #Allow execns itself to be run by init in its own domain
@@ -25,3 +25,10 @@ domain_auto_trans(execns, hostapd_nohidl_exec, hostapd_nohidl);
 allow execns createns:file read;
 allow execns createns:dir search;
 allow execns createns:lnk_file read;
+allow execns hal_wifi_hostapd_default_exec:file execute_no_trans;
+allow execns self:netlink_route_socket { create setopt bind getattr read write nlmsg_write };
+allow execns self:netlink_generic_socket { create setopt bind getattr read write };
+allow execns self:udp_socket create_socket_perms;
+allowxperm execns self:udp_socket ioctl { SIOCGIFHWADDR SIOCGIFFLAGS SIOCGIFINDEX };
+allow execns self:packet_socket { create setopt };
+allow execns sysfs_net:dir search;
