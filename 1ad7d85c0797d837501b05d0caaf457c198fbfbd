@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "3045a722_d6524a09",
+        "filename": "sepolicy/common/execns.te",
+        "patchSetId": 1
+      },
+      "lineNbr": 9,
+      "author": {
+        "id": 1003966
+      },
+      "writtenOn": "2018-10-03T03:55:57Z",
+      "side": 1,
+      "message": "this capability is one that we\u0027ve been trying (so far unsuccessfully) to keep only in the hands of netd and nobody else.",
+      "range": {
+        "startLine": 9,
+        "startChar": 55,
+        "endLine": 9,
+        "endChar": 64
+      },
+      "revId": "1ad7d85c0797d837501b05d0caaf457c198fbfbd",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
