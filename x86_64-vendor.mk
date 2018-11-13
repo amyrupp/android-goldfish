@@ -1,3 +1,5 @@
+PRODUCT_PACKAGES += \
+    vulkan.ranchu \
 
 PRODUCT_PROPERTY_OVERRIDES += \
        vendor.rild.libpath=/vendor/lib64/libgoldfish-ril.so
