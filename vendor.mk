@@ -17,6 +17,12 @@
 # This file is to configure vendor/data partitions of emulator-related products
 #
 
+# Host modules
+HOST_PACKAGES += \
+    libEGL_swiftshader \
+    libGLESv1_CM_swiftshader \
+    libGLESv2_swiftshader \
+
 # Device modules
 PRODUCT_PACKAGES += \
     vulkan.ranchu \
