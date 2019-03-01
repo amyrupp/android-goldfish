@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "26bbcdec_c2d846fd",
+        "filename": "kernel-tests/goldfish_kernel_tests_x86_64.mk",
+        "patchSetId": 1
+      },
+      "lineNbr": 116,
+      "author": {
+        "id": 1278660
+      },
+      "writtenOn": "2019-03-01T01:13:14Z",
+      "side": 1,
+      "message": "core-oj core-libart conscrypt okhttp bouncycastle apache-xml",
+      "range": {
+        "startLine": 116,
+        "startChar": 7,
+        "endLine": 116,
+        "endChar": 23
+      },
+      "revId": "1c91b10fa0f40f7f60b2ec96039bfbf881c15313",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
