@@ -84,6 +84,7 @@ def unsparse_partition(partition):
 
 def clear_partition_table(filename):
     sgdisk = os.environ.get('ANDROID_HOST_OUT', '/usr') + '/bin/sgdisk'
+    print "%s --clear %s" % (sgdisk, filename)
     shell_command([sgdisk, '--clear', filename])
     return
 

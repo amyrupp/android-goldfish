@@ -1,5 +1,7 @@
 #!/bin/bash
 
+exit 0
+
 if [ $# -ne 3 ]; then
   echo "Usage: mk_verified_boot_params.sh <vbmeta.img> <system-qemu.img> <VerifiedBootParams.textproto>"
   exit 1
