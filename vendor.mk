@@ -127,6 +127,13 @@ PRODUCT_PACKAGES += \
 	netmgr \
 	wpa_supplicant \
 
+# recovery image related
+ifneq ($(TARGET_NO_RECOVERY),true)
+PRODUCT_COPY_FILES += \
+    device/generic/goldfish/init.recovery.ranchu.rc:recovery/root/init.recovery.ranchu.rc \
+    device/generic/goldfish/ueventd.ranchu.rc:recovery/root/ueventd.ranchu.rc
+endif
+
 # Needed for /system/priv-app/SdkSetup/SdkSetup.apk to pass CTS android.permission2.cts.PrivappPermissionsTest.
 PRODUCT_COPY_FILES += \
     device/generic/goldfish/data/etc/permissions/privapp-permissions-goldfish.xml:$(TARGET_COPY_OUT_SYSTEM)/etc/permissions/privapp-permissions-goldfish.xml
