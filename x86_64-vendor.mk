@@ -13,3 +13,9 @@ PRODUCT_COPY_FILES += \
 
 PRODUCT_SHIPPING_API_LEVEL := 28
 TARGET_USES_MKE2FS := true
+
+# recovery image related
+ifneq ($(TARGET_NO_RECOVERY),true)
+PRODUCT_COPY_FILES += \
+    prebuilts/qemu-kernel/x86_64/4.14/kernel-qemu2:kernel
+endif
