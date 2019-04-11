@@ -49,6 +49,7 @@ PRODUCT_PACKAGES += \
     audio.primary.goldfish_legacy \
     power.goldfish \
     power.ranchu \
+    thermal \
     fingerprint.ranchu \
     sensors.ranchu \
     android.hardware.graphics.composer@2.1-impl \
@@ -105,6 +106,10 @@ PRODUCT_PACKAGES += \
     android.hardware.power@1.1-service.ranchu \
 
 PRODUCT_PROPERTY_OVERRIDES += ro.hardware.power=ranchu
+
+PRODUCT_PACKAGES += \
+    android.hardware.thermal@1.1-service.ranchu \
+PRODUCT_PROPERTY_OVERRIDES += ro.hardware.thermal=ranchu
 
 PRODUCT_PROPERTY_OVERRIDES += persist.sys.zram_enabled=1 \
 
