@@ -1,0 +1,106 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "0970dcc8_20024e85",
+        "filename": "bootcontrol/Android.mk",
+        "patchSetId": 18
+      },
+      "lineNbr": 1,
+      "author": {
+        "id": 1342319
+      },
+      "writtenOn": "2019-04-16T17:42:28Z",
+      "side": 1,
+      "message": "Add a comment that summarizes what is happening?",
+      "revId": "45725276cd8633fbfba2dd9a58c92390db9b9f08",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "b4c0d4b1_0055f811",
+        "filename": "bootcontrol/Android.mk",
+        "patchSetId": 18
+      },
+      "lineNbr": 2,
+      "author": {
+        "id": 1342319
+      },
+      "writtenOn": "2019-04-16T17:42:28Z",
+      "side": 1,
+      "message": "Indent?",
+      "revId": "45725276cd8633fbfba2dd9a58c92390db9b9f08",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "dd4ec87b_b27934c7",
+        "filename": "bootcontrol/bootcontrol.cpp",
+        "patchSetId": 18
+      },
+      "lineNbr": 101,
+      "author": {
+        "id": 1342319
+      },
+      "writtenOn": "2019-04-16T17:42:28Z",
+      "side": 1,
+      "message": "return slot \u003d\u003d 0;\n\nwould be equivalent.",
+      "revId": "45725276cd8633fbfba2dd9a58c92390db9b9f08",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "bc81262c_ac4c79ca",
+        "filename": "fstab.ranchu.initrd.arm",
+        "patchSetId": 18
+      },
+      "lineNbr": 3,
+      "author": {
+        "id": 1342319
+      },
+      "writtenOn": "2019-04-16T17:42:28Z",
+      "side": 1,
+      "message": "Why does fstab.ranchu.initrd have avb\u003dvbmeta but not this one?",
+      "revId": "45725276cd8633fbfba2dd9a58c92390db9b9f08",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "8784ec31_9b908726",
+        "filename": "manifest-arm.xml",
+        "patchSetId": 18
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1342319
+      },
+      "writtenOn": "2019-04-16T17:42:28Z",
+      "side": 1,
+      "message": "Is this file identical to manifest.xml?  If so, why do they currently both exist?",
+      "revId": "45725276cd8633fbfba2dd9a58c92390db9b9f08",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "316d147c_cf670714",
+        "filename": "tools/mk_vbmeta_boot_params.sh",
+        "patchSetId": 18
+      },
+      "lineNbr": 36,
+      "author": {
+        "id": 1342319
+      },
+      "writtenOn": "2019-04-16T17:42:28Z",
+      "side": 1,
+      "message": "Does this change require the emulator binary to change?  If not, you might be able to leave this at \"1\".",
+      "revId": "45725276cd8633fbfba2dd9a58c92390db9b9f08",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
