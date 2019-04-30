@@ -19,6 +19,24 @@
     },
     {
       "key": {
+        "uuid": "7a497767_b6fdb794",
+        "filename": "bootcontrol/Android.mk",
+        "patchSetId": 18
+      },
+      "lineNbr": 1,
+      "author": {
+        "id": 1046320
+      },
+      "writtenOn": "2019-04-30T04:15:31Z",
+      "side": 1,
+      "message": "Ack\nthe dummy module was needed to support A/B device;\n(because OTA_UPDATER  was required to be true)\nbut now, it is not required so I am abandoning this module",
+      "parentUuid": "0970dcc8_20024e85",
+      "revId": "45725276cd8633fbfba2dd9a58c92390db9b9f08",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "b4c0d4b1_0055f811",
         "filename": "bootcontrol/Android.mk",
         "patchSetId": 18
@@ -33,6 +51,24 @@
       "revId": "45725276cd8633fbfba2dd9a58c92390db9b9f08",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "2eee395e_01657a2f",
+        "filename": "bootcontrol/Android.mk",
+        "patchSetId": 18
+      },
+      "lineNbr": 2,
+      "author": {
+        "id": 1046320
+      },
+      "writtenOn": "2019-04-30T04:15:31Z",
+      "side": 1,
+      "message": "Ack",
+      "parentUuid": "b4c0d4b1_0055f811",
+      "revId": "45725276cd8633fbfba2dd9a58c92390db9b9f08",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     },
     {
       "key": {
@@ -70,6 +106,24 @@
     },
     {
       "key": {
+        "uuid": "34e9bc57_94201234",
+        "filename": "fstab.ranchu.initrd.arm",
+        "patchSetId": 18
+      },
+      "lineNbr": 3,
+      "author": {
+        "id": 1046320
+      },
+      "writtenOn": "2019-04-30T04:15:31Z",
+      "side": 1,
+      "message": "arm is still using 4.4 and it cannot work with avb\u003dvbmeta;\nlater on, we should use 4.14 and make the corresponding change",
+      "parentUuid": "bc81262c_ac4c79ca",
+      "revId": "45725276cd8633fbfba2dd9a58c92390db9b9f08",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "8784ec31_9b908726",
         "filename": "manifest-arm.xml",
         "patchSetId": 18
@@ -87,6 +141,24 @@
     },
     {
       "key": {
+        "uuid": "dda00ed7_56899b73",
+        "filename": "manifest-arm.xml",
+        "patchSetId": 18
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1046320
+      },
+      "writtenOn": "2019-04-30T04:15:31Z",
+      "side": 1,
+      "message": "not exactly the same,",
+      "parentUuid": "8784ec31_9b908726",
+      "revId": "45725276cd8633fbfba2dd9a58c92390db9b9f08",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "316d147c_cf670714",
         "filename": "tools/mk_vbmeta_boot_params.sh",
         "patchSetId": 18
@@ -98,6 +170,24 @@
       "writtenOn": "2019-04-16T17:42:28Z",
       "side": 1,
       "message": "Does this change require the emulator binary to change?  If not, you might be able to leave this at \"1\".",
+      "revId": "45725276cd8633fbfba2dd9a58c92390db9b9f08",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "6b0d76ca_8e8a6d67",
+        "filename": "tools/mk_vbmeta_boot_params.sh",
+        "patchSetId": 18
+      },
+      "lineNbr": 36,
+      "author": {
+        "id": 1046320
+      },
+      "writtenOn": "2019-04-30T04:15:31Z",
+      "side": 1,
+      "message": "if it is 1, the old emulator will think it is still able to boot it; \nalso I am removing the dm\u003d\"\", so it has to be bumped to 2.\n\nemulator side change is here:\n\nhttps://android-review.googlesource.com/c/platform/external/qemu/+/927316",
+      "parentUuid": "316d147c_cf670714",
       "revId": "45725276cd8633fbfba2dd9a58c92390db9b9f08",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
