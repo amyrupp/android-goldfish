@@ -159,6 +159,24 @@
     },
     {
       "key": {
+        "uuid": "f9cecf90_08d0e67e",
+        "filename": "manifest-arm.xml",
+        "patchSetId": 18
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1342319
+      },
+      "writtenOn": "2019-04-30T17:16:39Z",
+      "side": 1,
+      "message": "I ran \n\ndiff manifest.xml manifest-arm.xml\n\nand they are exactly identical.  It seems that having to keep these two files updated together is error-prone.  Is there a reason to have them both?",
+      "parentUuid": "dda00ed7_56899b73",
+      "revId": "45725276cd8633fbfba2dd9a58c92390db9b9f08",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "316d147c_cf670714",
         "filename": "tools/mk_vbmeta_boot_params.sh",
         "patchSetId": 18
