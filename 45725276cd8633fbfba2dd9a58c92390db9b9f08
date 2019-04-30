@@ -177,6 +177,24 @@
     },
     {
       "key": {
+        "uuid": "63d815ad_8d66c2e8",
+        "filename": "manifest-arm.xml",
+        "patchSetId": 18
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1046320
+      },
+      "writtenOn": "2019-04-30T23:55:55Z",
+      "side": 1,
+      "message": "you are right:\nhttps://googleplex-android-review.git.corp.google.com/c/device/generic/goldfish/+/5918405\nmade them identical",
+      "parentUuid": "f9cecf90_08d0e67e",
+      "revId": "45725276cd8633fbfba2dd9a58c92390db9b9f08",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "316d147c_cf670714",
         "filename": "tools/mk_vbmeta_boot_params.sh",
         "patchSetId": 18
