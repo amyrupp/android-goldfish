@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "3068b86d_7c7c08b3",
+        "filename": "tools/mk_combined_img.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 20,
+      "author": {
+        "id": 1081223
+      },
+      "writtenOn": "2019-05-26T20:22:42Z",
+      "side": 0,
+      "message": "the result wasn\u0027t used, so I removed the unused variable",
+      "range": {
+        "startLine": 20,
+        "startChar": 4,
+        "endLine": 20,
+        "endChar": 13
+      },
+      "revId": "a1086224965f6c6961fc882b689472185054ea22",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}

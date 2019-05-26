@@ -1,0 +1,96 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "505ef735_867afe00",
+        "filename": "tools/mk_combined_img.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 11,
+      "author": {
+        "id": 1081223
+      },
+      "writtenOn": "2019-05-26T20:22:42Z",
+      "side": 1,
+      "message": "sorted and cleaned up\n\nAlso added 2 spaces between function definitions ( python standard )",
+      "range": {
+        "startLine": 3,
+        "startChar": 0,
+        "endLine": 11,
+        "endChar": 28
+      },
+      "revId": "2d02f0b6771a43c033789289dd48ef17da561db5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "20ab7b76_04d43efd",
+        "filename": "tools/mk_combined_img.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 41,
+      "author": {
+        "id": 1081223
+      },
+      "writtenOn": "2019-05-26T20:22:42Z",
+      "side": 1,
+      "message": "is this needed? param is never used",
+      "range": {
+        "startLine": 39,
+        "startChar": 0,
+        "endLine": 41,
+        "endChar": 49
+      },
+      "revId": "2d02f0b6771a43c033789289dd48ef17da561db5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "41de8884_81c2d7f1",
+        "filename": "tools/mk_combined_img.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 65,
+      "author": {
+        "id": 1081223
+      },
+      "writtenOn": "2019-05-26T20:22:42Z",
+      "side": 1,
+      "message": "partition doesn\u0027t exist, so I changed it to partition_info",
+      "range": {
+        "startLine": 65,
+        "startChar": 54,
+        "endLine": 65,
+        "endChar": 68
+      },
+      "revId": "2d02f0b6771a43c033789289dd48ef17da561db5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "09f452bb_fa43a631",
+        "filename": "tools/mk_combined_img.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 172,
+      "author": {
+        "id": 1081223
+      },
+      "writtenOn": "2019-05-26T20:22:42Z",
+      "side": 1,
+      "message": "py3 reports decimals there ( ex 1.0 ), so I had to cast to integer",
+      "range": {
+        "startLine": 172,
+        "startChar": 13,
+        "endLine": 172,
+        "endChar": 17
+      },
+      "revId": "2d02f0b6771a43c033789289dd48ef17da561db5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
