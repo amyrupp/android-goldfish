@@ -1,0 +1,7 @@
+Code-Review+2: Jeffrey Vander Stoep <jeffv@google.com>
+Presubmit-Verified+1: Treehugger Robot <treehugger-gerrit@google.com>
+Submitted-by: Treehugger Robot <treehugger-gerrit@google.com>
+Submitted-at: Mon, 10 Jun 2019 18:20:45 +0000
+Reviewed-on: https://android-review.googlesource.com/c/device/generic/goldfish/+/977549
+Project: device/generic/goldfish
+Branch: refs/heads/master
