@@ -1,0 +1,7 @@
+Presubmit-Verified+1: Treehugger Robot <treehugger-gerrit@google.com>
+Code-Review+2: Bo Hu <bohu@google.com>
+Submitted-by: Bo Hu <bohu@google.com>
+Submitted-at: Sun, 16 Jun 2019 16:29:57 +0000
+Reviewed-on: https://android-review.googlesource.com/c/device/generic/goldfish/+/979789
+Project: device/generic/goldfish
+Branch: refs/heads/master
