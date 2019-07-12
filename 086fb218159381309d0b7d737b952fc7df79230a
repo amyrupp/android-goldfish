@@ -2,6 +2,52 @@
   "comments": [
     {
       "key": {
+        "uuid": "ac982a3e_255a17bb",
+        "filename": "tools/Android.mk",
+        "patchSetId": 3
+      },
+      "lineNbr": 28,
+      "author": {
+        "id": 1056365
+      },
+      "writtenOn": "2019-07-12T18:07:49Z",
+      "side": 1,
+      "message": "Is this just a working dir that\u0027s specific to EMULATOR_PACKAGE_TARGET (i.e. no one else will write here, and we don\u0027t want this dir other than building EMULATOR_PACKAGE_TARGET)? If so, define the var private to the rule, and use intermediate dir, e.g.\n\n$(EMULATOR_PACKAGE_TARGET): PRIVATE_PACKAGE_SOURCE :\u003d $(call intermediates-dir-for,PACKAGING,emulator_package_target)",
+      "range": {
+        "startLine": 28,
+        "startChar": 27,
+        "endLine": 28,
+        "endChar": 50
+      },
+      "revId": "086fb218159381309d0b7d737b952fc7df79230a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "e38c7621_606d81da",
+        "filename": "tools/Android.mk",
+        "patchSetId": 3
+      },
+      "lineNbr": 31,
+      "author": {
+        "id": 1056365
+      },
+      "writtenOn": "2019-07-12T18:07:49Z",
+      "side": 1,
+      "message": "nit: tab -\u003e space",
+      "range": {
+        "startLine": 31,
+        "startChar": 0,
+        "endLine": 31,
+        "endChar": 1
+      },
+      "revId": "086fb218159381309d0b7d737b952fc7df79230a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "c180a3b6_95c8b5ff",
         "filename": "tools/Android.mk",
         "patchSetId": 3
@@ -18,6 +64,121 @@
         "startChar": 0,
         "endLine": 34,
         "endChar": 5
+      },
+      "revId": "086fb218159381309d0b7d737b952fc7df79230a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "b94ba7d2_25872f6c",
+        "filename": "tools/Android.mk",
+        "patchSetId": 3
+      },
+      "lineNbr": 66,
+      "author": {
+        "id": 1056365
+      },
+      "writtenOn": "2019-07-12T18:07:49Z",
+      "side": 1,
+      "message": "rm -rf $@ $(EMULATOR_PACKAGE_SOURCE)",
+      "range": {
+        "startLine": 66,
+        "startChar": 9,
+        "endLine": 66,
+        "endChar": 14
+      },
+      "revId": "086fb218159381309d0b7d737b952fc7df79230a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "c8371cc3_4b4e137f",
+        "filename": "tools/Android.mk",
+        "patchSetId": 3
+      },
+      "lineNbr": 67,
+      "author": {
+        "id": 1056365
+      },
+      "writtenOn": "2019-07-12T18:07:49Z",
+      "side": 1,
+      "message": "nit: These $(hide)s are no-op nowadays. Just remove them since this is new code.",
+      "range": {
+        "startLine": 67,
+        "startChar": 1,
+        "endLine": 67,
+        "endChar": 8
+      },
+      "revId": "086fb218159381309d0b7d737b952fc7df79230a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "c6279057_0b8baa40",
+        "filename": "tools/Android.mk",
+        "patchSetId": 3
+      },
+      "lineNbr": 68,
+      "author": {
+        "id": 1056365
+      },
+      "writtenOn": "2019-07-12T18:07:49Z",
+      "side": 1,
+      "message": "Use `\u0026\u0026` to assert the result for each cp, and append `\u0026\u0026 true` to the end (e.g. see https://android.googlesource.com/platform/build/+/refs/heads/master/core/Makefile#1941)",
+      "range": {
+        "startLine": 68,
+        "startChar": 116,
+        "endLine": 68,
+        "endChar": 117
+      },
+      "revId": "086fb218159381309d0b7d737b952fc7df79230a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "6e97b536_d3db8326",
+        "filename": "tools/Android.mk",
+        "patchSetId": 3
+      },
+      "lineNbr": 69,
+      "author": {
+        "id": 1056365
+      },
+      "writtenOn": "2019-07-12T18:07:49Z",
+      "side": 1,
+      "message": "Makefile is moving away from ACP. Use plain `cp` (e.g. https://android-review.googlesource.com/c/platform/build/+/971925)",
+      "range": {
+        "startLine": 69,
+        "startChar": 10,
+        "endLine": 69,
+        "endChar": 16
+      },
+      "revId": "086fb218159381309d0b7d737b952fc7df79230a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "21d97bee_be8e008b",
+        "filename": "tools/Android.mk",
+        "patchSetId": 3
+      },
+      "lineNbr": 73,
+      "author": {
+        "id": 1056365
+      },
+      "writtenOn": "2019-07-12T18:07:49Z",
+      "side": 1,
+      "message": "Declare dependency on AVBTOOL",
+      "range": {
+        "startLine": 73,
+        "startChar": 12,
+        "endLine": 73,
+        "endChar": 19
       },
       "revId": "086fb218159381309d0b7d737b952fc7df79230a",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
