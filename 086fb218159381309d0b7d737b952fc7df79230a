@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "c180a3b6_95c8b5ff",
+        "filename": "tools/Android.mk",
+        "patchSetId": 3
+      },
+      "lineNbr": 34,
+      "author": {
+        "id": 1046320
+      },
+      "writtenOn": "2019-07-12T15:36:06Z",
+      "side": 1,
+      "message": "if it is sdk_g* targets, they need to use the device/generic/goldfish/data/etc/google/",
+      "range": {
+        "startLine": 30,
+        "startChar": 0,
+        "endLine": 34,
+        "endChar": 5
+      },
+      "revId": "086fb218159381309d0b7d737b952fc7df79230a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
