@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "d5e8b3d3_ee104eb9",
+        "filename": "tools/mk_combined_img.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 180,
+      "author": {
+        "id": 1056365
+      },
+      "writtenOn": "2019-07-15T20:12:49Z",
+      "side": 1,
+      "message": "//\n\n(same for L189)",
+      "range": {
+        "startLine": 180,
+        "startChar": 40,
+        "endLine": 180,
+        "endChar": 41
+      },
+      "revId": "11267ba09e0b4aa2747ba5d854ff79bfa7f940b8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
