@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "0eb1b457_2a9cd537",
+        "filename": "tools/Android.mk",
+        "patchSetId": 3
+      },
+      "lineNbr": 28,
+      "author": {
+        "id": 1139803
+      },
+      "writtenOn": "2019-07-15T10:54:29Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "ac982a3e_255a17bb",
+      "range": {
+        "startLine": 28,
+        "startChar": 27,
+        "endLine": 28,
+        "endChar": 50
+      },
+      "revId": "086fb218159381309d0b7d737b952fc7df79230a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "e38c7621_606d81da",
         "filename": "tools/Android.mk",
         "patchSetId": 3
@@ -36,6 +60,30 @@
       "writtenOn": "2019-07-12T18:07:49Z",
       "side": 1,
       "message": "nit: tab -\u003e space",
+      "range": {
+        "startLine": 31,
+        "startChar": 0,
+        "endLine": 31,
+        "endChar": 1
+      },
+      "revId": "086fb218159381309d0b7d737b952fc7df79230a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "7d48398f_d16ae8b0",
+        "filename": "tools/Android.mk",
+        "patchSetId": 3
+      },
+      "lineNbr": 31,
+      "author": {
+        "id": 1139803
+      },
+      "writtenOn": "2019-07-15T10:54:29Z",
+      "side": 1,
+      "message": "Removed all initial white spaces to be more consistent with the convention below (and other makefiles).",
+      "parentUuid": "e38c7621_606d81da",
       "range": {
         "startLine": 31,
         "startChar": 0,
@@ -71,6 +119,30 @@
     },
     {
       "key": {
+        "uuid": "95a9e6f2_7a551b2c",
+        "filename": "tools/Android.mk",
+        "patchSetId": 3
+      },
+      "lineNbr": 34,
+      "author": {
+        "id": 1139803
+      },
+      "writtenOn": "2019-07-15T10:54:29Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "c180a3b6_95c8b5ff",
+      "range": {
+        "startLine": 30,
+        "startChar": 0,
+        "endLine": 34,
+        "endChar": 5
+      },
+      "revId": "086fb218159381309d0b7d737b952fc7df79230a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "b94ba7d2_25872f6c",
         "filename": "tools/Android.mk",
         "patchSetId": 3
@@ -91,6 +163,30 @@
       "revId": "086fb218159381309d0b7d737b952fc7df79230a",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "07287438_78f13a41",
+        "filename": "tools/Android.mk",
+        "patchSetId": 3
+      },
+      "lineNbr": 66,
+      "author": {
+        "id": 1139803
+      },
+      "writtenOn": "2019-07-15T10:54:29Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "b94ba7d2_25872f6c",
+      "range": {
+        "startLine": 66,
+        "startChar": 9,
+        "endLine": 66,
+        "endChar": 14
+      },
+      "revId": "086fb218159381309d0b7d737b952fc7df79230a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     },
     {
       "key": {
@@ -117,6 +213,30 @@
     },
     {
       "key": {
+        "uuid": "942936c1_eb9d618b",
+        "filename": "tools/Android.mk",
+        "patchSetId": 3
+      },
+      "lineNbr": 67,
+      "author": {
+        "id": 1139803
+      },
+      "writtenOn": "2019-07-15T10:54:29Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "c8371cc3_4b4e137f",
+      "range": {
+        "startLine": 67,
+        "startChar": 1,
+        "endLine": 67,
+        "endChar": 8
+      },
+      "revId": "086fb218159381309d0b7d737b952fc7df79230a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "c6279057_0b8baa40",
         "filename": "tools/Android.mk",
         "patchSetId": 3
@@ -137,6 +257,30 @@
       "revId": "086fb218159381309d0b7d737b952fc7df79230a",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "10270b38_5dbaa637",
+        "filename": "tools/Android.mk",
+        "patchSetId": 3
+      },
+      "lineNbr": 68,
+      "author": {
+        "id": 1139803
+      },
+      "writtenOn": "2019-07-15T10:54:29Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "c6279057_0b8baa40",
+      "range": {
+        "startLine": 68,
+        "startChar": 116,
+        "endLine": 68,
+        "endChar": 117
+      },
+      "revId": "086fb218159381309d0b7d737b952fc7df79230a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     },
     {
       "key": {
@@ -183,6 +327,30 @@
       "revId": "086fb218159381309d0b7d737b952fc7df79230a",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "5bfa8520_e82dc604",
+        "filename": "tools/Android.mk",
+        "patchSetId": 3
+      },
+      "lineNbr": 73,
+      "author": {
+        "id": 1139803
+      },
+      "writtenOn": "2019-07-15T10:54:29Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "21d97bee_be8e008b",
+      "range": {
+        "startLine": 73,
+        "startChar": 12,
+        "endLine": 73,
+        "endChar": 19
+      },
+      "revId": "086fb218159381309d0b7d737b952fc7df79230a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
