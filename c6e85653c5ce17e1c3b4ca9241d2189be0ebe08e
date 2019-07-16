@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "2ac51b07_dd5a9a67",
+        "filename": "tools/Android.mk",
+        "patchSetId": 4
+      },
+      "lineNbr": 67,
+      "author": {
+        "id": 1139803
+      },
+      "writtenOn": "2019-07-16T11:06:22Z",
+      "side": 1,
+      "message": "Removed",
+      "parentUuid": "64112ba9_5b37d8b9",
+      "range": {
+        "startLine": 67,
+        "startChar": 40,
+        "endLine": 67,
+        "endChar": 111
+      },
+      "revId": "c6e85653c5ce17e1c3b4ca9241d2189be0ebe08e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "51007d04_c65dbb89",
         "filename": "tools/Android.mk",
         "patchSetId": 4
@@ -45,6 +69,30 @@
       "revId": "c6e85653c5ce17e1c3b4ca9241d2189be0ebe08e",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "620c124e_f06dacf2",
+        "filename": "tools/Android.mk",
+        "patchSetId": 4
+      },
+      "lineNbr": 78,
+      "author": {
+        "id": 1139803
+      },
+      "writtenOn": "2019-07-16T11:06:22Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "51007d04_c65dbb89",
+      "range": {
+        "startLine": 78,
+        "startChar": 1,
+        "endLine": 78,
+        "endChar": 123
+      },
+      "revId": "c6e85653c5ce17e1c3b4ca9241d2189be0ebe08e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
