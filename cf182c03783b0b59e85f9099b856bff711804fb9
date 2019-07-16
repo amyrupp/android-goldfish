@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "b8e87c03_8dcee858",
+        "filename": "tools/Android.mk",
+        "patchSetId": 5
+      },
+      "lineNbr": 59,
+      "author": {
+        "id": 1278660
+      },
+      "writtenOn": "2019-07-16T19:26:36Z",
+      "side": 1,
+      "message": "We have 4.14 for arm64. Do we want to use it?",
+      "range": {
+        "startLine": 59,
+        "startChar": 27,
+        "endLine": 59,
+        "endChar": 31
+      },
+      "revId": "cf182c03783b0b59e85f9099b856bff711804fb9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
