@@ -22,6 +22,30 @@
       "revId": "cf182c03783b0b59e85f9099b856bff711804fb9",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "7369e99d_82319b56",
+        "filename": "tools/Android.mk",
+        "patchSetId": 5
+      },
+      "lineNbr": 59,
+      "author": {
+        "id": 1139803
+      },
+      "writtenOn": "2019-07-17T10:18:37Z",
+      "side": 1,
+      "message": "Both device/generic/goldfish/arm*-vendor.mk use 4.4, so I also choose 4.4 for arm/arm64 here. When the former are changed to use 4.14, I\u0027ll change here too.",
+      "parentUuid": "b8e87c03_8dcee858",
+      "range": {
+        "startLine": 59,
+        "startChar": 27,
+        "endLine": 59,
+        "endChar": 31
+      },
+      "revId": "cf182c03783b0b59e85f9099b856bff711804fb9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
     }
   ]
 }
