@@ -143,6 +143,30 @@
     },
     {
       "key": {
+        "uuid": "deca42c7_09b8268a",
+        "filename": "tools/Android.mk",
+        "patchSetId": 3
+      },
+      "lineNbr": 34,
+      "author": {
+        "id": 1139803
+      },
+      "writtenOn": "2019-07-18T03:36:40Z",
+      "side": 1,
+      "message": "Bo, I\u0027ve changed it as you suggested. Can you please take a look and see if there\u0027s anything else I need to change?",
+      "parentUuid": "95a9e6f2_7a551b2c",
+      "range": {
+        "startLine": 30,
+        "startChar": 0,
+        "endLine": 34,
+        "endChar": 5
+      },
+      "revId": "086fb218159381309d0b7d737b952fc7df79230a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "b94ba7d2_25872f6c",
         "filename": "tools/Android.mk",
         "patchSetId": 3
