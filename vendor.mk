@@ -51,8 +51,7 @@ PRODUCT_PACKAGES += \
     gps.goldfish \
     gps.ranchu \
     fingerprint.goldfish \
-    audio.primary.goldfish \
-    audio.primary.goldfish_legacy \
+    audio.primary.default \
     power.goldfish \
     power.ranchu \
     fingerprint.ranchu \
