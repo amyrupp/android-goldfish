@@ -26,7 +26,7 @@ THIS_DIR := device/generic/goldfish/kernel-tests
 
 # android.hardware.
 PRODUCT_PACKAGES += \
-    android.hardware.keymaster@3.0-service \
+    android.hardware.keymaster@4.0-service \
     android.hardware.drm@1.1-service.clearkey \
     android.hardware.graphics.allocator@2.0-service \
     android.hardware.graphics.allocator@2.0-impl \
@@ -87,7 +87,7 @@ PRODUCT_PACKAGES += \
     android.system.suspend@1.0-service \
     ashmemd \
     libashmemd_client \
-    keymaster@3.0-impl \
+    keymaster@4.0-impl \
     gralloc.goldfish \
     gralloc.goldfish.default \
     gralloc.ranchu \
