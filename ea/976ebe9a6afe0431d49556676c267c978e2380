@@ -1,0 +1,9 @@
+Autosubmit+1: Sam Lin <samlin@google.com>
+Presubmit-Verified+1: Treehugger Robot <treehugger-gerrit@google.com>
+Verified+1: Sam Lin <samlin@google.com>
+Code-Review+2: Huan Song <huans@google.com>
+Submitted-by: Treehugger Robot <treehugger-gerrit@google.com>
+Submitted-at: Thu, 12 Sep 2019 14:26:34 +0000
+Reviewed-on: https://android-review.googlesource.com/c/device/generic/goldfish/+/1116459
+Project: device/generic/goldfish
+Branch: refs/heads/master
