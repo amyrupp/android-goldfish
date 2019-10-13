@@ -22,6 +22,30 @@
       "revId": "31258ee7a2623cf0fef9110063e72853a6974066",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "1b661e27_b4fad24a",
+        "filename": "camera/fake-pipeline2/Sensor.h",
+        "patchSetId": 1
+      },
+      "lineNbr": 241,
+      "author": {
+        "id": 1129273
+      },
+      "writtenOn": "2019-10-13T05:56:29Z",
+      "side": 1,
+      "message": "Thanks!",
+      "parentUuid": "c467cf17_21822caf",
+      "range": {
+        "startLine": 241,
+        "startChar": 9,
+        "endLine": 241,
+        "endChar": 20
+      },
+      "revId": "31258ee7a2623cf0fef9110063e72853a6974066",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
