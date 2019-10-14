@@ -50,22 +50,18 @@ createns ${NAMESPACE}
 # to access the namespace.
 PID=$(</data/vendor/var/run/netns/${NAMESPACE}.pid)
 
-/vendor/bin/ip link set eth0 netns ${PID}
+/vendor/bin/netmgr --setns eth0,${PID}
 
-/vendor/bin/ip link add radio0 type veth peer name radio0-peer netns ${PID}
+/vendor/bin/netmgr --veth radio0,radio0-peer,${PID}
 
 # Enable privacy addresses for radio0, this is done by the framework for wlan0
 sysctl -wq net.ipv6.conf.radio0.use_tempaddr=2
 
-execns ${NAMESPACE} /vendor/bin/ip link set radio0-peer up
+/vendor/bin/execns router /vendor/bin/netmgr --activate radio0-peer,eth0
 
-execns ${NAMESPACE} /vendor/bin/ip link set eth0 up
+/vendor/bin/netmgr --activate radio0
 
-/vendor/bin/ip link set radio0 up
-
-execns ${NAMESPACE} /vendor/bin/ip link set wlan1 up
-
-/vendor/bin/iw phy phy1 set netns $PID
+/vendor/bin/iw phy phy1 set netns ${PID}
 
 setprop ctl.start netmgr
 

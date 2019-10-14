@@ -26,19 +26,22 @@ cc_binary {
            "bridge_builder.cpp",
            "commander.cpp",
            "interface_state.cpp",
+           "ip_link.cpp",
            "log.cpp",
            "main.cpp",
            "monitor.cpp",
            "poller.cpp",
            "utils.cpp",
-           "wifi_forwarder.cpp",
            "commands/wifi_command.cpp",
           ],
     shared_libs: [
         "libcutils",
         "liblog",
+        "libnl",
         "libpcap",
+
     ],
+    local_include_dirs: ["."],
     header_libs: [
         "goldfish_headers",
     ],

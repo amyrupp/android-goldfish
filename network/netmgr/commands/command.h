@@ -16,7 +16,7 @@
 
 #pragma once
 
-#include "../result.h"
+#include "result.h"
 
 // An interface for commands coming through the pipe. Note that each instance
 // can handle any number of commands, all it has to do is differentiate based

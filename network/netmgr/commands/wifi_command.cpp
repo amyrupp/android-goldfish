@@ -16,8 +16,8 @@
 
 #include "wifi_command.h"
 
-#include "../bridge.h"
-#include "../utils.h"
+#include "bridge.h"
+#include "utils.h"
 
 #include <cutils/properties.h>
 #include <errno.h>

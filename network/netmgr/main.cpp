@@ -18,11 +18,11 @@
 #include "bridge_builder.h"
 #include "commander.h"
 #include "commands/wifi_command.h"
+#include "ip_link.h"
 #include "log.h"
 #include "monitor.h"
 #include "poller.h"
 #include "utils.h"
-#include "wifi_forwarder.h"
 
 #include <arpa/inet.h>
 #include <netinet/in.h>
@@ -42,6 +42,14 @@ static void usage(const char* name) {
     LOGE("  Additionally mask is used to determine the address");
     LOGE("  for the second interface by skipping ahead one subnet");
     LOGE("  and the size of the subnet is indicated by <mask>");
+    LOGE("%s --activate <if1,if2, ...>", name);
+    LOGE("  bring up a list of interfaces");
+    LOGE("%s --setns <if,nspid>", name);
+    LOGE("  set the namespace of the interface with the process id <nspid>.");
+    LOGE("%s --veth <if1, if2, nspid>", name);
+    LOGE("  Create a pair of virtual ethernet and set the second interface "
+         "<if2> to namespace.");
+    LOGE("  with the process id <nspid>");
 }
 
 static Result addBridgeInterfaces(Bridge& bridge, const char* interfaces) {
@@ -57,18 +65,77 @@ static Result addBridgeInterfaces(Bridge& bridge, const char* interfaces) {
 }
 
 int main(int argc, char* argv[]) {
-    const char* interfacePrefix = nullptr;
-    const char* bridgeInterfaces = nullptr;
-
+    const char *interfacePrefix = nullptr, *bridgeInterfaces = nullptr,
+               *bringUpInterfaces = nullptr, *setNsInterfaces = nullptr,
+               *vethInterfaces = nullptr;
     for (int i = 1; i < argc; ++i) {
         if (strcmp(argv[i], "--if-prefix") == 0 && i + 1 < argc) {
             interfacePrefix = argv[++i];
         } else if (strcmp(argv[i], "--bridge") == 0 && i + 1 < argc) {
             bridgeInterfaces = argv[++i];
+        } else if (strcmp(argv[i], "--activate") == 0 && i + 1 < argc) {
+            bringUpInterfaces = argv[++i];
+        } else if (strcmp(argv[i], "--setns") == 0 && i + 1 < argc) {
+            setNsInterfaces = argv[++i];
+        } else if (strcmp(argv[i], "--veth") == 0 && i + 1 < argc) {
+            vethInterfaces = argv[++i];
         } else {
             LOGE("Unknown parameter '%s'", argv[i]);
             usage(argv[0]);
             return 1;
+        }
+    }
+
+    if (bringUpInterfaces || setNsInterfaces || vethInterfaces) {
+        IpLink ipLink;
+        Result res = ipLink.init();
+        if (!res) {
+            LOGE("%s", res.c_str());
+            return 1;
+        }
+
+        if (bringUpInterfaces) {
+            for (const auto& ifName : explode(bringUpInterfaces, ',')) {
+                res = ipLink.activateInterface(ifName);
+                if (!res) {
+                    LOGE("%s", res.c_str());
+                    return 1;
+                }
+            }
+            return 0;
+        }
+
+        if (setNsInterfaces) {
+            std::vector<std::string> args = explode(setNsInterfaces, ',');
+            if (args.size() != 2) {
+                usage(argv[0]);
+                return 1;
+            }
+            std::string ifName = args[0];
+            int pid = std::atoi(args[1].c_str());
+            res = ipLink.setNamespace(ifName, pid);
+            if (!res) {
+                LOGE("%s", res.c_str());
+                return 1;
+            }
+            return 0;
+        }
+
+        if (vethInterfaces) {
+            std::vector<std::string> args = explode(vethInterfaces, ',');
+            if (args.size() != 3) {
+                usage(argv[0]);
+                return 1;
+            }
+            std::string ifName = args[0];
+            std::string ifPeerName = args[1];
+            int pid = std::atoi(args[2].c_str());
+            res = ipLink.createVirtualEthernet(ifName, ifPeerName, pid);
+            if (!res) {
+                LOGE("%s", res.c_str());
+                return 1;
+            }
+            return 0;
         }
     }
 
@@ -102,8 +169,7 @@ int main(int argc, char* argv[]) {
     Monitor monitor;
 
     monitor.setOnInterfaceState(std::bind(&BridgeBuilder::onInterfaceState,
-                                          &bridgeBuilder,
-                                          std::placeholders::_1,
+                                          &bridgeBuilder, std::placeholders::_1,
                                           std::placeholders::_2,
                                           std::placeholders::_3));
 
@@ -129,4 +195,3 @@ int main(int argc, char* argv[]) {
 
     return poller.run();
 }
-
