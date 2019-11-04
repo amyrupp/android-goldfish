@@ -125,8 +125,8 @@ PRODUCT_PACKAGES += \
     mac_permissions.xml \
 
 PRODUCT_COPY_FILES += \
-    $(SYSTEM_CORE_ROOTDIR)/init.usb.rc:root/init.usb.rc \
-    $(SYSTEM_CORE_ROOTDIR)/init.usb.configfs.rc:root/init.usb.configfs.rc \
+    $(SYSTEM_CORE_ROOTDIR)/init.usb.rc:system/etc/init/hw/init.usb.rc \
+    $(SYSTEM_CORE_ROOTDIR)/init.usb.configfs.rc:system/etc/init/hw/init.usb.configfs.rc \
     $(SYSTEM_CORE_ROOTDIR)/ueventd.rc:root/ueventd.rc \
     $(SYSTEM_CORE_ROOTDIR)/etc/hosts:system/etc/hosts \
 
