@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "e1ce153a_d72e4b6d",
+        "filename": "fvp.mk",
+        "patchSetId": 6
+      },
+      "lineNbr": 59,
+      "author": {
+        "id": 1046320
+      },
+      "writtenOn": "2019-11-07T16:58:32Z",
+      "side": 1,
+      "message": "does this overlay applicable to fvp ?",
+      "range": {
+        "startLine": 59,
+        "startChar": 27,
+        "endLine": 59,
+        "endChar": 59
+      },
+      "revId": "ae53c1a19eee8ad428f70412f4be8c5a1752d80a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "eb846f29_a5242193",
+        "filename": "fvpbase/BoardConfig.mk",
+        "patchSetId": 6
+      },
+      "lineNbr": 33,
+      "author": {
+        "id": 1046320
+      },
+      "writtenOn": "2019-11-07T16:58:32Z",
+      "side": 1,
+      "message": "do you need this ?",
+      "range": {
+        "startLine": 33,
+        "startChar": 0,
+        "endLine": 33,
+        "endChar": 17
+      },
+      "revId": "ae53c1a19eee8ad428f70412f4be8c5a1752d80a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
