@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "216cbf83_8609b50f",
+        "filename": "fvp.mk",
+        "patchSetId": 6
+      },
+      "lineNbr": 59,
+      "author": {
+        "id": 1067098
+      },
+      "writtenOn": "2019-11-07T17:13:15Z",
+      "side": 1,
+      "message": "Yes, it contains settings such as disabling the lock screen that we also need in FVP.",
+      "parentUuid": "e1ce153a_d72e4b6d",
+      "range": {
+        "startLine": 59,
+        "startChar": 27,
+        "endLine": 59,
+        "endChar": 59
+      },
+      "revId": "ae53c1a19eee8ad428f70412f4be8c5a1752d80a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "eb846f29_a5242193",
         "filename": "fvpbase/BoardConfig.mk",
         "patchSetId": 6
@@ -36,6 +60,30 @@
       "writtenOn": "2019-11-07T16:58:32Z",
       "side": 1,
       "message": "do you need this ?",
+      "range": {
+        "startLine": 33,
+        "startChar": 0,
+        "endLine": 33,
+        "endChar": 17
+      },
+      "revId": "ae53c1a19eee8ad428f70412f4be8c5a1752d80a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "4d1b17bc_84320430",
+        "filename": "fvpbase/BoardConfig.mk",
+        "patchSetId": 6
+      },
+      "lineNbr": 33,
+      "author": {
+        "id": 1067098
+      },
+      "writtenOn": "2019-11-07T17:13:15Z",
+      "side": 1,
+      "message": "Yes, this causes the build system to produce \"QEMU\" images (the build system\u0027s term for images with partition tables) that can be mounted by first-stage init, which requires a partition table. On real devices, the partition table is configured separately and we just build the partition contents.",
+      "parentUuid": "eb846f29_a5242193",
       "range": {
         "startLine": 33,
         "startChar": 0,
