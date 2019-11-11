@@ -1,0 +1,136 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "0580129f_502f9aa1",
+        "filename": "fvpbase/README.md",
+        "patchSetId": 5
+      },
+      "lineNbr": 49,
+      "author": {
+        "id": 1581772
+      },
+      "writtenOn": "2019-11-11T18:39:34Z",
+      "side": 1,
+      "message": "Nit: I would recommand using `build-all.sh ... build \u0026\u0026 build-all.sh ... package`, because \"all\" starts with \"clean\", which is quite annoying if you\u0027re tweaking things.",
+      "range": {
+        "startLine": 49,
+        "startChar": 55,
+        "endLine": 49,
+        "endChar": 58
+      },
+      "revId": "1c527cfab92d388f21907bd60865f2fa2a6a3006",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "551dfab9_e94b439a",
+        "filename": "fvpbase/run_model",
+        "patchSetId": 5
+      },
+      "lineNbr": 26,
+      "author": {
+        "id": 1581772
+      },
+      "writtenOn": "2019-11-11T18:39:34Z",
+      "side": 1,
+      "message": "You don\u0027t really need that, I\u0027m not sure why it\u0027s mentioned in the reference manual. The same applies to a few more parameters commented on below.",
+      "range": {
+        "startLine": 26,
+        "startChar": 0,
+        "endLine": 26,
+        "endChar": 1
+      },
+      "revId": "1c527cfab92d388f21907bd60865f2fa2a6a3006",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "f83a7b1b_c9738d29",
+        "filename": "fvpbase/run_model",
+        "patchSetId": 5
+      },
+      "lineNbr": 29,
+      "author": {
+        "id": 1581772
+      },
+      "writtenOn": "2019-11-11T18:39:34Z",
+      "side": 1,
+      "message": "I suggest disabling all the cores in cluster 1 (NUM_CORES\u003d0). The fewer cores you simulate, the faster the simulation is overall. It also means you don\u0027t have to pass cluster/cpu-specific arguments multiple times.",
+      "range": {
+        "startLine": 29,
+        "startChar": 0,
+        "endLine": 29,
+        "endChar": 1
+      },
+      "revId": "1c527cfab92d388f21907bd60865f2fa2a6a3006",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "489479ff_7f73b398",
+        "filename": "fvpbase/run_model",
+        "patchSetId": 5
+      },
+      "lineNbr": 31,
+      "author": {
+        "id": 1581772
+      },
+      "writtenOn": "2019-11-11T18:39:34Z",
+      "side": 1,
+      "message": "Not needed, this is the default value.",
+      "range": {
+        "startLine": 31,
+        "startChar": 0,
+        "endLine": 31,
+        "endChar": 1
+      },
+      "revId": "1c527cfab92d388f21907bd60865f2fa2a6a3006",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "7159430b_6923c272",
+        "filename": "fvpbase/run_model",
+        "patchSetId": 5
+      },
+      "lineNbr": 35,
+      "author": {
+        "id": 1581772
+      },
+      "writtenOn": "2019-11-11T18:39:34Z",
+      "side": 1,
+      "message": "I don\u0027t think this makes any difference.",
+      "range": {
+        "startLine": 35,
+        "startChar": 0,
+        "endLine": 35,
+        "endChar": 1
+      },
+      "revId": "1c527cfab92d388f21907bd60865f2fa2a6a3006",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "3479adaa_9f3caeaa",
+        "filename": "fvpbase/run_model",
+        "patchSetId": 5
+      },
+      "lineNbr": 41,
+      "author": {
+        "id": 1581772
+      },
+      "writtenOn": "2019-11-11T18:39:34Z",
+      "side": 1,
+      "message": "Some modules in AOSP are now assuming that CRC32 is implemented on arm64. So if you don\u0027t pass `has-armv8.5\u003d1` (or similar), you need to enable it manually, using:\n\n  -C cluster0.cpu0.enable_crc32\u003d1",
+      "revId": "1c527cfab92d388f21907bd60865f2fa2a6a3006",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
