@@ -49,6 +49,30 @@
     },
     {
       "key": {
+        "uuid": "1a4d9b93_1ce3d579",
+        "filename": "fvpbase/README.md",
+        "patchSetId": 5
+      },
+      "lineNbr": 49,
+      "author": {
+        "id": 1581772
+      },
+      "writtenOn": "2019-11-12T14:49:37Z",
+      "side": 1,
+      "message": "Ack",
+      "parentUuid": "47e6f107_5296a8a3",
+      "range": {
+        "startLine": 49,
+        "startChar": 55,
+        "endLine": 49,
+        "endChar": 58
+      },
+      "revId": "1c527cfab92d388f21907bd60865f2fa2a6a3006",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "551dfab9_e94b439a",
         "filename": "fvpbase/run_model",
         "patchSetId": 5
@@ -237,6 +261,30 @@
     },
     {
       "key": {
+        "uuid": "8dbbdb75_0a074eb7",
+        "filename": "fvpbase/run_model",
+        "patchSetId": 5
+      },
+      "lineNbr": 35,
+      "author": {
+        "id": 1581772
+      },
+      "writtenOn": "2019-11-12T14:49:37Z",
+      "side": 1,
+      "message": "Oh yes indeed you\u0027re right, missed that. I think this is needed because you build the fb driver as a module (when it\u0027s built-in, the kernel itself draws some penguins on the framebuffer).",
+      "parentUuid": "b095a9ce_0a5fb69f",
+      "range": {
+        "startLine": 35,
+        "startChar": 0,
+        "endLine": 35,
+        "endChar": 1
+      },
+      "revId": "1c527cfab92d388f21907bd60865f2fa2a6a3006",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "3479adaa_9f3caeaa",
         "filename": "fvpbase/run_model",
         "patchSetId": 5
@@ -266,6 +314,24 @@
       "side": 1,
       "message": "Yes, it appears that we are assuming CRC32 support in ART:\n\nhttps://android.googlesource.com/platform/art/+/refs/heads/master/runtime/arch/arm64/instruction_set_features_arm64.cc#59\n\nas well as in Scudo:\n\nhttps://android.googlesource.com/platform/external/scudo/+/refs/heads/master/Android.bp#68\n\nSo I\u0027ve added the argument here.\n\nThere does appear to be an inconsistency regarding what we\u0027re assuming in ART/Scudo versus the rest of the platform. So I will separately see whether we should be building the rest of the platform with -mcrc.",
       "parentUuid": "3479adaa_9f3caeaa",
+      "revId": "1c527cfab92d388f21907bd60865f2fa2a6a3006",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "59a30c01_73aa21ac",
+        "filename": "fvpbase/run_model",
+        "patchSetId": 5
+      },
+      "lineNbr": 41,
+      "author": {
+        "id": 1581772
+      },
+      "writtenOn": "2019-11-12T14:49:37Z",
+      "side": 1,
+      "message": "Right, there is some inconsistency indeed. In fact, the failure I get is not even in ART or Scudo, but in zygote32, because it uses Skia in libhwui.so, which uses CRC32 if the compiler says that it is supported: https://android.googlesource.com/platform/external/skia/+/refs/heads/master/src/core/SkOpts.cpp#14\n\nAs it turns out, Clang enables CRC32 by default for 32-bit triplets (armv7a-*-*) with -march\u003darmv8-a, whereas it doesn\u0027t for 64-bit triplets (aarch64-*-*). I talked to our LLVM team, and this is essentially due to historical reasons. Since virtually all Armv8-A cores implement CRC32, I would recommend enabling CRC32 everywhere for 64-bit as well to make things more consistent. Maybe a CTS test would be useful as well, in the very unlikely case an Armv8 device doesn\u0027t implement CRC32.",
+      "parentUuid": "4529bfba_c38a9884",
       "revId": "1c527cfab92d388f21907bd60865f2fa2a6a3006",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
