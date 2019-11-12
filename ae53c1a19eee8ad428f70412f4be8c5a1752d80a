@@ -93,6 +93,29 @@
       "revId": "ae53c1a19eee8ad428f70412f4be8c5a1752d80a",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "80cb191b_5d606000",
+        "filename": "fvpbase/BoardConfig.mk",
+        "patchSetId": 6
+      },
+      "lineNbr": 51,
+      "author": {
+        "id": 1581772
+      },
+      "writtenOn": "2019-11-12T15:06:32Z",
+      "side": 1,
+      "message": "Sorry, a bit late to the party... I\u0027m wondering if it\u0027s a good idea to set this by default, because the base instructions for running on FVP do not enable MTE. Would it be possible to export an environment variable instead (and add that to MTE-specific instructions)? That said, if everything is runtime-detected based on AT_HWCAPS, it\u0027s probably not an issue.",
+      "range": {
+        "startLine": 51,
+        "startChar": 0,
+        "endLine": 51,
+        "endChar": 1
+      },
+      "revId": "ae53c1a19eee8ad428f70412f4be8c5a1752d80a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
     }
   ]
 }
