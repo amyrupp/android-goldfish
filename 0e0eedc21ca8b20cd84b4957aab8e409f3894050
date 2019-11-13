@@ -16,6 +16,24 @@
       "revId": "0e0eedc21ca8b20cd84b4957aab8e409f3894050",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "b957015a_f176679c",
+        "filename": "fvpbase/README.md",
+        "patchSetId": 6
+      },
+      "lineNbr": 50,
+      "author": {
+        "id": 1067098
+      },
+      "writtenOn": "2019-11-13T02:16:20Z",
+      "side": 1,
+      "message": "It looks like the `package` line is required in order to build `fip.bin`.",
+      "parentUuid": "1944d02d_5051632d",
+      "revId": "0e0eedc21ca8b20cd84b4957aab8e409f3894050",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
     }
   ]
 }
