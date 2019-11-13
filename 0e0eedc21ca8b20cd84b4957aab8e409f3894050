@@ -34,6 +34,24 @@
       "revId": "0e0eedc21ca8b20cd84b4957aab8e409f3894050",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "c8849ba2_fa72c67a",
+        "filename": "fvpbase/README.md",
+        "patchSetId": 6
+      },
+      "lineNbr": 50,
+      "author": {
+        "id": 1581772
+      },
+      "writtenOn": "2019-11-13T13:24:36Z",
+      "side": 1,
+      "message": "Yes you do, because of the way these scripts work \"packaging\" is a separate and necessary step (it doesn\u0027t just copy files around).",
+      "parentUuid": "b957015a_f176679c",
+      "revId": "0e0eedc21ca8b20cd84b4957aab8e409f3894050",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
