@@ -1,0 +1,9 @@
+Code-Review+1: Roman Kiryanov <rkir@google.com>
+Code-Review+2: Joel Galenson <jgalenson@google.com>
+Presubmit-Verified+1: Treehugger Robot <treehugger-gerrit@google.com>
+Verified+1: Roman Kiryanov <rkir@google.com>
+Submitted-by: Tri Vo <trong@google.com>
+Submitted-at: Wed, 13 Nov 2019 00:25:24 +0000
+Reviewed-on: https://android-review.googlesource.com/c/device/generic/goldfish/+/1163362
+Project: device/generic/goldfish
+Branch: refs/heads/master
