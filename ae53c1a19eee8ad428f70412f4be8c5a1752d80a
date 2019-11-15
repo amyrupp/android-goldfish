@@ -116,6 +116,30 @@
       "revId": "ae53c1a19eee8ad428f70412f4be8c5a1752d80a",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "631d3940_24974cfe",
+        "filename": "fvpbase/BoardConfig.mk",
+        "patchSetId": 6
+      },
+      "lineNbr": 51,
+      "author": {
+        "id": 1067098
+      },
+      "writtenOn": "2019-11-15T16:28:07Z",
+      "side": 1,
+      "message": "Yes, this flag doesn\u0027t mean \"the hardware supports MTE\", it means that userspace is allowed to use the unstable userspace interface to MTE. The userspace still needs to check for MTE support using HWCAPs. The intent is that once the interface is stabilized we should just be able to remove all the #ifdef ANDROID_EXPERIMENTAL_MTE and have the code turned on everywhere.",
+      "parentUuid": "80cb191b_5d606000",
+      "range": {
+        "startLine": 51,
+        "startChar": 0,
+        "endLine": 51,
+        "endChar": 1
+      },
+      "revId": "ae53c1a19eee8ad428f70412f4be8c5a1752d80a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
     }
   ]
 }
