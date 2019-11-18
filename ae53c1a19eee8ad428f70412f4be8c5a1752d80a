@@ -140,6 +140,30 @@
       "revId": "ae53c1a19eee8ad428f70412f4be8c5a1752d80a",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "ce4fe793_a9fc9b71",
+        "filename": "fvpbase/BoardConfig.mk",
+        "patchSetId": 6
+      },
+      "lineNbr": 51,
+      "author": {
+        "id": 1581772
+      },
+      "writtenOn": "2019-11-18T17:30:13Z",
+      "side": 1,
+      "message": "OK thanks for the clarification, makes sense.",
+      "parentUuid": "631d3940_24974cfe",
+      "range": {
+        "startLine": 51,
+        "startChar": 0,
+        "endLine": 51,
+        "endChar": 1
+      },
+      "revId": "ae53c1a19eee8ad428f70412f4be8c5a1752d80a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
