@@ -22,6 +22,30 @@
       "revId": "0ae59d85ba925ca1bfcbc25906b246b970bd0765",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "743f9db4_c3256618",
+        "filename": "vendor.mk",
+        "patchSetId": 2
+      },
+      "lineNbr": 234,
+      "author": {
+        "id": 1046320
+      },
+      "writtenOn": "2019-12-06T23:34:59Z",
+      "side": 1,
+      "message": "😊\nright, Josh, you put a link to /data/vendor/etc/ and it works on qt-emu branch\nhttps://cs.corp.google.com/android/device/generic/goldfish/init.ranchu.rc?q\u003dinit.ranchu.rc\u0026dr\u0026l\u003d27\n\nfor aosp, it still only look at /vendor/etc and /odm/etc",
+      "parentUuid": "17ab3134_26ff5532",
+      "range": {
+        "startLine": 234,
+        "startChar": 3,
+        "endLine": 234,
+        "endChar": 134
+      },
+      "revId": "0ae59d85ba925ca1bfcbc25906b246b970bd0765",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
     }
   ]
 }
