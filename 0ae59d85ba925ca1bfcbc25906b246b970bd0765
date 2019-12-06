@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "17ab3134_26ff5532",
+        "filename": "vendor.mk",
+        "patchSetId": 2
+      },
+      "lineNbr": 234,
+      "author": {
+        "id": 1128973
+      },
+      "writtenOn": "2019-12-06T23:32:06Z",
+      "side": 1,
+      "message": "Hmm, I thought I put a symlink in vendor/etc/media_codecs_google_video.xml? It\u0027s supposed to symlink into the data/vendor/etc/media_codecs_google_video.xml file, which is also a symlink to *_default.xml or *_v2.xml.",
+      "range": {
+        "startLine": 234,
+        "startChar": 3,
+        "endLine": 234,
+        "endChar": 134
+      },
+      "revId": "0ae59d85ba925ca1bfcbc25906b246b970bd0765",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
