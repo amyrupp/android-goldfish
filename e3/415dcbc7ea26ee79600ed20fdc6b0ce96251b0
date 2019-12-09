@@ -1,0 +1,8 @@
+Code-Review+1: Kevin Brodsky <kevin.brodsky@arm.com>
+Code-Review+2: Lingfeng Yang <lfy@google.com>
+Presubmit-Verified+1: Treehugger Robot <treehugger-gerrit@google.com>
+Submitted-by: Peter Collingbourne <pcc@google.com>
+Submitted-at: Mon, 09 Dec 2019 23:43:04 +0000
+Reviewed-on: https://android-review.googlesource.com/c/device/generic/goldfish/+/1145341
+Project: device/generic/goldfish
+Branch: refs/heads/master
