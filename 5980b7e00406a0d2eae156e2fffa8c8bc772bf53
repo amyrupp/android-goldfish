@@ -1,0 +1,73 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "349fda2f_7b84d7f0",
+        "filename": "camera/GrallocModule.h",
+        "patchSetId": 3
+      },
+      "lineNbr": 48,
+      "author": {
+        "id": 1278660
+      },
+      "writtenOn": "2019-12-10T23:25:08Z",
+      "side": 1,
+      "message": "const cb_handle",
+      "range": {
+        "startLine": 48,
+        "startChar": 6,
+        "endLine": 48,
+        "endChar": 17
+      },
+      "revId": "5980b7e00406a0d2eae156e2fffa8c8bc772bf53",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "dd443466_4dbd5dc1",
+        "filename": "camera/GrallocModule.h",
+        "patchSetId": 3
+      },
+      "lineNbr": 48,
+      "author": {
+        "id": 1278660
+      },
+      "writtenOn": "2019-12-10T23:25:08Z",
+      "side": 1,
+      "message": "from",
+      "range": {
+        "startLine": 48,
+        "startChar": 44,
+        "endLine": 48,
+        "endChar": 56
+      },
+      "revId": "5980b7e00406a0d2eae156e2fffa8c8bc772bf53",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "d8cb6c93_73e8ba46",
+        "filename": "camera/QemuClient.cpp",
+        "patchSetId": 3
+      },
+      "lineNbr": 583,
+      "author": {
+        "id": 1278660
+      },
+      "writtenOn": "2019-12-10T23:25:08Z",
+      "side": 1,
+      "message": "Looks like, this variable only goes into log. Do we need it?",
+      "range": {
+        "startLine": 583,
+        "startChar": 47,
+        "endLine": 583,
+        "endChar": 53
+      },
+      "revId": "5980b7e00406a0d2eae156e2fffa8c8bc772bf53",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
