@@ -92,6 +92,30 @@
       "revId": "5980b7e00406a0d2eae156e2fffa8c8bc772bf53",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "fa2caf71_d2d1fcee",
+        "filename": "camera/QemuClient.cpp",
+        "patchSetId": 3
+      },
+      "lineNbr": 583,
+      "author": {
+        "id": 1278660
+      },
+      "writtenOn": "2019-12-10T23:42:12Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "eaf6ebb4_4d88e43e",
+      "range": {
+        "startLine": 583,
+        "startChar": 47,
+        "endLine": 583,
+        "endChar": 53
+      },
+      "revId": "5980b7e00406a0d2eae156e2fffa8c8bc772bf53",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
