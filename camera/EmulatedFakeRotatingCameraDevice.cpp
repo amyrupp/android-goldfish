@@ -26,7 +26,7 @@
 #include <log/log.h>
 #include "EmulatedFakeCamera.h"
 #include "EmulatedFakeRotatingCameraDevice.h"
-#include "qemud.h"
+//#include "qemud.h"
 
 #include <EGL/egl.h>
 #include <GLES/gl.h>

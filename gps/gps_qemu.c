@@ -36,7 +36,7 @@
 #include <cutils/sockets.h>
 #include <cutils/properties.h>
 #include <hardware/gps.h>
-#include "qemu_pipe.h"
+//#include "qemu_pipe.h"
 
 /* the name of the qemu-controlled pipe */
 #define  QEMU_CHANNEL_NAME  "qemud:gps"
