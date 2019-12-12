@@ -35,9 +35,9 @@
 #include <log/log.h>
 #include <hardware/hardware.h>
 #include <hardware/fingerprint.h>
-#include "qemud.h"
-
 #include <poll.h>
+
+#include "qemu_pipe.h"
 
 #define FINGERPRINT_LISTEN_SERVICE_NAME "fingerprintlisten"
 #define FINGERPRINT_FILENAME "emufp.bin"
@@ -684,7 +684,7 @@ static void* listenerFunction(void* data) {
     ALOGD("----------------> %s ----------------->", __FUNCTION__);
     qemu_fingerprint_device_t* qdev = (qemu_fingerprint_device_t*)data;
 
-    int fd = qemud_channel_open(FINGERPRINT_LISTEN_SERVICE_NAME);
+    int fd = qemu_pipe_open_qemud(FINGERPRINT_LISTEN_SERVICE_NAME);
     pthread_mutex_lock(&qdev->lock);
     qdev->qchanfd = fd;
     if (qdev->qchanfd < 0) {
@@ -696,7 +696,7 @@ static void* listenerFunction(void* data) {
     pthread_mutex_unlock(&qdev->lock);
 
     const char* cmd = "listen";
-    if (qemud_channel_send(qdev->qchanfd, cmd, strlen(cmd)) < 0) {
+    if (qemu_pipe_qemud_send(qdev->qchanfd, cmd, strlen(cmd)) < 0) {
         ALOGE("cannot write fingerprint 'listen' to host");
         goto done_quiet;
     }
@@ -751,8 +751,8 @@ static void* listenerFunction(void* data) {
         }
 
         // Shouldn't block since we were just notified of a POLLIN event
-        if ((size = qemud_channel_recv(qdev->qchanfd, buffer,
-                                       sizeof(buffer) - 1)) > 0) {
+        if ((size = qemu_pipe_qemud_recv(qdev->qchanfd, buffer,
+                                         sizeof(buffer) - 1)) > 0) {
             buffer[size] = '\0';
             if (sscanf(buffer, "on:%d", &fid) == 1) {
                 if (fid > 0 && fid <= MAX_FID_VALUE) {

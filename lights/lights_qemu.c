@@ -39,7 +39,7 @@
 #include <sys/ioctl.h>
 #include <sys/types.h>
 #include <hardware/lights.h>
-#include "qemud.h"
+#include "qemu_pipe.h"
 
 /* Set to 1 to enable debug messages to the log */
 #define DEBUG 0
@@ -65,7 +65,7 @@ static int
 set_light_backlight( struct light_device_t* dev, struct light_state_t const* state )
 {
     /* Get Lights service. */
-    int  fd = qemud_channel_open( LIGHTS_SERVICE_NAME );
+    int  fd = qemu_pipe_open_qemud( LIGHTS_SERVICE_NAME );
 
     if (fd < 0) {
         E( "%s: no qemud connection", __FUNCTION__ );
@@ -87,7 +87,7 @@ set_light_backlight( struct light_device_t* dev, struct light_state_t const* sta
     D( "%s: lcd_backlight command: %s", __FUNCTION__, buffer );
 
     /* send backlight command to perform the backlight setting. */
-    if (qemud_channel_send( fd, buffer, -1 ) < 0) {
+    if (qemu_pipe_qemud_send( fd, buffer, -1 ) < 0) {
         E( "%s: could not query lcd_backlight: %s", __FUNCTION__, strerror(errno) );
         close( fd );
         return -1;
