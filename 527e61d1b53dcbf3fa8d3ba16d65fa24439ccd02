@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "f35fe05f_b957baf6",
+        "filename": "camera/EmulatedCameraFactory.h",
+        "patchSetId": 1
+      },
+      "lineNbr": 172,
+      "author": {
+        "id": 1278660
+      },
+      "writtenOn": "2019-12-14T00:14:06Z",
+      "side": 1,
+      "message": "oh",
+      "range": {
+        "startLine": 172,
+        "startChar": 15,
+        "endLine": 172,
+        "endChar": 33
+      },
+      "revId": "527e61d1b53dcbf3fa8d3ba16d65fa24439ccd02",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
