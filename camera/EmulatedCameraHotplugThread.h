@@ -25,7 +25,6 @@
  * Refer to FAKE_HOTPLUG_FILE in EmulatedCameraHotplugThread.cpp
  */
 
-#include <vector>
 #include "EmulatedCamera2.h"
 #include <utils/String8.h>
 #include <utils/Vector.h>
@@ -33,7 +32,7 @@
 namespace android {
 class EmulatedCameraHotplugThread : public Thread {
   public:
-    EmulatedCameraHotplugThread(std::vector<int> subscribedCameraIds);
+    EmulatedCameraHotplugThread(const int* cameraIdArray, size_t size);
     ~EmulatedCameraHotplugThread();
 
     virtual void requestExit();
@@ -63,7 +62,7 @@ class EmulatedCameraHotplugThread : public Thread {
     bool createFileIfNotExists(int cameraId) const;
 
     int mInotifyFd;
-    std::vector<int> mSubscribedCameraIds;
+    Vector<int> mSubscribedCameraIds;
     Vector<SubscriberInfo> mSubscribers;
 
     // variables above are unguarded:

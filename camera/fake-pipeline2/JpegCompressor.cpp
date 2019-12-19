@@ -25,7 +25,6 @@
 #include "../EmulatedFakeCamera3.h"
 #include "../Exif.h"
 #include "../Thumbnail.h"
-#include "../GrallocModule.h"
 #include "hardware/camera3.h"
 
 namespace android {
@@ -188,7 +187,7 @@ status_t JpegCompressor::compress() {
     // Refer to /hardware/libhardware/include/hardware/camera3.h
     // Transport header for compressed JPEG buffers in output streams.
     camera3_jpeg_blob_t jpeg_blob;
-    const cb_handle_t *cb = cb_handle_t::from(*mJpegBuffer.buffer);
+    cb_handle_t *cb = (cb_handle_t *)(*mJpegBuffer.buffer);
     jpeg_blob.jpeg_blob_id = CAMERA3_JPEG_BLOB_ID;
     jpeg_blob.jpeg_size = nV21JpegCompressor.getCompressedSize();
     memcpy(mJpegBuffer.img + cb->width - sizeof(camera3_jpeg_blob_t),
@@ -228,12 +227,7 @@ void JpegCompressor::cleanUp() {
 
     if (mFoundAux) {
         if (mAuxBuffer.streamId == 0) {
-            if (mAuxBuffer.buffer == nullptr) {
-                delete[] mAuxBuffer.img;
-            } else {
-                GrallocModule::getInstance().unlock(*mAuxBuffer.buffer);
-                GrallocModule::getInstance().free(*mAuxBuffer.buffer);
-            }
+            delete[] mAuxBuffer.img;
         } else if (!mSynchronous) {
             mListener->onJpegInputDone(mAuxBuffer);
         }
