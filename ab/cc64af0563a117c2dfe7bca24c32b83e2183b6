@@ -1,0 +1,12 @@
+Verified+1: Roman Kiryanov <rkir@google.com>
+Code-Review+1: Roman Kiryanov <rkir@google.com>
+Code-Review+2: Joshua Duong <joshuaduong@google.com>
+Code-Review+2: Lingfeng Yang <lfy@google.com>
+Autosubmit+1: Roman Kiryanov <rkir@google.com>
+Lint+1: Lint 🤖 <android-build-prod-ayeaye@system.gserviceaccount.com>
+Presubmit-Ready+1: Roman Kiryanov <rkir@google.com>
+Submitted-by: Treehugger Robot <treehugger-gerrit@google.com>
+Submitted-at: Mon, 30 Dec 2019 18:28:23 +0000
+Reviewed-on: https://android-review.googlesource.com/c/device/generic/goldfish/+/1197554
+Project: device/generic/goldfish
+Branch: refs/heads/master
