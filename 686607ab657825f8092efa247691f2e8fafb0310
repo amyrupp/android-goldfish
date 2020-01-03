@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "7281b348_d0d29f33",
+        "filename": "camera/fake-pipeline2/JpegCompressor.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 236,
+      "author": {
+        "id": 1278660
+      },
+      "writtenOn": "2020-01-03T18:56:00Z",
+      "side": 1,
+      "message": "No need for parentheses here. Is the the only place that receives the allocated handles?",
+      "range": {
+        "startLine": 236,
+        "startChar": 22,
+        "endLine": 236,
+        "endChar": 23
+      },
+      "revId": "686607ab657825f8092efa247691f2e8fafb0310",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
