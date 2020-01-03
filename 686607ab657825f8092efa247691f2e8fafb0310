@@ -22,6 +22,30 @@
       "revId": "686607ab657825f8092efa247691f2e8fafb0310",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "1c0a7baf_a2389370",
+        "filename": "camera/fake-pipeline2/JpegCompressor.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 236,
+      "author": {
+        "id": 1129273
+      },
+      "writtenOn": "2020-01-03T19:06:56Z",
+      "side": 1,
+      "message": "Thanks. Yes, the old path will not leave buffer as null. This is the only place to the allocated buffer will go.",
+      "parentUuid": "7281b348_d0d29f33",
+      "range": {
+        "startLine": 236,
+        "startChar": 22,
+        "endLine": 236,
+        "endChar": 23
+      },
+      "revId": "686607ab657825f8092efa247691f2e8fafb0310",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
     }
   ]
 }
