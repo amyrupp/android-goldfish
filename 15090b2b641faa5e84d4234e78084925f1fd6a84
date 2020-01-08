@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "bd1d4d18_a12f268c",
+        "filename": "camera/qemu-pipeline3/QemuSensor.cpp",
+        "patchSetId": 4
+      },
+      "lineNbr": 325,
+      "author": {
+        "id": 1129273
+      },
+      "writtenOn": "2020-01-08T18:34:43Z",
+      "side": 1,
+      "message": "**handle",
+      "revId": "15090b2b641faa5e84d4234e78084925f1fd6a84",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
