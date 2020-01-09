@@ -16,6 +16,24 @@
       "revId": "15090b2b641faa5e84d4234e78084925f1fd6a84",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "3a8f8032_dda43388",
+        "filename": "camera/qemu-pipeline3/QemuSensor.cpp",
+        "patchSetId": 4
+      },
+      "lineNbr": 325,
+      "author": {
+        "id": 1278660
+      },
+      "writtenOn": "2020-01-09T19:39:03Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "bd1d4d18_a12f268c",
+      "revId": "15090b2b641faa5e84d4234e78084925f1fd6a84",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
