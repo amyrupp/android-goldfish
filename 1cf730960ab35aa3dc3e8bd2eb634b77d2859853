@@ -22,6 +22,30 @@
       "revId": "1cf730960ab35aa3dc3e8bd2eb634b77d2859853",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "00909187_2a4fdeea",
+        "filename": "camera/EmulatorCameraTest.cpp",
+        "patchSetId": 3
+      },
+      "lineNbr": 198,
+      "author": {
+        "id": 1278660
+      },
+      "writtenOn": "2020-01-10T00:35:20Z",
+      "side": 0,
+      "message": "Done",
+      "parentUuid": "b5f15d55_d9f6b196",
+      "range": {
+        "startLine": 198,
+        "startChar": 26,
+        "endLine": 198,
+        "endChar": 52
+      },
+      "revId": "1cf730960ab35aa3dc3e8bd2eb634b77d2859853",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
