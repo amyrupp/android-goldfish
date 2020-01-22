@@ -1,0 +1,10 @@
+Code-Review+1: Edwin Wong <edwinwong@google.com>
+Code-Review+2: Jeff Tinker <jtinker@google.com>
+Code-Review+2: Jeffrey Vander Stoep <jeffv@google.com>
+Lint+1: Lint 🤖 <android-build-prod-ayeaye@system.gserviceaccount.com>
+Presubmit-Verified+1: Treehugger Robot <treehugger-gerrit@google.com>
+Submitted-by: Robert Shih <robertshih@google.com>
+Submitted-at: Wed, 22 Jan 2020 20:11:06 +0000
+Reviewed-on: https://android-review.googlesource.com/c/device/generic/goldfish/+/1212233
+Project: device/generic/goldfish
+Branch: refs/heads/master
