@@ -1,0 +1,7 @@
+Code-Review+2: Huan Song <huans@google.com>
+Presubmit-Verified+1: Treehugger Robot <treehugger-gerrit@google.com>
+Submitted-by: Peter Collingbourne <pcc@google.com>
+Submitted-at: Fri, 24 Jan 2020 17:24:33 +0000
+Reviewed-on: https://android-review.googlesource.com/c/device/generic/goldfish/+/1215035
+Project: device/generic/goldfish
+Branch: refs/heads/master
