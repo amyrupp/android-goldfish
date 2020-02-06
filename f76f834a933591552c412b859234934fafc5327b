@@ -22,6 +22,30 @@
       "revId": "f76f834a933591552c412b859234934fafc5327b",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "37abd2de_2b99954c",
+        "filename": "camera/media_codecs_google_video_default.xml",
+        "patchSetId": 3
+      },
+      "lineNbr": 57,
+      "author": {
+        "id": 1046320
+      },
+      "writtenOn": "2020-02-06T16:53:07Z",
+      "side": 1,
+      "message": "until the android one is fully CTS compliant, we still need the google one;\nwill remove it later\n\nfyi: the google one is activated by qemu.hwcodec.avcdec\u003d1\nthe android one is activated by qemu.hwcodec.avcdec\u003d2",
+      "parentUuid": "132d76e3_ceb5be0c",
+      "range": {
+        "startLine": 48,
+        "startChar": 7,
+        "endLine": 57,
+        "endChar": 21
+      },
+      "revId": "f76f834a933591552c412b859234934fafc5327b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
     }
   ]
 }
