@@ -1,4 +1,6 @@
-PRODUCT_KERNEL_VERSION := 4.14
+PRODUCT_KERNEL_VERSION := 5.4
+BOARD_VENDOR_KERNEL_MODULES += \
+    $(wildcard prebuilts/qemu-kernel/x86_64/$(PRODUCT_KERNEL_VERSION)/ko/*.ko)
 
 PRODUCT_PROPERTY_OVERRIDES += \
        vendor.rild.libpath=/vendor/lib/libgoldfish-ril.so
