@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "6172ac37_7d3a29a3",
+        "filename": "x86-vendor.mk",
+        "patchSetId": 2
+      },
+      "lineNbr": 1,
+      "author": {
+        "id": 1278660
+      },
+      "writtenOn": "2020-02-10T19:35:17Z",
+      "side": 1,
+      "message": "Should I put BOARD_VENDOR_KERNEL_MODULES here?\n\nBOARD_VENDOR_KERNEL_MODULES +\u003d $(wildcard prebuilts/qemu-kernel/x86_64/5.4/ko/*.ko)",
+      "range": {
+        "startLine": 1,
+        "startChar": 0,
+        "endLine": 1,
+        "endChar": 22
+      },
+      "revId": "ceea4b663abfd03e6893c1b96d0e6846f32557f3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
