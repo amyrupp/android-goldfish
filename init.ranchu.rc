@@ -9,11 +9,44 @@ on init
     # set RLIMIT_MEMLOCK to 8MB for BPF network statistics
     setrlimit memlock 8388608 8388608
 
-    symlink /dev/goldfish_pipe /dev/android_pipe
-    symlink /dev/goldfish_pipe /dev/qemu_pipe
+    # Loading kernel modules in background
+    insmod "/vendor/lib/modules/ac97_bus.ko"
+    insmod "/vendor/lib/modules/blk-mq-virtio.ko"
+    insmod "/vendor/lib/modules/dummy-cpufreq.ko"
+    insmod "/vendor/lib/modules/dummy_hcd.ko"
+    insmod "/vendor/lib/modules/failover.ko"
+    insmod "/vendor/lib/modules/goldfish_address_space.ko"
+    insmod "/vendor/lib/modules/goldfish_battery.ko"
+    insmod "/vendor/lib/modules/goldfish_pipe.ko"
+    insmod "/vendor/lib/modules/goldfish_rotary.ko"
+    insmod "/vendor/lib/modules/goldfish_sync.ko"
+    insmod "/vendor/lib/modules/mac80211_hwsim.ko"
+    insmod "/vendor/lib/modules/net_failover.ko"
+    insmod "/vendor/lib/modules/snd-ac97-codec.ko"
+    insmod "/vendor/lib/modules/snd-hda-core.ko"
+    insmod "/vendor/lib/modules/snd-hda-codec.ko"
+    insmod "/vendor/lib/modules/snd-hda-codec-generic.ko"
+    insmod "/vendor/lib/modules/snd-hda-codec-realtek.ko"
+    insmod "/vendor/lib/modules/snd-intel-nhlt.ko"
+    insmod "/vendor/lib/modules/snd-hda-intel.ko"
+    insmod "/vendor/lib/modules/snd-intel8x0.ko"
+    insmod "/vendor/lib/modules/ttm.ko"
+    insmod "/vendor/lib/modules/veth.ko"
+    insmod "/vendor/lib/modules/virtio.ko"
+    insmod "/vendor/lib/modules/virtio_ring.ko"
+    insmod "/vendor/lib/modules/virtio-gpu.ko"
+    insmod "/vendor/lib/modules/virtio-rng.ko"
+    insmod "/vendor/lib/modules/virtio_blk.ko"
+    insmod "/vendor/lib/modules/virtio_console.ko"
+    insmod "/vendor/lib/modules/virtio_input.ko"
+    insmod "/vendor/lib/modules/virtio_net.ko"
+    insmod "/vendor/lib/modules/virtio_pci.ko"
 
     write /sys/block/zram0/comp_algorithm lz4
     write /proc/sys/vm/page-cluster 0
+
+    symlink /dev/goldfish_pipe /dev/android_pipe
+    symlink /dev/goldfish_pipe /dev/qemu_pipe
 
 on post-fs-data
     setprop vold.post_fs_data_done 1
@@ -53,6 +86,13 @@ on boot
 
     # Create a dummy USB gadget to allow sysfs testing
     mkdir /config/usb_gadget/g1 0770 root root
+
+#service insmod_sh /vendor/bin/init.insmod.sh
+#    class core
+#    user root
+#    group root system
+#    disabled
+#    oneshot
 
 service ranchu-setup /vendor/bin/init.ranchu-core.sh
     class core
