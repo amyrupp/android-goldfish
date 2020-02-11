@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "b2cfd11d_43e9071e",
+        "filename": "fvpbase/README.md",
+        "patchSetId": 1
+      },
+      "lineNbr": 50,
+      "author": {
+        "id": 1067098
+      },
+      "writtenOn": "2020-02-11T17:31:10Z",
+      "side": 1,
+      "message": "These two lines can just be\n\nbuild-scripts/build-test-uboot.sh -p fvp all\n\nit seems? (I think we had it be build/package to begin with to avoid the clean step, but now it seems like the build is fast enough that that doesn\u0027t matter?)",
+      "revId": "bb1b605f2302b17196c1ea1c53afbcb3381801be",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
