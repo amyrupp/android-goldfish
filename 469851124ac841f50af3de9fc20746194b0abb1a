@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "2f002dc9_62b762f1",
+        "filename": "manifest.xml",
+        "patchSetId": 13
+      },
+      "lineNbr": 185,
+      "author": {
+        "id": 1278660
+      },
+      "writtenOn": "2020-02-18T18:12:26Z",
+      "side": 1,
+      "message": "Bo, could you please elaborate what this means?",
+      "range": {
+        "startLine": 185,
+        "startChar": 4,
+        "endLine": 185,
+        "endChar": 30
+      },
+      "revId": "469851124ac841f50af3de9fc20746194b0abb1a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
