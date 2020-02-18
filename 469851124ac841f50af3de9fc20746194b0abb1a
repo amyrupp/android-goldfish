@@ -22,6 +22,30 @@
       "revId": "469851124ac841f50af3de9fc20746194b0abb1a",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "0ed12e7c_f52fb774",
+        "filename": "manifest.xml",
+        "patchSetId": 13
+      },
+      "lineNbr": 185,
+      "author": {
+        "id": 1046320
+      },
+      "writtenOn": "2020-02-18T18:15:41Z",
+      "side": 1,
+      "message": "I just follow the vintf recommendation. I guess it says we are using\nkernel 5.x; so the vintf should not assume 4.x (I guess)",
+      "parentUuid": "2f002dc9_62b762f1",
+      "range": {
+        "startLine": 185,
+        "startChar": 4,
+        "endLine": 185,
+        "endChar": 30
+      },
+      "revId": "469851124ac841f50af3de9fc20746194b0abb1a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
     }
   ]
 }
