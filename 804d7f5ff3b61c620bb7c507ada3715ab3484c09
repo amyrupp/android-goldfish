@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "83ba33a0_8bf0b2a8",
+        "filename": "init.ranchu.rc",
+        "patchSetId": 16
+      },
+      "lineNbr": 43,
+      "author": {
+        "id": 1157738
+      },
+      "writtenOn": "2020-02-22T03:26:00Z",
+      "side": 1,
+      "message": "We are disabling CONFIG_RT_GROUP_SCHED (see https://android-review.googlesource.com/c/kernel/common/+/1242254/1/arch/arm64/configs/gki_defconfig), so these are not needed anymore (see: https://android-review.googlesource.com/c/device/google/cuttlefish/+/1242407/2/shared/config/init.vendor.rc).\nAlso please make sure CONFIG_RT_GROUP_SCHED is disabled in the goldfish kernel config.",
+      "range": {
+        "startLine": 40,
+        "startChar": 1,
+        "endLine": 43,
+        "endChar": 49
+      },
+      "revId": "804d7f5ff3b61c620bb7c507ada3715ab3484c09",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
