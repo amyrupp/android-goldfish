@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "8fb9746d_f2c16420",
+        "filename": "task_profiles.json",
+        "patchSetId": 17
+      },
+      "lineNbr": 406,
+      "author": {
+        "id": 1157738
+      },
+      "writtenOn": "2020-02-24T23:23:52Z",
+      "side": 1,
+      "message": "Looks like this action is not implemented yet:https://cs.corp.google.com/android/system/core/libprocessgroup/task_profiles.cpp?type\u003dcs\u0026q\u003dSetClampsAction::ExecuteForProcess\u0026g\u003d0\u0026l\u003d68\n\nyou could use SetAttribute instead. Are you applying this profile to any task/process?",
+      "range": {
+        "startLine": 406,
+        "startChar": 19,
+        "endLine": 406,
+        "endChar": 28
+      },
+      "revId": "5c216031a8bb0e9368b297ccc795eea99fb69394",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "83b2426b_4de1db42",
+        "filename": "task_profiles.json",
+        "patchSetId": 17
+      },
+      "lineNbr": 409,
+      "author": {
+        "id": 1157738
+      },
+      "writtenOn": "2020-02-24T23:23:52Z",
+      "side": 1,
+      "message": "This is parsed as an integer: https://cs.corp.google.com/android/system/core/libprocessgroup/task_profiles.cpp?type\u003dcs\u0026q\u003dSetClampsAction::ExecuteForProcess\u0026g\u003d0\u0026l\u003d445\n\nso % is just ignored.",
+      "range": {
+        "startLine": 409,
+        "startChar": 24,
+        "endLine": 409,
+        "endChar": 25
+      },
+      "revId": "5c216031a8bb0e9368b297ccc795eea99fb69394",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
