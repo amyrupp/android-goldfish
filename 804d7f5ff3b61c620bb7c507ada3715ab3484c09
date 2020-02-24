@@ -46,6 +46,30 @@
       "revId": "804d7f5ff3b61c620bb7c507ada3715ab3484c09",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "824cc5e1_f58885f5",
+        "filename": "init.ranchu.rc",
+        "patchSetId": 16
+      },
+      "lineNbr": 43,
+      "author": {
+        "id": 1278660
+      },
+      "writtenOn": "2020-02-24T23:06:37Z",
+      "side": 1,
+      "message": "I built our kernel locally without CONFIG_RT_GROUP_SCHED.",
+      "parentUuid": "7d874721_40b46ed3",
+      "range": {
+        "startLine": 40,
+        "startChar": 1,
+        "endLine": 43,
+        "endChar": 49
+      },
+      "revId": "804d7f5ff3b61c620bb7c507ada3715ab3484c09",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
