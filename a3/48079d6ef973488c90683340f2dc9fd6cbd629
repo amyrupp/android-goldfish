@@ -1,0 +1,10 @@
+Code-Review+1: Roman Kiryanov <rkir@google.com>
+Code-Review+2: Lingfeng Yang <lfy@google.com>
+Code-Review+2: Bo Hu <bohu@google.com>
+Autosubmit+1: Roman Kiryanov <rkir@google.com>
+Lint+1: Lint 🤖 <android-build-prod-ayeaye@system.gserviceaccount.com>
+Submitted-by: Roman Kiryanov <rkir@google.com>
+Submitted-at: Wed, 26 Feb 2020 17:03:37 +0000
+Reviewed-on: https://android-review.googlesource.com/c/device/generic/goldfish/+/1243973
+Project: device/generic/goldfish
+Branch: refs/heads/master
