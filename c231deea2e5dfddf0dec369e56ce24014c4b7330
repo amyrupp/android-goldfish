@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "bc3028fc_be301323",
+        "filename": "wifi/init.wifi.sh",
+        "patchSetId": 3
+      },
+      "lineNbr": 46,
+      "author": {
+        "id": 1278660
+      },
+      "writtenOn": "2020-03-04T23:45:47Z",
+      "side": 1,
+      "message": "avc: denied { read } for comm\u003d\"getprop\" name\u003d\"u:object_r:system_prop:s0\" dev\u003d\"tmpfs\" ino\u003d372 scontext\u003du:r:goldfish_setup:s0 tcontext\u003du:object_r:system_prop:s0 tclass\u003dfile permissive\u003d1\n\navc: denied { open } for comm\u003d\"getprop\" path\u003d\"/dev/__properties__/u:object_r:system_prop:s0\" dev\u003d\"tmpfs\" ino\u003d372 scontext\u003du:r:goldfish_setup:s0 tcontext\u003du:object_r:system_prop:s0 tclass\u003dfile permissive\u003d1\n\navc: denied { getattr } for comm\u003d\"getprop\" path\u003d\"/dev/__properties__/u:object_r:system_prop:s0\" dev\u003d\"tmpfs\" ino\u003d372 scontext\u003du:r:goldfish_setup:s0 tcontext\u003du:object_r:system_prop:s0 tclass\u003dfile permissive\u003d1\n\navc: denied { map } for comm\u003d\"getprop\" path\u003d\"/dev/__properties__/u:object_r:system_prop:s0\" dev\u003d\"tmpfs\" ino\u003d372 scontext\u003du:r:goldfish_setup:s0 tcontext\u003du:object_r:system_prop:s0 tclass\u003dfile permissive\u003d1",
+      "range": {
+        "startLine": 46,
+        "startChar": 12,
+        "endLine": 46,
+        "endChar": 19
+      },
+      "revId": "c231deea2e5dfddf0dec369e56ce24014c4b7330",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
