@@ -3,9 +3,16 @@
 # Check if WiFi is enabled. If it is run the WiFi init script. If not we just
 # have to run the DHCP client in the default namespace and that will set up
 # all the networking.
+
+log -p v -t "init.ranchu-net.sh" "rkir555: begin"
+
 wifi=`getprop ro.kernel.qemu.wifi`
+wifi_mac_prefix=`getprop net.wifi_mac_prefix`
+
+log -p v -t "init.ranchu-net.sh" "rkir555: wifi_mac_prefix='$wifi_mac_prefix'"
+
 case "$wifi" in
-    1) /vendor/bin/init.wifi.sh
+    1) /vendor/bin/init.wifi.sh "$wifi_mac_prefix"
        ;;
     *) setprop ctl.start dhcpclient_def
        ;;
