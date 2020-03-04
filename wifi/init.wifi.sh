@@ -43,6 +43,8 @@
 
 NAMESPACE="router"
 
+/vendor/bin/mac80211_create_radios 2 13124
+
 createns ${NAMESPACE}
 
 # createns will have created a file that contains the process id (pid) of a
