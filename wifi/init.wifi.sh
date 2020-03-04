@@ -43,6 +43,9 @@
 
 NAMESPACE="router"
 
+mac_prefix=`getprop net.wifi_mac_prefix`
+/vendor/bin/mac80211_create_radios 2 13124 || exit 1
+
 createns ${NAMESPACE}
 
 # createns will have created a file that contains the process id (pid) of a
