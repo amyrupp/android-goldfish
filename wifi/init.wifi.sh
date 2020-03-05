@@ -41,8 +41,15 @@
 #                                  | ***********  ***********
 #
 
-NAMESPACE="router"
+wifi_mac_prefix=`getprop net.wifi_mac_prefix`
+if [ -z "$wifi_mac_prefix" ]; then
+    wifi_mac_prefix=$RANDOM
+    log -p w -t "init.ranchu-net.sh" "Using random wifi_mac_prefix ($wifi_mac_prefix)"
+fi
 
+/vendor/bin/mac80211_create_radios 2 $wifi_mac_prefix || exit 1
+
+NAMESPACE="router"
 createns ${NAMESPACE}
 
 # createns will have created a file that contains the process id (pid) of a
