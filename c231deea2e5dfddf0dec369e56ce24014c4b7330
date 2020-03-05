@@ -22,6 +22,30 @@
       "revId": "c231deea2e5dfddf0dec369e56ce24014c4b7330",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "c3400595_016a3f89",
+        "filename": "wifi/init.wifi.sh",
+        "patchSetId": 3
+      },
+      "lineNbr": 46,
+      "author": {
+        "id": 1278660
+      },
+      "writtenOn": "2020-03-05T19:46:55Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "bc3028fc_be301323",
+      "range": {
+        "startLine": 46,
+        "startChar": 12,
+        "endLine": 46,
+        "endChar": 19
+      },
+      "revId": "c231deea2e5dfddf0dec369e56ce24014c4b7330",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
