@@ -3,6 +3,7 @@
 # Check if WiFi is enabled. If it is run the WiFi init script. If not we just
 # have to run the DHCP client in the default namespace and that will set up
 # all the networking.
+
 wifi=`getprop ro.kernel.qemu.wifi`
 case "$wifi" in
     1) /vendor/bin/init.wifi.sh
