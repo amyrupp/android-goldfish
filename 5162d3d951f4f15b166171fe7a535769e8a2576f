@@ -34,6 +34,29 @@
       "revId": "5162d3d951f4f15b166171fe7a535769e8a2576f",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "98fe81cd_a684c226",
+        "filename": "wifi/init.wifi.sh",
+        "patchSetId": 4
+      },
+      "lineNbr": 47,
+      "author": {
+        "id": 1121388
+      },
+      "writtenOn": "2020-03-05T00:40:44Z",
+      "side": 1,
+      "message": "Should we pass in \"mac_prefix\" here instead of the hard-coded 13124?",
+      "range": {
+        "startLine": 47,
+        "startChar": 37,
+        "endLine": 47,
+        "endChar": 42
+      },
+      "revId": "5162d3d951f4f15b166171fe7a535769e8a2576f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
     }
   ]
 }
