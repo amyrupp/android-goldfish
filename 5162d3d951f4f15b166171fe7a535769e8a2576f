@@ -57,6 +57,30 @@
       "revId": "5162d3d951f4f15b166171fe7a535769e8a2576f",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "7ca025dd_bf0929f1",
+        "filename": "wifi/init.wifi.sh",
+        "patchSetId": 4
+      },
+      "lineNbr": 47,
+      "author": {
+        "id": 1278660
+      },
+      "writtenOn": "2020-03-05T00:46:56Z",
+      "side": 1,
+      "message": "Yes, selinux prevents me to pass mac_prefix here. Working on it.",
+      "parentUuid": "98fe81cd_a684c226",
+      "range": {
+        "startLine": 47,
+        "startChar": 37,
+        "endLine": 47,
+        "endChar": 42
+      },
+      "revId": "5162d3d951f4f15b166171fe7a535769e8a2576f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
     }
   ]
 }
