@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "24b5aa2f_e88b128d",
+        "filename": "sepolicy/common/mac80211_create_radios.te",
+        "patchSetId": 4
+      },
+      "lineNbr": 1,
+      "author": {
+        "id": 1121388
+      },
+      "writtenOn": "2020-03-05T00:37:08Z",
+      "side": 1,
+      "message": "The comment seem irrelevant.",
+      "revId": "5162d3d951f4f15b166171fe7a535769e8a2576f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
