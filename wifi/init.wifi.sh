@@ -41,8 +41,19 @@
 #                                  | ***********  ***********
 #
 
-NAMESPACE="router"
+wifi_mac_prefix="$1"
 
+log -p v -t "init.wifi.sh" "rkir555: begin='$wifi_mac_prefix'"
+
+[ -n "$wifi_mac_prefix" ] || exit 1
+
+log -p v -t "init.wifi.sh" "rkir555: before mac80211_create_radios, '$wifi_mac_prefix'"
+
+/vendor/bin/mac80211_create_radios 2 $wifi_mac_prefix || exit 1
+
+log -p v -t "init.wifi.sh" "rkir555: after mac80211_create_radios, '$wifi_mac_prefix'"
+
+NAMESPACE="router"
 createns ${NAMESPACE}
 
 # createns will have created a file that contains the process id (pid) of a

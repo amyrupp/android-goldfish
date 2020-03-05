@@ -54,6 +54,8 @@ int  main(void)
 {
     int  qemud_fd, count = 0;
 
+    DD("rkir555 %s started", QEMUD_SERVICE);
+
     /* try to connect to the qemud service */
     {
         int  tries = MAX_TRIES;
