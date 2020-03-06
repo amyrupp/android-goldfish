@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "08c8ae42_d43cee47",
+        "filename": "wifi/mac80211_create_radios/main.cpp",
+        "patchSetId": 10
+      },
+      "lineNbr": 136,
+      "author": {
+        "id": 1082465
+      },
+      "writtenOn": "2020-03-06T21:13:51Z",
+      "side": 1,
+      "message": "nit: let\u0027s log about the function/line that failed for return code !\u003d 0 as well, to help debuggability",
+      "revId": "5cd94a917039bcee2cadf727ad48273966cd623e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
