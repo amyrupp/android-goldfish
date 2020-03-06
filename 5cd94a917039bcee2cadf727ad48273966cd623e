@@ -16,6 +16,24 @@
       "revId": "5cd94a917039bcee2cadf727ad48273966cd623e",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "f10d97d5_23bea6e9",
+        "filename": "wifi/mac80211_create_radios/main.cpp",
+        "patchSetId": 10
+      },
+      "lineNbr": 136,
+      "author": {
+        "id": 1278660
+      },
+      "writtenOn": "2020-03-06T21:25:09Z",
+      "side": 1,
+      "message": "This \u0027return\u0027 just goes up from RETURN_ERROR or RETURN_NL_ERROR before, logging here will not bring too much value. Probably we need to introduce \u0027class Status\u0027 or something and to log errors when it is created with an error to make this cleaner.",
+      "parentUuid": "08c8ae42_d43cee47",
+      "revId": "5cd94a917039bcee2cadf727ad48273966cd623e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
