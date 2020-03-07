@@ -37,6 +37,24 @@
     },
     {
       "key": {
+        "uuid": "a0220606_c82c7c01",
+        "filename": "sepolicy/common/mac80211_create_radios.te",
+        "patchSetId": 4
+      },
+      "lineNbr": 1,
+      "author": {
+        "id": 1278660
+      },
+      "writtenOn": "2020-03-07T20:03:05Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "b8fcfd4d_5632414c",
+      "revId": "5162d3d951f4f15b166171fe7a535769e8a2576f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "98fe81cd_a684c226",
         "filename": "wifi/init.wifi.sh",
         "patchSetId": 4
@@ -81,6 +99,30 @@
       "revId": "5162d3d951f4f15b166171fe7a535769e8a2576f",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "6d4d3de3_845cbad1",
+        "filename": "wifi/init.wifi.sh",
+        "patchSetId": 4
+      },
+      "lineNbr": 47,
+      "author": {
+        "id": 1278660
+      },
+      "writtenOn": "2020-03-07T20:03:05Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "7ca025dd_bf0929f1",
+      "range": {
+        "startLine": 47,
+        "startChar": 37,
+        "endLine": 47,
+        "endChar": 42
+      },
+      "revId": "5162d3d951f4f15b166171fe7a535769e8a2576f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
