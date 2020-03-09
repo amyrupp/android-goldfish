@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "ccde6fdf_9109c196",
+        "filename": "emulator-info.txt",
+        "patchSetId": 1
+      },
+      "lineNbr": 3,
+      "author": {
+        "id": 1278660
+      },
+      "writtenOn": "2020-03-09T21:16:56Z",
+      "side": 1,
+      "message": "todo",
+      "range": {
+        "startLine": 3,
+        "startChar": 25,
+        "endLine": 3,
+        "endChar": 32
+      },
+      "revId": "4ff966c4e7867d8581ca1d28f00b6609aa68768b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
