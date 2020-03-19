@@ -12,7 +12,7 @@
 # See the License for the specific language governing permissions and
 # limitations under the License.
 
-ifneq ($(filter generic_x86 generic_x86_64 generic generic_arm64 generic_x86_arm, $(TARGET_DEVICE)),)
+ifneq ($(filter generic_x86 generic_x86_64 generic generic_arm64 generic_x86_64_arm64 generic_x86_arm, $(TARGET_DEVICE)),)
 
 LOCAL_PATH := $(call my-dir)
 
@@ -37,7 +37,8 @@ emulator_camera_shared_libraries := \
     libdl \
     libjpeg \
     libcamera_metadata \
-    libhardware
+    libcbmanager \
+    android.hardware.graphics.mapper@2.0 \
 
 emulator_camera_static_libraries := \
 	android.hardware.camera.common@1.0-helper \
@@ -48,6 +49,7 @@ emulator_camera_c_includes := external/libjpeg-turbo \
 	external/libyuv/files/include \
 	frameworks/native/include/media/hardware \
 	$(LOCAL_PATH)/../include \
+	$(LOCAL_PATH)/../../goldfish-opengl/system/include \
 	$(LOCAL_PATH)/../../goldfish-opengl/system/OpenglSystemCommon \
 	$(LOCAL_PATH)/../../goldfish-opengl/shared/OpenglCodecCommon \
 	$(call include-path-for, camera)
@@ -122,7 +124,26 @@ LOCAL_SRC_FILES := ${emulator_camera_src}
 
 LOCAL_MODULE := camera.ranchu
 
+# Symlink media profile configurations from /vendor/etc to /data/vendor/etc/
 include $(BUILD_SHARED_LIBRARY)
+
+# Emulator camera - test binary################################################
+
+include ${CLEAR_VARS}
+
+LOCAL_VENDOR_MODULE := true
+LOCAL_MODULE_RELATIVE_PATH := ${emulator_camera_module_relative_path}
+LOCAL_CFLAGS := ${emulator_camera_cflags}
+LOCAL_CLANG_CFLAGS += ${emulator_camera_clang_flags}
+
+LOCAL_SHARED_LIBRARIES := ${emulator_camera_shared_libraries}
+LOCAL_STATIC_LIBRARIES := ${emulator_camera_static_libraries}
+LOCAL_C_INCLUDES += ${emulator_camera_c_includes}
+LOCAL_SRC_FILES := ${emulator_camera_src}
+LOCAL_SRC_FILES += EmulatorCameraTest.cpp
+
+LOCAL_MODULE := emulatorcameratest
+include $(BUILD_EXECUTABLE)
 
 # Build all subdirectories #####################################################
 include $(call all-makefiles-under,$(LOCAL_PATH))
