@@ -58,8 +58,7 @@ PRODUCT_PACKAGES += \
     gps.goldfish \
     gps.ranchu \
     fingerprint.goldfish \
-    audio.primary.goldfish \
-    audio.primary.goldfish_legacy \
+    audio.primary.cutf \
     power.goldfish \
     stagefright \
     power.ranchu \
@@ -96,14 +95,15 @@ PRODUCT_PACKAGES += \
 endif
 
 PRODUCT_PACKAGES += \
-    android.hardware.audio@5.0-impl:32 \
-    android.hardware.audio.effect@5.0-impl:32 \
+    android.hardware.audio@6.0-impl:32 \
+    android.hardware.audio.effect@6.0-impl:32 \
     android.hardware.broadcastradio@1.1-service \
     android.hardware.broadcastradio@1.0-impl \
     android.hardware.soundtrigger@2.0-impl
 
 PRODUCT_PACKAGES += \
-    android.hardware.health@2.0-service
+    android.hardware.health@2.1-service \
+    android.hardware.health.storage@1.0-service.cuttlefish
 
 PRODUCT_PACKAGES += \
     android.hardware.keymaster@4.0-impl \
@@ -195,6 +195,20 @@ PRODUCT_PACKAGES += \
 # power stats
 PRODUCT_PACKAGES += \
     android.hardware.power.stats@1.0-service.mock
+
+# dumpstate
+PRODUCT_PACKAGES += \
+    android.hardware.dumpstate@1.1-service.cuttlefish
+
+#
+# NeuralNetworks HAL
+#
+PRODUCT_PACKAGES += \
+    android.hardware.neuralnetworks@1.3-service-sample-all \
+    android.hardware.neuralnetworks@1.3-service-sample-float-fast \
+    android.hardware.neuralnetworks@1.3-service-sample-float-slow \
+    android.hardware.neuralnetworks@1.3-service-sample-minimal \
+    android.hardware.neuralnetworks@1.3-service-sample-quant
 
 # Goldfish does not support ION needed for Codec 2.0
 PRODUCT_PROPERTY_OVERRIDES += \
