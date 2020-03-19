@@ -19,8 +19,8 @@ include $(CLEAR_VARS)
 LOCAL_VENDOR_MODULE := true
 LOCAL_MODULE_RELATIVE_PATH := hw
 
-LOCAL_MODULE := android.hardware.power@1.1-service.ranchu
-LOCAL_INIT_RC := android.hardware.power@1.1-service.ranchu.rc
+LOCAL_MODULE := android.hardware.power@1.3-service.ranchu
+LOCAL_INIT_RC := android.hardware.power@1.3-service.ranchu.rc
 LOCAL_SRC_FILES := service.cpp Power.cpp
 
 LOCAL_HEADER_LIBRARIES := libhardware_headers
@@ -31,7 +31,6 @@ LOCAL_SHARED_LIBRARIES := \
     libhidlbase \
     liblog \
     libutils \
-    android.hardware.power@1.0 \
-    android.hardware.power@1.1 \
+    android.hardware.power@1.3 \
 
 include $(BUILD_EXECUTABLE)
