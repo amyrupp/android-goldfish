@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "2153d9e8_b300c5bf",
+        "filename": "manifest.xml",
+        "patchSetId": 2
+      },
+      "lineNbr": 17,
+      "author": {
+        "id": 1278660
+      },
+      "writtenOn": "2020-03-20T05:30:17Z",
+      "side": 1,
+      "message": "Ack",
+      "parentUuid": "117f1c27_8ec326ce",
+      "range": {
+        "startLine": 16,
+        "startChar": 0,
+        "endLine": 17,
+        "endChar": 51
+      },
+      "revId": "4c0f1860f030a1d309a52ad5ca54ee31f019985c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "a143a3fe_740ee2ea",
         "filename": "manifest.xml",
         "patchSetId": 2
@@ -48,6 +72,30 @@
     },
     {
       "key": {
+        "uuid": "b3710e3c_f2d5e5a5",
+        "filename": "manifest.xml",
+        "patchSetId": 2
+      },
+      "lineNbr": 108,
+      "author": {
+        "id": 1278660
+      },
+      "writtenOn": "2020-03-20T05:30:17Z",
+      "side": 1,
+      "message": "Ack",
+      "parentUuid": "a143a3fe_740ee2ea",
+      "range": {
+        "startLine": 101,
+        "startChar": 0,
+        "endLine": 108,
+        "endChar": 10
+      },
+      "revId": "4c0f1860f030a1d309a52ad5ca54ee31f019985c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "71568027_12a00f62",
         "filename": "manifest.xml",
         "patchSetId": 2
@@ -68,6 +116,30 @@
       "revId": "4c0f1860f030a1d309a52ad5ca54ee31f019985c",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "1d54fa53_df16241e",
+        "filename": "manifest.xml",
+        "patchSetId": 2
+      },
+      "lineNbr": 166,
+      "author": {
+        "id": 1278660
+      },
+      "writtenOn": "2020-03-20T05:30:17Z",
+      "side": 1,
+      "message": "Ack",
+      "parentUuid": "71568027_12a00f62",
+      "range": {
+        "startLine": 140,
+        "startChar": 1,
+        "endLine": 166,
+        "endChar": 10
+      },
+      "revId": "4c0f1860f030a1d309a52ad5ca54ee31f019985c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
