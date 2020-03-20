@@ -1,0 +1,73 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "117f1c27_8ec326ce",
+        "filename": "manifest.xml",
+        "patchSetId": 2
+      },
+      "lineNbr": 17,
+      "author": {
+        "id": 1278660
+      },
+      "writtenOn": "2020-03-20T04:41:48Z",
+      "side": 1,
+      "message": "This piece is missing in internal. Is it ok to add it there?",
+      "range": {
+        "startLine": 16,
+        "startChar": 0,
+        "endLine": 17,
+        "endChar": 51
+      },
+      "revId": "4c0f1860f030a1d309a52ad5ca54ee31f019985c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "a143a3fe_740ee2ea",
+        "filename": "manifest.xml",
+        "patchSetId": 2
+      },
+      "lineNbr": 108,
+      "author": {
+        "id": 1278660
+      },
+      "writtenOn": "2020-03-20T04:41:48Z",
+      "side": 1,
+      "message": "This piece is missing in internal. Is it ok to add it there?",
+      "range": {
+        "startLine": 101,
+        "startChar": 0,
+        "endLine": 108,
+        "endChar": 10
+      },
+      "revId": "4c0f1860f030a1d309a52ad5ca54ee31f019985c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "71568027_12a00f62",
+        "filename": "manifest.xml",
+        "patchSetId": 2
+      },
+      "lineNbr": 166,
+      "author": {
+        "id": 1278660
+      },
+      "writtenOn": "2020-03-20T04:41:48Z",
+      "side": 1,
+      "message": "This piece is missing in internal. Is it ok to add it there?",
+      "range": {
+        "startLine": 140,
+        "startChar": 1,
+        "endLine": 166,
+        "endChar": 10
+      },
+      "revId": "4c0f1860f030a1d309a52ad5ca54ee31f019985c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
