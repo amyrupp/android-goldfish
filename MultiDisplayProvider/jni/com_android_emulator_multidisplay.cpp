@@ -187,7 +187,7 @@ jint JNI_OnLoad(JavaVM *jvm, void *reserved)
     }
 
     jniRegisterNativeMethods(env, "com/android/emulator/multidisplay/MultiDisplayService",
-                                    sMethods, NELEM(sMethods));
+                                    sMethods);
 
     return JNI_VERSION_1_6;
 }
