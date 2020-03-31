@@ -46,6 +46,30 @@
       "revId": "cd307609392ef9e94cd6789d0fcef1ffdb5e540d",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "d7252139_4e909616",
+        "filename": "arm64-vendor.mk",
+        "patchSetId": 5
+      },
+      "lineNbr": 1,
+      "author": {
+        "id": 1046320
+      },
+      "writtenOn": "2020-03-31T18:57:57Z",
+      "side": 1,
+      "message": "3.239715] cfg80211: Loaded X.509 cert \u0027sforshee: 00b28ddf47aef9cea7\u0027\n[    3.244927] platform regulatory.0: Direct firmware load for regulatory.db failed with error -2\n[    3.246784] ALSA device list:\n[    3.247129]   No soundcards found.\n[    3.250211] cryptomgr_probe (172): highest shadow stack usage: 168 bytes\n[    3.250984] platform regulatory.0: Falling back to sysfs fallback for: regulatory.db\n[    3.257866] uart-pl011 9000000.pl011: no DMA platform data\n[    3.358201] Freeing unused kernel memory: 1152K\n[    3.360317] Run /init as init process\n[    3.851361] init: init first stage started!\n[    3.885388] init: Loading module /lib/modules/blk-mq-virtio.ko with args \"\"\n[    3.908521] init: Loaded kernel module /lib/modules/blk-mq-virtio.ko\n[    3.913102] init: Loading module /lib/modules/llc.ko with args \"\"\n[    3.923735] llc: Unknown symbol kfree_call_rcu (err -2)\n[    3.924160] llc: Unknown symbol dev_add_pack (err -2)\n[    3.924463] llc: Unknown symbol dev_remove_pack (err -2)\n[    3.924846] llc: Unknown symbol pskb_trim_rcsum_slow (err -2)\n[    3.935612] init: Failed to insmod \u0027/lib/modules/llc.ko\u0027 with args \u0027\u0027\n[    3.936869] init: LoadWithAliases was unable to load /lib/modules/llc.ko\n[    3.937773] init: LoadWithAliases was unable to load bridge\n[    3.940042] init: Failed to load kernel modules\n[    3.956780] init: InitFatalReboot: signal 6",
+      "parentUuid": "05f69c48_fa818e4a",
+      "range": {
+        "startLine": 1,
+        "startChar": 26,
+        "endLine": 1,
+        "endChar": 29
+      },
+      "revId": "cd307609392ef9e94cd6789d0fcef1ffdb5e540d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
     }
   ]
 }
