@@ -94,6 +94,30 @@
       "revId": "cd307609392ef9e94cd6789d0fcef1ffdb5e540d",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "11af335d_998386de",
+        "filename": "arm64-vendor.mk",
+        "patchSetId": 5
+      },
+      "lineNbr": 1,
+      "author": {
+        "id": 1278660
+      },
+      "writtenOn": "2020-03-31T19:17:00Z",
+      "side": 1,
+      "message": "5.4 on arm64 has a bug, please keep 4.4 for now.",
+      "parentUuid": "3ca58bf9_c7e144d4",
+      "range": {
+        "startLine": 1,
+        "startChar": 26,
+        "endLine": 1,
+        "endChar": 29
+      },
+      "revId": "cd307609392ef9e94cd6789d0fcef1ffdb5e540d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
