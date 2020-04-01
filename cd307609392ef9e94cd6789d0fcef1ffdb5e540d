@@ -166,6 +166,30 @@
       "revId": "cd307609392ef9e94cd6789d0fcef1ffdb5e540d",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "f6f13bb9_faeacd93",
+        "filename": "arm64-vendor.mk",
+        "patchSetId": 5
+      },
+      "lineNbr": 1,
+      "author": {
+        "id": 1278660
+      },
+      "writtenOn": "2020-04-01T18:18:16Z",
+      "side": 1,
+      "message": "Thank you. I will merge kernel prebuilts separate from this topic then.",
+      "parentUuid": "e92bbaca_433f7b55",
+      "range": {
+        "startLine": 1,
+        "startChar": 26,
+        "endLine": 1,
+        "endChar": 29
+      },
+      "revId": "cd307609392ef9e94cd6789d0fcef1ffdb5e540d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
