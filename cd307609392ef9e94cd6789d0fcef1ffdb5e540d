@@ -142,6 +142,30 @@
       "revId": "cd307609392ef9e94cd6789d0fcef1ffdb5e540d",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "e92bbaca_433f7b55",
+        "filename": "arm64-vendor.mk",
+        "patchSetId": 5
+      },
+      "lineNbr": 1,
+      "author": {
+        "id": 1046320
+      },
+      "writtenOn": "2020-04-01T18:16:32Z",
+      "side": 1,
+      "message": "tested arm64, good; at least all the disks are mounted\n[    0.000000] Booting Linux on physical CPU 0x0000000000 [0x411fd070]\n[    0.000000] Linux version 5.4.28-g2379085a0710 (android-build@abfarm-us-central1-c-0060) (Android (6305083 based on r377782c) clang version 10.0.5 (https://android.googlesource.com/toolchain/llvm-project 0cb1afdb060d6619a9837ab6866cf4adf2336416)) #1 SMP PREEMPT Wed Apr 1 03:56:40 UTC 2020",
+      "parentUuid": "0f21b671_bae2556f",
+      "range": {
+        "startLine": 1,
+        "startChar": 26,
+        "endLine": 1,
+        "endChar": 29
+      },
+      "revId": "cd307609392ef9e94cd6789d0fcef1ffdb5e540d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
