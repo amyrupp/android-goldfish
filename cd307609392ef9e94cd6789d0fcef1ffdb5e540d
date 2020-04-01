@@ -118,6 +118,30 @@
       "revId": "cd307609392ef9e94cd6789d0fcef1ffdb5e540d",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "0f21b671_bae2556f",
+        "filename": "arm64-vendor.mk",
+        "patchSetId": 5
+      },
+      "lineNbr": 1,
+      "author": {
+        "id": 1278660
+      },
+      "writtenOn": "2020-04-01T16:13:11Z",
+      "side": 1,
+      "message": "Bo, could you please try these prebuilts for 5.4? aosp/1276512",
+      "parentUuid": "11af335d_998386de",
+      "range": {
+        "startLine": 1,
+        "startChar": 26,
+        "endLine": 1,
+        "endChar": 29
+      },
+      "revId": "cd307609392ef9e94cd6789d0fcef1ffdb5e540d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
