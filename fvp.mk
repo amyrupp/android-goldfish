@@ -63,7 +63,7 @@ PRODUCT_PACKAGES += \
     libGLESv1_CM_swiftshader \
     libGLESv2_swiftshader \
 
-PRODUCT_PACKAGE_OVERLAYS := device/generic/goldfish/overlay
+PRODUCT_PACKAGE_OVERLAYS := device/generic/goldfish/fvpbase/overlay
 
 PRODUCT_NAME := fvp
 PRODUCT_DEVICE := fvpbase
