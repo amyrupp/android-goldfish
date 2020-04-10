@@ -25,7 +25,7 @@
 
 #include <hwbinder/IPCThreadState.h>
 #include <hwbinder/ProcessState.h>
-#include <telephony/ril.h>
+#include <ril/ril.h>
 #include <telephony/ril_mnc.h>
 #include <telephony/ril_mcc.h>
 #include <ril_service.h>
@@ -41,6 +41,7 @@ using namespace android::hardware::radio::deprecated::V1_0;
 using DataRegStateResultV1_4 = android::hardware::radio::V1_4::DataRegStateResult;
 using PhysicalChannelConfigV1_4 =
     android::hardware::radio::V1_4::PhysicalChannelConfig;
+using RadioTechnologyV1_4 = android::hardware::radio::V1_4::RadioTechnology;
 using ::android::hardware::configureRpcThreadpool;
 using ::android::hardware::joinRpcThreadpool;
 using ::android::hardware::Return;
@@ -3519,33 +3520,44 @@ int radio::getSignalStrengthResponse(int slotId,
         RLOGE("getSignalStrengthResponse: radioService[%d]->mRadioResponse == NULL",
                 slotId);
     }
-    // support 5g plus
-    {
-      ::android::hardware::hidl_vec<PhysicalChannelConfigV1_4> physChanConfig;
-      physChanConfig.resize(2);
-      physChanConfig[0].base.status =
-          android::hardware::radio::V1_2::CellConnectionStatus::PRIMARY_SERVING;
-      physChanConfig[0].base.cellBandwidthDownlink = 5000;
-      physChanConfig[0].rat =
-          android::hardware::radio::V1_4::RadioTechnology::NR;
-      physChanConfig[0].rfInfo.range(
-          android::hardware::radio::V1_4::FrequencyRange::MMWAVE);
-      physChanConfig[0].contextIds.resize(1);
-      physChanConfig[0].contextIds[0] = 1;
+        // support 5g plus
+        if(0)
+        {
+          ::android::hardware::hidl_vec<PhysicalChannelConfigV1_4>
+              physChanConfig;
+          physChanConfig.resize(1);
+          physChanConfig[0].base.status = android::hardware::radio::V1_2::
+              CellConnectionStatus::PRIMARY_SERVING;
+          physChanConfig[0].base.cellBandwidthDownlink = 5000;
+          physChanConfig[0].rat =
+              android::hardware::radio::V1_4::RadioTechnology::NR;
+          physChanConfig[0].rfInfo.range(
+              android::hardware::radio::V1_4::FrequencyRange::MMWAVE);
+          physChanConfig[0].contextIds.resize(1);
+          physChanConfig[0].contextIds[0] = 1;
+          radioService[slotId]
+              ->mRadioIndicationV1_4->currentPhysicalChannelConfigs_1_4(
+                  RadioIndicationType::UNSOLICITED, physChanConfig);
 
-      physChanConfig[1].base.status = android::hardware::radio::V1_2::
-          CellConnectionStatus::SECONDARY_SERVING;
-      physChanConfig[1].base.cellBandwidthDownlink = 5000;
-      physChanConfig[1].rat =
-          android::hardware::radio::V1_4::RadioTechnology::NR;
-      physChanConfig[1].rfInfo.range(
-          android::hardware::radio::V1_4::FrequencyRange::MMWAVE);
-      physChanConfig[1].contextIds.resize(1);
-      physChanConfig[1].contextIds[0] = 1;
-      radioService[slotId]
-          ->mRadioIndicationV1_4->currentPhysicalChannelConfigs_1_4(
-              RadioIndicationType::UNSOLICITED, physChanConfig);
-    }
+        }
+        if(0)
+        {
+          ::android::hardware::hidl_vec<PhysicalChannelConfigV1_4>
+              physChanConfig;
+          physChanConfig.resize(1);
+          physChanConfig[0].base.status = android::hardware::radio::V1_2::
+              CellConnectionStatus::SECONDARY_SERVING;
+          physChanConfig[0].base.cellBandwidthDownlink = 5000;
+          physChanConfig[0].rat =
+              android::hardware::radio::V1_4::RadioTechnology::NR;
+          physChanConfig[0].rfInfo.range(
+              android::hardware::radio::V1_4::FrequencyRange::MMWAVE);
+          physChanConfig[0].contextIds.resize(1);
+          physChanConfig[0].contextIds[0] = 1;
+          radioService[slotId]
+              ->mRadioIndicationV1_4->currentPhysicalChannelConfigs_1_4(
+                  RadioIndicationType::UNSOLICITED, physChanConfig);
+        }
 
     return 0;
 }
@@ -3965,7 +3977,7 @@ int radio::getDataRegistrationStateResponse(int slotId,
     if (radioService[slotId]->mRadioResponse != NULL) {
         RadioResponseInfo responseInfo = {};
         populateResponseInfo(responseInfo, serial, responseType, e);
-        DataRegStateResultV1_4 dataRegResponse = {};
+        DataRegStateResult dataRegResponse = {};
         //DataRegStateResult dataRegResponse = {};
         if (response == NULL) {
             RLOGE("getDataRegistrationStateResponse Invalid response: NULL");
@@ -3977,75 +3989,67 @@ int radio::getDataRegistrationStateResponse(int slotId,
                 if (e == RIL_E_SUCCESS) responseInfo.error = RadioError::INVALID_RESPONSE;
             } else {
                 char **resp = (char **) response;
-               // dataRegResponse.regState = (RegState) ATOI_NULL_HANDLED_DEF(resp[0], 4);
-              //  dataRegResponse.rat =  ATOI_NULL_HANDLED_DEF(resp[3], 0);
-              //  dataRegResponse.reasonDataDenied =  ATOI_NULL_HANDLED(resp[4]);
-              //  dataRegResponse.maxDataCalls =  ATOI_NULL_HANDLED_DEF(resp[5], 1);
-             //   fillCellIdentityFromDataRegStateResponseString(dataRegResponse.base.cellIdentity, numStrings, resp);
-                dataRegResponse.base.regState = (RegState) ATOI_NULL_HANDLED_DEF(resp[0], 4);
-                dataRegResponse.base.rat =  ATOI_NULL_HANDLED_DEF(resp[3], 0);
-                dataRegResponse.base.reasonDataDenied =  ATOI_NULL_HANDLED(resp[4]);
-                dataRegResponse.base.maxDataCalls =  ATOI_NULL_HANDLED_DEF(resp[5], 1);
-                dataRegResponse.base.cellIdentity.cellInfoType =  (CellInfoType)RIL_CELL_INFO_TYPE_LTE;
-                dataRegResponse.nrIndicators.isEndcAvailable = 1;
-                dataRegResponse.nrIndicators.isDcNrRestricted = 0;
-                dataRegResponse.nrIndicators.isNrAvailable= 1;
-                RLOGE("bohu: getDataRegistrationStateResponse enabled 5g");
+                dataRegResponse.regState = (RegState) ATOI_NULL_HANDLED_DEF(resp[0], 4);
+                dataRegResponse.rat =  ATOI_NULL_HANDLED_DEF(resp[3], 0);
+                dataRegResponse.reasonDataDenied =  ATOI_NULL_HANDLED(resp[4]);
+                dataRegResponse.maxDataCalls =  ATOI_NULL_HANDLED_DEF(resp[5], 1);
+                fillCellIdentityFromDataRegStateResponseString(dataRegResponse.cellIdentity, numStrings, resp);
 
+                if (radioService[slotId]->mRadioResponseV1_4 != NULL) {
+                  DataRegStateResultV1_4 dataRegResponse14 = {};
+                  dataRegResponse14.base.regState =
+                      (RegState)ATOI_NULL_HANDLED_DEF(resp[0], 4);
+                  dataRegResponse14.base.rat =
+                      ATOI_NULL_HANDLED_DEF(resp[3], 0);
+                  dataRegResponse14.base.reasonDataDenied =
+                      ATOI_NULL_HANDLED(resp[4]);
+                  dataRegResponse14.base.maxDataCalls =
+                      ATOI_NULL_HANDLED_DEF(resp[5], 1);
+                  dataRegResponse14.base.cellIdentity.cellInfoType = dataRegResponse.cellIdentity.cellInfoType;
+                  //const bool enableNR = (dataRegResponse14.base.rat == (int)android::hardware::radio::V1_4::RadioTechnology::LTE);
+                  const bool enableNR = (dataRegResponse14.base.rat == (int)android::hardware::radio::V1_4::RadioTechnology::NR);
+
+                  dataRegResponse14.nrIndicators.isEndcAvailable = enableNR ? 1 : 0;
+                  dataRegResponse14.nrIndicators.isDcNrRestricted = enableNR ? 0 : 1;
+                  dataRegResponse14.nrIndicators.isNrAvailable = enableNR ? 1 : 0;
+                  if (enableNR) {
+                    RLOGD("bohu: getDataRegistrationStateResponse enabled 5g");
+                  } else {
+                    RLOGD("bohu: getDataRegistrationStateResponse disable 5g");
+                  }
+                  Return<void> retStatus =
+                      radioService[slotId]
+                          ->mRadioResponseV1_4
+                          ->getDataRegistrationStateResponse_1_4(
+                              responseInfo, dataRegResponse14);
+                  radioService[slotId]->checkReturnStatus(retStatus);
+                  return 0;
+                }
             }
         } else {
-         //   RIL_DataRegistrationStateResponse *dataRegState =
-          //          (RIL_DataRegistrationStateResponse *)response;
+            RIL_DataRegistrationStateResponse *dataRegState =
+                    (RIL_DataRegistrationStateResponse *)response;
 
             if (responseLen != sizeof(RIL_DataRegistrationStateResponse)) {
                 RLOGE("getDataRegistrationStateResponse Invalid response: NULL");
                 if (e == RIL_E_SUCCESS) responseInfo.error = RadioError::INVALID_RESPONSE;
             } else {
-                //dataRegResponse.regState = (RegState) dataRegState->regState;
-              //  dataRegResponse.rat = dataRegState->rat;;
-              //  dataRegResponse.reasonDataDenied = dataRegState->reasonDataDenied;
-              //  dataRegResponse.maxDataCalls = dataRegState->maxDataCalls;
-               // fillCellIdentityResponse(dataRegResponse.cellIdentity, dataRegState->cellIdentity);
+                dataRegResponse.regState = (RegState) dataRegState->regState;
+                dataRegResponse.rat = dataRegState->rat;;
+                dataRegResponse.reasonDataDenied = dataRegState->reasonDataDenied;
+                dataRegResponse.maxDataCalls = dataRegState->maxDataCalls;
+                fillCellIdentityResponse(dataRegResponse.cellIdentity, dataRegState->cellIdentity);
             }
         }
 
         Return<void> retStatus =
-                radioService[slotId]->mRadioResponseV1_4->getDataRegistrationStateResponse_1_4(responseInfo,
+                radioService[slotId]->mRadioResponse->getDataRegistrationStateResponse(responseInfo,
                 dataRegResponse);
         radioService[slotId]->checkReturnStatus(retStatus);
-        // support 5g plus
-        {
-          ::android::hardware::hidl_vec<PhysicalChannelConfigV1_4>
-              physChanConfig;
-          physChanConfig.resize(2);
-          physChanConfig[0].base.status = android::hardware::radio::V1_2::
-              CellConnectionStatus::PRIMARY_SERVING;
-          physChanConfig[0].base.cellBandwidthDownlink = 5000;
-          physChanConfig[0].rat =
-              android::hardware::radio::V1_4::RadioTechnology::NR;
-          physChanConfig[0].rfInfo.range(
-              android::hardware::radio::V1_4::FrequencyRange::MMWAVE);
-          physChanConfig[0].contextIds.resize(1);
-          physChanConfig[0].contextIds[0] = 1;
-
-          physChanConfig[1].base.status = android::hardware::radio::V1_2::
-              CellConnectionStatus::SECONDARY_SERVING;
-          physChanConfig[1].base.cellBandwidthDownlink = 5000;
-          physChanConfig[1].rat =
-              android::hardware::radio::V1_4::RadioTechnology::NR;
-          physChanConfig[1].rfInfo.range(
-              android::hardware::radio::V1_4::FrequencyRange::MMWAVE);
-          physChanConfig[1].contextIds.resize(1);
-          physChanConfig[1].contextIds[0] = 1;
-          radioService[slotId]
-              ->mRadioIndicationV1_4->currentPhysicalChannelConfigs_1_4(
-                  RadioIndicationType::UNSOLICITED, physChanConfig);
-        }
     } else {
         RLOGE("getDataRegistrationStateResponse: radioService[%d]->mRadioResponse == NULL",
                 slotId);
     }
-
     return 0;
 }
 
@@ -4219,10 +4223,11 @@ int radio::setupDataCallResponse(int slotId,
         radioService[slotId]->checkReturnStatus(retStatus);
 
         // support 5g plus
+        if(0)
         {
           ::android::hardware::hidl_vec<PhysicalChannelConfigV1_4>
               physChanConfig;
-          physChanConfig.resize(2);
+          physChanConfig.resize(1);
           physChanConfig[0].base.status = android::hardware::radio::V1_2::
               CellConnectionStatus::PRIMARY_SERVING;
           physChanConfig[0].base.cellBandwidthDownlink = 5000;
@@ -4231,17 +4236,26 @@ int radio::setupDataCallResponse(int slotId,
           physChanConfig[0].rfInfo.range(
               android::hardware::radio::V1_4::FrequencyRange::MMWAVE);
           physChanConfig[0].contextIds.resize(1);
-          physChanConfig[0].contextIds[0] = result.cid;
+          physChanConfig[0].contextIds[0] = 1;
+          radioService[slotId]
+              ->mRadioIndicationV1_4->currentPhysicalChannelConfigs_1_4(
+                  RadioIndicationType::UNSOLICITED, physChanConfig);
 
-          physChanConfig[1].base.status = android::hardware::radio::V1_2::
+        }
+        if(0)
+        {
+          ::android::hardware::hidl_vec<PhysicalChannelConfigV1_4>
+              physChanConfig;
+          physChanConfig.resize(1);
+          physChanConfig[0].base.status = android::hardware::radio::V1_2::
               CellConnectionStatus::SECONDARY_SERVING;
-          physChanConfig[1].base.cellBandwidthDownlink = 5000;
-          physChanConfig[1].rat =
+          physChanConfig[0].base.cellBandwidthDownlink = 5000;
+          physChanConfig[0].rat =
               android::hardware::radio::V1_4::RadioTechnology::NR;
-          physChanConfig[1].rfInfo.range(
+          physChanConfig[0].rfInfo.range(
               android::hardware::radio::V1_4::FrequencyRange::MMWAVE);
-          physChanConfig[1].contextIds.resize(1);
-          physChanConfig[1].contextIds[0] = result.cid;
+          physChanConfig[0].contextIds.resize(1);
+          physChanConfig[0].contextIds[0] = 1;
           radioService[slotId]
               ->mRadioIndicationV1_4->currentPhysicalChannelConfigs_1_4(
                   RadioIndicationType::UNSOLICITED, physChanConfig);
@@ -7191,6 +7205,40 @@ int radio::nitzTimeReceivedInd(int slotId,
     return 0;
 }
 
+int radio::reportPhysicalChannelConfigs(int slotId,
+                               int indicationType, int token, RIL_Errno e, void *response,
+                               size_t responseLen) {
+
+    if (radioService[slotId] != NULL && radioService[slotId]->mRadioIndicationV1_4 != NULL) {
+        int *configs = (int*)response;
+        
+          ::android::hardware::hidl_vec<PhysicalChannelConfigV1_4> physChanConfig;
+          physChanConfig.resize(1);
+          physChanConfig[0].base.status = (::android::hardware::radio::V1_2::CellConnectionStatus)configs[0];
+          physChanConfig[0].base.cellBandwidthDownlink = configs[1];
+          physChanConfig[0].rat = (::android::hardware::radio::V1_4::RadioTechnology)configs[2];
+          physChanConfig[0].rfInfo.range((::android::hardware::radio::V1_4::FrequencyRange)configs[3]);
+          physChanConfig[0].contextIds.resize(1);
+          physChanConfig[0].contextIds[0] = configs[4];
+        RLOGE("bohu reportPhysicalChannelConfigs: %d %d %d %d %d"
+                , configs[0]
+                , configs[1]
+                , configs[2]
+                , configs[3]
+                , configs[4]
+                );
+          radioService[slotId]
+              ->mRadioIndicationV1_4->currentPhysicalChannelConfigs_1_4(
+                  RadioIndicationType::UNSOLICITED, physChanConfig);
+    } else {
+        RLOGE("reportPhysicalChannelConfigs: radioService[%d]->mRadioIndicationV1_4 == NULL", slotId);
+        return -1;
+    }
+
+    return 0;
+}
+
+
 void convertRilSignalStrengthToHal(void *response, size_t responseLen,
         SignalStrength& signalStrength) {
     RIL_SignalStrength_v10 *rilSignalStrength = (RIL_SignalStrength_v10 *) response;
@@ -7260,33 +7308,44 @@ int radio::currentSignalStrengthInd(int slotId,
         RLOGE("currentSignalStrengthInd: radioService[%d]->mRadioIndication == NULL",
                 slotId);
     }
-    // support 5g plus
-    {
-      ::android::hardware::hidl_vec<PhysicalChannelConfigV1_4> physChanConfig;
-      physChanConfig.resize(2);
-      physChanConfig[0].base.status =
-          android::hardware::radio::V1_2::CellConnectionStatus::PRIMARY_SERVING;
-      physChanConfig[0].base.cellBandwidthDownlink = 5000;
-      physChanConfig[0].rat =
-          android::hardware::radio::V1_4::RadioTechnology::NR;
-      physChanConfig[0].rfInfo.range(
-          android::hardware::radio::V1_4::FrequencyRange::MMWAVE);
-      physChanConfig[0].contextIds.resize(1);
-      physChanConfig[0].contextIds[0] = 1;
+        // support 5g plus
+        if(0)
+        {
+          ::android::hardware::hidl_vec<PhysicalChannelConfigV1_4>
+              physChanConfig;
+          physChanConfig.resize(1);
+          physChanConfig[0].base.status = android::hardware::radio::V1_2::
+              CellConnectionStatus::PRIMARY_SERVING;
+          physChanConfig[0].base.cellBandwidthDownlink = 5000;
+          physChanConfig[0].rat =
+              android::hardware::radio::V1_4::RadioTechnology::NR;
+          physChanConfig[0].rfInfo.range(
+              android::hardware::radio::V1_4::FrequencyRange::MMWAVE);
+          physChanConfig[0].contextIds.resize(1);
+          physChanConfig[0].contextIds[0] = 1;
+          radioService[slotId]
+              ->mRadioIndicationV1_4->currentPhysicalChannelConfigs_1_4(
+                  RadioIndicationType::UNSOLICITED, physChanConfig);
 
-      physChanConfig[1].base.status = android::hardware::radio::V1_2::
-          CellConnectionStatus::SECONDARY_SERVING;
-      physChanConfig[1].base.cellBandwidthDownlink = 5000;
-      physChanConfig[1].rat =
-          android::hardware::radio::V1_4::RadioTechnology::NR;
-      physChanConfig[1].rfInfo.range(
-          android::hardware::radio::V1_4::FrequencyRange::MMWAVE);
-      physChanConfig[1].contextIds.resize(1);
-      physChanConfig[1].contextIds[0] = 1;
-      radioService[slotId]
-          ->mRadioIndicationV1_4->currentPhysicalChannelConfigs_1_4(
-              RadioIndicationType::UNSOLICITED, physChanConfig);
-    }
+        }
+        if(0)
+        {
+          ::android::hardware::hidl_vec<PhysicalChannelConfigV1_4>
+              physChanConfig;
+          physChanConfig.resize(1);
+          physChanConfig[0].base.status = android::hardware::radio::V1_2::
+              CellConnectionStatus::SECONDARY_SERVING;
+          physChanConfig[0].base.cellBandwidthDownlink = 5000;
+          physChanConfig[0].rat =
+              android::hardware::radio::V1_4::RadioTechnology::NR;
+          physChanConfig[0].rfInfo.range(
+              android::hardware::radio::V1_4::FrequencyRange::MMWAVE);
+          physChanConfig[0].contextIds.resize(1);
+          physChanConfig[0].contextIds[0] = 1;
+          radioService[slotId]
+              ->mRadioIndicationV1_4->currentPhysicalChannelConfigs_1_4(
+                  RadioIndicationType::UNSOLICITED, physChanConfig);
+        }
 
     return 0;
 }
