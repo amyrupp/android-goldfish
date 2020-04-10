@@ -22,6 +22,9 @@ android_app {
     platform_apis: true,
     certificate: "platform",
     resource_dirs: ["res"],
-    jni_libs: ["libemulator_multidisplay_jni"],
+    jni_libs: [
+        "libemulator_multidisplay_jni",
+        "libqemupipe"
+    ],
     system_ext_specific: true,
 }
