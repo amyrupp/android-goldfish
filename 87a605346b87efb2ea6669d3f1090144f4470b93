@@ -22,6 +22,30 @@
       "revId": "87a605346b87efb2ea6669d3f1090144f4470b93",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "a5486abb_7a1123ac",
+        "filename": "init.ranchu-net.sh",
+        "patchSetId": 1
+      },
+      "lineNbr": 7,
+      "author": {
+        "id": 1121388
+      },
+      "writtenOn": "2020-04-14T00:33:44Z",
+      "side": 1,
+      "message": "Either \"wifi_virtio\" or \"wifi_hwsim\" could be 1 but not both together.",
+      "parentUuid": "b357d8a6_66307e96",
+      "range": {
+        "startLine": 7,
+        "startChar": 25,
+        "endLine": 7,
+        "endChar": 40
+      },
+      "revId": "87a605346b87efb2ea6669d3f1090144f4470b93",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
     }
   ]
 }
