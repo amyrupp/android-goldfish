@@ -38,7 +38,7 @@ First, install ``dtc``, the device tree compiler. On Debian, this is in the
 ```
 mkdir platform
 cd platform
-repo init -u https://git.linaro.org/landing-teams/working/arm/manifest.git -m pinned-uboot.xml -b 20.01
+repo init -u https://git.linaro.org/landing-teams/working/arm/manifest.git -m pinned-uboot.xml -b 20.04
 repo sync
 
 mkdir -p tools/gcc
