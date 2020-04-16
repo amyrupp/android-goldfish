@@ -45,7 +45,7 @@
 
 #define  E(...)  ALOGE(__VA_ARGS__)
 
-#include "qemud.h"
+#include <qemud.h>
 
 /** SENSOR IDS AND NAMES
  **/
