@@ -22,6 +22,30 @@
       "revId": "f63955de4e750b94ff3325484ccef1454b04895b",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "d64b6b0d_64e35381",
+        "filename": "sensors/entry.cpp",
+        "patchSetId": 8
+      },
+      "lineNbr": 22,
+      "author": {
+        "id": 1278660
+      },
+      "writtenOn": "2020-04-16T17:31:32Z",
+      "side": 1,
+      "message": "Ack",
+      "parentUuid": "6ae8cb8a_a370d925",
+      "range": {
+        "startLine": 20,
+        "startChar": 0,
+        "endLine": 22,
+        "endChar": 1
+      },
+      "revId": "f63955de4e750b94ff3325484ccef1454b04895b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
