@@ -31,7 +31,9 @@
 #include "jni.h"
 #include "android_runtime/AndroidRuntime.h"
 #include "android_runtime/android_view_Surface.h"
-#include "../../../goldfish-opengl/shared/OpenglCodecCommon/gralloc_cb.h"
+
+#include <qemu_pipe.h>
+#include <gralloc_cb.h>
 
 #define MAX_DISPLAYS 10
 
