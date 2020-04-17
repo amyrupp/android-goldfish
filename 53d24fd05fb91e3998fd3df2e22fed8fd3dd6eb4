@@ -19,6 +19,24 @@
     },
     {
       "key": {
+        "uuid": "d44a33c9_e4f80130",
+        "filename": "sensors/multihal_sensors_qemu.cpp",
+        "patchSetId": 10
+      },
+      "lineNbr": 104,
+      "author": {
+        "id": 1278660
+      },
+      "writtenOn": "2020-04-17T19:22:16Z",
+      "side": 1,
+      "message": "It will not try to parse \"acceleration:0:0\" as \"gyroscope:%g:%g:%g\" because \"acceleration:%g:%g:%g\" failed.",
+      "parentUuid": "985b957d_1990cb83",
+      "revId": "53d24fd05fb91e3998fd3df2e22fed8fd3dd6eb4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "ab9e0221_c7cc51a0",
         "filename": "sensors/multihal_sensors_qemu.cpp",
         "patchSetId": 10
@@ -63,6 +81,30 @@
       "revId": "53d24fd05fb91e3998fd3df2e22fed8fd3dd6eb4",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "aab3391c_a9dadc8b",
+        "filename": "sensors/multihal_sensors_qemu.cpp",
+        "patchSetId": 10
+      },
+      "lineNbr": 108,
+      "author": {
+        "id": 1278660
+      },
+      "writtenOn": "2020-04-17T19:22:16Z",
+      "side": 1,
+      "message": "You are right. I wanted to save this call when we can\u0027t parse, but there will not be too many such cases.",
+      "parentUuid": "c421524e_1c07d640",
+      "range": {
+        "startLine": 108,
+        "startChar": 30,
+        "endLine": 108,
+        "endChar": 62
+      },
+      "revId": "53d24fd05fb91e3998fd3df2e22fed8fd3dd6eb4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
