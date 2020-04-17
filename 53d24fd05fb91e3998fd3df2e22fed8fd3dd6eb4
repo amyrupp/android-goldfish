@@ -1,0 +1,44 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "985b957d_1990cb83",
+        "filename": "sensors/multihal_sensors_qemu.cpp",
+        "patchSetId": 10
+      },
+      "lineNbr": 104,
+      "author": {
+        "id": 1082465
+      },
+      "writtenOn": "2020-04-17T16:58:21Z",
+      "side": 1,
+      "message": "whats the advantage of separate testPrefix and then sscanf versus one sscanf?",
+      "revId": "53d24fd05fb91e3998fd3df2e22fed8fd3dd6eb4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "ab9e0221_c7cc51a0",
+        "filename": "sensors/multihal_sensors_qemu.cpp",
+        "patchSetId": 10
+      },
+      "lineNbr": 108,
+      "author": {
+        "id": 1082465
+      },
+      "writtenOn": "2020-04-17T16:58:21Z",
+      "side": 1,
+      "message": "could it be slightly more consistent to calculate elapsedREaltimeNano() once right before the string comparisons?",
+      "range": {
+        "startLine": 108,
+        "startChar": 30,
+        "endLine": 108,
+        "endChar": 62
+      },
+      "revId": "53d24fd05fb91e3998fd3df2e22fed8fd3dd6eb4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
