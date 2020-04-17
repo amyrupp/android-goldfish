@@ -39,6 +39,30 @@
       "revId": "53d24fd05fb91e3998fd3df2e22fed8fd3dd6eb4",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "c421524e_1c07d640",
+        "filename": "sensors/multihal_sensors_qemu.cpp",
+        "patchSetId": 10
+      },
+      "lineNbr": 108,
+      "author": {
+        "id": 1082465
+      },
+      "writtenOn": "2020-04-17T16:58:54Z",
+      "side": 1,
+      "message": "(i.e., once in the entire function, right after qemud_channel_recv returns)",
+      "parentUuid": "ab9e0221_c7cc51a0",
+      "range": {
+        "startLine": 108,
+        "startChar": 30,
+        "endLine": 108,
+        "endChar": 62
+      },
+      "revId": "53d24fd05fb91e3998fd3df2e22fed8fd3dd6eb4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
     }
   ]
 }
