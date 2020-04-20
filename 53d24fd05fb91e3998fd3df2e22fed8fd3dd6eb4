@@ -37,6 +37,24 @@
     },
     {
       "key": {
+        "uuid": "25f9b348_d0c24924",
+        "filename": "sensors/multihal_sensors_qemu.cpp",
+        "patchSetId": 10
+      },
+      "lineNbr": 104,
+      "author": {
+        "id": 1082465
+      },
+      "writtenOn": "2020-04-20T16:44:09Z",
+      "side": 1,
+      "message": "Ack",
+      "parentUuid": "d44a33c9_e4f80130",
+      "revId": "53d24fd05fb91e3998fd3df2e22fed8fd3dd6eb4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "ab9e0221_c7cc51a0",
         "filename": "sensors/multihal_sensors_qemu.cpp",
         "patchSetId": 10
