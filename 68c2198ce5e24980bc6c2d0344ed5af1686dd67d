@@ -46,6 +46,30 @@
       "revId": "68c2198ce5e24980bc6c2d0344ed5af1686dd67d",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "127b58e2_892506b0",
+        "filename": "wifi/createns/Android.bp",
+        "patchSetId": 1
+      },
+      "lineNbr": 22,
+      "author": {
+        "id": 1278660
+      },
+      "writtenOn": "2020-04-20T19:08:53Z",
+      "side": 1,
+      "message": "Ack",
+      "parentUuid": "cb6b7d08_1aa84bda",
+      "range": {
+        "startLine": 18,
+        "startChar": 1,
+        "endLine": 22,
+        "endChar": 6
+      },
+      "revId": "68c2198ce5e24980bc6c2d0344ed5af1686dd67d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
