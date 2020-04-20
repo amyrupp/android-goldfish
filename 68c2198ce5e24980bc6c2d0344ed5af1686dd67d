@@ -22,6 +22,30 @@
       "revId": "68c2198ce5e24980bc6c2d0344ed5af1686dd67d",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "cb6b7d08_1aa84bda",
+        "filename": "wifi/createns/Android.bp",
+        "patchSetId": 1
+      },
+      "lineNbr": 22,
+      "author": {
+        "id": 1074628
+      },
+      "writtenOn": "2020-04-20T19:06:54Z",
+      "side": 1,
+      "message": "Short answer: no 😞\n\nFor non-(device/..., vendor/...) projects, we\u0027d add -Wall/-Werror automatically (subject to a few checks), but since this is in device/... you\u0027ll need to do your own thing.\n\nIf these are common, it may be reasonable to have a goldfish cc_defaults module and use it with `defaults: [...]`, but this is short enough that I\u0027m not entirely sure it\u0027s worth the logical complexity.",
+      "parentUuid": "1b4c36ef_c077b3db",
+      "range": {
+        "startLine": 18,
+        "startChar": 1,
+        "endLine": 22,
+        "endChar": 6
+      },
+      "revId": "68c2198ce5e24980bc6c2d0344ed5af1686dd67d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
     }
   ]
 }
