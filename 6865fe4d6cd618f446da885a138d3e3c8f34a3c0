@@ -1,0 +1,201 @@
+{
+  "comments": [
+    {
+      "robotId": "ayeaye",
+      "robotRunId": "AR00000000000002559827",
+      "url": "https://android-build.googleplex.com/builds/treetop/android-review/1291102?revision\u003d1",
+      "fixSuggestions": [],
+      "key": {
+        "uuid": "1b8464a4_7a5df8f5",
+        "filename": "sensors/Android.mk",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1550585
+      },
+      "writtenOn": "2020-04-20T22:55:03Z",
+      "side": 1,
+      "message": "Android.​mk files are being deprecated, please use blueprint files (go/soong) to define the modules",
+      "revId": "6865fe4d6cd618f446da885a138d3e3c8f34a3c0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "robotId": "ayeaye",
+      "robotRunId": "AR00000000000002559828",
+      "url": "https://android-build.googleplex.com/builds/treetop/android-review/1291102?revision\u003d1",
+      "fixSuggestions": [
+        {
+          "fixId": "4bb1fc09_fcefbb62",
+          "description": "Change to \"sensors/sensors_qemu.c\"",
+          "replacements": [
+            {
+              "path": "sensors/sensors_qemu.c",
+              "range": {
+                "startLine": 249,
+                "startChar": 54,
+                "endLine": 249,
+                "endChar": 60
+              },
+              "replacement": "success"
+            }
+          ]
+        }
+      ],
+      "key": {
+        "uuid": "452d9b54_9c28e138",
+        "filename": "sensors/sensors_qemu.c",
+        "patchSetId": 1
+      },
+      "lineNbr": 249,
+      "author": {
+        "id": 1550585
+      },
+      "writtenOn": "2020-04-20T22:55:03Z",
+      "side": 1,
+      "message": "Common typo found: \"succes\" -- should it be \"success\"?\nNote: a line containing \"common_typos_disable\" or \"common_typos_enable\" will turn off or on (respectively) the linter for subsequent lines in the file. Alternatively include the token \"NOTYPO\" within a line to skip typo linting that line.",
+      "range": {
+        "startLine": 249,
+        "startChar": 54,
+        "endLine": 249,
+        "endChar": 60
+      },
+      "revId": "6865fe4d6cd618f446da885a138d3e3c8f34a3c0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "robotId": "ayeaye",
+      "robotRunId": "AR00000000000002559828",
+      "url": "https://android-build.googleplex.com/builds/treetop/android-review/1291102?revision\u003d1",
+      "fixSuggestions": [
+        {
+          "fixId": "9df8c205_a8317b17",
+          "description": "Change to \"sensors/sensors_qemu.c\"",
+          "replacements": [
+            {
+              "path": "sensors/sensors_qemu.c",
+              "range": {
+                "startLine": 426,
+                "startChar": 45,
+                "endLine": 426,
+                "endChar": 52
+              },
+              "replacement": "occurred"
+            }
+          ]
+        }
+      ],
+      "key": {
+        "uuid": "d3d58f3b_298494aa",
+        "filename": "sensors/sensors_qemu.c",
+        "patchSetId": 1
+      },
+      "lineNbr": 426,
+      "author": {
+        "id": 1550585
+      },
+      "writtenOn": "2020-04-20T22:55:03Z",
+      "side": 1,
+      "message": "Common typo found: \"occured\" -- should it be \"occurred\"?\nNote: a line containing \"common_typos_disable\" or \"common_typos_enable\" will turn off or on (respectively) the linter for subsequent lines in the file. Alternatively include the token \"NOTYPO\" within a line to skip typo linting that line.",
+      "range": {
+        "startLine": 426,
+        "startChar": 45,
+        "endLine": 426,
+        "endChar": 52
+      },
+      "revId": "6865fe4d6cd618f446da885a138d3e3c8f34a3c0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "robotId": "ayeaye",
+      "robotRunId": "AR00000000000002559828",
+      "url": "https://android-build.googleplex.com/builds/treetop/android-review/1291102?revision\u003d1",
+      "fixSuggestions": [
+        {
+          "fixId": "180caa9e_08e9e53c",
+          "description": "Change to \"sensors/sensors_qemu.c\"",
+          "replacements": [
+            {
+              "path": "sensors/sensors_qemu.c",
+              "range": {
+                "startLine": 435,
+                "startChar": 45,
+                "endLine": 435,
+                "endChar": 52
+              },
+              "replacement": "occurred"
+            }
+          ]
+        }
+      ],
+      "key": {
+        "uuid": "78b36b90_307f2183",
+        "filename": "sensors/sensors_qemu.c",
+        "patchSetId": 1
+      },
+      "lineNbr": 435,
+      "author": {
+        "id": 1550585
+      },
+      "writtenOn": "2020-04-20T22:55:03Z",
+      "side": 1,
+      "message": "Common typo found: \"occured\" -- should it be \"occurred\"?\nNote: a line containing \"common_typos_disable\" or \"common_typos_enable\" will turn off or on (respectively) the linter for subsequent lines in the file. Alternatively include the token \"NOTYPO\" within a line to skip typo linting that line.",
+      "range": {
+        "startLine": 435,
+        "startChar": 45,
+        "endLine": 435,
+        "endChar": 52
+      },
+      "revId": "6865fe4d6cd618f446da885a138d3e3c8f34a3c0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "robotId": "ayeaye",
+      "robotRunId": "AR00000000000002559828",
+      "url": "https://android-build.googleplex.com/builds/treetop/android-review/1291102?revision\u003d1",
+      "fixSuggestions": [
+        {
+          "fixId": "86252268_479af013",
+          "description": "Change to \"sensors/sensors_qemu.c\"",
+          "replacements": [
+            {
+              "path": "sensors/sensors_qemu.c",
+              "range": {
+                "startLine": 456,
+                "startChar": 18,
+                "endLine": 456,
+                "endChar": 32
+              },
+              "replacement": "synchronization"
+            }
+          ]
+        }
+      ],
+      "key": {
+        "uuid": "06014672_13586ee4",
+        "filename": "sensors/sensors_qemu.c",
+        "patchSetId": 1
+      },
+      "lineNbr": 456,
+      "author": {
+        "id": 1550585
+      },
+      "writtenOn": "2020-04-20T22:55:03Z",
+      "side": 1,
+      "message": "Common typo found: \"syncronization\" -- should it be \"synchronization\"?\nNote: a line containing \"common_typos_disable\" or \"common_typos_enable\" will turn off or on (respectively) the linter for subsequent lines in the file. Alternatively include the token \"NOTYPO\" within a line to skip typo linting that line.",
+      "range": {
+        "startLine": 456,
+        "startChar": 18,
+        "endLine": 456,
+        "endChar": 32
+      },
+      "revId": "6865fe4d6cd618f446da885a138d3e3c8f34a3c0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
