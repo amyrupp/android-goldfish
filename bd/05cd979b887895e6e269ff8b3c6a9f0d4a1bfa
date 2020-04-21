@@ -1,0 +1,10 @@
+Verified+1: Isaac Chen <ycchen@google.com>
+Presubmit-Verified+1: Treehugger Robot <treehugger-gerrit@google.com>
+Lint+1: Lint 🤖 <android-build-prod-ayeaye@system.gserviceaccount.com>
+Code-Review+1: Hsin-Yi Chen <hsinyichen@google.com>
+Code-Review+2: Bo Hu <bohu@google.com>
+Submitted-by: Isaac Chen <ycchen@google.com>
+Submitted-at: Tue, 21 Apr 2020 03:26:47 +0000
+Reviewed-on: https://android-review.googlesource.com/c/device/generic/goldfish/+/1288077
+Project: device/generic/goldfish
+Branch: refs/heads/master
