@@ -1,2 +1,5 @@
+on early-init
+    mount tracefs tracefs /sys/kernel/tracing
+
 on fs
     mount_all /vendor/etc/fstab.fvpbase
