@@ -1,0 +1,7 @@
+Presubmit-Ready+1: Miao Wang <miaowang@google.com>
+Code-Review+2: Roman Kiryanov <rkir@google.com>
+Submitted-by: Roman Kiryanov <rkir@google.com>
+Submitted-at: Fri, 24 Apr 2020 22:00:46 +0000
+Reviewed-on: https://android-review.googlesource.com/c/device/generic/goldfish/+/1295834
+Project: device/generic/goldfish
+Branch: refs/heads/master
