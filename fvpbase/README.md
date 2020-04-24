@@ -26,9 +26,8 @@ BUILD_CONFIG=common/build.config.fvp build/build.sh
 The resulting kernel image and DTB must then be copied into the product output directory:
 
 ```
-mkdir -p $ANDROID_PRODUCT_OUT/boot
-cp out/android-mainline/dist/Image out/android-mainline/dist/initramfs.img $ANDROID_PRODUCT_OUT/boot/
-cp out/android-mainline/dist/fvp-base-revc.dtb $ANDROID_PRODUCT_OUT/boot/devtree.dtb
+cp out/android-mainline/dist/Image $ANDROID_PRODUCT_OUT/kernel
+cp out/android-mainline/dist/fvp-base-revc.dtb out/android-mainline/dist/initramfs.img $ANDROID_PRODUCT_OUT/
 ```
 
 ### Building the firmware (ARM Trusted Firmware and U-Boot)
@@ -53,7 +52,7 @@ build-scripts/build-test-uboot.sh -p fvp all
 These components must then be copied into the product output directory:
 
 ```
-cp output/fvp/fvp-uboot/uboot/{bl1,fip}.bin $ANDROID_PRODUCT_OUT/boot/
+cp output/fvp/fvp-uboot/uboot/{bl1,fip}.bin $ANDROID_PRODUCT_OUT/
 ```
 
 ### Obtaining the model
