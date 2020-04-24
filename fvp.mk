@@ -60,6 +60,8 @@ PRODUCT_PACKAGES += \
     android.hardware.health@2.0-service \
     android.hardware.keymaster@4.0-service \
     android.hardware.keymaster@4.0-impl \
+    gralloc.minigbm \
+    hwcomposer.drm_minigbm \
     libEGL_swiftshader \
     libGLESv1_CM_swiftshader \
     libGLESv2_swiftshader \
@@ -94,6 +96,9 @@ PRODUCT_COPY_FILES += \
 
 PRODUCT_DEFAULT_PROPERTY_OVERRIDES += \
     ro.hardware.egl=swiftshader \
+    ro.hardware.gralloc=minigbm \
+    ro.hardware.hwcomposer=drm_minigbm \
+    ro.sf.lcd_density=150 \
     debug.sf.nobootanimation=1 \
 
 PRODUCT_REQUIRES_INSECURE_EXECMEM_FOR_SWIFTSHADER := true
