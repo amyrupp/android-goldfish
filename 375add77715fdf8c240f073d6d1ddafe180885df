@@ -16,6 +16,24 @@
       "revId": "375add77715fdf8c240f073d6d1ddafe180885df",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "165dfccb_f0f104d4",
+        "filename": "init.goldfish.rc",
+        "patchSetId": 2
+      },
+      "lineNbr": 2,
+      "author": {
+        "id": 1333266
+      },
+      "writtenOn": "2020-04-29T18:42:23Z",
+      "side": 1,
+      "message": "Yes,remove it. Because I saw the below line \"on init\" is still their, I think it might be the rule of goldfish",
+      "parentUuid": "9cbcdb46_48482b23",
+      "revId": "375add77715fdf8c240f073d6d1ddafe180885df",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
