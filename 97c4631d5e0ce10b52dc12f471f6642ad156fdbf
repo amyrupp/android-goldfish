@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "4d0e7dd0_f44c6e79",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 2
+      },
+      "lineNbr": 9,
+      "author": {
+        "id": 1067098
+      },
+      "writtenOn": "2020-04-30T18:28:14Z",
+      "side": 1,
+      "message": "Nit: indiscriminately",
+      "revId": "97c4631d5e0ce10b52dc12f471f6642ad156fdbf",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
