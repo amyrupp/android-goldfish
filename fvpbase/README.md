@@ -6,10 +6,10 @@ the ARM Fixed Virtual Platform.
 ```
 . build/envsetup.sh
 lunch fvp-eng # or fvp-userdebug
-m
+make droid bind_to_localhost
 ```
 
-Note that running ``m`` requires that the kernel is built first following
+Note that running ``make`` requires that the kernel is built first following
 the instructions below.
 
 ### Building the kernel
