@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "21f3563e_c759c000",
+        "filename": "camera/Android.mk",
+        "patchSetId": 3
+      },
+      "lineNbr": 15,
+      "author": {
+        "id": 1278660
+      },
+      "writtenOn": "2020-05-04T15:06:53Z",
+      "side": 1,
+      "message": "Since I am going to migrate this file to .bp, maybe it is better to remove this \"if\" completely.",
+      "range": {
+        "startLine": 15,
+        "startChar": 0,
+        "endLine": 15,
+        "endChar": 137
+      },
+      "revId": "b3ad98673a9b9e6438f0bd84f33211054f8daab1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
