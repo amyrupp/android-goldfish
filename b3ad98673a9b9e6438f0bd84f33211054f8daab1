@@ -46,6 +46,30 @@
       "revId": "b3ad98673a9b9e6438f0bd84f33211054f8daab1",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "71192394_bd8d65e7",
+        "filename": "camera/Android.mk",
+        "patchSetId": 3
+      },
+      "lineNbr": 15,
+      "author": {
+        "id": 1046320
+      },
+      "writtenOn": "2020-05-04T15:13:21Z",
+      "side": 1,
+      "message": "Ack",
+      "parentUuid": "723178f6_856f6085",
+      "range": {
+        "startLine": 15,
+        "startChar": 0,
+        "endLine": 15,
+        "endChar": 137
+      },
+      "revId": "b3ad98673a9b9e6438f0bd84f33211054f8daab1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
