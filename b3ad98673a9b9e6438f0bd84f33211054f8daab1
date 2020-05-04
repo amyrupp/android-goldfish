@@ -22,6 +22,30 @@
       "revId": "b3ad98673a9b9e6438f0bd84f33211054f8daab1",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "723178f6_856f6085",
+        "filename": "camera/Android.mk",
+        "patchSetId": 3
+      },
+      "lineNbr": 15,
+      "author": {
+        "id": 1046320
+      },
+      "writtenOn": "2020-05-04T15:10:50Z",
+      "side": 1,
+      "message": "during your migration, please do so;\n\nI am afraid I might break something if I remove it now",
+      "parentUuid": "21f3563e_c759c000",
+      "range": {
+        "startLine": 15,
+        "startChar": 0,
+        "endLine": 15,
+        "endChar": 137
+      },
+      "revId": "b3ad98673a9b9e6438f0bd84f33211054f8daab1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
     }
   ]
 }
