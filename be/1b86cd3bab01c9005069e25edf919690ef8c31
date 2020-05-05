@@ -1,0 +1,7 @@
+Code-Review+2: Bo Hu <bohu@google.com>
+Build-Cop-Override+1: Jack He <siyuanh@google.com>
+Submitted-by: Jack He <siyuanh@google.com>
+Submitted-at: Tue, 05 May 2020 00:04:31 +0000
+Reviewed-on: https://android-review.googlesource.com/c/device/generic/goldfish/+/1302022
+Project: device/generic/goldfish
+Branch: refs/heads/master
