@@ -50,7 +50,6 @@ PRODUCT_PACKAGES += \
     iw_vendor \
     local_time.default \
     SdkSetup \
-    libstagefrighthw \
     libstagefright_goldfish_vpxdec \
     libstagefright_goldfish_avcdec \
     MultiDisplayProvider
