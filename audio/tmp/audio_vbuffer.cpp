@@ -34,7 +34,7 @@ int audio_vbuffer_init(audio_vbuffer_t *audio_vbuffer, size_t frame_count,
   audio_vbuffer->frame_size = frame_size;
   audio_vbuffer->frame_count = frame_count;
   size_t bytes = frame_count * frame_size;
-  audio_vbuffer->data = calloc(bytes, 1);
+  audio_vbuffer->data = (uint8_t*)calloc(bytes, 1);
   if (!audio_vbuffer->data) {
     return -ENOMEM;
   }
