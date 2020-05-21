@@ -49,7 +49,7 @@ __attribute__((no_sanitize("integer")))
 static int str_hash_fn(void *str) {
   uint32_t hash = 5381;
   char *p;
-  for (p = str; p && *p; p++) {
+  for (p = (char*)str; p && *p; p++) {
     hash = ((hash << 5) + hash) + *p;
   }
   return (int)hash;
@@ -135,11 +135,11 @@ static void *mixer_thread_loop(void *context) {
 static int mixer_pipeline_write(struct ext_pcm *ext_pcm, const char *bus_address,
                                 const void *data, unsigned int count) {
   pthread_mutex_lock(&ext_pcm->mixer_lock);
-  struct ext_mixer_pipeline *pipeline = hashmapGet(
-      ext_pcm->mixer_pipeline_map, bus_address);
+  struct ext_mixer_pipeline *pipeline = (struct ext_mixer_pipeline*) hashmapGet(
+      ext_pcm->mixer_pipeline_map, (void*)bus_address);
   if (!pipeline) {
-    pipeline = calloc(1, sizeof(struct ext_mixer_pipeline));
-    hashmapPut(ext_pcm->mixer_pipeline_map, bus_address, pipeline);
+    pipeline = (struct ext_mixer_pipeline*)calloc(1, sizeof(struct ext_mixer_pipeline));
+    hashmapPut(ext_pcm->mixer_pipeline_map, (void*)bus_address, pipeline);
   }
   unsigned int byteCount = MIN(count,
       (MIXER_BUFFER_SIZE - pipeline->position) * sizeof(int16_t));
@@ -156,7 +156,7 @@ struct ext_pcm *ext_pcm_open(unsigned int card, unsigned int device,
                              unsigned int flags, struct pcm_config *config) {
   pthread_mutex_lock(&ext_pcm_init_lock);
   if (shared_ext_pcm == NULL) {
-    shared_ext_pcm = calloc(1, sizeof(struct ext_pcm));
+    shared_ext_pcm = (struct ext_pcm*)calloc(1, sizeof(struct ext_pcm));
     pthread_mutex_init(&shared_ext_pcm->lock, (const pthread_mutexattr_t *) NULL);
     shared_ext_pcm->pcm = pcm_open(card, device, flags, config);
     pthread_mutex_init(&shared_ext_pcm->mixer_lock, (const pthread_mutexattr_t *)NULL);
