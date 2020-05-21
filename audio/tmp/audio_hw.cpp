@@ -250,7 +250,7 @@ static void *out_write_worker(void *args) {
             }
             buffer_frames = out->pcm_config.period_size;
             buffer_size = ext_pcm_frames_to_bytes(ext_pcm, buffer_frames);
-            buffer = malloc(buffer_size);
+            buffer = (uint8_t*)malloc(buffer_size);
             if (!buffer) {
                 ALOGE("could not allocate write buffer");
                 pthread_mutex_unlock(&out->lock);
@@ -406,7 +406,6 @@ static ssize_t out_write(struct audio_stream_out *stream, const void *buffer, si
 
 static int out_get_presentation_position(const struct audio_stream_out *stream,
         uint64_t *frames, struct timespec *timestamp) {
-    int ret = -EINVAL;
     if (stream == NULL || frames == NULL || timestamp == NULL) {
         return -EINVAL;
     }
@@ -575,7 +574,6 @@ static int refine_input_parameters(uint32_t *sample_rate, audio_format_t *format
 static size_t get_input_buffer_size(uint32_t sample_rate, audio_format_t format,
         audio_channel_mask_t channel_mask) {
     size_t size;
-    size_t device_rate;
     int channel_count = popcount(channel_mask);
     if (refine_input_parameters(&sample_rate, &format, &channel_mask) != 0)
         return 0;
@@ -794,7 +792,7 @@ static void *in_read_worker(void *args) {
             }
             buffer_frames = in->pcm_config.period_size;
             buffer_size = pcm_frames_to_bytes(pcm, buffer_frames);
-            buffer = malloc(buffer_size);
+            buffer = (uint8_t*)malloc(buffer_size);
             if (!buffer) {
                 ALOGE("could not allocate worker read buffer");
                 pthread_mutex_unlock(&in->lock);
@@ -827,7 +825,6 @@ static ssize_t in_read(struct audio_stream_in *stream, void *buffer, size_t byte
     struct generic_stream_in *in = (struct generic_stream_in *)stream;
     struct generic_audio_device *adev = in->dev;
     const size_t frames =  bytes / audio_stream_in_frame_size(stream);
-    int ret = 0;
     bool mic_mute = false;
     size_t read_bytes = 0;
 
@@ -882,7 +879,7 @@ static ssize_t in_read(struct audio_stream_in *stream, void *buffer, size_t byte
         in->pcm_config.channels == 2) {
         // Need to resample to mono
         if (in->stereo_to_mono_buf_size < bytes*2) {
-            in->stereo_to_mono_buf = realloc(in->stereo_to_mono_buf, bytes*2);
+            in->stereo_to_mono_buf = (int16_t *)realloc(in->stereo_to_mono_buf, bytes*2);
             if (!in->stereo_to_mono_buf) {
                 ALOGE("Failed to allocate stereo_to_mono_buff");
                 goto exit;
@@ -1015,9 +1012,10 @@ static int adev_open_output_stream(struct audio_hw_device *dev,
 
     out->enabled_channels = BOTH_CHANNELS;
     if (address) {
-        out->bus_address = calloc(strlen(address) + 1, sizeof(char));
-        strncpy(out->bus_address, address, strlen(address));
-        hashmapPut(adev->out_bus_stream_map, out->bus_address, out);
+        char* bus_address = (char *)calloc(strlen(address) + 1, sizeof(char)); 
+        out->bus_address = bus_address;
+        strncpy(bus_address, address, strlen(address));
+        hashmapPut(adev->out_bus_stream_map, bus_address, out);
         /* TODO: read struct audio_gain from audio_policy_configuration */
         out->gain_stage = (struct audio_gain) {
             .min_value = -3200,
@@ -1054,8 +1052,8 @@ static void adev_close_output_stream(struct audio_hw_device *dev,
     audio_vbuffer_destroy(&out->buffer);
 
     if (out->bus_address) {
-        hashmapRemove(adev->out_bus_stream_map, out->bus_address);
-        free(out->bus_address);
+        hashmapRemove(adev->out_bus_stream_map, (void*)out->bus_address);
+        free((void*)out->bus_address);
     }
     free(stream);
 }
@@ -1146,7 +1144,7 @@ static void adev_close_input_stream(struct audio_hw_device *dev,
     }
 
     if (in->bus_address) {
-        free(in->bus_address);
+        free((void*)in->bus_address);
     }
 
     pthread_mutex_destroy(&in->lock);
@@ -1221,8 +1219,9 @@ static int adev_open_input_stream(struct audio_hw_device *dev,
     }
 
     if (address) {
-        in->bus_address = calloc(strlen(address) + 1, sizeof(char));
-        strncpy(in->bus_address, address, strlen(address));
+        char* bus_address = (char*)calloc(strlen(address) + 1, sizeof(char));
+        in->bus_address = bus_address;
+        strncpy(bus_address, address, strlen(address));
     }
 
     *stream_in = &in->stream;
@@ -1240,7 +1239,7 @@ static int adev_set_audio_port_config(struct audio_hw_device *dev,
     int ret = 0;
     struct generic_audio_device *adev = (struct generic_audio_device *)dev;
     const char *bus_address = config->ext.device.address;
-    struct generic_stream_out *out = hashmapGet(adev->out_bus_stream_map, bus_address);
+    struct generic_stream_out *out = (struct generic_stream_out *)hashmapGet(adev->out_bus_stream_map, (void*)bus_address);
     if (out) {
         pthread_mutex_lock(&out->lock);
         int gainIndex = (config->gain.values[0] - out->gain_stage.min_value) /
@@ -1342,7 +1341,7 @@ __attribute__((no_sanitize("integer")))
 static int str_hash_fn(void *str) {
     uint32_t hash = 5381;
     char *p;
-    for (p = str; p && *p; p++) {
+    for (p = (char*)str; p && *p; p++) {
         hash = ((hash << 5) + hash) + *p;
     }
     return (int)hash;
@@ -1363,7 +1362,7 @@ static int adev_open(const hw_module_t *module,
         ALOGV("%s: exit", __func__);
         goto unlock;
     }
-    adev = calloc(1, sizeof(struct generic_audio_device));
+    adev = (struct generic_audio_device *)calloc(1, sizeof(struct generic_audio_device));
 
     pthread_mutex_init(&adev->lock, (const pthread_mutexattr_t *) NULL);
 
@@ -1432,19 +1431,3 @@ unlock:
     pthread_mutex_unlock(&adev_init_lock);
     return 0;
 }
-
-static struct hw_module_methods_t hal_module_methods = {
-    .open = adev_open,
-};
-
-struct audio_module HAL_MODULE_INFO_SYM = {
-    .common = {
-        .tag = HARDWARE_MODULE_TAG,
-        .module_api_version = AUDIO_MODULE_API_VERSION_0_1,
-        .hal_api_version = HARDWARE_HAL_API_VERSION,
-        .id = AUDIO_HARDWARE_MODULE_ID,
-        .name = "Generic audio HW HAL",
-        .author = "The Android Open Source Project",
-        .methods = &hal_module_methods,
-    },
-};
