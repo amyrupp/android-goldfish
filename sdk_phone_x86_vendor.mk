@@ -21,5 +21,5 @@ $(call inherit-product, $(SRC_TARGET_DIR)/board/generic_x86/device.mk)
 PRODUCT_BRAND := google
 PRODUCT_MANUFACTURER := Google
 PRODUCT_NAME := sdk_phone_x86_vendor
-PRODUCT_DEVICE := generic_x86
+PRODUCT_DEVICE := emulator_x86
 PRODUCT_MODEL := Android SDK built for x86
