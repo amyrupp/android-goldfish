@@ -35,6 +35,8 @@ PRODUCT_PACKAGES += \
     libOpenglCodecCommon \
     libOpenglSystemCommon \
     libgoldfish-ril \
+    libril-cuttlefish-fork \
+    libcuttlefish-ril-2 \
     libgoldfish-rild \
     libril-goldfish-fork \
     qemu-props \
