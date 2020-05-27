@@ -22,6 +22,30 @@
       "revId": "1b62115d188b69000957f2a5d6ef40cf4ee14b38",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "b5833d3d_40f4b564",
+        "filename": "sdk_phone_x86_vendor.mk",
+        "patchSetId": 1
+      },
+      "lineNbr": 18,
+      "author": {
+        "id": 1128729
+      },
+      "writtenOn": "2020-05-27T08:33:12Z",
+      "side": 1,
+      "message": "Nice catch.\nThanks!",
+      "parentUuid": "d1fad45f_5c35cc32",
+      "range": {
+        "startLine": 18,
+        "startChar": 48,
+        "endLine": 18,
+        "endChar": 59
+      },
+      "revId": "1b62115d188b69000957f2a5d6ef40cf4ee14b38",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
