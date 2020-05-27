@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "d1fad45f_5c35cc32",
+        "filename": "sdk_phone_x86_vendor.mk",
+        "patchSetId": 1
+      },
+      "lineNbr": 18,
+      "author": {
+        "id": 1337669
+      },
+      "writtenOn": "2020-05-27T04:24:49Z",
+      "side": 1,
+      "message": "this need the change too, right?",
+      "range": {
+        "startLine": 18,
+        "startChar": 48,
+        "endLine": 18,
+        "endChar": 59
+      },
+      "revId": "1b62115d188b69000957f2a5d6ef40cf4ee14b38",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
