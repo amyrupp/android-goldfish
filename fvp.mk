@@ -65,6 +65,16 @@ PRODUCT_PACKAGES += \
     libGLESv1_CM_swiftshader \
     libGLESv2_swiftshader \
 
+<<<<<<< HEAD   (09d96c Merge "Reland "Move hal_dumpstate's property from goldfish"")
+=======
+PRODUCT_PACKAGES += \
+    android.hardware.bluetooth@1.1-service.sim \
+    android.hardware.bluetooth.audio@2.0-impl
+PRODUCT_PROPERTY_OVERRIDES += vendor.bt.rootcanal_test_console=off
+
+PRODUCT_HOST_PACKAGES += bind_to_localhost
+
+>>>>>>> CHANGE (9579f0 Rename rootcanal properties)
 PRODUCT_PACKAGE_OVERLAYS := device/generic/goldfish/overlay
 
 PRODUCT_NAME := fvp

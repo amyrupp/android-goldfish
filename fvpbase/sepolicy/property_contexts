@@ -1,1 +1,6 @@
 vendor.all.modules.ready u:object_r:vendor_device_prop:s0
+<<<<<<< HEAD   (09d96c Merge "Reland "Move hal_dumpstate's property from goldfish"")
+=======
+vendor.bt.rootcanal_mac_address  u:object_r:hal_bluetooth_sim_prop:s0
+vendor.bt.rootcanal_test_console  u:object_r:hal_bluetooth_sim_prop:s0
+>>>>>>> CHANGE (9579f0 Rename rootcanal properties)
