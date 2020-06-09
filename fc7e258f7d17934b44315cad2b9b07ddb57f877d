@@ -19,6 +19,24 @@
     },
     {
       "key": {
+        "uuid": "a17eaeac_6e1a5f98",
+        "filename": "soundtrigger/android.hardware.soundtrigger@2.2-impl.ranchu.xml",
+        "patchSetId": 2
+      },
+      "lineNbr": 5,
+      "author": {
+        "id": 1278660
+      },
+      "writtenOn": "2020-06-09T23:44:38Z",
+      "side": 1,
+      "message": "AOSP has only 2.2.",
+      "parentUuid": "d327b62b_9a867803",
+      "revId": "fc7e258f7d17934b44315cad2b9b07ddb57f877d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "68c166e9_7217a135",
         "filename": "soundtrigger/main.cpp",
         "patchSetId": 2
@@ -30,6 +48,24 @@
       "writtenOn": "2020-06-09T23:39:58Z",
       "side": 1,
       "message": "Nit space?",
+      "revId": "fc7e258f7d17934b44315cad2b9b07ddb57f877d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "32fe61a9_80c57911",
+        "filename": "soundtrigger/main.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 97,
+      "author": {
+        "id": 1278660
+      },
+      "writtenOn": "2020-06-09T23:44:38Z",
+      "side": 1,
+      "message": "Fixed.",
+      "parentUuid": "68c166e9_7217a135",
       "revId": "fc7e258f7d17934b44315cad2b9b07ddb57f877d",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
