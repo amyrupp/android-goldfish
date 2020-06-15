@@ -172,6 +172,7 @@ struct WriteThread : public IOThread {
         const size_t availToRead = mDataMQ.availableToRead();
         size_t written = 0;
         if (mDataMQ.read(&mBuffer[0], availToRead)) {
+            applyVolume(&mBuffer[0], availToRead, mStream->getVolume());
             status.retval = doWriteImpl(&mBuffer[0], availToRead, written);
 
             mPos.addFrames(pcm_bytes_to_frames(mPcm.get(), written));
@@ -182,6 +183,19 @@ struct WriteThread : public IOThread {
         }
 
         return status;
+    }
+
+    static void applyVolume(void *buf, const size_t szBytes, const int32_t volume) {
+        if (volume == StreamOut::kVolumeScaler) {
+            return;
+        }
+
+        int16_t *samples = static_cast<int16_t *>(buf);
+        std::for_each(samples,
+                      samples + szBytes / sizeof(*samples),
+                      [volume](int16_t &x) {
+                          x = (x * volume) / StreamOut::kVolumeScaler;
+                      });
     }
 
     IStreamOut::WriteStatus doGetPresentationPosition() {
@@ -396,9 +410,12 @@ Return<uint32_t> StreamOut::getLatency() {
 }
 
 Return<Result> StreamOut::setVolume(float left, float right) {
-    (void)left;
-    (void)right;
-    return Result::NOT_SUPPORTED;
+    if (left < 0 || left > 1 || right < 0 || right > 1) {
+        return Result::INVALID_ARGUMENTS;
+    }
+
+    mVolume = int16_t((left + right) * kVolumeScaler / 2);
+    return Result::OK;
 }
 
 Return<void> StreamOut::updateSourceMetadata(const SourceMetadata& sourceMetadata) {
