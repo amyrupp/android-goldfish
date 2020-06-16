@@ -1,0 +1,90 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "b1c67af2_4431fca5",
+        "filename": "audio/stream_out.cpp",
+        "patchSetId": 3
+      },
+      "lineNbr": 199,
+      "author": {
+        "id": 1082465
+      },
+      "writtenOn": "2020-06-16T19:46:01Z",
+      "side": 1,
+      "message": "should we explicitly cast those to a higher precision",
+      "range": {
+        "startLine": 199,
+        "startChar": 26,
+        "endLine": 199,
+        "endChar": 80
+      },
+      "revId": "15239582725c47ffabff592a7ba49060bf46cd3e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "19bc38d4_9c008081",
+        "filename": "audio/stream_out.cpp",
+        "patchSetId": 3
+      },
+      "lineNbr": 415,
+      "author": {
+        "id": 1082465
+      },
+      "writtenOn": "2020-06-16T19:46:01Z",
+      "side": 1,
+      "message": "nit: floating pt literal 0.0f?",
+      "range": {
+        "startLine": 415,
+        "startChar": 15,
+        "endLine": 415,
+        "endChar": 16
+      },
+      "revId": "15239582725c47ffabff592a7ba49060bf46cd3e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "0ac81e3c_04b9678e",
+        "filename": "audio/stream_out.cpp",
+        "patchSetId": 3
+      },
+      "lineNbr": 419,
+      "author": {
+        "id": 1082465
+      },
+      "writtenOn": "2020-06-16T19:46:01Z",
+      "side": 1,
+      "message": "should the left/right channel volume be separate",
+      "revId": "15239582725c47ffabff592a7ba49060bf46cd3e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "82742043_142a3dc6",
+        "filename": "audio/stream_out.h",
+        "patchSetId": 3
+      },
+      "lineNbr": 48,
+      "author": {
+        "id": 1082465
+      },
+      "writtenOn": "2020-06-16T19:46:01Z",
+      "side": 1,
+      "message": "this only goes up to 16384 is that intended? int16_t is -32768 to 32767",
+      "range": {
+        "startLine": 48,
+        "startChar": 4,
+        "endLine": 48,
+        "endChar": 59
+      },
+      "revId": "15239582725c47ffabff592a7ba49060bf46cd3e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
