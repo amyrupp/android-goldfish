@@ -72,15 +72,49 @@ struct TinyalsaSink : public DevicePortSink {
     talsa::PcmPtr mPcm;
 };
 
+struct NullSink : public DevicePortSink {
+    NullSink(const AudioConfig &cfg)
+            : mSampleRateHz(cfg.sampleRateHz)
+            , mNChannels(util::countChannels(cfg.channelMask)) {}
+
+    Result getPresentationPosition(uint64_t &frames, TimeSpec &ts) const override {
+        nsecs_t t = 0;
+        mPos.now(mSampleRateHz, frames, t);
+        ts.tvSec = ns2s(t);
+        ts.tvNSec = t - s2ns(ts.tvSec);
+        return Result::OK;
+    }
+
+    int write(const void *, size_t nBytes) override {
+        mPos.addFrames(nBytes / sizeof(int16_t) / mNChannels);
+        return nBytes;
+    }
+
+    static std::unique_ptr<NullSink> create(const AudioConfig &cfg) {
+        return std::make_unique<NullSink>(cfg);
+    }
+
+    const unsigned mSampleRateHz;
+    const unsigned mNChannels;
+    util::StreamPosition mPos;
+};
+
 }  // namespace
 
 std::unique_ptr<DevicePortSink>
 DevicePortSink::create(const DeviceAddress &address,
                        const AudioConfig &cfg,
                        const hidl_bitfield<AudioOutputFlag> &flags) {
-    (void)address;
     (void)flags;
-    return TinyalsaSink::create(talsa::kPcmCard, talsa::kPcmDevice, cfg);
+
+    switch (address.device) {
+    case AudioDevice::OUT_SPEAKER:
+        return TinyalsaSink::create(talsa::kPcmCard, talsa::kPcmDevice, cfg);
+    case AudioDevice::OUT_TELEPHONY_TX:
+        return NullSink::create(cfg);
+    default:
+        return nullptr;
+    }
 }
 
 }  // namespace implementation
