@@ -1,0 +1,343 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "e24fa42f_0cee59dc",
+        "filename": "audio/device_port_sink.cpp",
+        "patchSetId": 6
+      },
+      "lineNbr": 76,
+      "author": {
+        "id": 1042638
+      },
+      "writtenOn": "2020-06-22T21:44:28Z",
+      "side": 1,
+      "message": "style: mark as \u0027explicit\u0027",
+      "range": {
+        "startLine": 76,
+        "startChar": 4,
+        "endLine": 76,
+        "endChar": 12
+      },
+      "revId": "8ce3ecee9b7348817a64bb8db82e564e541171ef",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "58efaaeb_6e63cd88",
+        "filename": "audio/device_port_sink.cpp",
+        "patchSetId": 6
+      },
+      "lineNbr": 89,
+      "author": {
+        "id": 1042638
+      },
+      "writtenOn": "2020-06-22T21:44:28Z",
+      "side": 1,
+      "message": "This assumes that the format is PCM16 but there is no validation.",
+      "range": {
+        "startLine": 89,
+        "startChar": 39,
+        "endLine": 89,
+        "endChar": 46
+      },
+      "revId": "8ce3ecee9b7348817a64bb8db82e564e541171ef",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "e46373a5_7713e501",
+        "filename": "audio/device_port_sink.cpp",
+        "patchSetId": 6
+      },
+      "lineNbr": 96,
+      "author": {
+        "id": 1042638
+      },
+      "writtenOn": "2020-06-22T21:44:28Z",
+      "side": 1,
+      "message": "Make private?",
+      "range": {
+        "startLine": 96,
+        "startChar": 0,
+        "endLine": 96,
+        "endChar": 0
+      },
+      "revId": "8ce3ecee9b7348817a64bb8db82e564e541171ef",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "75f150f5_96e7feae",
+        "filename": "audio/device_port_source.cpp",
+        "patchSetId": 6
+      },
+      "lineNbr": 23,
+      "author": {
+        "id": 1042638
+      },
+      "writtenOn": "2020-06-22T21:44:28Z",
+      "side": 1,
+      "message": "style: C++ library includes these should go above project includes",
+      "range": {
+        "startLine": 21,
+        "startChar": 0,
+        "endLine": 23,
+        "endChar": 17
+      },
+      "revId": "8ce3ecee9b7348817a64bb8db82e564e541171ef",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "66e9ae3e_7afa7cd5",
+        "filename": "audio/device_port_source.cpp",
+        "patchSetId": 6
+      },
+      "lineNbr": 34,
+      "author": {
+        "id": 1042638
+      },
+      "writtenOn": "2020-06-22T21:44:28Z",
+      "side": 1,
+      "message": "Mark \u0027explicit\u0027",
+      "range": {
+        "startLine": 34,
+        "startChar": 3,
+        "endLine": 34,
+        "endChar": 4
+      },
+      "revId": "8ce3ecee9b7348817a64bb8db82e564e541171ef",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "701382cc_6751a4cf",
+        "filename": "audio/device_port_source.cpp",
+        "patchSetId": 6
+      },
+      "lineNbr": 48,
+      "author": {
+        "id": 1042638
+      },
+      "writtenOn": "2020-06-22T21:44:28Z",
+      "side": 1,
+      "message": "Make private?",
+      "revId": "8ce3ecee9b7348817a64bb8db82e564e541171ef",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "d6df0749_51d10cf0",
+        "filename": "audio/device_port_source.cpp",
+        "patchSetId": 6
+      },
+      "lineNbr": 94,
+      "author": {
+        "id": 1042638
+      },
+      "writtenOn": "2020-06-22T21:44:28Z",
+      "side": 1,
+      "message": "Assumes PCM16 format but does not validate it.",
+      "range": {
+        "startLine": 94,
+        "startChar": 39,
+        "endLine": 94,
+        "endChar": 46
+      },
+      "revId": "8ce3ecee9b7348817a64bb8db82e564e541171ef",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "f985d29e_344d1d37",
+        "filename": "audio/device_port_source.cpp",
+        "patchSetId": 6
+      },
+      "lineNbr": 104,
+      "author": {
+        "id": 1042638
+      },
+      "writtenOn": "2020-06-22T21:44:28Z",
+      "side": 1,
+      "message": "Why 2ms specifically?",
+      "range": {
+        "startLine": 104,
+        "startChar": 44,
+        "endLine": 104,
+        "endChar": 47
+      },
+      "revId": "8ce3ecee9b7348817a64bb8db82e564e541171ef",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "5856cd36_a01d405a",
+        "filename": "audio/device_port_source.cpp",
+        "patchSetId": 6
+      },
+      "lineNbr": 115,
+      "author": {
+        "id": 1042638
+      },
+      "writtenOn": "2020-06-22T21:44:28Z",
+      "side": 1,
+      "message": "Private starting from here?",
+      "range": {
+        "startLine": 115,
+        "startChar": 0,
+        "endLine": 115,
+        "endChar": 0
+      },
+      "revId": "8ce3ecee9b7348817a64bb8db82e564e541171ef",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "e30888fc_c732f82b",
+        "filename": "audio/device_port_source.cpp",
+        "patchSetId": 6
+      },
+      "lineNbr": 120,
+      "author": {
+        "id": 1042638
+      },
+      "writtenOn": "2020-06-22T21:44:28Z",
+      "side": 1,
+      "message": "I would suggest having \u0027nFrames\u0027 argument in the generator function.",
+      "range": {
+        "startLine": 120,
+        "startChar": 34,
+        "endLine": 120,
+        "endChar": 46
+      },
+      "revId": "8ce3ecee9b7348817a64bb8db82e564e541171ef",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "5cb13b11_50c21953",
+        "filename": "audio/device_port_source.cpp",
+        "patchSetId": 6
+      },
+      "lineNbr": 143,
+      "author": {
+        "id": 1042638
+      },
+      "writtenOn": "2020-06-22T21:44:28Z",
+      "side": 1,
+      "message": "I would suggest using utilities from system/media/audio_utils/include/audio_utils/channels.h. Function adjust_channels does mono to multichannel expansion. Note that unlike your code it only copies the first channel to second fill all extra channels with 0, however I don\u0027t think it\u0027s a problem. See the code for details: http://cs/android/system/media/audio_utils/channels.c?l\u003d187\u0026rcl\u003dcc5cd1bc2e870594e65d410b7f96759cae2db92b",
+      "range": {
+        "startLine": 134,
+        "startChar": 8,
+        "endLine": 143,
+        "endChar": 0
+      },
+      "revId": "8ce3ecee9b7348817a64bb8db82e564e541171ef",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "bc0e108b_9920a8bd",
+        "filename": "audio/device_port_source.cpp",
+        "patchSetId": 6
+      },
+      "lineNbr": 189,
+      "author": {
+        "id": 1042638
+      },
+      "writtenOn": "2020-06-22T21:44:28Z",
+      "side": 1,
+      "message": "I would suggest generating float values (from -1 to 1) and then using memcpy_by_audio_format from system/media/audio_utils/include/audio_utils/format.h to convert to PCM16. This will be more readable and use the standard mapping from float values to int (multiple approaches are possible because int16 range -32768..+32767 isn\u0027t symmetric).",
+      "range": {
+        "startLine": 189,
+        "startChar": 12,
+        "endLine": 189,
+        "endChar": 74
+      },
+      "revId": "8ce3ecee9b7348817a64bb8db82e564e541171ef",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "821987be_9004d11b",
+        "filename": "audio/device_port_source.cpp",
+        "patchSetId": 6
+      },
+      "lineNbr": 206,
+      "author": {
+        "id": 1042638
+      },
+      "writtenOn": "2020-06-22T21:44:28Z",
+      "side": 1,
+      "message": "Mark explicit",
+      "range": {
+        "startLine": 206,
+        "startChar": 4,
+        "endLine": 206,
+        "endChar": 43
+      },
+      "revId": "8ce3ecee9b7348817a64bb8db82e564e541171ef",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "c834c4cf_0fe6af85",
+        "filename": "audio/device_port_source.cpp",
+        "patchSetId": 6
+      },
+      "lineNbr": 215,
+      "author": {
+        "id": 1042638
+      },
+      "writtenOn": "2020-06-22T21:44:28Z",
+      "side": 1,
+      "message": "const",
+      "range": {
+        "startLine": 215,
+        "startChar": 4,
+        "endLine": 215,
+        "endChar": 33
+      },
+      "revId": "8ce3ecee9b7348817a64bb8db82e564e541171ef",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "433b2d15_b2ecf4a4",
+        "filename": "audio/device_port_source.cpp",
+        "patchSetId": 6
+      },
+      "lineNbr": 222,
+      "author": {
+        "id": 1042638
+      },
+      "writtenOn": "2020-06-22T21:44:28Z",
+      "side": 1,
+      "message": "I would suggest using float range from -1 to +1 as a standard. The amplitude value should not depend on the final representation. Usually the amplitude of \u00271\u0027 means \"full scale\", \u00270.5\u0027 is half of volume, etc.",
+      "range": {
+        "startLine": 222,
+        "startChar": 4,
+        "endLine": 222,
+        "endChar": 19
+      },
+      "revId": "8ce3ecee9b7348817a64bb8db82e564e541171ef",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
