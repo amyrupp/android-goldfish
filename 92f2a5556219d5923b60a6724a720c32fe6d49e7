@@ -1,0 +1,142 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "0d1f375e_a6dcef4f",
+        "filename": "audio/device_port_source.cpp",
+        "patchSetId": 8
+      },
+      "lineNbr": 151,
+      "author": {
+        "id": 1042638
+      },
+      "writtenOn": "2020-06-23T20:48:51Z",
+      "side": 1,
+      "message": "Would it be more efficient to fill a temporary float array first and then convert it into mValues at once?",
+      "range": {
+        "startLine": 151,
+        "startChar": 12,
+        "endLine": 151,
+        "endChar": 44
+      },
+      "revId": "92f2a5556219d5923b60a6724a720c32fe6d49e7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "c02d766e_b0a5724f",
+        "filename": "audio/device_port_source.cpp",
+        "patchSetId": 8
+      },
+      "lineNbr": 155,
+      "author": {
+        "id": 1042638
+      },
+      "writtenOn": "2020-06-23T20:48:51Z",
+      "side": 1,
+      "message": "size_t is preferred for sizes",
+      "range": {
+        "startLine": 155,
+        "startChar": 32,
+        "endLine": 155,
+        "endChar": 40
+      },
+      "revId": "92f2a5556219d5923b60a6724a720c32fe6d49e7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "648b4f5b_b76517ac",
+        "filename": "audio/device_port_source.cpp",
+        "patchSetId": 8
+      },
+      "lineNbr": 166,
+      "author": {
+        "id": 1042638
+      },
+      "writtenOn": "2020-06-23T20:48:51Z",
+      "side": 1,
+      "message": "Can this be handled by RepeatGenerator?",
+      "range": {
+        "startLine": 162,
+        "startChar": 0,
+        "endLine": 166,
+        "endChar": 9
+      },
+      "revId": "92f2a5556219d5923b60a6724a720c32fe6d49e7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "d30cca41_2da3d100",
+        "filename": "audio/device_port_source.cpp",
+        "patchSetId": 8
+      },
+      "lineNbr": 174,
+      "author": {
+        "id": 1042638
+      },
+      "writtenOn": "2020-06-23T20:48:51Z",
+      "side": 1,
+      "message": "Technically it\u0027s an index in the array, not phase. For indexes the convention is to use size_t.",
+      "range": {
+        "startLine": 174,
+        "startChar": 4,
+        "endLine": 174,
+        "endChar": 19
+      },
+      "revId": "92f2a5556219d5923b60a6724a720c32fe6d49e7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "7fcd9d30_4e5eac80",
+        "filename": "audio/device_port_source.cpp",
+        "patchSetId": 8
+      },
+      "lineNbr": 190,
+      "author": {
+        "id": 1042638
+      },
+      "writtenOn": "2020-06-23T20:48:51Z",
+      "side": 1,
+      "message": "It would be faster to proceed by memcpy\u0027ing chunks from mValues. Something like this (untested):\n\n  while (n !\u003d 0) {\n    size_t len \u003d std::min(n, mValues.size() - mPhase);\n    memcpy(s, mValues.data() + mPhase, len);\n    s +\u003d len;\n    n -\u003d len;\n    mPhase \u003d (mPhase + len) % mValues.size();\n  }\n\nIt\u0027s better to rename `mPhase` to `mIndex` for clarity.",
+      "range": {
+        "startLine": 185,
+        "startChar": 8,
+        "endLine": 190,
+        "endChar": 0
+      },
+      "revId": "92f2a5556219d5923b60a6724a720c32fe6d49e7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "772af447_75046516",
+        "filename": "audio/device_port_source.cpp",
+        "patchSetId": 8
+      },
+      "lineNbr": 206,
+      "author": {
+        "id": 1042638
+      },
+      "writtenOn": "2020-06-23T20:48:51Z",
+      "side": 1,
+      "message": "Same here. Fill a float array first, then do a conversion.",
+      "range": {
+        "startLine": 206,
+        "startChar": 8,
+        "endLine": 206,
+        "endChar": 57
+      },
+      "revId": "92f2a5556219d5923b60a6724a720c32fe6d49e7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
