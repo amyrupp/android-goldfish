@@ -22,6 +22,30 @@
       "revId": "38a87d157be391326b50e209e7c218e70288ff45",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "d9e5de47_396ea373",
+        "filename": "audio/device_port_source.cpp",
+        "patchSetId": 9
+      },
+      "lineNbr": 56,
+      "author": {
+        "id": 1278660
+      },
+      "writtenOn": "2020-06-23T23:09:39Z",
+      "side": 1,
+      "message": "I don\u0027t have a strong preference here except if we decide to add a BT source, it could come with its own capture position (I expected tinyalsa to provide one as well).",
+      "parentUuid": "0cf333ac_e738a701",
+      "range": {
+        "startLine": 36,
+        "startChar": 0,
+        "endLine": 56,
+        "endChar": 0
+      },
+      "revId": "38a87d157be391326b50e209e7c218e70288ff45",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
     }
   ]
 }
