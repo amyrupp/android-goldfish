@@ -460,6 +460,30 @@
     },
     {
       "key": {
+        "uuid": "7be046cf_d9e32a68",
+        "filename": "audio/device_port_source.cpp",
+        "patchSetId": 6
+      },
+      "lineNbr": 120,
+      "author": {
+        "id": 1042638
+      },
+      "writtenOn": "2020-06-23T00:32:17Z",
+      "side": 1,
+      "message": "Generator remains mono. \u0027readImpl\u0027 deals with channel expansion. The proposal here is to ask for N samples from the generator at once, then expand them into channels as needed.",
+      "parentUuid": "7c01ec9d_634bfbd0",
+      "range": {
+        "startLine": 120,
+        "startChar": 34,
+        "endLine": 120,
+        "endChar": 46
+      },
+      "revId": "8ce3ecee9b7348817a64bb8db82e564e541171ef",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "5cb13b11_50c21953",
         "filename": "audio/device_port_source.cpp",
         "patchSetId": 6
@@ -495,6 +519,30 @@
       "side": 1,
       "message": "adjust_channels assumes I have a mono buffer. I could do this, but it will require more memory bandwidth.",
       "parentUuid": "5cb13b11_50c21953",
+      "range": {
+        "startLine": 134,
+        "startChar": 8,
+        "endLine": 143,
+        "endChar": 0
+      },
+      "revId": "8ce3ecee9b7348817a64bb8db82e564e541171ef",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "6233ae30_a6b9da5b",
+        "filename": "audio/device_port_source.cpp",
+        "patchSetId": 6
+      },
+      "lineNbr": 143,
+      "author": {
+        "id": 1042638
+      },
+      "writtenOn": "2020-06-23T00:32:17Z",
+      "side": 1,
+      "message": "If the generator will be changed to provide multiple samples at once, it will have to return a buffer.",
+      "parentUuid": "149126dd_674cf0b9",
       "range": {
         "startLine": 134,
         "startChar": 8,
