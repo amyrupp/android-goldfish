@@ -70,6 +70,75 @@
       "revId": "38a87d157be391326b50e209e7c218e70288ff45",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "732d5d22_9b307e81",
+        "filename": "audio/device_port_source.cpp",
+        "patchSetId": 9
+      },
+      "lineNbr": 169,
+      "author": {
+        "id": 1042638
+      },
+      "writtenOn": "2020-06-23T23:21:47Z",
+      "side": 1,
+      "message": "If we can\u0027t use RepeatGenerator here, let\u0027s at least reuse the approach with memcpy.",
+      "range": {
+        "startLine": 165,
+        "startChar": 0,
+        "endLine": 169,
+        "endChar": 9
+      },
+      "revId": "38a87d157be391326b50e209e7c218e70288ff45",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "3c0af317_7213be65",
+        "filename": "audio/device_port_source.cpp",
+        "patchSetId": 9
+      },
+      "lineNbr": 187,
+      "author": {
+        "id": 1042638
+      },
+      "writtenOn": "2020-06-23T23:21:47Z",
+      "side": 1,
+      "message": "Why do we need this variable? We can use `mI` directly.",
+      "range": {
+        "startLine": 187,
+        "startChar": 8,
+        "endLine": 187,
+        "endChar": 22
+      },
+      "revId": "38a87d157be391326b50e209e7c218e70288ff45",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "6140fc2a_a3dc7baf",
+        "filename": "audio/device_port_source.cpp",
+        "patchSetId": 9
+      },
+      "lineNbr": 206,
+      "author": {
+        "id": 1042638
+      },
+      "writtenOn": "2020-06-23T23:21:47Z",
+      "side": 1,
+      "message": "should this be aligned with the first argument?",
+      "range": {
+        "startLine": 206,
+        "startChar": 39,
+        "endLine": 206,
+        "endChar": 40
+      },
+      "revId": "38a87d157be391326b50e209e7c218e70288ff45",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
     }
   ]
 }
