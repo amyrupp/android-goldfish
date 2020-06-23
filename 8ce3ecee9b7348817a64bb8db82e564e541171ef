@@ -484,6 +484,30 @@
     },
     {
       "key": {
+        "uuid": "a2641938_e347c129",
+        "filename": "audio/device_port_source.cpp",
+        "patchSetId": 6
+      },
+      "lineNbr": 120,
+      "author": {
+        "id": 1278660
+      },
+      "writtenOn": "2020-06-23T04:54:35Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "7be046cf_d9e32a68",
+      "range": {
+        "startLine": 120,
+        "startChar": 34,
+        "endLine": 120,
+        "endChar": 46
+      },
+      "revId": "8ce3ecee9b7348817a64bb8db82e564e541171ef",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "5cb13b11_50c21953",
         "filename": "audio/device_port_source.cpp",
         "patchSetId": 6
@@ -552,6 +576,30 @@
       "revId": "8ce3ecee9b7348817a64bb8db82e564e541171ef",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "37558858_37248b16",
+        "filename": "audio/device_port_source.cpp",
+        "patchSetId": 6
+      },
+      "lineNbr": 143,
+      "author": {
+        "id": 1278660
+      },
+      "writtenOn": "2020-06-23T04:54:35Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "6233ae30_a6b9da5b",
+      "range": {
+        "startLine": 134,
+        "startChar": 8,
+        "endLine": 143,
+        "endChar": 0
+      },
+      "revId": "8ce3ecee9b7348817a64bb8db82e564e541171ef",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     },
     {
       "key": {
