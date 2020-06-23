@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "0cf333ac_e738a701",
+        "filename": "audio/device_port_source.cpp",
+        "patchSetId": 9
+      },
+      "lineNbr": 56,
+      "author": {
+        "id": 1082465
+      },
+      "writtenOn": "2020-06-23T23:00:27Z",
+      "side": 1,
+      "message": "should we introduce concrete parts of DevicePortSource and fold this into there, so there\u0027s only one level of inheritance?",
+      "range": {
+        "startLine": 36,
+        "startChar": 0,
+        "endLine": 56,
+        "endChar": 0
+      },
+      "revId": "38a87d157be391326b50e209e7c218e70288ff45",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
