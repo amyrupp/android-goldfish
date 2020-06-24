@@ -96,6 +96,30 @@
     },
     {
       "key": {
+        "uuid": "816b7816_eb442241",
+        "filename": "audio/device_port_source.cpp",
+        "patchSetId": 9
+      },
+      "lineNbr": 169,
+      "author": {
+        "id": 1278660
+      },
+      "writtenOn": "2020-06-24T01:08:48Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "732d5d22_9b307e81",
+      "range": {
+        "startLine": 165,
+        "startChar": 0,
+        "endLine": 169,
+        "endChar": 9
+      },
+      "revId": "38a87d157be391326b50e209e7c218e70288ff45",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "3c0af317_7213be65",
         "filename": "audio/device_port_source.cpp",
         "patchSetId": 9
@@ -107,6 +131,30 @@
       "writtenOn": "2020-06-23T23:21:47Z",
       "side": 1,
       "message": "Why do we need this variable? We can use `mI` directly.",
+      "range": {
+        "startLine": 187,
+        "startChar": 8,
+        "endLine": 187,
+        "endChar": 22
+      },
+      "revId": "38a87d157be391326b50e209e7c218e70288ff45",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "8ecb0800_554d32de",
+        "filename": "audio/device_port_source.cpp",
+        "patchSetId": 9
+      },
+      "lineNbr": 187,
+      "author": {
+        "id": 1278660
+      },
+      "writtenOn": "2020-06-24T01:08:48Z",
+      "side": 1,
+      "message": "This variable is located in RAM, because of possible aliasing with \u0027s\u0027, the compiler will have to re-read its value on each access.",
+      "parentUuid": "3c0af317_7213be65",
       "range": {
         "startLine": 187,
         "startChar": 8,
@@ -139,6 +187,30 @@
       "revId": "38a87d157be391326b50e209e7c218e70288ff45",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "73cd3807_a8e0ef61",
+        "filename": "audio/device_port_source.cpp",
+        "patchSetId": 9
+      },
+      "lineNbr": 206,
+      "author": {
+        "id": 1278660
+      },
+      "writtenOn": "2020-06-24T01:08:48Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "6140fc2a_a3dc7baf",
+      "range": {
+        "startLine": 206,
+        "startChar": 39,
+        "endLine": 206,
+        "endChar": 40
+      },
+      "revId": "38a87d157be391326b50e209e7c218e70288ff45",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
