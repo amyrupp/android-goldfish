@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "9187cfff_f5e7fb25",
+        "filename": "audio/util.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 65,
+      "author": {
+        "id": 1278660
+      },
+      "writtenOn": "2020-06-30T16:25:28Z",
+      "side": 1,
+      "message": "It does not change much here since it in the anonymous namespace.",
+      "parentUuid": "9b969a12_5ea2d049",
+      "range": {
+        "startLine": 65,
+        "startChar": 0,
+        "endLine": 65,
+        "endChar": 6
+      },
+      "revId": "4f6999e733cfa3d93fe5f10f51d2f024299a4e3e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "810c3f5d_6a25c3f2",
         "filename": "audio/util.cpp",
         "patchSetId": 1
@@ -45,6 +69,30 @@
       "revId": "4f6999e733cfa3d93fe5f10f51d2f024299a4e3e",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "f65ec571_abec6b43",
+        "filename": "audio/util.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 66,
+      "author": {
+        "id": 1278660
+      },
+      "writtenOn": "2020-06-30T16:25:28Z",
+      "side": 1,
+      "message": "This has assumptions on the \u0027a\u0027 value (power of two). Let\u0027s keep it as is.",
+      "parentUuid": "810c3f5d_6a25c3f2",
+      "range": {
+        "startLine": 66,
+        "startChar": 11,
+        "endLine": 66,
+        "endChar": 30
+      },
+      "revId": "4f6999e733cfa3d93fe5f10f51d2f024299a4e3e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
