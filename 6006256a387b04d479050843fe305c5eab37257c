@@ -1,0 +1,67 @@
+{
+  "comments": [
+    {
+      "robotId": "ayeaye",
+      "robotRunId": "AR00000000000003678290",
+      "url": "https://android-build.googleplex.com/builds/treetop/android-review/1353245?revision\u003d1",
+      "fixSuggestions": [],
+      "key": {
+        "uuid": "13e0d5e1_76c972b4",
+        "filename": "audio/primary_device.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1550585
+      },
+      "writtenOn": "2020-06-30T04:23:09Z",
+      "side": 1,
+      "message": "Prefer to use inclusive terms like \u0027primary\u0027 or \u0027secondary\u0027; see https://developers.google.com/style/inclusive-documentation for more details.",
+      "revId": "6006256a387b04d479050843fe305c5eab37257c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "robotId": "ayeaye",
+      "robotRunId": "AR00000000000003678290",
+      "url": "https://android-build.googleplex.com/builds/treetop/android-review/1353245?revision\u003d1",
+      "fixSuggestions": [],
+      "key": {
+        "uuid": "6b2f549d_a9aee4c0",
+        "filename": "audio/primary_device.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1550585
+      },
+      "writtenOn": "2020-06-30T04:23:09Z",
+      "side": 1,
+      "message": "Prefer to use inclusive terms like \u0027primary\u0027 or \u0027secondary\u0027; see https://developers.google.com/style/inclusive-documentation for more details.",
+      "revId": "6006256a387b04d479050843fe305c5eab37257c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "robotId": "ayeaye",
+      "robotRunId": "AR00000000000003678290",
+      "url": "https://android-build.googleplex.com/builds/treetop/android-review/1353245?revision\u003d1",
+      "fixSuggestions": [],
+      "key": {
+        "uuid": "1ede0129_73c01f7d",
+        "filename": "audio/primary_device.h",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1550585
+      },
+      "writtenOn": "2020-06-30T04:23:09Z",
+      "side": 1,
+      "message": "Prefer to use inclusive terms like \u0027primary\u0027 or \u0027secondary\u0027; see https://developers.google.com/style/inclusive-documentation for more details.",
+      "revId": "6006256a387b04d479050843fe305c5eab37257c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
