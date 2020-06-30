@@ -34,6 +34,8 @@ Return<void> DevicesFactory::openDevice(const hidl_string& device,
 
     if (device == AUDIO_HARDWARE_MODULE_ID_PRIMARY) {
         dev = std::make_unique<PrimaryDevice>();
+    } else if (device == AUDIO_HARDWARE_MODULE_ID_REMOTE_SUBMIX) {
+        dev = std::make_unique<PrimaryDevice>();
     } else {
         result = Result::INVALID_ARGUMENTS;
     }
