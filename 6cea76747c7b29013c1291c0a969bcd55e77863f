@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "5bff9a4d_2a15a734",
+        "filename": "audio/device_factory.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 38,
+      "author": {
+        "id": 1042638
+      },
+      "writtenOn": "2020-07-01T00:18:25Z",
+      "side": 1,
+      "message": "This might be OK as a workaround but if any tests actually attempt to use r_submix for acquiring system audio they will fail. I know for sure that CTS (or GTS) tests do verify remote submix functionality. Are you OK with that?",
+      "range": {
+        "startLine": 38,
+        "startChar": 14,
+        "endLine": 38,
+        "endChar": 48
+      },
+      "revId": "6cea76747c7b29013c1291c0a969bcd55e77863f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
