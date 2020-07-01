@@ -22,6 +22,30 @@
       "revId": "6cea76747c7b29013c1291c0a969bcd55e77863f",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "9c507fc0_999a55db",
+        "filename": "audio/device_factory.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 38,
+      "author": {
+        "id": 1278660
+      },
+      "writtenOn": "2020-07-01T18:53:41Z",
+      "side": 1,
+      "message": "Thank you for pointing this. Yes, I want to fix the broken test first then I will try to figure out what to do with CTS.",
+      "parentUuid": "5bff9a4d_2a15a734",
+      "range": {
+        "startLine": 38,
+        "startChar": 14,
+        "endLine": 38,
+        "endChar": 48
+      },
+      "revId": "6cea76747c7b29013c1291c0a969bcd55e77863f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
