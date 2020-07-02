@@ -1,0 +1,10 @@
+Verified+1: Suren Baghdasaryan <surenb@google.com>
+Code-Review+2: Tom Cherry <tomcherry@google.com>
+Code-Review+2: Roman Kiryanov <rkir@google.com>
+Presubmit-Verified+1: Treehugger Robot <treehugger-gerrit@google.com>
+Lint+1: Lint 🤖 <android-build-prod-ayeaye@system.gserviceaccount.com>
+Submitted-by: Suren Baghdasaryan <surenb@google.com>
+Submitted-at: Thu, 02 Jul 2020 00:40:00 +0000
+Reviewed-on: https://android-review.googlesource.com/c/device/generic/goldfish/+/1353866
+Project: device/generic/goldfish
+Branch: refs/heads/master
