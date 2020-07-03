@@ -5,9 +5,12 @@ the ARM Fixed Virtual Platform.
 
 ```
 . build/envsetup.sh
-lunch fvp-eng # or fvp-userdebug
+lunch fvp-eng # or one of: fvp-userdebug, fvp_nano-eng or fvp_nano-userdebug
 m
 ```
+
+The fvp-* will build a full Android with UI support, while fvp_nano-* build a
+small subset needed to boot to shell and suport command line executables.
 
 Note that running ``m`` requires that the kernel is built first following
 the instructions below.

@@ -1,0 +1,10 @@
+type nano_network, domain, coredomain;
+type nano_network_exec, exec_type, system_file_type, file_type;
+
+init_daemon_domain(nano_network)
+
+allow nano_network self:capability net_admin;
+allow nano_network self:netlink_route_socket { bind create getattr nlmsg_write read setopt write };
+allow nano_network self:udp_socket { create ioctl };
+allow nano_network shell_exec:file { execute getattr map read };
+allow nano_network system_file:file execute_no_trans;
