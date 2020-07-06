@@ -16,6 +16,74 @@
       "revId": "1bd4f6bc5b9568c2da41de7121caa041e53b2308",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "36517609_83b9fdd2",
+        "filename": "fvp.mk",
+        "patchSetId": 1
+      },
+      "lineNbr": 113,
+      "author": {
+        "id": 1067098
+      },
+      "writtenOn": "2020-07-06T20:10:27Z",
+      "side": 1,
+      "message": "Is there any downside to having nano enable multilib as well? This would e.g. make it easier to run 32-bit tests without needing a separate target/build directory.",
+      "revId": "1bd4f6bc5b9568c2da41de7121caa041e53b2308",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "906e7440_46a1f683",
+        "filename": "fvpbase/README.md",
+        "patchSetId": 1
+      },
+      "lineNbr": 8,
+      "author": {
+        "id": 1067098
+      },
+      "writtenOn": "2020-07-06T20:10:27Z",
+      "side": 1,
+      "message": "I would probably reword this as something like \"lunch $TARGET\" and then below \"where $TARGET is one of...\"",
+      "revId": "1bd4f6bc5b9568c2da41de7121caa041e53b2308",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "3117d080_5e782794",
+        "filename": "fvpbase/README.md",
+        "patchSetId": 1
+      },
+      "lineNbr": 12,
+      "author": {
+        "id": 1067098
+      },
+      "writtenOn": "2020-07-06T20:10:27Z",
+      "side": 1,
+      "message": "fvp_nano-* builds",
+      "revId": "1bd4f6bc5b9568c2da41de7121caa041e53b2308",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "6aa9ae0d_66a2a299",
+        "filename": "fvpbase/README.md",
+        "patchSetId": 1
+      },
+      "lineNbr": 13,
+      "author": {
+        "id": 1067098
+      },
+      "writtenOn": "2020-07-06T20:10:27Z",
+      "side": 1,
+      "message": "support",
+      "revId": "1bd4f6bc5b9568c2da41de7121caa041e53b2308",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
     }
   ]
 }
