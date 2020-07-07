@@ -36,6 +36,24 @@
     },
     {
       "key": {
+        "uuid": "24f7bc17_4bc79b79",
+        "filename": "fvp.mk",
+        "patchSetId": 1
+      },
+      "lineNbr": 113,
+      "author": {
+        "id": 1322766
+      },
+      "writtenOn": "2020-07-07T12:31:13Z",
+      "side": 1,
+      "message": "The only downside is that it adds 82MB to the system.img. The size without 32bit is 152MB currently.\nBut I see your point. I can leave the code there, but enable multilib for fvp_nano too. This way it is easy to change locally.",
+      "parentUuid": "36517609_83b9fdd2",
+      "revId": "1bd4f6bc5b9568c2da41de7121caa041e53b2308",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "906e7440_46a1f683",
         "filename": "fvpbase/README.md",
         "patchSetId": 1
@@ -50,6 +68,24 @@
       "revId": "1bd4f6bc5b9568c2da41de7121caa041e53b2308",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "6a845cf7_16cbc210",
+        "filename": "fvpbase/README.md",
+        "patchSetId": 1
+      },
+      "lineNbr": 8,
+      "author": {
+        "id": 1322766
+      },
+      "writtenOn": "2020-07-07T12:31:13Z",
+      "side": 1,
+      "message": "Ack",
+      "parentUuid": "906e7440_46a1f683",
+      "revId": "1bd4f6bc5b9568c2da41de7121caa041e53b2308",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     },
     {
       "key": {
@@ -70,6 +106,24 @@
     },
     {
       "key": {
+        "uuid": "2d5189ba_90abffbb",
+        "filename": "fvpbase/README.md",
+        "patchSetId": 1
+      },
+      "lineNbr": 12,
+      "author": {
+        "id": 1322766
+      },
+      "writtenOn": "2020-07-07T12:31:13Z",
+      "side": 1,
+      "message": "Ack",
+      "parentUuid": "3117d080_5e782794",
+      "revId": "1bd4f6bc5b9568c2da41de7121caa041e53b2308",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "6aa9ae0d_66a2a299",
         "filename": "fvpbase/README.md",
         "patchSetId": 1
@@ -84,6 +138,24 @@
       "revId": "1bd4f6bc5b9568c2da41de7121caa041e53b2308",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "fc60ab0c_500120f7",
+        "filename": "fvpbase/README.md",
+        "patchSetId": 1
+      },
+      "lineNbr": 13,
+      "author": {
+        "id": 1322766
+      },
+      "writtenOn": "2020-07-07T12:31:13Z",
+      "side": 1,
+      "message": "Ack",
+      "parentUuid": "6aa9ae0d_66a2a299",
+      "revId": "1bd4f6bc5b9568c2da41de7121caa041e53b2308",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
