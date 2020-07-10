@@ -18,7 +18,6 @@
 #include <array>
 #include <android/hardware/audio/common/6.0/types.h>
 #include <android/hardware/audio/6.0/types.h>
-#include <utils/Timers.h>
 
 namespace android {
 namespace hardware {
@@ -42,16 +41,6 @@ bool checkAudioConfig(bool isOut,
                       size_t duration_ms,
                       const AudioConfig &cfg,
                       AudioConfig &suggested);
-
-struct StreamPosition {
-    StreamPosition();
-    void addFrames(uint64_t n);
-    void now(size_t sampleRateHz, uint64_t &frames, nsecs_t &timestamp) const;
-    void reset();
-
-    uint64_t mFrames = 0;
-    nsecs_t mTimestamp;
-};
 
 }  // namespace util
 }  // namespace implementation

@@ -15,6 +15,7 @@
  */
 
 #include <log/log.h>
+#include <utils/Timers.h>
 #include "device_port_sink.h"
 #include "talsa.h"
 #include "util.h"
@@ -27,32 +28,44 @@ namespace implementation {
 
 namespace {
 
-struct TinyalsaSink : public DevicePortSink {
+struct CapturePositionDevicePortSink : public DevicePortSink {
+    explicit CapturePositionDevicePortSink(unsigned sampleRateHz)
+            : mSampleRateHz(sampleRateHz)
+            , mStartNs(systemTime(SYSTEM_TIME_MONOTONIC)) {}
+
+    Result getPresentationPosition(uint64_t &frames, TimeSpec &ts) const override {
+        const nsecs_t nowNs = systemTime(SYSTEM_TIME_MONOTONIC);
+        frames = getNowFrames(nowNs);
+        ts.tvSec = ns2s(nowNs);
+        ts.tvNSec = nowNs - s2ns(ts.tvSec);
+        return Result::OK;
+    }
+
+    uint64_t getNowFrames(const nsecs_t nowNs) const {
+        return uint64_t(mSampleRateHz) * ns2ms(nowNs - mStartNs) / 1000;
+    }
+
+protected:
+    const unsigned mSampleRateHz;
+    const nsecs_t mStartNs;
+};
+
+struct TinyalsaSink : public CapturePositionDevicePortSink {
     TinyalsaSink(unsigned pcmCard, unsigned pcmDevice, const AudioConfig &cfg)
-            : mSampleRateHz(cfg.sampleRateHz)
+            : CapturePositionDevicePortSink(cfg.sampleRateHz)
             , mPcm(talsa::pcmOpen(pcmCard, pcmDevice,
                                   util::countChannels(cfg.channelMask),
                                   cfg.sampleRateHz,
                                   cfg.frameCount,
                                   true /* isOut */)) {}
 
-    Result getPresentationPosition(uint64_t &frames, TimeSpec &ts) const override {
-        nsecs_t t = 0;
-        mPos.now(mSampleRateHz, frames, t);
-        ts.tvSec = ns2s(t);
-        ts.tvNSec = t - s2ns(ts.tvSec);
-        return Result::OK;
-    }
-
     int write(const void *data, size_t nBytes) override {
         const int res = ::pcm_write(mPcm.get(), data, nBytes);
         if (res < 0) {
             return res;
         } else if (res == 0) {
-            mPos.addFrames(::pcm_bytes_to_frames(mPcm.get(), nBytes));
             return nBytes;
         } else {
-            mPos.addFrames(::pcm_bytes_to_frames(mPcm.get(), res));
             return res;
         }
     }
@@ -69,26 +82,15 @@ struct TinyalsaSink : public DevicePortSink {
     }
 
 private:
-    const uint32_t mSampleRateHz;
-    util::StreamPosition mPos;
     talsa::PcmPtr mPcm;
 };
 
-struct NullSink : public DevicePortSink {
+struct NullSink : public CapturePositionDevicePortSink {
     explicit NullSink(const AudioConfig &cfg)
-            : mSampleRateHz(cfg.sampleRateHz)
+            : CapturePositionDevicePortSink(cfg.sampleRateHz)
             , mNChannels(util::countChannels(cfg.channelMask)) {}
 
-    Result getPresentationPosition(uint64_t &frames, TimeSpec &ts) const override {
-        nsecs_t t = 0;
-        mPos.now(mSampleRateHz, frames, t);
-        ts.tvSec = ns2s(t);
-        ts.tvNSec = t - s2ns(ts.tvSec);
-        return Result::OK;
-    }
-
     int write(const void *, size_t nBytes) override {
-        mPos.addFrames(nBytes / mNChannels / sizeof(int16_t));
         return nBytes;
     }
 
@@ -97,9 +99,7 @@ struct NullSink : public DevicePortSink {
     }
 
 private:
-    const unsigned mSampleRateHz;
     const unsigned mNChannels;
-    util::StreamPosition mPos;
 };
 
 }  // namespace
