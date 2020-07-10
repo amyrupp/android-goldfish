@@ -22,6 +22,29 @@
       "revId": "9b737bf782907d20044ac7d04a7f59ad1e42ce05",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "6a25dfda_c7c414f3",
+        "filename": "radio/librilutils/Android.bp",
+        "patchSetId": 8
+      },
+      "lineNbr": 22,
+      "author": {
+        "id": 1278660
+      },
+      "writtenOn": "2020-07-10T01:25:55Z",
+      "side": 1,
+      "message": "You want to add here\n\ncanonical_path_from_root: false,\n\n\nand then move\n\nproto/sap-api.proto\n\nto make the include path you like, e.g.:\n\nproto/librilutils/sap-api.proto\n\nthen\n\n#include \u003clibrilutils/proto/sap-api.pb.h\u003e",
+      "range": {
+        "startLine": 22,
+        "startChar": 4,
+        "endLine": 22,
+        "endChar": 9
+      },
+      "revId": "9b737bf782907d20044ac7d04a7f59ad1e42ce05",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
     }
   ]
 }
