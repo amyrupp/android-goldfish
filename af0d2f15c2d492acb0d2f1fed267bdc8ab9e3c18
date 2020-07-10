@@ -22,6 +22,30 @@
       "revId": "af0d2f15c2d492acb0d2f1fed267bdc8ab9e3c18",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "5e340ae2_0e22088f",
+        "filename": "radio/libril/RilSapSocket.h",
+        "patchSetId": 3
+      },
+      "lineNbr": 22,
+      "author": {
+        "id": 1046320
+      },
+      "writtenOn": "2020-07-10T00:41:46Z",
+      "side": 1,
+      "message": "I modified to include \"radio/..\" since device/generic/goldfish is used as\nINCLUDE folders;",
+      "parentUuid": "415a89cd_69a382b4",
+      "range": {
+        "startLine": 22,
+        "startChar": 10,
+        "endLine": 22,
+        "endChar": 12
+      },
+      "revId": "af0d2f15c2d492acb0d2f1fed267bdc8ab9e3c18",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
