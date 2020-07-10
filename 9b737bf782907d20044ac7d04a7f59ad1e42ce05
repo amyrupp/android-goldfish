@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "e3c8ec82_4402d291",
+        "filename": "radio/libril/RilSapSocket.h",
+        "patchSetId": 8
+      },
+      "lineNbr": 22,
+      "author": {
+        "id": 1278660
+      },
+      "writtenOn": "2020-07-10T00:50:28Z",
+      "side": 1,
+      "message": "I don\u0027t think we want something like this.",
+      "range": {
+        "startLine": 22,
+        "startChar": 9,
+        "endLine": 22,
+        "endChar": 71
+      },
+      "revId": "9b737bf782907d20044ac7d04a7f59ad1e42ce05",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
