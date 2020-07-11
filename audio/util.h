@@ -44,13 +44,10 @@ bool checkAudioConfig(bool isOut,
                       AudioConfig &suggested);
 
 struct StreamPosition {
-    StreamPosition();
-    void addFrames(uint64_t n);
-    void now(size_t sampleRateHz, uint64_t &frames, nsecs_t &timestamp) const;
-    void reset();
+    StreamPosition() : timestamp(systemTime(SYSTEM_TIME_MONOTONIC)) {}
 
-    uint64_t mFrames = 0;
-    nsecs_t mTimestamp;
+    uint64_t frames = 0;
+    nsecs_t timestamp;
 };
 
 }  // namespace util
