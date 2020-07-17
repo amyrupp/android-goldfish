@@ -93,6 +93,30 @@
       "revId": "9b737bf782907d20044ac7d04a7f59ad1e42ce05",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "cdabe54a_23ec7558",
+        "filename": "radio/librilutils/Android.bp",
+        "patchSetId": 8
+      },
+      "lineNbr": 22,
+      "author": {
+        "id": 1278660
+      },
+      "writtenOn": "2020-07-17T16:27:11Z",
+      "side": 1,
+      "message": "I\u0027ll try this change on my side.",
+      "parentUuid": "797a572e_9190dc6d",
+      "range": {
+        "startLine": 22,
+        "startChar": 4,
+        "endLine": 22,
+        "endChar": 9
+      },
+      "revId": "9b737bf782907d20044ac7d04a7f59ad1e42ce05",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
     }
   ]
 }
