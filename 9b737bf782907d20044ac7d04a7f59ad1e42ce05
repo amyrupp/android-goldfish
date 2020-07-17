@@ -69,6 +69,30 @@
       "revId": "9b737bf782907d20044ac7d04a7f59ad1e42ce05",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "797a572e_9190dc6d",
+        "filename": "radio/librilutils/Android.bp",
+        "patchSetId": 8
+      },
+      "lineNbr": 22,
+      "author": {
+        "id": 1046320
+      },
+      "writtenOn": "2020-07-17T05:50:43Z",
+      "side": 1,
+      "message": "it complains \nevice/generic/goldfish/radio/libril/rilSocketQueue.h:19:10: fatal error: \u0027librilutils/proto/sap-api.pb.h\u0027 file not f\nound\n#include \u003clibrilutils/proto/sap-api.pb.h\u003e",
+      "parentUuid": "6aa84cc4_ddab6040",
+      "range": {
+        "startLine": 22,
+        "startChar": 4,
+        "endLine": 22,
+        "endChar": 9
+      },
+      "revId": "9b737bf782907d20044ac7d04a7f59ad1e42ce05",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
     }
   ]
 }
