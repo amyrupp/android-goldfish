@@ -1,0 +1,982 @@
+{
+  "comments": [
+    {
+      "robotId": "ayeaye",
+      "robotRunId": "AR00000000000003925790",
+      "url": "https://android-build.googleplex.com/builds/treetop/android-review/1356963?revision\u003d11",
+      "fixSuggestions": [
+        {
+          "fixId": "3be464f3_1ff3198d",
+          "description": "Change to \"radio/include/telephony/ril.h\"",
+          "replacements": [
+            {
+              "path": "radio/include/telephony/ril.h",
+              "range": {
+                "startLine": 240,
+                "startChar": 52,
+                "endLine": 240,
+                "endChar": 61
+              },
+              "replacement": "explicitly"
+            }
+          ]
+        }
+      ],
+      "key": {
+        "uuid": "56b45333_971685e5",
+        "filename": "radio/include/telephony/ril.h",
+        "patchSetId": 11
+      },
+      "lineNbr": 240,
+      "author": {
+        "id": 1550585
+      },
+      "writtenOn": "2020-07-17T23:00:41Z",
+      "side": 1,
+      "message": "Common typo found: \"explictly\" -- should it be \"explicitly\"?\nNote: a line containing \"common_typos_disable\" or \"common_typos_enable\" will turn off or on (respectively) the linter for subsequent lines in the file. Alternatively include the token \"NOTYPO\" within a line to skip typo linting that line.",
+      "range": {
+        "startLine": 240,
+        "startChar": 52,
+        "endLine": 240,
+        "endChar": 61
+      },
+      "revId": "aed8340b2671cea9e898765b071beae800b96d80",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "robotId": "ayeaye",
+      "robotRunId": "AR00000000000003925790",
+      "url": "https://android-build.googleplex.com/builds/treetop/android-review/1356963?revision\u003d11",
+      "fixSuggestions": [
+        {
+          "fixId": "5e63c2ab_a7c0946e",
+          "description": "Change to \"radio/include/telephony/ril.h\"",
+          "replacements": [
+            {
+              "path": "radio/include/telephony/ril.h",
+              "range": {
+                "startLine": 458,
+                "startChar": 55,
+                "endLine": 458,
+                "endChar": 66
+              },
+              "replacement": "milliseconds"
+            }
+          ]
+        }
+      ],
+      "key": {
+        "uuid": "67c37a24_08c50b82",
+        "filename": "radio/include/telephony/ril.h",
+        "patchSetId": 11
+      },
+      "lineNbr": 458,
+      "author": {
+        "id": 1550585
+      },
+      "writtenOn": "2020-07-17T23:00:41Z",
+      "side": 1,
+      "message": "Common typo found: \"miliseconds\" -- should it be \"milliseconds\"?\nNote: a line containing \"common_typos_disable\" or \"common_typos_enable\" will turn off or on (respectively) the linter for subsequent lines in the file. Alternatively include the token \"NOTYPO\" within a line to skip typo linting that line.",
+      "range": {
+        "startLine": 458,
+        "startChar": 55,
+        "endLine": 458,
+        "endChar": 66
+      },
+      "revId": "aed8340b2671cea9e898765b071beae800b96d80",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "robotId": "ayeaye",
+      "robotRunId": "AR00000000000003925790",
+      "url": "https://android-build.googleplex.com/builds/treetop/android-review/1356963?revision\u003d11",
+      "fixSuggestions": [
+        {
+          "fixId": "51be7af9_d51b3f43",
+          "description": "Change to \"radio/include/telephony/ril.h\"",
+          "replacements": [
+            {
+              "path": "radio/include/telephony/ril.h",
+              "range": {
+                "startLine": 489,
+                "startChar": 55,
+                "endLine": 489,
+                "endChar": 66
+              },
+              "replacement": "milliseconds"
+            }
+          ]
+        }
+      ],
+      "key": {
+        "uuid": "e32003de_75107445",
+        "filename": "radio/include/telephony/ril.h",
+        "patchSetId": 11
+      },
+      "lineNbr": 489,
+      "author": {
+        "id": 1550585
+      },
+      "writtenOn": "2020-07-17T23:00:41Z",
+      "side": 1,
+      "message": "Common typo found: \"miliseconds\" -- should it be \"milliseconds\"?\nNote: a line containing \"common_typos_disable\" or \"common_typos_enable\" will turn off or on (respectively) the linter for subsequent lines in the file. Alternatively include the token \"NOTYPO\" within a line to skip typo linting that line.",
+      "range": {
+        "startLine": 489,
+        "startChar": 55,
+        "endLine": 489,
+        "endChar": 66
+      },
+      "revId": "aed8340b2671cea9e898765b071beae800b96d80",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "robotId": "ayeaye",
+      "robotRunId": "AR00000000000003925790",
+      "url": "https://android-build.googleplex.com/builds/treetop/android-review/1356963?revision\u003d11",
+      "fixSuggestions": [
+        {
+          "fixId": "33b56381_81e2bae4",
+          "description": "Change to \"radio/include/telephony/ril.h\"",
+          "replacements": [
+            {
+              "path": "radio/include/telephony/ril.h",
+              "range": {
+                "startLine": 522,
+                "startChar": 55,
+                "endLine": 522,
+                "endChar": 66
+              },
+              "replacement": "milliseconds"
+            }
+          ]
+        }
+      ],
+      "key": {
+        "uuid": "5d7cb96c_e070dd8b",
+        "filename": "radio/include/telephony/ril.h",
+        "patchSetId": 11
+      },
+      "lineNbr": 522,
+      "author": {
+        "id": 1550585
+      },
+      "writtenOn": "2020-07-17T23:00:41Z",
+      "side": 1,
+      "message": "Common typo found: \"miliseconds\" -- should it be \"milliseconds\"?\nNote: a line containing \"common_typos_disable\" or \"common_typos_enable\" will turn off or on (respectively) the linter for subsequent lines in the file. Alternatively include the token \"NOTYPO\" within a line to skip typo linting that line.",
+      "range": {
+        "startLine": 522,
+        "startChar": 55,
+        "endLine": 522,
+        "endChar": 66
+      },
+      "revId": "aed8340b2671cea9e898765b071beae800b96d80",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "robotId": "ayeaye",
+      "robotRunId": "AR00000000000003925791",
+      "url": "https://android-build.googleplex.com/builds/treetop/android-review/1356963?revision\u003d11",
+      "fixSuggestions": [],
+      "key": {
+        "uuid": "fecfd75a_d8b2bb71",
+        "filename": "radio/include/telephony/ril.h",
+        "patchSetId": 11
+      },
+      "lineNbr": 746,
+      "author": {
+        "id": 1550585
+      },
+      "writtenOn": "2020-07-17T23:00:41Z",
+      "side": 1,
+      "message": "Prefer to use inclusive terms like \u0027deny list\u0027 or \u0027allow list\u0027; see https://developers.google.com/style/inclusive-documentation for more details.",
+      "range": {
+        "startLine": 746,
+        "startChar": 43,
+        "endLine": 746,
+        "endChar": 52
+      },
+      "revId": "aed8340b2671cea9e898765b071beae800b96d80",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "robotId": "ayeaye",
+      "robotRunId": "AR00000000000003925791",
+      "url": "https://android-build.googleplex.com/builds/treetop/android-review/1356963?revision\u003d11",
+      "fixSuggestions": [],
+      "key": {
+        "uuid": "d2e252c2_6cf97002",
+        "filename": "radio/include/telephony/ril.h",
+        "patchSetId": 11
+      },
+      "lineNbr": 747,
+      "author": {
+        "id": 1550585
+      },
+      "writtenOn": "2020-07-17T23:00:41Z",
+      "side": 1,
+      "message": "Prefer to use inclusive terms like \u0027deny list\u0027 or \u0027allow list\u0027; see https://developers.google.com/style/inclusive-documentation for more details.",
+      "range": {
+        "startLine": 747,
+        "startChar": 43,
+        "endLine": 747,
+        "endChar": 52
+      },
+      "revId": "aed8340b2671cea9e898765b071beae800b96d80",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "robotId": "ayeaye",
+      "robotRunId": "AR00000000000003925790",
+      "url": "https://android-build.googleplex.com/builds/treetop/android-review/1356963?revision\u003d11",
+      "fixSuggestions": [
+        {
+          "fixId": "ed39fff1_589d3237",
+          "description": "Change to \"radio/include/telephony/ril.h\"",
+          "replacements": [
+            {
+              "path": "radio/include/telephony/ril.h",
+              "range": {
+                "startLine": 896,
+                "startChar": 21,
+                "endLine": 896,
+                "endChar": 27
+              },
+              "replacement": "UNKNOWN"
+            }
+          ]
+        }
+      ],
+      "key": {
+        "uuid": "1203fdc3_91740e72",
+        "filename": "radio/include/telephony/ril.h",
+        "patchSetId": 11
+      },
+      "lineNbr": 896,
+      "author": {
+        "id": 1550585
+      },
+      "writtenOn": "2020-07-17T23:00:41Z",
+      "side": 1,
+      "message": "Common typo found: \"UKNOWN\" -- should it be \"UNKNOWN\"?\nNote: a line containing \"common_typos_disable\" or \"common_typos_enable\" will turn off or on (respectively) the linter for subsequent lines in the file. Alternatively include the token \"NOTYPO\" within a line to skip typo linting that line.",
+      "range": {
+        "startLine": 896,
+        "startChar": 21,
+        "endLine": 896,
+        "endChar": 27
+      },
+      "revId": "aed8340b2671cea9e898765b071beae800b96d80",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "robotId": "ayeaye",
+      "robotRunId": "AR00000000000003925790",
+      "url": "https://android-build.googleplex.com/builds/treetop/android-review/1356963?revision\u003d11",
+      "fixSuggestions": [
+        {
+          "fixId": "c640646c_843ae8ee",
+          "description": "Change to \"radio/include/telephony/ril.h\"",
+          "replacements": [
+            {
+              "path": "radio/include/telephony/ril.h",
+              "range": {
+                "startLine": 1282,
+                "startChar": 78,
+                "endLine": 1282,
+                "endChar": 87
+              },
+              "replacement": "multiplied"
+            }
+          ]
+        }
+      ],
+      "key": {
+        "uuid": "04c0e856_22c8d027",
+        "filename": "radio/include/telephony/ril.h",
+        "patchSetId": 11
+      },
+      "lineNbr": 1282,
+      "author": {
+        "id": 1550585
+      },
+      "writtenOn": "2020-07-17T23:00:41Z",
+      "side": 1,
+      "message": "Common typo found: \"multipled\" -- should it be \"multiplied\"?\nNote: a line containing \"common_typos_disable\" or \"common_typos_enable\" will turn off or on (respectively) the linter for subsequent lines in the file. Alternatively include the token \"NOTYPO\" within a line to skip typo linting that line.",
+      "range": {
+        "startLine": 1282,
+        "startChar": 78,
+        "endLine": 1282,
+        "endChar": 87
+      },
+      "revId": "aed8340b2671cea9e898765b071beae800b96d80",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "robotId": "ayeaye",
+      "robotRunId": "AR00000000000003925790",
+      "url": "https://android-build.googleplex.com/builds/treetop/android-review/1356963?revision\u003d11",
+      "fixSuggestions": [
+        {
+          "fixId": "9d753630_cdfc9cc6",
+          "description": "Change to \"radio/include/telephony/ril.h\"",
+          "replacements": [
+            {
+              "path": "radio/include/telephony/ril.h",
+              "range": {
+                "startLine": 1302,
+                "startChar": 78,
+                "endLine": 1302,
+                "endChar": 87
+              },
+              "replacement": "multiplied"
+            }
+          ]
+        }
+      ],
+      "key": {
+        "uuid": "f49b5c6c_673c29a1",
+        "filename": "radio/include/telephony/ril.h",
+        "patchSetId": 11
+      },
+      "lineNbr": 1302,
+      "author": {
+        "id": 1550585
+      },
+      "writtenOn": "2020-07-17T23:00:41Z",
+      "side": 1,
+      "message": "Common typo found: \"multipled\" -- should it be \"multiplied\"?\nNote: a line containing \"common_typos_disable\" or \"common_typos_enable\" will turn off or on (respectively) the linter for subsequent lines in the file. Alternatively include the token \"NOTYPO\" within a line to skip typo linting that line.",
+      "range": {
+        "startLine": 1302,
+        "startChar": 78,
+        "endLine": 1302,
+        "endChar": 87
+      },
+      "revId": "aed8340b2671cea9e898765b071beae800b96d80",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "robotId": "ayeaye",
+      "robotRunId": "AR00000000000003925790",
+      "url": "https://android-build.googleplex.com/builds/treetop/android-review/1356963?revision\u003d11",
+      "fixSuggestions": [
+        {
+          "fixId": "32538429_5512f762",
+          "description": "Change to \"radio/include/telephony/ril.h\"",
+          "replacements": [
+            {
+              "path": "radio/include/telephony/ril.h",
+              "range": {
+                "startLine": 1327,
+                "startChar": 58,
+                "endLine": 1327,
+                "endChar": 67
+              },
+              "replacement": "multiplied"
+            }
+          ]
+        }
+      ],
+      "key": {
+        "uuid": "9fe720c7_6289d106",
+        "filename": "radio/include/telephony/ril.h",
+        "patchSetId": 11
+      },
+      "lineNbr": 1327,
+      "author": {
+        "id": 1550585
+      },
+      "writtenOn": "2020-07-17T23:00:41Z",
+      "side": 1,
+      "message": "Common typo found: \"multipled\" -- should it be \"multiplied\"?\nNote: a line containing \"common_typos_disable\" or \"common_typos_enable\" will turn off or on (respectively) the linter for subsequent lines in the file. Alternatively include the token \"NOTYPO\" within a line to skip typo linting that line.",
+      "range": {
+        "startLine": 1327,
+        "startChar": 58,
+        "endLine": 1327,
+        "endChar": 67
+      },
+      "revId": "aed8340b2671cea9e898765b071beae800b96d80",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "robotId": "ayeaye",
+      "robotRunId": "AR00000000000003925790",
+      "url": "https://android-build.googleplex.com/builds/treetop/android-review/1356963?revision\u003d11",
+      "fixSuggestions": [
+        {
+          "fixId": "20433ba9_93a7e098",
+          "description": "Change to \"radio/include/telephony/ril.h\"",
+          "replacements": [
+            {
+              "path": "radio/include/telephony/ril.h",
+              "range": {
+                "startLine": 1862,
+                "startChar": 55,
+                "endLine": 1862,
+                "endChar": 62
+              },
+              "replacement": "REQUEST"
+            }
+          ]
+        }
+      ],
+      "key": {
+        "uuid": "c4786833_c6fa16fd",
+        "filename": "radio/include/telephony/ril.h",
+        "patchSetId": 11
+      },
+      "lineNbr": 1862,
+      "author": {
+        "id": 1550585
+      },
+      "writtenOn": "2020-07-17T23:00:41Z",
+      "side": 1,
+      "message": "Common typo found: \"REQUSET\" -- should it be \"REQUEST\"?\nNote: a line containing \"common_typos_disable\" or \"common_typos_enable\" will turn off or on (respectively) the linter for subsequent lines in the file. Alternatively include the token \"NOTYPO\" within a line to skip typo linting that line.",
+      "range": {
+        "startLine": 1862,
+        "startChar": 55,
+        "endLine": 1862,
+        "endChar": 62
+      },
+      "revId": "aed8340b2671cea9e898765b071beae800b96d80",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "robotId": "ayeaye",
+      "robotRunId": "AR00000000000003925790",
+      "url": "https://android-build.googleplex.com/builds/treetop/android-review/1356963?revision\u003d11",
+      "fixSuggestions": [
+        {
+          "fixId": "31aea79a_5557be09",
+          "description": "Change to \"radio/include/telephony/ril.h\"",
+          "replacements": [
+            {
+              "path": "radio/include/telephony/ril.h",
+              "range": {
+                "startLine": 3068,
+                "startChar": 43,
+                "endLine": 3068,
+                "endChar": 50
+              },
+              "replacement": "Response"
+            }
+          ]
+        }
+      ],
+      "key": {
+        "uuid": "e0d28683_0000de87",
+        "filename": "radio/include/telephony/ril.h",
+        "patchSetId": 11
+      },
+      "lineNbr": 3068,
+      "author": {
+        "id": 1550585
+      },
+      "writtenOn": "2020-07-17T23:00:41Z",
+      "side": 1,
+      "message": "Common typo found: \"Resonse\" -- should it be \"Response\"?\nNote: a line containing \"common_typos_disable\" or \"common_typos_enable\" will turn off or on (respectively) the linter for subsequent lines in the file. Alternatively include the token \"NOTYPO\" within a line to skip typo linting that line.",
+      "range": {
+        "startLine": 3068,
+        "startChar": 43,
+        "endLine": 3068,
+        "endChar": 50
+      },
+      "revId": "aed8340b2671cea9e898765b071beae800b96d80",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "robotId": "ayeaye",
+      "robotRunId": "AR00000000000003925790",
+      "url": "https://android-build.googleplex.com/builds/treetop/android-review/1356963?revision\u003d11",
+      "fixSuggestions": [
+        {
+          "fixId": "7e661f74_3be9b996",
+          "description": "Change to \"radio/include/telephony/ril.h\"",
+          "replacements": [
+            {
+              "path": "radio/include/telephony/ril.h",
+              "range": {
+                "startLine": 4443,
+                "startChar": 11,
+                "endLine": 4443,
+                "endChar": 18
+              },
+              "replacement": "response"
+            }
+          ]
+        }
+      ],
+      "key": {
+        "uuid": "cbeaa0c8_39e42235",
+        "filename": "radio/include/telephony/ril.h",
+        "patchSetId": 11
+      },
+      "lineNbr": 4443,
+      "author": {
+        "id": 1550585
+      },
+      "writtenOn": "2020-07-17T23:00:41Z",
+      "side": 1,
+      "message": "Common typo found: \"reponse\" -- should it be \"response\"?\nNote: a line containing \"common_typos_disable\" or \"common_typos_enable\" will turn off or on (respectively) the linter for subsequent lines in the file. Alternatively include the token \"NOTYPO\" within a line to skip typo linting that line.",
+      "range": {
+        "startLine": 4443,
+        "startChar": 11,
+        "endLine": 4443,
+        "endChar": 18
+      },
+      "revId": "aed8340b2671cea9e898765b071beae800b96d80",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "robotId": "ayeaye",
+      "robotRunId": "AR00000000000003925790",
+      "url": "https://android-build.googleplex.com/builds/treetop/android-review/1356963?revision\u003d11",
+      "fixSuggestions": [
+        {
+          "fixId": "75fe869a_a51fefda",
+          "description": "Change to \"radio/include/telephony/ril.h\"",
+          "replacements": [
+            {
+              "path": "radio/include/telephony/ril.h",
+              "range": {
+                "startLine": 5288,
+                "startChar": 25,
+                "endLine": 5288,
+                "endChar": 32
+              },
+              "replacement": "Service"
+            }
+          ]
+        }
+      ],
+      "key": {
+        "uuid": "77cddb73_63f63a4b",
+        "filename": "radio/include/telephony/ril.h",
+        "patchSetId": 11
+      },
+      "lineNbr": 5288,
+      "author": {
+        "id": 1550585
+      },
+      "writtenOn": "2020-07-17T23:00:41Z",
+      "side": 1,
+      "message": "Common typo found: \"Serivce\" -- should it be \"Service\"?\nNote: a line containing \"common_typos_disable\" or \"common_typos_enable\" will turn off or on (respectively) the linter for subsequent lines in the file. Alternatively include the token \"NOTYPO\" within a line to skip typo linting that line.",
+      "range": {
+        "startLine": 5288,
+        "startChar": 25,
+        "endLine": 5288,
+        "endChar": 32
+      },
+      "revId": "aed8340b2671cea9e898765b071beae800b96d80",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "robotId": "ayeaye",
+      "robotRunId": "AR00000000000003925790",
+      "url": "https://android-build.googleplex.com/builds/treetop/android-review/1356963?revision\u003d11",
+      "fixSuggestions": [
+        {
+          "fixId": "170f5200_d24a5bcc",
+          "description": "Change to \"radio/include/telephony/ril.h\"",
+          "replacements": [
+            {
+              "path": "radio/include/telephony/ril.h",
+              "range": {
+                "startLine": 7249,
+                "startChar": 17,
+                "endLine": 7249,
+                "endChar": 25
+              },
+              "replacement": "specified"
+            }
+          ]
+        }
+      ],
+      "key": {
+        "uuid": "1443747d_f882cdde",
+        "filename": "radio/include/telephony/ril.h",
+        "patchSetId": 11
+      },
+      "lineNbr": 7249,
+      "author": {
+        "id": 1550585
+      },
+      "writtenOn": "2020-07-17T23:00:41Z",
+      "side": 1,
+      "message": "Common typo found: \"specifed\" -- should it be \"specified\"?\nNote: a line containing \"common_typos_disable\" or \"common_typos_enable\" will turn off or on (respectively) the linter for subsequent lines in the file. Alternatively include the token \"NOTYPO\" within a line to skip typo linting that line.",
+      "range": {
+        "startLine": 7249,
+        "startChar": 17,
+        "endLine": 7249,
+        "endChar": 25
+      },
+      "revId": "aed8340b2671cea9e898765b071beae800b96d80",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "robotId": "ayeaye",
+      "robotRunId": "AR00000000000003925790",
+      "url": "https://android-build.googleplex.com/builds/treetop/android-review/1356963?revision\u003d11",
+      "fixSuggestions": [
+        {
+          "fixId": "38ed5766_1b255f6b",
+          "description": "Change to \"radio/include/telephony/ril.h\"",
+          "replacements": [
+            {
+              "path": "radio/include/telephony/ril.h",
+              "range": {
+                "startLine": 7301,
+                "startChar": 25,
+                "endLine": 7301,
+                "endChar": 33
+              },
+              "replacement": "specified"
+            }
+          ]
+        }
+      ],
+      "key": {
+        "uuid": "c24df295_c5cc7ee4",
+        "filename": "radio/include/telephony/ril.h",
+        "patchSetId": 11
+      },
+      "lineNbr": 7301,
+      "author": {
+        "id": 1550585
+      },
+      "writtenOn": "2020-07-17T23:00:41Z",
+      "side": 1,
+      "message": "Common typo found: \"specifed\" -- should it be \"specified\"?\nNote: a line containing \"common_typos_disable\" or \"common_typos_enable\" will turn off or on (respectively) the linter for subsequent lines in the file. Alternatively include the token \"NOTYPO\" within a line to skip typo linting that line.",
+      "range": {
+        "startLine": 7301,
+        "startChar": 25,
+        "endLine": 7301,
+        "endChar": 33
+      },
+      "revId": "aed8340b2671cea9e898765b071beae800b96d80",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "robotId": "ayeaye",
+      "robotRunId": "AR00000000000003925790",
+      "url": "https://android-build.googleplex.com/builds/treetop/android-review/1356963?revision\u003d11",
+      "fixSuggestions": [
+        {
+          "fixId": "fc5a1b3b_6cdfa44f",
+          "description": "Change to \"radio/include/telephony/ril.h\"",
+          "replacements": [
+            {
+              "path": "radio/include/telephony/ril.h",
+              "range": {
+                "startLine": 7358,
+                "startChar": 13,
+                "endLine": 7358,
+                "endChar": 21
+              },
+              "replacement": "specified"
+            }
+          ]
+        }
+      ],
+      "key": {
+        "uuid": "3ab4f176_f7b98f32",
+        "filename": "radio/include/telephony/ril.h",
+        "patchSetId": 11
+      },
+      "lineNbr": 7358,
+      "author": {
+        "id": 1550585
+      },
+      "writtenOn": "2020-07-17T23:00:41Z",
+      "side": 1,
+      "message": "Common typo found: \"specifed\" -- should it be \"specified\"?\nNote: a line containing \"common_typos_disable\" or \"common_typos_enable\" will turn off or on (respectively) the linter for subsequent lines in the file. Alternatively include the token \"NOTYPO\" within a line to skip typo linting that line.",
+      "range": {
+        "startLine": 7358,
+        "startChar": 13,
+        "endLine": 7358,
+        "endChar": 21
+      },
+      "revId": "aed8340b2671cea9e898765b071beae800b96d80",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "robotId": "ayeaye",
+      "robotRunId": "AR00000000000003925790",
+      "url": "https://android-build.googleplex.com/builds/treetop/android-review/1356963?revision\u003d11",
+      "fixSuggestions": [
+        {
+          "fixId": "ee7feddd_18818698",
+          "description": "Change to \"radio/include/telephony/ril.h\"",
+          "replacements": [
+            {
+              "path": "radio/include/telephony/ril.h",
+              "range": {
+                "startLine": 7364,
+                "startChar": 24,
+                "endLine": 7364,
+                "endChar": 32
+              },
+              "replacement": "specified"
+            }
+          ]
+        }
+      ],
+      "key": {
+        "uuid": "7f85366b_166a2ba8",
+        "filename": "radio/include/telephony/ril.h",
+        "patchSetId": 11
+      },
+      "lineNbr": 7364,
+      "author": {
+        "id": 1550585
+      },
+      "writtenOn": "2020-07-17T23:00:41Z",
+      "side": 1,
+      "message": "Common typo found: \"specifed\" -- should it be \"specified\"?\nNote: a line containing \"common_typos_disable\" or \"common_typos_enable\" will turn off or on (respectively) the linter for subsequent lines in the file. Alternatively include the token \"NOTYPO\" within a line to skip typo linting that line.",
+      "range": {
+        "startLine": 7364,
+        "startChar": 24,
+        "endLine": 7364,
+        "endChar": 32
+      },
+      "revId": "aed8340b2671cea9e898765b071beae800b96d80",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "robotId": "ayeaye",
+      "robotRunId": "AR00000000000003925790",
+      "url": "https://android-build.googleplex.com/builds/treetop/android-review/1356963?revision\u003d11",
+      "fixSuggestions": [
+        {
+          "fixId": "79e95a22_7142265f",
+          "description": "Change to \"radio/include/telephony/ril_cdma_sms.h\"",
+          "replacements": [
+            {
+              "path": "radio/include/telephony/ril_cdma_sms.h",
+              "range": {
+                "startLine": 210,
+                "startChar": 26,
+                "endLine": 210,
+                "endChar": 35
+              },
+              "replacement": "FORMATTING"
+            }
+          ]
+        }
+      ],
+      "key": {
+        "uuid": "5e83692a_bebd90a2",
+        "filename": "radio/include/telephony/ril_cdma_sms.h",
+        "patchSetId": 11
+      },
+      "lineNbr": 210,
+      "author": {
+        "id": 1550585
+      },
+      "writtenOn": "2020-07-17T23:00:41Z",
+      "side": 1,
+      "message": "Common typo found: \"FORMATING\" -- should it be \"FORMATTING\"?\nNote: a line containing \"common_typos_disable\" or \"common_typos_enable\" will turn off or on (respectively) the linter for subsequent lines in the file. Alternatively include the token \"NOTYPO\" within a line to skip typo linting that line.",
+      "range": {
+        "startLine": 210,
+        "startChar": 26,
+        "endLine": 210,
+        "endChar": 35
+      },
+      "revId": "aed8340b2671cea9e898765b071beae800b96d80",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "robotId": "ayeaye",
+      "robotRunId": "AR00000000000003925790",
+      "url": "https://android-build.googleplex.com/builds/treetop/android-review/1356963?revision\u003d11",
+      "fixSuggestions": [
+        {
+          "fixId": "61633546_ce6b7e32",
+          "description": "Change to \"radio/include/telephony/ril_cdma_sms.h\"",
+          "replacements": [
+            {
+              "path": "radio/include/telephony/ril_cdma_sms.h",
+              "range": {
+                "startLine": 358,
+                "startChar": 22,
+                "endLine": 358,
+                "endChar": 31
+              },
+              "replacement": "Formatting"
+            }
+          ]
+        }
+      ],
+      "key": {
+        "uuid": "331d6528_2c23b033",
+        "filename": "radio/include/telephony/ril_cdma_sms.h",
+        "patchSetId": 11
+      },
+      "lineNbr": 358,
+      "author": {
+        "id": 1550585
+      },
+      "writtenOn": "2020-07-17T23:00:41Z",
+      "side": 1,
+      "message": "Common typo found: \"Formating\" -- should it be \"Formatting\"?\nNote: a line containing \"common_typos_disable\" or \"common_typos_enable\" will turn off or on (respectively) the linter for subsequent lines in the file. Alternatively include the token \"NOTYPO\" within a line to skip typo linting that line.",
+      "range": {
+        "startLine": 358,
+        "startChar": 22,
+        "endLine": 358,
+        "endChar": 31
+      },
+      "revId": "aed8340b2671cea9e898765b071beae800b96d80",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "robotId": "ayeaye",
+      "robotRunId": "AR00000000000003925790",
+      "url": "https://android-build.googleplex.com/builds/treetop/android-review/1356963?revision\u003d11",
+      "fixSuggestions": [
+        {
+          "fixId": "20e5dbc3_2654b5e3",
+          "description": "Change to \"radio/include/telephony/ril_cdma_sms.h\"",
+          "replacements": [
+            {
+              "path": "radio/include/telephony/ril_cdma_sms.h",
+              "range": {
+                "startLine": 393,
+                "startChar": 68,
+                "endLine": 393,
+                "endChar": 76
+              },
+              "replacement": "multiple"
+            }
+          ]
+        }
+      ],
+      "key": {
+        "uuid": "b8b75c17_3a29521f",
+        "filename": "radio/include/telephony/ril_cdma_sms.h",
+        "patchSetId": 11
+      },
+      "lineNbr": 393,
+      "author": {
+        "id": 1550585
+      },
+      "writtenOn": "2020-07-17T23:00:41Z",
+      "side": 1,
+      "message": "Common typo found: \"mutliple\" -- should it be \"multiple\"?\nNote: a line containing \"common_typos_disable\" or \"common_typos_enable\" will turn off or on (respectively) the linter for subsequent lines in the file. Alternatively include the token \"NOTYPO\" within a line to skip typo linting that line.",
+      "range": {
+        "startLine": 393,
+        "startChar": 68,
+        "endLine": 393,
+        "endChar": 76
+      },
+      "revId": "aed8340b2671cea9e898765b071beae800b96d80",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "robotId": "ayeaye",
+      "robotRunId": "AR00000000000003925790",
+      "url": "https://android-build.googleplex.com/builds/treetop/android-review/1356963?revision\u003d11",
+      "fixSuggestions": [
+        {
+          "fixId": "93cc474f_b583455b",
+          "description": "Change to \"radio/include/telephony/ril_cdma_sms.h\"",
+          "replacements": [
+            {
+              "path": "radio/include/telephony/ril_cdma_sms.h",
+              "range": {
+                "startLine": 497,
+                "startChar": 49,
+                "endLine": 497,
+                "endChar": 58
+              },
+              "replacement": "formatting"
+            }
+          ]
+        }
+      ],
+      "key": {
+        "uuid": "a32a7c31_96eb5f1f",
+        "filename": "radio/include/telephony/ril_cdma_sms.h",
+        "patchSetId": 11
+      },
+      "lineNbr": 497,
+      "author": {
+        "id": 1550585
+      },
+      "writtenOn": "2020-07-17T23:00:41Z",
+      "side": 1,
+      "message": "Common typo found: \"formating\" -- should it be \"formatting\"?\nNote: a line containing \"common_typos_disable\" or \"common_typos_enable\" will turn off or on (respectively) the linter for subsequent lines in the file. Alternatively include the token \"NOTYPO\" within a line to skip typo linting that line.",
+      "range": {
+        "startLine": 497,
+        "startChar": 49,
+        "endLine": 497,
+        "endChar": 58
+      },
+      "revId": "aed8340b2671cea9e898765b071beae800b96d80",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "robotId": "ayeaye",
+      "robotRunId": "AR00000000000003925790",
+      "url": "https://android-build.googleplex.com/builds/treetop/android-review/1356963?revision\u003d11",
+      "fixSuggestions": [
+        {
+          "fixId": "cc2d9790_52b24aa3",
+          "description": "Change to \"radio/include/telephony/ril_cdma_sms.h\"",
+          "replacements": [
+            {
+              "path": "radio/include/telephony/ril_cdma_sms.h",
+              "range": {
+                "startLine": 497,
+                "startChar": 28,
+                "endLine": 497,
+                "endChar": 37
+              },
+              "replacement": "Formatting"
+            }
+          ]
+        }
+      ],
+      "key": {
+        "uuid": "62ad5503_063a6be3",
+        "filename": "radio/include/telephony/ril_cdma_sms.h",
+        "patchSetId": 11
+      },
+      "lineNbr": 497,
+      "author": {
+        "id": 1550585
+      },
+      "writtenOn": "2020-07-17T23:00:41Z",
+      "side": 1,
+      "message": "Common typo found: \"Formating\" -- should it be \"Formatting\"?\nNote: a line containing \"common_typos_disable\" or \"common_typos_enable\" will turn off or on (respectively) the linter for subsequent lines in the file. Alternatively include the token \"NOTYPO\" within a line to skip typo linting that line.",
+      "range": {
+        "startLine": 497,
+        "startChar": 28,
+        "endLine": 497,
+        "endChar": 37
+      },
+      "revId": "aed8340b2671cea9e898765b071beae800b96d80",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
