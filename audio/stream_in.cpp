@@ -173,6 +173,10 @@ struct ReadThread : public IOThread {
         size_t read = 0;
         status.retval = doReadImpl(&mBuffer[0], bytesToRead, read);
         if (status.retval == Result::OK) {
+            if (mStream->getMute()) {
+                memset(&mBuffer[0], 0, read);
+            }
+
             if (!mDataMQ.write(&mBuffer[0], read)) {
                 ALOGE("ReadThread::%s:%d: mDataMQ.write failed", __func__, __LINE__);
             }
@@ -221,6 +225,7 @@ struct ReadThread : public IOThread {
 
 StreamIn::StreamIn(sp<IDevice> dev,
                    void (*unrefDevice)(IDevice*),
+                   bool (*getMute)(const IDevice*),
                    int32_t ioHandle,
                    const DeviceAddress& device,
                    const AudioConfig& config,
@@ -228,6 +233,7 @@ StreamIn::StreamIn(sp<IDevice> dev,
                    const SinkMetadata& sinkMetadata)
         : mDev(std::move(dev))
         , mUnrefDevice(unrefDevice)
+        , mGetMute(getMute)
         , mCommon(ioHandle, device, config, flags)
         , mSinkMetadata(sinkMetadata) {
 }
@@ -447,6 +453,10 @@ Return<Result> StreamIn::setMicrophoneDirection(MicrophoneDirection direction) {
 Return<Result> StreamIn::setMicrophoneFieldDimension(float zoom) {
     (void)zoom;
     return FAILURE(Result::NOT_SUPPORTED);
+}
+
+bool StreamIn::getMute() const {
+    return (*mGetMute)(mDev.get());
 }
 
 }  // namespace implementation

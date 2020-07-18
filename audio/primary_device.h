@@ -18,7 +18,6 @@
 #include <android/hardware/audio/6.0/IPrimaryDevice.h>
 #include <atomic>
 #include <unordered_map>
-#include "talsa.h"
 
 namespace android {
 namespace hardware {
@@ -97,14 +96,12 @@ struct PrimaryDevice : public IPrimaryDevice {
 
 private:
     static void unrefDevice(IDevice*);
-    void unrefDeviceImpl();
+    static float getMasterVolumeWrapper(const IDevice*);
+    static bool getMicMuteWrapper(const IDevice*);
 
-    talsa::MixerPtr     mMixer;
-    talsa::mixer_ctl_t  *mMixerMasterVolumeCtl = nullptr;
-    talsa::mixer_ctl_t  *mMixerCaptureVolumeCtl = nullptr;
-    talsa::mixer_ctl_t  *mMixerMasterPaybackSwitchCtl = nullptr;
-    talsa::mixer_ctl_t  *mMixerCaptureSwitchCtl = nullptr;
-    float               mMasterVolume = 1.0f;
+    std::atomic<float>  mMasterVolume = 1.0f;
+    std::atomic<bool>   mMasterMute = false;
+    std::atomic<bool>   mMicMute = false;
     std::atomic<int>    mNStreams = 0;
 
     struct AudioPatch {
