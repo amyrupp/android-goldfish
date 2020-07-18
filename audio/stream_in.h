@@ -37,6 +37,7 @@ using namespace ::android::hardware::audio::V6_0;
 struct StreamIn : public IStreamIn {
     StreamIn(sp<IDevice> dev,
              void (*unrefDevice)(IDevice*),
+             bool (*getMute)(const IDevice*),
              int32_t ioHandle,
              const DeviceAddress& device,
              const AudioConfig& config,
@@ -91,6 +92,7 @@ struct StreamIn : public IStreamIn {
     const AudioConfig &getAudioConfig() const { return mCommon.m_config; }
     const hidl_bitfield<AudioOutputFlag> &getAudioOutputFlags() const { return mCommon.m_flags; }
 
+    bool getMute() const;
     uint64_t &getFrameCounter() { return mFrames; }
 
 private:
@@ -98,6 +100,7 @@ private:
 
     sp<IDevice> mDev;
     void (* const mUnrefDevice)(IDevice*);
+    bool (* const mGetMute)(const IDevice*);
     const StreamCommon mCommon;
     const SinkMetadata mSinkMetadata;
     std::unique_ptr<IOThread> mReadThread;
