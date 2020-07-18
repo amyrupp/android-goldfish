@@ -33,23 +33,10 @@ constexpr size_t kOutBufferDurationMs = 22;
 
 using ::android::hardware::Void;
 
-PrimaryDevice::PrimaryDevice()
-        : mMixer(talsa::mixerOpen(talsa::kPcmDevice)) {
-    if (mMixer) {
-        mMixerMasterVolumeCtl = mixer_get_ctl_by_name(mMixer.get(), "Master Playback Volume");
-        mMixerCaptureVolumeCtl = mixer_get_ctl_by_name(mMixer.get(), "Capture Volume");
-        mMixerMasterPaybackSwitchCtl = mixer_get_ctl_by_name(mMixer.get(), "Master Playback Switch");
-        mMixerCaptureSwitchCtl = mixer_get_ctl_by_name(mMixer.get(), "Capture Switch");
-
-        talsa::mixerSetPercentAll(mMixerMasterVolumeCtl, 100);
-        talsa::mixerSetPercentAll(mMixerCaptureVolumeCtl, 100);
-        talsa::mixerSetValueAll(mMixerMasterPaybackSwitchCtl, 1);
-        talsa::mixerSetValueAll(mMixerCaptureSwitchCtl, 1);
-    }
-}
+PrimaryDevice::PrimaryDevice() {}
 
 Return<Result> PrimaryDevice::initCheck() {
-    return mMixer ? Result::OK : FAILURE(Result::NOT_INITIALIZED);
+    return Result::OK;
 }
 
 Return<Result> PrimaryDevice::setMasterVolume(float volume) {
@@ -57,61 +44,32 @@ Return<Result> PrimaryDevice::setMasterVolume(float volume) {
         return FAILURE(Result::INVALID_ARGUMENTS);
     }
 
-    if (!mMixerMasterVolumeCtl) {
-        return FAILURE(Result::INVALID_STATE);
-    }
-
-    talsa::mixerSetPercentAll(mMixerMasterVolumeCtl, int(100 * volume));
     mMasterVolume = volume;
     return Result::OK;
 }
 
 Return<void> PrimaryDevice::getMasterVolume(getMasterVolume_cb _hidl_cb) {
-    if (mMixerMasterVolumeCtl) {
-        _hidl_cb(Result::OK, mMasterVolume);
-    } else {
-        _hidl_cb(FAILURE(Result::INVALID_STATE), 0);
-    }
-
+    _hidl_cb(Result::OK, mMasterVolume);
     return Void();
 }
 
 Return<Result> PrimaryDevice::PrimaryDevice::setMicMute(bool mute) {
-    if (mMixerCaptureSwitchCtl) {
-        talsa::mixerSetValueAll(mMixerCaptureSwitchCtl, mute ? 0 : 1);
-        return Result::OK;
-    } else {
-        return FAILURE(Result::INVALID_STATE);
-    }
+    (void)mute;
+    return FAILURE(Result::NOT_SUPPORTED);
 }
 
 Return<void> PrimaryDevice::getMicMute(getMicMute_cb _hidl_cb) {
-    if (mMixerCaptureSwitchCtl) {
-        const int value = mixer_ctl_get_value(mMixerCaptureSwitchCtl, 0);
-        _hidl_cb(Result::OK, value == 0);
-    } else {
-        _hidl_cb(FAILURE(Result::INVALID_STATE), 0);
-    }
+    _hidl_cb(FAILURE(Result::NOT_SUPPORTED), false);
     return Void();
 }
 
 Return<Result> PrimaryDevice::setMasterMute(bool mute) {
-    if (mMixerMasterPaybackSwitchCtl) {
-        talsa::mixerSetValueAll(mMixerMasterPaybackSwitchCtl, mute ? 0 : 1);
-        return Result::OK;
-    } else {
-        return FAILURE(Result::INVALID_STATE);
-    }
+    mMasterMute = mute;
+    return Result::OK;
 }
 
 Return<void> PrimaryDevice::getMasterMute(getMasterMute_cb _hidl_cb) {
-    if (mMixerMasterPaybackSwitchCtl) {
-        const int value = mixer_ctl_get_value(mMixerMasterPaybackSwitchCtl, 0);
-        _hidl_cb(Result::OK, value == 0);
-    } else {
-        _hidl_cb(FAILURE(Result::NOT_SUPPORTED), 0);
-    }
-
+    _hidl_cb(Result::OK, mMasterMute);
     return Void();
 }
 
@@ -143,7 +101,7 @@ Return<void> PrimaryDevice::openOutputStream(int32_t ioHandle,
     if (util::checkAudioConfig(true, kOutBufferDurationMs, config, suggestedConfig)) {
         ++mNStreams;
         _hidl_cb(Result::OK,
-                 new StreamOut(this, &unrefDevice,
+                 new StreamOut(this,
                                ioHandle, device, suggestedConfig, flags, sourceMetadata),
                  config);
     } else {
@@ -164,7 +122,7 @@ Return<void> PrimaryDevice::openInputStream(int32_t ioHandle,
     if (util::checkAudioConfig(false, kInBufferDurationMs, config, suggestedConfig)) {
         ++mNStreams;
         _hidl_cb(Result::OK,
-                 new StreamIn(this, &unrefDevice,
+                 new StreamIn(this,
                               ioHandle, device, suggestedConfig, flags, sinkMetadata),
                  config);
     } else {
@@ -259,18 +217,7 @@ Return<Result> PrimaryDevice::setConnectedState(const DeviceAddress& dev_addr, b
 }
 
 Return<Result> PrimaryDevice::close() {
-    if (mNStreams > 0) {
-        return FAILURE(Result::INVALID_STATE);
-    } else if (mMixer) {
-        mMixerMasterVolumeCtl = nullptr;
-        mMixerCaptureVolumeCtl = nullptr;
-        mMixerMasterPaybackSwitchCtl = nullptr;
-        mMixerCaptureSwitchCtl = nullptr;
-        mMixer.reset();
-        return Result::OK;
-    } else {
-        return FAILURE(Result::INVALID_STATE);
-    }
+    return (mNStreams > 0) ? FAILURE(Result::INVALID_STATE) : Result::OK;
 }
 
 Return<Result> PrimaryDevice::addDeviceEffect(AudioPortHandle device, uint64_t effectId) {
@@ -372,12 +319,12 @@ Return<Result> PrimaryDevice::updateRotation(IPrimaryDevice::Rotation rotation) 
     return FAILURE(Result::NOT_SUPPORTED);
 }
 
-void PrimaryDevice::unrefDevice(IDevice *dev) {
-    static_cast<PrimaryDevice *>(dev)->unrefDeviceImpl();
+void PrimaryDevice::unrefDevice() {
+    LOG_ALWAYS_FATAL_IF(--mNStreams < 0);
 }
 
-void PrimaryDevice::unrefDeviceImpl() {
-    LOG_ALWAYS_FATAL_IF(--mNStreams < 0);
+float PrimaryDevice::getEffectiveMasterVolume() const {
+    return mMasterMute ? 0.0f : mMasterVolume.load();
 }
 
 }  // namespace implementation
