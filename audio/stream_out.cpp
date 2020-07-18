@@ -177,7 +177,7 @@ struct WriteThread : public IOThread {
         const size_t availToRead = mDataMQ.availableToRead();
         size_t written = 0;
         if (mDataMQ.read(&mBuffer[0], availToRead)) {
-            applyVolume(&mBuffer[0], availToRead, mStream->getVolumeNumerator());
+            applyVolume(&mBuffer[0], availToRead, mStream->getEffectiveVolume());
             status.retval = doWriteImpl(&mBuffer[0], availToRead, written);
             status.reply.written = written;
         } else {
@@ -188,10 +188,15 @@ struct WriteThread : public IOThread {
         return status;
     }
 
-    static void applyVolume(void *buf, const size_t szBytes, const int32_t numerator) {
-        constexpr int32_t kDenominator = StreamOut::kVolumeDenominator;
+    static void applyVolume(void *buf, const size_t szBytes, const float volume) {
+        constexpr int_fast32_t kDenominator = 32768;
+        const int_fast32_t numerator =
+            static_cast<int_fast32_t>(round(volume * kDenominator));
 
         if (numerator == kDenominator) {
+            return;
+        } else if (numerator == 0) {
+            memset(buf, 0, szBytes);
             return;
         }
 
@@ -252,6 +257,7 @@ struct WriteThread : public IOThread {
 
 StreamOut::StreamOut(sp<IDevice> dev,
                      void (*unrefDevice)(IDevice*),
+                     float (*getMasterVolume)(const IDevice*),
                      int32_t ioHandle,
                      const DeviceAddress& device,
                      const AudioConfig& config,
@@ -259,6 +265,7 @@ StreamOut::StreamOut(sp<IDevice> dev,
                      const SourceMetadata& sourceMetadata)
         : mDev(std::move(dev))
         , mUnrefDevice(unrefDevice)
+        , mGetMasterVolume(getMasterVolume)
         , mCommon(ioHandle, device, config, flags)
         , mSourceMetadata(sourceMetadata) {}
 
@@ -420,7 +427,7 @@ Return<Result> StreamOut::setVolume(float left, float right) {
         return FAILURE(Result::INVALID_ARGUMENTS);
     }
 
-    mVolumeNumerator = int16_t((left + right) * kVolumeDenominator / 2);
+    mStreamVolume = (left + right) / 2.0f;
     return Result::OK;
 }
 
@@ -514,6 +521,10 @@ Return<Result> StreamOut::selectPresentation(int32_t presentationId,
     (void)presentationId;
     (void)programId;
     return FAILURE(Result::NOT_SUPPORTED);
+}
+
+float StreamOut::getEffectiveVolume() const {
+    return (*mGetMasterVolume)(mDev.get()) * mStreamVolume;
 }
 
 }  // namespace implementation

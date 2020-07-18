@@ -38,14 +38,13 @@ using namespace ::android::hardware::audio::V6_0;
 struct StreamOut : public IStreamOut {
     StreamOut(sp<IDevice> dev,
               void (*unrefDevice)(IDevice*),
+              float (*getMasterVolume)(const IDevice*),
               int32_t ioHandle,
               const DeviceAddress& device,
               const AudioConfig& config,
               hidl_bitfield<AudioOutputFlag> flags,
               const SourceMetadata& sourceMetadata);
     ~StreamOut();
-
-    static constexpr int16_t kVolumeDenominator = 1 << 14;
 
     // IStream
     Return<uint64_t> getFrameSize() override;
@@ -97,7 +96,7 @@ struct StreamOut : public IStreamOut {
     Return<void> getPresentationPosition(getPresentationPosition_cb _hidl_cb) override;
     Return<Result> selectPresentation(int32_t presentationId, int32_t programId) override;
 
-    int16_t getVolumeNumerator() const { return mVolumeNumerator; };
+    float getEffectiveVolume() const;
     const DeviceAddress &getDeviceAddress() const { return mCommon.m_device; }
     const AudioConfig &getAudioConfig() const { return mCommon.m_config; }
     const hidl_bitfield<AudioOutputFlag> &getAudioOutputFlags() const { return mCommon.m_flags; }
@@ -109,10 +108,11 @@ private:
 
     sp<IDevice> mDev;
     void (* const mUnrefDevice)(IDevice*);
+    float (* const mGetMasterVolume)(const IDevice*);
     const StreamCommon mCommon;
     const SourceMetadata mSourceMetadata;
     std::unique_ptr<IOThread> mWriteThread;
-    std::atomic<int16_t> mVolumeNumerator = kVolumeDenominator;
+    std::atomic<float> mStreamVolume = 1.0f;
 
     // The count is not reset to zero when output enters standby.
     uint64_t mFrames = 0;
