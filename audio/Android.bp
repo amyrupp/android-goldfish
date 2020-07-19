@@ -13,10 +13,35 @@
 // See the License for the specific language governing permissions and
 // limitations under the License.
 
-cc_binary {
-    name: "android.hardware.audio.service.ranchu",
+// android.hardware.audio.service will not load a.h.audio.legacy@6.0-impl.ranchu
+cc_library_shared {
+    name: "android.hardware.audio.legacy@6.0-impl.ranchu",
+    relative_install_path: "hw",
     vendor: true,
-    init_rc: ["android.hardware.audio.service.ranchu.rc"],
+    static_libs: [
+        "android.hardware.audio@6.0-impl",
+        "libaudiofoundation",
+    ],
+    shared_libs: [
+        "libbase",
+        "liblog",
+        "libhidlbase",
+        "libhardware",
+        "libutils",
+        "libcutils",
+        "libfmq",
+        "android.hardware.audio@6.0",
+        "android.hardware.audio.common@6.0",
+        "android.hardware.audio.common@6.0-util",
+        "android.hardware.audio.common-util",
+    ],
+    whole_static_libs: ["android.hardware.audio@6.0-impl"],
+    export_static_lib_headers: ["android.hardware.audio@6.0-impl"],
+}
+
+cc_library_shared {
+    name: "android.hardware.audio@6.0-impl.ranchu",
+    vendor: true,
     vintf_fragments: ["android.hardware.audio@6.0-impl.ranchu.xml"],
     relative_install_path: "hw",
     defaults: ["hidl_defaults"],
@@ -39,7 +64,6 @@ cc_binary {
         "android.hardware.audio.common@6.0-util",
         "libaudioutils",
         "libbase",
-        "libbinder",
         "libcutils",
         "libhidlbase",
         "liblog",
@@ -52,13 +76,13 @@ cc_binary {
         "libaudio_system_headers",
     ],
     cflags: [
-        "-DLOG_TAG=\"android.hardware.audio.service.ranchu\"",
+        "-DLOG_TAG=\"android.hardware.audio@6.0-impl.ranchu\"",
     ],
-    // android.hardware.audio.service.ranchu loads android.hardware.audio@6.0-impl
+    // a.h.audio@6.0-impl.ranchu (see above) loads a.h.audio.legacy@6.0-impl
     // which loads audio.r_submix.default which provides the r_submix device,
     // see b/161485545. Should be retired once a better r_submix is available.
     required: [
-        "android.hardware.audio@6.0-impl",
+        "android.hardware.audio.legacy@6.0-impl.ranchu",
         "audio.r_submix.default",
     ],
 }
