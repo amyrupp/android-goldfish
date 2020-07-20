@@ -1,0 +1,274 @@
+{
+  "comments": [
+    {
+      "robotId": "ayeaye",
+      "robotRunId": "AR00000000000003946477",
+      "url": "https://android-build.googleplex.com/builds/treetop/android-review/1366278?revision\u003d7",
+      "fixSuggestions": [],
+      "key": {
+        "uuid": "8a639a1a_c3cd3019",
+        "filename": "audio/primary_device.cpp",
+        "patchSetId": 7
+      },
+      "lineNbr": 52,
+      "author": {
+        "id": 1550585
+      },
+      "writtenOn": "2020-07-20T21:19:36Z",
+      "side": 1,
+      "message": "Prefer to use inclusive terms like \u0027primary\u0027 or \u0027secondary\u0027; see https://developers.google.com/style/inclusive-documentation for more details.",
+      "range": {
+        "startLine": 52,
+        "startChar": 26,
+        "endLine": 52,
+        "endChar": 32
+      },
+      "revId": "3d7ac701d5a1a5d81330b7648761f63fd818d0ed",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "robotId": "ayeaye",
+      "robotRunId": "AR00000000000003946477",
+      "url": "https://android-build.googleplex.com/builds/treetop/android-review/1366278?revision\u003d7",
+      "fixSuggestions": [],
+      "key": {
+        "uuid": "a5fa3a2f_cb57e81c",
+        "filename": "audio/primary_device.cpp",
+        "patchSetId": 7
+      },
+      "lineNbr": 67,
+      "author": {
+        "id": 1550585
+      },
+      "writtenOn": "2020-07-20T21:19:36Z",
+      "side": 1,
+      "message": "Prefer to use inclusive terms like \u0027primary\u0027 or \u0027secondary\u0027; see https://developers.google.com/style/inclusive-documentation for more details.",
+      "range": {
+        "startLine": 67,
+        "startChar": 5,
+        "endLine": 67,
+        "endChar": 11
+      },
+      "revId": "3d7ac701d5a1a5d81330b7648761f63fd818d0ed",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "robotId": "ayeaye",
+      "robotRunId": "AR00000000000003946477",
+      "url": "https://android-build.googleplex.com/builds/treetop/android-review/1366278?revision\u003d7",
+      "fixSuggestions": [],
+      "key": {
+        "uuid": "a96bbaaf_542f156c",
+        "filename": "audio/primary_device.cpp",
+        "patchSetId": 7
+      },
+      "lineNbr": 72,
+      "author": {
+        "id": 1550585
+      },
+      "writtenOn": "2020-07-20T21:19:36Z",
+      "side": 1,
+      "message": "Prefer to use inclusive terms like \u0027primary\u0027 or \u0027secondary\u0027; see https://developers.google.com/style/inclusive-documentation for more details.",
+      "range": {
+        "startLine": 72,
+        "startChar": 26,
+        "endLine": 72,
+        "endChar": 32
+      },
+      "revId": "3d7ac701d5a1a5d81330b7648761f63fd818d0ed",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "robotId": "ayeaye",
+      "robotRunId": "AR00000000000003946477",
+      "url": "https://android-build.googleplex.com/builds/treetop/android-review/1366278?revision\u003d7",
+      "fixSuggestions": [],
+      "key": {
+        "uuid": "205faec5_c8f23c1c",
+        "filename": "audio/primary_device.cpp",
+        "patchSetId": 7
+      },
+      "lineNbr": 326,
+      "author": {
+        "id": 1550585
+      },
+      "writtenOn": "2020-07-20T21:19:36Z",
+      "side": 1,
+      "message": "Prefer to use inclusive terms like \u0027primary\u0027 or \u0027secondary\u0027; see https://developers.google.com/style/inclusive-documentation for more details.",
+      "range": {
+        "startLine": 326,
+        "startChar": 33,
+        "endLine": 326,
+        "endChar": 39
+      },
+      "revId": "3d7ac701d5a1a5d81330b7648761f63fd818d0ed",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "robotId": "ayeaye",
+      "robotRunId": "AR00000000000003946477",
+      "url": "https://android-build.googleplex.com/builds/treetop/android-review/1366278?revision\u003d7",
+      "fixSuggestions": [],
+      "key": {
+        "uuid": "c36aa17c_096133ef",
+        "filename": "audio/primary_device.cpp",
+        "patchSetId": 7
+      },
+      "lineNbr": 327,
+      "author": {
+        "id": 1550585
+      },
+      "writtenOn": "2020-07-20T21:19:36Z",
+      "side": 1,
+      "message": "Prefer to use inclusive terms like \u0027primary\u0027 or \u0027secondary\u0027; see https://developers.google.com/style/inclusive-documentation for more details.",
+      "range": {
+        "startLine": 327,
+        "startChar": 12,
+        "endLine": 327,
+        "endChar": 18
+      },
+      "revId": "3d7ac701d5a1a5d81330b7648761f63fd818d0ed",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "robotId": "ayeaye",
+      "robotRunId": "AR00000000000003946477",
+      "url": "https://android-build.googleplex.com/builds/treetop/android-review/1366278?revision\u003d7",
+      "fixSuggestions": [],
+      "key": {
+        "uuid": "3f02c8d6_93db1c16",
+        "filename": "audio/primary_device.h",
+        "patchSetId": 7
+      },
+      "lineNbr": 119,
+      "author": {
+        "id": 1550585
+      },
+      "writtenOn": "2020-07-20T21:19:36Z",
+      "side": 1,
+      "message": "Prefer to use inclusive terms like \u0027primary\u0027 or \u0027secondary\u0027; see https://developers.google.com/style/inclusive-documentation for more details.",
+      "range": {
+        "startLine": 119,
+        "startChar": 12,
+        "endLine": 119,
+        "endChar": 18
+      },
+      "revId": "3d7ac701d5a1a5d81330b7648761f63fd818d0ed",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "robotId": "ayeaye",
+      "robotRunId": "AR00000000000003946477",
+      "url": "https://android-build.googleplex.com/builds/treetop/android-review/1366278?revision\u003d7",
+      "fixSuggestions": [],
+      "key": {
+        "uuid": "c3ea8a17_4a5704c9",
+        "filename": "audio/primary_device.h",
+        "patchSetId": 7
+      },
+      "lineNbr": 120,
+      "author": {
+        "id": 1550585
+      },
+      "writtenOn": "2020-07-20T21:19:36Z",
+      "side": 1,
+      "message": "Prefer to use inclusive terms like \u0027primary\u0027 or \u0027secondary\u0027; see https://developers.google.com/style/inclusive-documentation for more details.",
+      "range": {
+        "startLine": 120,
+        "startChar": 12,
+        "endLine": 120,
+        "endChar": 18
+      },
+      "revId": "3d7ac701d5a1a5d81330b7648761f63fd818d0ed",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "robotId": "ayeaye",
+      "robotRunId": "AR00000000000003946477",
+      "url": "https://android-build.googleplex.com/builds/treetop/android-review/1366278?revision\u003d7",
+      "fixSuggestions": [],
+      "key": {
+        "uuid": "84483e3b_50d4e6bf",
+        "filename": "audio/stream_out.cpp",
+        "patchSetId": 7
+      },
+      "lineNbr": 523,
+      "author": {
+        "id": 1550585
+      },
+      "writtenOn": "2020-07-20T21:19:36Z",
+      "side": 1,
+      "message": "Prefer to use inclusive terms like \u0027primary\u0027 or \u0027secondary\u0027; see https://developers.google.com/style/inclusive-documentation for more details.",
+      "range": {
+        "startLine": 523,
+        "startChar": 29,
+        "endLine": 523,
+        "endChar": 35
+      },
+      "revId": "3d7ac701d5a1a5d81330b7648761f63fd818d0ed",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "robotId": "ayeaye",
+      "robotRunId": "AR00000000000003946477",
+      "url": "https://android-build.googleplex.com/builds/treetop/android-review/1366278?revision\u003d7",
+      "fixSuggestions": [],
+      "key": {
+        "uuid": "08b4a394_3fe0c301",
+        "filename": "audio/talsa.cpp",
+        "patchSetId": 7
+      },
+      "lineNbr": 58,
+      "author": {
+        "id": 1550585
+      },
+      "writtenOn": "2020-07-20T21:19:36Z",
+      "side": 1,
+      "message": "Prefer to use inclusive terms like \u0027primary\u0027 or \u0027secondary\u0027; see https://developers.google.com/style/inclusive-documentation for more details.",
+      "range": {
+        "startLine": 58,
+        "startChar": 59,
+        "endLine": 58,
+        "endChar": 65
+      },
+      "revId": "3d7ac701d5a1a5d81330b7648761f63fd818d0ed",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "robotId": "ayeaye",
+      "robotRunId": "AR00000000000003946477",
+      "url": "https://android-build.googleplex.com/builds/treetop/android-review/1366278?revision\u003d7",
+      "fixSuggestions": [],
+      "key": {
+        "uuid": "c323ff33_2505e8f1",
+        "filename": "audio/talsa.cpp",
+        "patchSetId": 7
+      },
+      "lineNbr": 61,
+      "author": {
+        "id": 1550585
+      },
+      "writtenOn": "2020-07-20T21:19:36Z",
+      "side": 1,
+      "message": "Prefer to use inclusive terms like \u0027primary\u0027 or \u0027secondary\u0027; see https://developers.google.com/style/inclusive-documentation for more details.",
+      "range": {
+        "startLine": 61,
+        "startChar": 57,
+        "endLine": 61,
+        "endChar": 63
+      },
+      "revId": "3d7ac701d5a1a5d81330b7648761f63fd818d0ed",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
