@@ -14,6 +14,7 @@ on early-init
     setprop service.adb.transport goldfish
     setprop ro.hardware.egl emulation
     setprop ro.hardware.vulkan ranchu
+    setprop ro.hardware.gralloc minigbm
 
     # true if ram is <= 2G
     setprop ro.config.low_ram ${ro.kernel.qemu.config.low_ram}
