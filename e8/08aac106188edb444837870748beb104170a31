@@ -1,0 +1,12 @@
+Code-Review+2: Huan Song <huans@google.com>
+Code-Review+1: Luca Stefani <luca.stefani.ge1@gmail.com>
+Lint+1: Lint 🤖 <android-build-prod-ayeaye@system.gserviceaccount.com>
+Verified+1: Huan Song <huans@google.com>
+Verified+1: Luca Stefani <luca.stefani.ge1@gmail.com>
+Autosubmit+1: Huan Song <huans@google.com>
+Presubmit-Verified+1: Treehugger Robot <treehugger-gerrit@google.com>
+Submitted-by: Treehugger Robot <treehugger-gerrit@google.com>
+Submitted-at: Fri, 24 Jul 2020 19:22:48 +0000
+Reviewed-on: https://android-review.googlesource.com/c/device/generic/goldfish/+/1364758
+Project: device/generic/goldfish
+Branch: refs/heads/master
