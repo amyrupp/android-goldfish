@@ -11,6 +11,7 @@ on late-fs
 
 on early-init
     mount proc proc /proc remount hidepid=2,gid=3009
+    setprop ro.hardware.gralloc minigbm
     setprop ro.hardware.vulkan ranchu
 
     # true if ram is <= 2G
