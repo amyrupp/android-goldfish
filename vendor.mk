@@ -47,8 +47,8 @@ PRODUCT_PACKAGES += \
     fingerprint.ranchu \
     android.hardware.graphics.composer@2.3-impl \
     android.hardware.graphics.composer@2.3-service \
-    android.hardware.graphics.allocator@3.0-service \
-    android.hardware.graphics.mapper@3.0-impl-ranchu \
+    android.hardware.graphics.allocator@4.0-service.minigbm \
+    android.hardware.graphics.mapper@4.0-impl.minigbm \
     hwcomposer.ranchu \
     toybox_vendor \
     android.hardware.wifi@1.0-service \
