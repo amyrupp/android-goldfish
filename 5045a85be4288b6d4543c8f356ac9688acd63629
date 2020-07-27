@@ -1,0 +1,25 @@
+{
+  "comments": [
+    {
+      "robotId": "ayeaye",
+      "robotRunId": "AR00000000000004052663",
+      "url": "https://android-build.googleplex.com/builds/treetop/android-review/1373877?revision\u003d1",
+      "fixSuggestions": [],
+      "key": {
+        "uuid": "758eb655_289c6b7d",
+        "filename": "overlay/frameworks/base/packages/overlays/DisplayCutoutEmulationEmu01/Android.mk",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1550585
+      },
+      "writtenOn": "2020-07-27T22:47:56Z",
+      "side": 1,
+      "message": "Android.​mk files are being deprecated, please use blueprint files (go/soong) to define the modules",
+      "revId": "5045a85be4288b6d4543c8f356ac9688acd63629",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
