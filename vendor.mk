@@ -93,6 +93,9 @@ PRODUCT_PACKAGES += \
     android.hardware.keymaster@4.1-service
 
 PRODUCT_PACKAGES += \
+    android.hardware.keymint@1.0-service
+
+PRODUCT_PACKAGES += \
     DisplayCutoutEmulationEmu01Overlay
 
 ifneq ($(EMULATOR_VENDOR_NO_GNSS),true)
