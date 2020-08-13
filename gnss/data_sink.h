@@ -16,7 +16,9 @@
 
 #pragma once
 #include <android/hardware/gnss/2.0/IGnss.h>
+#include <android/hardware/gnss/2.0/IGnssMeasurementCallback.h>
 #include <chrono>
+#include <unordered_map>
 #include <mutex>
 
 namespace goldfish {
@@ -34,8 +36,10 @@ public:
     void gnssSvStatus(const hidl_vec<ahg20::IGnssCallback::GnssSvInfo>&) const;
     void gnssStatus(const ahg10::IGnssCallback::GnssStatusValue) const;
     void gnssNmea(const ahg10::GnssUtcTime, const hidl_string&) const;
+    void gnssMeasurement(const ahg20::IGnssMeasurementCallback::GnssData&) const;
 
     void setCallback20(sp<ahg20::IGnssCallback>);
+    void setMeasurementCallback(void* owner, sp<ahg20::IGnssMeasurementCallback> cb);
     void start();
     void cleanup();
 
@@ -43,6 +47,7 @@ private:
     bool isWarmedUd() const;
 
     sp<ahg20::IGnssCallback> cb20;
+    std::unordered_map<void*, sp<ahg20::IGnssMeasurementCallback>> measurementCbs;
     std::chrono::steady_clock::time_point warmedUpTime;
     mutable std::mutex       mtx;
 };
