@@ -44,7 +44,7 @@ Return<sp<ahg20::IAGnssRil>> Gnss20::getExtensionAGnssRil_2_0() {
 }
 
 Return<sp<ahg20::IGnssMeasurement>> Gnss20::getExtensionGnssMeasurement_2_0() {
-    return new GnssMeasurement20();
+    return new GnssMeasurement20(this);
 }
 
 Return<bool> Gnss20::setCallback_2_0(const sp<ahg20::IGnssCallback>& callback) {

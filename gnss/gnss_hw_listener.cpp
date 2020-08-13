@@ -21,6 +21,8 @@
 #include "util.h"
 
 namespace goldfish {
+namespace ahg11 = ahg::V1_1;
+
 namespace {
 const char* testNmeaField(const char* i, const char* end,
                           const char* v,
@@ -97,6 +99,8 @@ bool GnssHwListener::parse(const char* begin, const char* end,
         return parseGPRMC(fields, end, ts);
     } else if (const char* fields = testNmeaField(begin, end, "GPGGA", ',')) {
         return parseGPGGA(fields, end, ts);
+    } else if (const char* fields = testNmeaField(begin, end, "GPGNSSv1", ',')) {
+        return parseGPGNSSv1(fields, end, ts);
     } else {
         return false;
     }
@@ -264,6 +268,97 @@ bool GnssHwListener::parseGPGGA(const char* begin, const char* end,
 
     m_sink->gnssSvStatus(svInfo);
 
+    return true;
+}
+
+bool GnssHwListener::parseGPGNSSv1(const char* begin, const char*, const ahg20::ElapsedRealtime& ts) {
+    using util::castEnum;
+    using GnssMeasurementFlags10 = ahg10::IGnssMeasurementCallback::GnssMeasurementFlags;
+    using GnssAccumulatedDeltaRangeState11 = ahg11::IGnssMeasurementCallback::GnssAccumulatedDeltaRangeState;
+    using GnssMeasurementState20 = ahg20::IGnssMeasurementCallback::GnssMeasurementState;
+    using GnssConstellationType20 = ahg20::GnssConstellationType;
+
+    long long int timeNs;
+    long long int fullBiasNs;
+    double biasNs;
+    double biasUncertaintyNs;
+    double driftNsps;
+    double driftUncertaintyNsps;
+    int hwClockDiscontinuityCount;
+    int gnssClockFlags;
+    int measurementCount;
+    int consumed;
+
+    if (sscanf(begin, "%lld,%lld,%lf,%lf,%lf,%lf,%d,%d,%d%n",
+               &timeNs, &fullBiasNs, &biasNs, &biasUncertaintyNs,
+               &driftNsps, &driftUncertaintyNsps,
+               &hwClockDiscontinuityCount, &gnssClockFlags,
+               &measurementCount, &consumed) != 9) {
+        return false;
+    }
+    if (measurementCount < 0) {
+        return false;
+    }
+    begin += consumed;
+
+    ahg20::IGnssMeasurementCallback::GnssData data;
+
+    data.elapsedRealtime = ts;
+    data.clock.gnssClockFlags = gnssClockFlags;
+    data.clock.timeNs = timeNs;
+    data.clock.timeUncertaintyNs = 0;  // mandatory
+    data.clock.fullBiasNs = fullBiasNs;
+    data.clock.biasNs = biasNs;
+    data.clock.biasUncertaintyNs = biasUncertaintyNs;
+    data.clock.driftNsps = driftNsps;
+    data.clock.driftUncertaintyNsps = driftUncertaintyNsps;
+    data.clock.hwClockDiscontinuityCount = hwClockDiscontinuityCount;
+    data.measurements.resize(measurementCount);
+
+    for (int i = 0; i < measurementCount; ++i) {
+        long long int receivedSvTimeInNs;
+        long long int receivedSvTimeUncertaintyInNs;
+        double cN0DbHz;
+        double pseudorangeRateMps;
+        double pseudorangeRateUncertaintyMps;
+        double carrierFrequencyHz;
+        int svid;
+        int constellation;
+        int state;
+
+        if (sscanf(begin, ",%d,%d,%d,%lld,%lld,%lf,%lf,%lf,%lf%n",
+                   &svid, &constellation, &state, &receivedSvTimeInNs,
+                   &receivedSvTimeUncertaintyInNs, &cN0DbHz,
+                   &pseudorangeRateMps, &pseudorangeRateUncertaintyMps,
+                   &carrierFrequencyHz, &consumed) != 9) {
+            return false;
+        }
+        begin += consumed;
+
+        auto& m20 = data.measurements[i];
+        auto& m11 = m20.v1_1;
+        auto& m10 = m11.v1_0;
+
+        m10.flags = GnssMeasurementFlags10::HAS_CARRIER_FREQUENCY | 0;
+        m10.svid = svid;
+        m10.timeOffsetNs = 0.0;   // mandatory
+        m10.receivedSvTimeInNs = receivedSvTimeInNs;
+        m10.receivedSvTimeUncertaintyInNs = receivedSvTimeUncertaintyInNs;
+        m10.cN0DbHz = cN0DbHz;
+        m10.pseudorangeRateMps = pseudorangeRateMps;
+        m10.pseudorangeRateUncertaintyMps = pseudorangeRateUncertaintyMps;
+        m10.carrierFrequencyHz = carrierFrequencyHz;
+        m11.accumulatedDeltaRangeState =
+            GnssAccumulatedDeltaRangeState11::ADR_STATE_UNKNOWN | 0; // mandatory
+        m20.codeType = "UNKNOWN";
+        m20.state = GnssMeasurementState20::STATE_UNKNOWN | (state & 0x1FFFF);
+        m20.constellation = castEnum(constellation,
+                                     GnssConstellationType20::GPS,
+                                     GnssConstellationType20::IRNSS,
+                                     GnssConstellationType20::UNKNOWN);
+    }
+
+    m_sink->gnssMeasurement(data);
     return true;
 }
 

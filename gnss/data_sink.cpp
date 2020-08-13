@@ -48,14 +48,31 @@ void DataSink::gnssNmea(const ahg10::GnssUtcTime t,
     }
 }
 
+void DataSink::gnssMeasurement(const ahg20::IGnssMeasurementCallback::GnssData& data) const {
+    std::unique_lock<std::mutex> lock(mtx);
+    for (const auto &kv : measurementCbs) {
+        kv.second->gnssMeasurementCb_2_0(data);
+    }
+}
+
 void DataSink::setCallback20(sp<ahg20::IGnssCallback> cb) {
     std::unique_lock<std::mutex> lock(mtx);
     cb20 = std::move(cb);
 }
 
+void DataSink::setMeasurementCallback(void* owner, sp<ahg20::IGnssMeasurementCallback> cb) {
+    std::unique_lock<std::mutex> lock(mtx);
+    if (cb) {
+        measurementCbs[owner] = std::move(cb);
+    } else {
+        measurementCbs.erase(owner);
+    }
+}
+
 void DataSink::cleanup() {
     std::unique_lock<std::mutex> lock(mtx);
     cb20 = nullptr;
+    // measurementCbs is not cleared here, it is managed separately
 }
 
 void DataSink::start() {

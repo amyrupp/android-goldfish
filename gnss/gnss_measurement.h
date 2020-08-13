@@ -30,7 +30,10 @@ using GnssMeasurementStatus10 = ahg10::IGnssMeasurement::GnssMeasurementStatus;
 using ::android::sp;
 using ::android::hardware::Return;
 
+struct Gnss20;
+
 struct GnssMeasurement20 : public ahg20::IGnssMeasurement {
+    GnssMeasurement20(sp<Gnss20> gnss);
     ~GnssMeasurement20();
 
     // Methods from V2_0::IGnssMeasurement follow.
@@ -44,14 +47,8 @@ struct GnssMeasurement20 : public ahg20::IGnssMeasurement {
     Return<void> close() override;
 
 private:
-    void startLocked();
-    void stopLocked();
-    void update();
-
+    const sp<Gnss20>                    m_gnss;
     sp<ahg20::IGnssMeasurementCallback> m_callback;
-    std::thread                         m_thread;
-    std::atomic<bool>                   m_isRunning;
-    mutable std::mutex                  m_mtx;
 };
 
 }  // namespace goldfish
