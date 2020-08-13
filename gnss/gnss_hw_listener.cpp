@@ -97,6 +97,8 @@ bool GnssHwListener::parse(const char* begin, const char* end,
         return parseGPRMC(fields, end, ts);
     } else if (const char* fields = testNmeaField(begin, end, "GPGGA", ',')) {
         return parseGPGGA(fields, end, ts);
+    } else if (const char* fields = testNmeaField(begin, end, "MeasurementV2.0", ',')) {
+        return parseMeasurementV2(fields, end, ts);
     } else {
         return false;
     }
@@ -264,6 +266,17 @@ bool GnssHwListener::parseGPGGA(const char* begin, const char* end,
 
     m_sink->gnssSvStatus(svInfo);
 
+    return true;
+}
+
+bool GnssHwListener::parseMeasurementV2(const char* begin, const char* end, const ahg20::ElapsedRealtime& ts) {
+    (void)begin;
+    (void)end;
+    (void)ts;
+
+    ahg20::IGnssMeasurementCallback::GnssData data;
+
+    m_sink->gnssMeasurement(data);
     return true;
 }
 

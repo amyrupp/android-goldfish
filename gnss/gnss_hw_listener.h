@@ -31,6 +31,7 @@ private:
     bool parse(const char* begin, const char* end, const ahg20::ElapsedRealtime&);
     bool parseGPRMC(const char* begin, const char* end, const ahg20::ElapsedRealtime&);
     bool parseGPGGA(const char* begin, const char* end, const ahg20::ElapsedRealtime&);
+    bool parseMeasurementV2(const char* begin, const char* end, const ahg20::ElapsedRealtime&);
 
     const DataSink*     m_sink;
     std::vector<char>   m_buffer;
