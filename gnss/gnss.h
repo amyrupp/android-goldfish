@@ -81,6 +81,8 @@ struct Gnss20 : public ahg20::IGnss {
     Return<sp<ahg10::IGnssDebug>> getExtensionGnssDebug() override;
     Return<sp<ahg10::IGnssBatching>> getExtensionGnssBatching() override;
 
+    DataSink& getDataSink() { return m_dataSink; }
+
 private:
     bool open();
     void cleanupImpl();

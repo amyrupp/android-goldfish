@@ -27,5 +27,10 @@ int64_t nowNanos();
 
 ahg20::ElapsedRealtime makeElapsedRealtime(long long timestampNs);
 
+template <class T, class E> E castEnum(T v, E min, E max, E def) {
+    const E r = static_cast<E>(v);
+    return ((r >= min) && (r <= max)) ? r : def;
+}
+
 }  // namespace util
 }  // namespace goldfish
