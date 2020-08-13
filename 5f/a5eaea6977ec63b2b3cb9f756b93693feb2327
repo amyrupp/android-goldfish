@@ -1,0 +1,9 @@
+Presubmit-Verified+1: Treehugger Robot <treehugger-gerrit@google.com>
+Lint+1: Lint 🤖 <android-build-prod-ayeaye@system.gserviceaccount.com>
+Code-Review+2: Roman Kiryanov <rkir@google.com>
+Autosubmit+1: Inseob Kim <inseob@google.com>
+Submitted-by: Treehugger Robot <treehugger-gerrit@google.com>
+Submitted-at: Thu, 13 Aug 2020 03:56:39 +0000
+Reviewed-on: https://android-review.googlesource.com/c/device/generic/goldfish/+/1398748
+Project: device/generic/goldfish
+Branch: refs/heads/master
