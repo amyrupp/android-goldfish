@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "bee6303d_089b1b19",
+        "filename": "gnss/gnss_measurement.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 97,
+      "author": {
+        "id": 1046320
+      },
+      "writtenOn": "2020-08-14T00:53:02Z",
+      "side": 0,
+      "message": "pretty much all here in the old code; the missing ones probably does not matter\n      \n\n  for (int i \u003d 0; i \u003c r-\u003egnss_data.measurement_count; ++i) {\n            r-\u003egnss_data.measurements[i].svid                               \u003d get_int(nmea_tokenizer_get(tzer,10 + i*9 + 0));\n            r-\u003egnss_data.measurements[i].constellation                      \u003d get_int(nmea_tokenizer_get(tzer,10 + i*9 + 1));\n            r-\u003egnss_data.measurements[i].state                              \u003d get_int(nmea_tokenizer_get(tzer,10 + i*9 + 2));\n            r-\u003egnss_data.measurements[i].received_sv_time_in_ns             \u003d get_int64(nmea_tokenizer_get(tzer,10 + i*9 + 3));\n            r-\u003egnss_data.measurements[i].received_sv_time_uncertainty_in_ns \u003d get_int64(nmea_tokenizer_get(tzer,10 + i*9 + 4));\n            r-\u003egnss_data.measurements[i].c_n0_dbhz                          \u003d get_double(nmea_tokenizer_get(tzer,10 + i*9 + 5));\n            r-\u003egnss_data.measurements[i].pseudorange_rate_mps               \u003d get_double(nmea_tokenizer_get(tzer,10 + i*9 + 6));\n            r-\u003egnss_data.measurements[i].pseudorange_rate_uncertainty_mps   \u003d get_double(nmea_tokenizer_get(tzer,10 + i*9 + 7));\n            r-\u003egnss_data.measurements[i].carrier_frequency_hz               \u003d get_double(nmea_tokenizer_get(tzer,10 + i*9 + 8));\n            r-\u003egnss_data.measurements[i].flags                              \u003d GNSS_MEASUREMENT_HAS_CARRIER_FREQUENCY;\n        }",
+      "range": {
+        "startLine": 83,
+        "startChar": 1,
+        "endLine": 97,
+        "endChar": 6
+      },
+      "revId": "9b7a1514798abd3e3b3435e8e2d8daf5565a8a5b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
