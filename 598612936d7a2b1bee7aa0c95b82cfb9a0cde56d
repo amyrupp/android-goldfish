@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "eb24753e_88d075bb",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1046320
+      },
+      "writtenOn": "2020-08-14T00:35:31Z",
+      "side": 1,
+      "message": "you can take a look at the older implementation on the parsing part,\nif it helps",
+      "revId": "598612936d7a2b1bee7aa0c95b82cfb9a0cde56d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
