@@ -40,4 +40,8 @@
          to get a smaller screen and opening the lid causes the device to enter the unfolded state
          which means to get a larger screen. -->
     <bool name="config_lidControlsDisplayFold">true</bool>
+
+ <string name="config_wlan_data_service_package" translatable="false">com.android.ims</string>
+  <string name="config_wlan_network_service_package" translatable="false">com.android.ims</string>
+    
 </resources>
