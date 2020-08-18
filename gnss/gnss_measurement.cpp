@@ -20,6 +20,77 @@
 
 namespace goldfish {
 using ::android::hardware::hidl_vec;
+using GnssMeasurementT20 = ahg20::IGnssMeasurementCallback::GnssMeasurement;
+
+namespace {
+void initGnssData(GnssData20& data,
+                  int64_t elapsedRealtimeNs,
+                  int64_t timeNs,
+                  int64_t fullBiasNs,
+                  double biasUncertaintyNs,
+                  size_t nMeasurements) {
+    data.elapsedRealtime.flags = ahg20::ElapsedRealtimeFlags::HAS_TIMESTAMP_NS | 0;
+    data.elapsedRealtime.timestampNs = static_cast<uint64_t>(elapsedRealtimeNs);
+    data.clock.timeNs = timeNs;
+    data.clock.fullBiasNs = fullBiasNs;
+    data.clock.biasUncertaintyNs = biasUncertaintyNs;
+    data.measurements.resize(nMeasurements);
+}
+
+GnssMeasurementT20 makeGnssMeasurementT20(int svid,
+                                          int state,
+                                          int64_t receivedSvTimeInNs,
+                                          int64_t receivedSvTimeUncertaintyInNs,
+                                          double cN0DbHz,
+                                          double pseudorangeRateMps,
+                                          double pseudorangeRateUncertaintyMps,
+                                          int accumulatedDeltaRangeState,
+                                          double accumulatedDeltaRangeM,
+                                          double accumulatedDeltaRangeUncertaintyM,
+                                          int multipathIndicator,
+                                          int constellation) {
+    using GnssMeasurementFlags10 = ahg10::IGnssMeasurementCallback::GnssMeasurementFlags;
+    using GnssMultipathIndicator10 = ahg10::IGnssMeasurementCallback::GnssMultipathIndicator;
+    using GnssAccumulatedDeltaRangeState11 = ahg11::IGnssMeasurementCallback::GnssAccumulatedDeltaRangeState;
+    using GnssMeasurementState20 = ahg20::IGnssMeasurementCallback::GnssMeasurementState;
+
+    GnssMeasurementT20 m20;
+    auto& m11 = m20.v1_1;
+    auto& m10 = m11.v1_0;
+
+    m10.flags = GnssMeasurementFlags10::HAS_CARRIER_FREQUENCY | 0;
+    m10.svid = svid;
+    m10.receivedSvTimeInNs = receivedSvTimeInNs;
+    m10.receivedSvTimeUncertaintyInNs = receivedSvTimeUncertaintyInNs;
+    m10.cN0DbHz = cN0DbHz;
+    m10.pseudorangeRateMps = pseudorangeRateMps;
+    m10.pseudorangeRateUncertaintyMps = pseudorangeRateUncertaintyMps;
+    m10.accumulatedDeltaRangeM = accumulatedDeltaRangeM;
+    m10.accumulatedDeltaRangeUncertaintyM = accumulatedDeltaRangeUncertaintyM;
+    m10.carrierFrequencyHz = 1.59975e+09;
+    m10.multipathIndicator = static_cast<GnssMultipathIndicator10>(multipathIndicator);
+    m11.accumulatedDeltaRangeState =
+        GnssAccumulatedDeltaRangeState11::ADR_STATE_UNKNOWN | accumulatedDeltaRangeState;
+    m20.codeType = "UNKNOWN";
+    m20.state = GnssMeasurementState20::STATE_UNKNOWN | state;
+    m20.constellation = static_cast<ahg20::GnssConstellationType>(constellation);
+
+    return m20;
+}
+}  // namespace
+
+GnssMeasurement20::GnssMeasurement20() {
+    m_gnssData.resize(1);
+
+    initGnssData(m_gnssData[0], 139286, 116834000000, -1189181444165780000, 5.26068202130163, 7);
+    m_gnssData[0].measurements[0] = makeGnssMeasurementT20(2,  16,    116014039894, 1000000000,                7, -751.891369226893, 299792458,          2, -10.511825207283,  3.40282346638528E+38, 0, 1);
+    m_gnssData[0].measurements[1] = makeGnssMeasurementT20(3,  47, 144760930154202,         10, 38.8931312561035, -61.9620721104448, 0.0548015903998176, 1, -2405.83772380787, 0.00103206990752369,  0, 1);
+    m_gnssData[0].measurements[2] = makeGnssMeasurementT20(6,  47, 144760925067382,         13, 37.1703186035156, -579.499713867823, 0.0655085158998835, 1, -25409.967000263,  0.00125848990865051,  0, 1);
+    m_gnssData[0].measurements[3] = makeGnssMeasurementT20(12, 47, 144760924947477,         37, 27.9176559448242,  122.610844923696, 0.18832273000956,   1, 4300.24448996742,  0.00344275892712175,  0, 1);
+    m_gnssData[0].measurements[4] = makeGnssMeasurementT20(14, 39, 144760923656724,         14, 36.3178482055664,  394.237943523978, 0.071916163342136,  1, 10642.491317665,   0.00138826784677803,  0, 1);
+    m_gnssData[0].measurements[5] = makeGnssMeasurementT20(17, 47, 144760922078223,         11, 38.3897819519043,  436.162568797948, 0.0565095450060433, 1, 13795.2318300202,  0.00109364546369761,  0, 1);
+    m_gnssData[0].measurements[6] = makeGnssMeasurementT20(19, 47, 144760925711205,        166, 33.1569519042968,  269.934725701027, 0.103564353631832,  1, 19116.9523026018,  0.00199764384888112,  1, 1);
+}
 
 GnssMeasurement20::~GnssMeasurement20() {
     if (m_isRunning) {
@@ -60,7 +131,7 @@ void GnssMeasurement20::startLocked() {
     m_thread = std::thread([this](){
         while (m_isRunning) {
             update();
-            std::this_thread::sleep_for(std::chrono::milliseconds(1000));
+            std::this_thread::sleep_for(std::chrono::milliseconds(500));
         }
     });
     m_isRunning = true;
@@ -72,74 +143,10 @@ void GnssMeasurement20::stopLocked() {
 }
 
 void GnssMeasurement20::update() {
-    using GnssMeasurement20 = ahg20::IGnssMeasurementCallback::GnssMeasurement;
-    using GnssAccumulatedDeltaRangeState10 = ahg10::IGnssMeasurementCallback::GnssAccumulatedDeltaRangeState;
-    using GnssMeasurementFlags10 = ahg10::IGnssMeasurementCallback::GnssMeasurementFlags;
-    using GnssMultipathIndicator10 = ahg10::IGnssMeasurementCallback::GnssMultipathIndicator;
-    using GnssMeasurementState20 = ahg20::IGnssMeasurementCallback::GnssMeasurementState;
-    using GnssData = ahg20::IGnssMeasurementCallback::GnssData;
-
-    ahg10::IGnssMeasurementCallback::GnssMeasurement measurement10 = {
-        .flags = GnssMeasurementFlags10::HAS_CARRIER_FREQUENCY | 0,
-        .svid = 6,
-        .constellation = ahg10::GnssConstellationType::GPS,
-        .timeOffsetNs = 0.0,
-        .receivedSvTimeInNs = 8195997131077,
-        .receivedSvTimeUncertaintyInNs = 15,
-        .cN0DbHz = 30.0,
-        .pseudorangeRateMps = -484.13739013671875,
-        .pseudorangeRateUncertaintyMps = 0.12,
-        .accumulatedDeltaRangeState = GnssAccumulatedDeltaRangeState10::ADR_STATE_UNKNOWN | 0,
-        .accumulatedDeltaRangeM = 0.0,
-        .accumulatedDeltaRangeUncertaintyM = 0.0,
-        .carrierFrequencyHz = 1.59975e+09,
-        .multipathIndicator = GnssMultipathIndicator10::INDICATOR_UNKNOWN
-    };
-    ahg11::IGnssMeasurementCallback::GnssMeasurement measurement11 = {
-        .v1_0 = measurement10,
-        .accumulatedDeltaRangeState = 0
-    };
-
-    ahg20::IGnssMeasurementCallback::GnssMeasurement measurement20 = {
-        .v1_1 = measurement11,
-        .codeType = "C",
-        .state = GnssMeasurementState20::STATE_CODE_LOCK |
-                 GnssMeasurementState20::STATE_BIT_SYNC |
-                 GnssMeasurementState20::STATE_SUBFRAME_SYNC |
-                 GnssMeasurementState20::STATE_TOW_DECODED |
-                 GnssMeasurementState20::STATE_GLO_STRING_SYNC |
-                 GnssMeasurementState20::STATE_GLO_TOD_DECODED,
-        .constellation = ahg20::GnssConstellationType::GPS,
-    };
-
-    hidl_vec<GnssMeasurement20> measurements(1);
-    measurements[0] = measurement20;
-
-    const int64_t nowNs = util::nowNanos();
-    const int64_t fullBiasNs = (nowNs % 15331) * ((nowNs & 1) ? -1 : 1);
-    const int64_t hwTimeNs = nowNs + fullBiasNs; // local hardware clock
-
-    ahg10::IGnssMeasurementCallback::GnssClock clock10 = {
-        .gnssClockFlags = 0,
-        .leapSecond = 0,
-        .timeNs = hwTimeNs,
-        .timeUncertaintyNs = 4.5,
-        .fullBiasNs = fullBiasNs,
-        .biasNs = 1.5,
-        .biasUncertaintyNs = .7,
-        .driftNsps = -51.757811607455452,
-        .driftUncertaintyNsps = 310.64968328491528,
-        .hwClockDiscontinuityCount = 1
-    };
-
-    GnssData gnssData = {
-        .measurements = measurements,
-        .clock = clock10,
-        .elapsedRealtime = util::makeElapsedRealtime(util::nowNanos())
-    };
-
     std::unique_lock<std::mutex> lock(m_mtx);
-    m_callback->gnssMeasurementCb_2_0(gnssData);
+    m_callback->gnssMeasurementCb_2_0(m_gnssData[m_gnssDataIndex]);
+    m_gnssDataIndex = (m_gnssDataIndex + 1) % m_gnssData.size();
+
 }
 
 /// old and deprecated /////////////////////////////////////////////////////////
@@ -150,6 +157,5 @@ Return<GnssMeasurementStatus10> GnssMeasurement20::setCallback_1_1(const sp<ahg1
 Return<GnssMeasurementStatus10> GnssMeasurement20::setCallback(const sp<ahg10::IGnssMeasurementCallback>&) {
     return GnssMeasurementStatus10::ERROR_GENERIC;
 }
-
 
 }  // namespace goldfish
