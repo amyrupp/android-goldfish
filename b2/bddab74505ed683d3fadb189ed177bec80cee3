@@ -1,0 +1,9 @@
+Code-Review+2: Roman Kiryanov <rkir@google.com>
+Code-Review+2: Nick Kralevich <nnk@google.com>
+Bypass-Presubmit+1: Bonian Chen <bonianchen@google.com>
+Presubmit-Ready+1: Treehugger Robot <treehugger-gerrit@google.com>
+Submitted-by: Bonian Chen <bonianchen@google.com>
+Submitted-at: Tue, 18 Aug 2020 02:21:30 +0000
+Reviewed-on: https://android-review.googlesource.com/c/device/generic/goldfish/+/1403130
+Project: device/generic/goldfish
+Branch: refs/heads/master
