@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "f33ff35c_e39b43e2",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1121388
+      },
+      "writtenOn": "2020-09-08T17:37:55Z",
+      "side": 1,
+      "message": "Some presubmit tests are failing. I will postpone cherry-picking this CL into aosp-master",
+      "revId": "8c728c2d85e83131b0ad9fbf349a91c91f32c09c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
