@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "204c0242_e04cafae",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1121388
+      },
+      "writtenOn": "2020-09-10T20:51:08Z",
+      "side": 1,
+      "message": "Friendly ping for owner approval since I resolved the merge conflicts. Ty!",
+      "revId": "fe935ce704a3fb49b002c0e410c389647dcc62b4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
