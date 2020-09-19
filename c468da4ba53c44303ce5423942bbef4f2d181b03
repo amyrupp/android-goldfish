@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "493bf3bb_925767b3",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1141048
+      },
+      "writtenOn": "2020-09-19T02:41:22Z",
+      "side": 1,
+      "message": "Manually verified on local master ToT build.\nThe patch removes the SELinux avc warnings referencing the \"hal_camera_default\" source context.",
+      "revId": "c468da4ba53c44303ce5423942bbef4f2d181b03",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
