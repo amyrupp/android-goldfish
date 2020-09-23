@@ -3,7 +3,8 @@ on fs
 
 on early-init
     mount proc proc /proc remount hidepid=2,gid=3009
-    setprop ro.hardware.egl emulation
+    # setprop ro.hardware.egl emulation
+    setprop ro.hardware.egl angle
     setprop ro.hardware.vulkan ranchu
 
     # true if ram is <= 2G

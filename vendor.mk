@@ -63,7 +63,11 @@ PRODUCT_PACKAGES += \
     libstagefrighthw \
     libstagefright_goldfish_vpxdec \
     libstagefright_goldfish_avcdec \
-    MultiDisplayProvider
+	MultiDisplayProvider \
+	libEGL_angle \
+	libGLESv1_CM_angle \
+	libGLESv2_angle \
+	libfeature_support_angle.so
 
 ifneq ($(BUILD_EMULATOR_OPENGL),false)
 PRODUCT_PACKAGES += \
