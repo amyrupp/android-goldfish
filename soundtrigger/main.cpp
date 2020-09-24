@@ -15,6 +15,10 @@
  */
 
 #include <android/hardware/soundtrigger/2.2/ISoundTriggerHw.h>
+#include <sys/socket.h>
+#include <linux/vm_sockets.h>
+#include <string.h>
+#include <log/log.h>
 
 namespace android {
 namespace hardware {
@@ -152,7 +156,36 @@ struct SoundTriggerHw : public ISoundTriggerHw {
     SoundModelHandle mHandle = 0;
 };
 
+void vsock_test(void) {
+    ALOGE("rkir555 %s:%d", __func__, __LINE__);
+
+    int s = socket(AF_VSOCK, SOCK_STREAM, 0);
+    if (s >= 0) {
+        ALOGE("rkir555 %s:%d s=%d", __func__, __LINE__, s);
+    } else {
+        ALOGE("rkir555 %s:%d socket failed with '%s' (%d)",
+              __func__, __LINE__, strerror(errno), errno);
+        return;
+    }
+
+    struct sockaddr_vm sa = {
+        .svm_family = AF_VSOCK,
+        .svm_cid = 77,
+        .svm_port = 555,
+    };
+    int r = connect(s, (struct sockaddr*)&sa, sizeof(sa));
+    if (r == 0) {
+        ALOGE("rkir555 %s:%d socket connect ok", __func__, __LINE__);
+    } else {
+        ALOGE("rkir555 %s:%d socket connect failed with '%s' (%d)",
+              __func__, __LINE__, strerror(errno), errno);
+    }
+
+    close(s);
+}
+
 extern "C" ISoundTriggerHw* HIDL_FETCH_ISoundTriggerHw(const char* /* name */) {
+    vsock_test();
     return new SoundTriggerHw();
 }
 

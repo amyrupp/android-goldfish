@@ -30,6 +30,7 @@ cc_library_shared {
         "libcutils",
         "libhidlbase",
         "libutils",
+        "liblog",
     ],
     cflags: [
         "-DLOG_TAG=\"android.hardware.soundtrigger@2.2-impl.ranchu\"",
