@@ -15,6 +15,10 @@
  */
 
 #include <android/hardware/soundtrigger/2.2/ISoundTriggerHw.h>
+#include <sys/socket.h>
+#include <linux/vm_sockets.h>
+#include <string.h>
+#include <log/log.h>
 
 namespace android {
 namespace hardware {
@@ -152,7 +156,63 @@ struct SoundTriggerHw : public ISoundTriggerHw {
     SoundModelHandle mHandle = 0;
 };
 
+void vsock_test(void) {
+    ALOGE("rkir555 %s:%d", __func__, __LINE__);
+
+    int s = socket(AF_VSOCK, SOCK_STREAM, 0);
+    if (s >= 0) {
+        ALOGE("rkir555 %s:%d s=%d", __func__, __LINE__, s);
+    } else {
+        ALOGE("rkir555 %s:%d socket failed with '%s' (%d)",
+              __func__, __LINE__, strerror(errno), errno);
+        return;
+    }
+
+    struct sockaddr_vm sa = {
+        .svm_family = AF_VSOCK,
+        .svm_cid = VMADDR_CID_HOST,
+        .svm_port = 555,
+    };
+
+    const char *msg = "hello from guest";
+    char buf[15];
+
+    int r = connect(s, (struct sockaddr*)&sa, sizeof(sa));
+    if (r == 0) {
+        ALOGE("rkir555 %s:%d socket connect ok", __func__, __LINE__);
+    } else {
+        ALOGE("rkir555 %s:%d socket connect failed with '%s' (%d)",
+              __func__, __LINE__, strerror(errno), errno);
+        goto close_socket;
+    }
+
+    ALOGE("rkir555 %s:%d before send", __func__, __LINE__);
+
+    r = send(s, msg, strlen(msg), 0);
+    if (r >= 0) {
+        ALOGE("rkir555 %s:%d socket sent %d bytes", __func__, __LINE__, r);
+    } else {
+        ALOGE("rkir555 %s:%d socket send failed with '%s' (%d)",
+              __func__, __LINE__, strerror(errno), errno);
+        goto close_socket;
+    }
+
+    r = recv(s, buf, sizeof(buf), 0);
+    if (r >= 0) {
+        ALOGE("rkir555 %s:%d socket recv received %d bytes, data='%*s'",
+              __func__, __LINE__, r, r, buf);
+    } else {
+        ALOGE("rkir555 %s:%d socket recv failed with '%s' (%d)",
+              __func__, __LINE__, strerror(errno), errno);
+        goto close_socket;
+    }
+
+close_socket:
+    close(s);
+}
+
 extern "C" ISoundTriggerHw* HIDL_FETCH_ISoundTriggerHw(const char* /* name */) {
+    vsock_test();
     return new SoundTriggerHw();
 }
 
