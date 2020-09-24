@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "5859604b_fd3bbe9d",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 4
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1322766
+      },
+      "writtenOn": "2020-09-24T08:32:32Z",
+      "side": 1,
+      "message": "I have moved the minimal_system.mk here, so there is no dependency on build/make.",
+      "revId": "e552635ae3387ef3017e250f3e1b55ea2fc608a6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
