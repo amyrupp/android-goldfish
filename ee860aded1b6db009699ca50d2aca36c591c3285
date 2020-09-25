@@ -1,0 +1,142 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "146d1cdf_b4f8ce62",
+        "filename": "qemu-props/Android.bp",
+        "patchSetId": 22
+      },
+      "lineNbr": 24,
+      "author": {
+        "id": 1278660
+      },
+      "writtenOn": "2020-09-25T19:31:25Z",
+      "side": 1,
+      "message": "Could you please match the style around?",
+      "range": {
+        "startLine": 22,
+        "startChar": 10,
+        "endLine": 24,
+        "endChar": 12
+      },
+      "revId": "ee860aded1b6db009699ca50d2aca36c591c3285",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "86741caa_d25bbcff",
+        "filename": "qemu-props/vport_parser.cpp",
+        "patchSetId": 22
+      },
+      "lineNbr": 26,
+      "author": {
+        "id": 1278660
+      },
+      "writtenOn": "2020-09-25T19:31:25Z",
+      "side": 1,
+      "message": "This should be moved to Android.bp",
+      "range": {
+        "startLine": 26,
+        "startChar": 8,
+        "endLine": 26,
+        "endChar": 15
+      },
+      "revId": "ee860aded1b6db009699ca50d2aca36c591c3285",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "f1c5ed17_009ed4dc",
+        "filename": "qemu-props/vport_parser.cpp",
+        "patchSetId": 22
+      },
+      "lineNbr": 34,
+      "author": {
+        "id": 1278660
+      },
+      "writtenOn": "2020-09-25T19:31:25Z",
+      "side": 1,
+      "message": "space",
+      "range": {
+        "startLine": 34,
+        "startChar": 8,
+        "endLine": 34,
+        "endChar": 9
+      },
+      "revId": "ee860aded1b6db009699ca50d2aca36c591c3285",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "751bfc2e_0761ab92",
+        "filename": "qemu-props/vport_parser.cpp",
+        "patchSetId": 22
+      },
+      "lineNbr": 51,
+      "author": {
+        "id": 1278660
+      },
+      "writtenOn": "2020-09-25T19:31:25Z",
+      "side": 1,
+      "message": "serialname includes \"qemu.\"",
+      "range": {
+        "startLine": 51,
+        "startChar": 47,
+        "endLine": 51,
+        "endChar": 52
+      },
+      "revId": "ee860aded1b6db009699ca50d2aca36c591c3285",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "3bdf9604_989292f9",
+        "filename": "qemu-props/vport_parser.cpp",
+        "patchSetId": 22
+      },
+      "lineNbr": 71,
+      "author": {
+        "id": 1278660
+      },
+      "writtenOn": "2020-09-25T19:31:25Z",
+      "side": 1,
+      "message": "Please use strcmp here to avoid redundant allocations.",
+      "range": {
+        "startLine": 71,
+        "startChar": 39,
+        "endLine": 71,
+        "endChar": 41
+      },
+      "revId": "ee860aded1b6db009699ca50d2aca36c591c3285",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "f1c92bb1_ac706624",
+        "filename": "qemu-props/vport_parser.cpp",
+        "patchSetId": 22
+      },
+      "lineNbr": 79,
+      "author": {
+        "id": 1278660
+      },
+      "writtenOn": "2020-09-25T19:31:25Z",
+      "side": 1,
+      "message": "Could you please use std::unique_ptr here with a deleter that calls closedir?",
+      "range": {
+        "startLine": 79,
+        "startChar": 4,
+        "endLine": 79,
+        "endChar": 12
+      },
+      "revId": "ee860aded1b6db009699ca50d2aca36c591c3285",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
