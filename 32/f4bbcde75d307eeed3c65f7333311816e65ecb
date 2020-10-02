@@ -1,0 +1,12 @@
+Code-Review+2: Roman Kiryanov <rkir@google.com>
+Code-Review+2: Bo Hu <bohu@google.com>
+Code-Review+1: Weilun Du <wdu@google.com>
+Verified+1: Weilun Du <wdu@google.com>
+Open-Source-Licensing+1: Weilun Du <wdu@google.com>
+Bypass-Presubmit+1: Weilun Du <wdu@google.com>
+Presubmit-Verified+1: Treehugger Robot <treehugger-gerrit@google.com>
+Submitted-by: Weilun Du <wdu@google.com>
+Submitted-at: Fri, 02 Oct 2020 17:54:40 +0000
+Reviewed-on: https://android-review.googlesource.com/c/device/generic/goldfish/+/1444017
+Project: device/generic/goldfish
+Branch: refs/heads/master
