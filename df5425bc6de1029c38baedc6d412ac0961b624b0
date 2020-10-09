@@ -16,6 +16,24 @@
       "message": "eugenis: This fixed the fvp boot failure for me.",
       "revId": "df5425bc6de1029c38baedc6d412ac0961b624b0",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "b4929acf_43147f4d",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1005967
+      },
+      "writtenOn": "2020-10-09T15:26:08Z",
+      "side": 1,
+      "message": "Thanks!",
+      "parentUuid": "5e7f7083_e7137c01",
+      "revId": "df5425bc6de1029c38baedc6d412ac0961b624b0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
