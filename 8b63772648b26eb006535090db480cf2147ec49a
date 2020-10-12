@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "a6d2aabb_f95928b1",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1278660
+      },
+      "writtenOn": "2020-10-12T17:23:55Z",
+      "side": 1,
+      "message": "Hi François, thank you for the change. Please take into account that our audio HAL does not support car use cases well yet.",
+      "revId": "8b63772648b26eb006535090db480cf2147ec49a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
