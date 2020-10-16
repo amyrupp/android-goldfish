@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "3c35cd2d_0aaa4e52",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 9,
+      "author": {
+        "id": 1067098
+      },
+      "writtenOn": "2020-10-16T04:03:59Z",
+      "side": 1,
+      "message": "(Not yet true -- waiting for r.android.com/1462768 to land.)",
+      "revId": "92e9dfa3c9d7f7b2269d1c8ed3d37730ab166362",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
