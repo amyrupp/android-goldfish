@@ -15,3 +15,4 @@ allow qemu_props sysfs:dir open;
 allow qemu_props sysfs:file getattr;
 allow qemu_props sysfs:file read;
 allow qemu_props sysfs:file open;
+allow qemu_props self:vsock_socket create_socket_perms_no_ioctl;
