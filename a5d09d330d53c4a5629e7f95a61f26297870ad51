@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "22094b85_7d5677dc",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1453063
+      },
+      "writtenOn": "2020-10-21T19:48:30Z",
+      "side": 1,
+      "message": "lfy@ - unfortunately we don\u0027t have +2 rights to android :(. Would you mind providing?",
+      "revId": "a5d09d330d53c4a5629e7f95a61f26297870ad51",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
