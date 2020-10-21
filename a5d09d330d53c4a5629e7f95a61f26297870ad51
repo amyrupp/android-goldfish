@@ -16,6 +16,23 @@
       "message": "lfy@ - unfortunately we don\u0027t have +2 rights to android :(. Would you mind providing?",
       "revId": "a5d09d330d53c4a5629e7f95a61f26297870ad51",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "896eefba_eed5c777",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1453063
+      },
+      "writtenOn": "2020-10-21T19:51:00Z",
+      "side": 1,
+      "message": "Thanks!",
+      "revId": "a5d09d330d53c4a5629e7f95a61f26297870ad51",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
