@@ -110,15 +110,6 @@ must be used:
 -C cluster0.memory_tagging_support_level=2 \
 -C bp.dram_metadata.is_enabled=1
 ```
-MTE in userspace requires a patched common kernel with MTE support. To build
-the kernel, follow the kernel instructions above, but before running the
-``build.sh`` command, run:
-```
-cd common
-git fetch https://github.com/pcc/linux android-experimental-mte
-git checkout FETCH_HEAD
-cd ..
-```
 Then replace the prebuilt binutils with binutils 2.33.1:
 ```
 cd binutils-2.33.1
