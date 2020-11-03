@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "bd5cfd82_032063fd",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1067098
+      },
+      "writtenOn": "2020-11-03T17:26:53Z",
+      "side": 1,
+      "message": "Unfortunately we can\u0027t get rid of this yet because we still need a kernel patch for obtaining the fault address tag. I have an older version of the patch in my tree and it is being used here: https://cs.android.com/android/platform/superproject/+/master:system/core/debuggerd/libdebuggerd/utility.cpp;l\u003d464\n\nI have a local patch that changes that code to use the latest version of the fault address tag series but I haven\u0027t upstreamed it yet. I reckon now would be a good time to do so since we are converging on a stable API. Once that is done I will update my kernel tree.",
+      "revId": "bcb4c85536531e8450d967a0cbe784cad6944fce",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
