@@ -16,6 +16,24 @@
       "message": "Unfortunately we can\u0027t get rid of this yet because we still need a kernel patch for obtaining the fault address tag. I have an older version of the patch in my tree and it is being used here: https://cs.android.com/android/platform/superproject/+/master:system/core/debuggerd/libdebuggerd/utility.cpp;l\u003d464\n\nI have a local patch that changes that code to use the latest version of the fault address tag series but I haven\u0027t upstreamed it yet. I reckon now would be a good time to do so since we are converging on a stable API. Once that is done I will update my kernel tree.",
       "revId": "bcb4c85536531e8450d967a0cbe784cad6944fce",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "49606113_25a86e05",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1322766
+      },
+      "writtenOn": "2020-11-03T19:17:02Z",
+      "side": 1,
+      "message": "Ah, I have forgotten about the missing patch. Fair point.\n\nHowever, it looks like the android-experimental-mte branch needs updating anyway. I get this error when I try to build it:\n\nERROR: savedefconfig does not match common/arch/arm64/configs/gki_defconfig",
+      "parentUuid": "bd5cfd82_032063fd",
+      "revId": "bcb4c85536531e8450d967a0cbe784cad6944fce",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
