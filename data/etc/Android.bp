@@ -14,7 +14,14 @@
 
 cc_prebuilt_binary {
     name: "emulatorip",
-    srcs: ["x86/emulatorip"],
+    arch: {
+        arm64: {
+            srcs: ["arm64/emulatorip"],
+        },
+        x86: {
+            srcs: ["x86/emulatorip"],
+        },
+    },
     stem: "ip",
     shared_libs: [
         "libc",
