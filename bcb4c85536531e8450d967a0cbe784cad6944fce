@@ -34,6 +34,24 @@
       "parentUuid": "bd5cfd82_032063fd",
       "revId": "bcb4c85536531e8450d967a0cbe784cad6944fce",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "23dc3426_81c1f863",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1067098
+      },
+      "writtenOn": "2020-11-14T01:49:39Z",
+      "side": 1,
+      "message": "I\u0027ve updated my branch onto 5.10rc3 with my new kernel patches. I\u0027ve also sent out https://android-review.googlesource.com/id/I57f24c07c01ceb3e5b81cfc15edf559ef7dfc740 which updates AOSP to use the new kernel patches.",
+      "parentUuid": "49606113_25a86e05",
+      "revId": "bcb4c85536531e8450d967a0cbe784cad6944fce",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
