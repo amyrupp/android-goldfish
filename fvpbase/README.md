@@ -119,6 +119,10 @@ git fetch https://github.com/pcc/linux android-experimental-mte
 git checkout FETCH_HEAD
 cd ..
 ```
+Disable the clang internal assembler until clang is updated:
+```
+sed -i '/LLVM_IAS=1/d' common/build.config.aarch64
+```
 Then replace the prebuilt binutils with binutils 2.33.1:
 ```
 cd binutils-2.33.1
