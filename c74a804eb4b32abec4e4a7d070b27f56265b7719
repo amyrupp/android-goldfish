@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "e1692058_547f5cbb",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1067098
+      },
+      "writtenOn": "2020-11-18T16:01:39Z",
+      "side": 1,
+      "message": "This change is unnecessary. I already have the same patch in my android-experimental-mte tree: https://github.com/pcc/linux/commit/50b5e296d4695d02eebd8c6c0986579e22566461",
+      "revId": "c74a804eb4b32abec4e4a7d070b27f56265b7719",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
