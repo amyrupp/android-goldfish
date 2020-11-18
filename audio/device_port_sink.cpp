@@ -287,15 +287,16 @@ DevicePortSink::create(size_t readerBufferSizeHint,
 
     switch (address.device) {
     case AudioDevice::OUT_SPEAKER:
-        return TinyalsaSink::create(talsa::kPcmCard, talsa::kPcmDevice,
-                                    cfg, readerBufferSizeHint, frames);
+        return NullSink::create(cfg, readerBufferSizeHint, frames);
+        //return TinyalsaSink::create(talsa::kPcmCard, talsa::kPcmDevice, cfg, readerBufferSizeHint, frames);
 
     case AudioDevice::OUT_TELEPHONY_TX:
         return NullSink::create(cfg, readerBufferSizeHint, frames);
 
     default:
-        ALOGE("%s:%d unsupported device: %x", __func__, __LINE__, address.device);
-        return FAILURE(nullptr);
+        ALOGW("%s:%d unsupported device: %x created nullsink", __func__, __LINE__, address.device);
+        return NullSink::create(cfg, readerBufferSizeHint, frames);
+        //return FAILURE(nullptr);
     }
 }
 
