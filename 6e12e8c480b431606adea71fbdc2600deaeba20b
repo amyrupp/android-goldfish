@@ -70,6 +70,24 @@
       "parentUuid": "a23735f1_b2f8e438",
       "revId": "6e12e8c480b431606adea71fbdc2600deaeba20b",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "7b82a32d_411d3c48",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1064128
+      },
+      "writtenOn": "2020-12-02T20:38:15Z",
+      "side": 1,
+      "message": "QQ - Is the major issue not having `restorecon_recursive /metadata` done or is the rest of the setup important too?  It is cheap to call restorecon_recursive on directories that are already set up correctly, so we could duplicate that call without much penalty.\n\nIf it\u0027s the rest of the set up, then this becomes more difficult.  I don\u0027t think moving `mount_all --early` into early-init is a viable option.\n\nAlternatively: is the emulator a one-off and will this not impact other customer platforms?  I\u0027m happy to continue with this change as-is if there\u0027s not a clean solution on the platform side and this won\u0027t impact other platforms.",
+      "parentUuid": "6e1f01ac_67365433",
+      "revId": "6e12e8c480b431606adea71fbdc2600deaeba20b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
