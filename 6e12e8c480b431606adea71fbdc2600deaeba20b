@@ -88,6 +88,24 @@
       "parentUuid": "6e1f01ac_67365433",
       "revId": "6e12e8c480b431606adea71fbdc2600deaeba20b",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "a0f84253_04ea4563",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1290458
+      },
+      "writtenOn": "2020-12-02T20:59:43Z",
+      "side": 1,
+      "message": "vold wants to create /metadata/vold/blah, which only works if /metadata/vold exists and is properly labelled. So it\u0027s the restorecon + mkdir stuff. I think this is a one-off for the emulator, though it\u0027s possible a vendor papered over it with extra selinux rules.",
+      "parentUuid": "7b82a32d_411d3c48",
+      "revId": "6e12e8c480b431606adea71fbdc2600deaeba20b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
