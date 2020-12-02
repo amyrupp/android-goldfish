@@ -52,6 +52,24 @@
       "parentUuid": "5990b8e9_e4554aa8",
       "revId": "6e12e8c480b431606adea71fbdc2600deaeba20b",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "6e1f01ac_67365433",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1290458
+      },
+      "writtenOn": "2020-12-02T20:33:38Z",
+      "side": 1,
+      "message": "Hrm... we try to mount it in first-stage init, but if it\u0027s not formatted, or it was wiped, then it\u0027d get mounted with \"mount_all [--early]\". Which would be \"fs\", so \"post-fs\" makes sense given that. I\u0027d honestly prefer having /metadata set up in early-init, but then we\u0027d have to move the early mount there as well?",
+      "parentUuid": "a23735f1_b2f8e438",
+      "revId": "6e12e8c480b431606adea71fbdc2600deaeba20b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
