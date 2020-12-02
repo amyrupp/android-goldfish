@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "42cc93f8_cc5c76b1",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1064128
+      },
+      "writtenOn": "2020-12-02T19:30:30Z",
+      "side": 1,
+      "message": "Is this going to be a general problem?  Would other devices also mount /data in `fs` still? (That was the original place where all devices mounted /data, before `late-fs` was added.\n\nAre there other changes in the platform that we can do to fix this issue?\n\nAlternatively: Does this issue only present itself when using virtual A/B, so we\u0027d make it a requirement that virtual A/B devices mount /data in `late-fs`, but allow other devices to continue to mount /data in `fs`?",
+      "revId": "6e12e8c480b431606adea71fbdc2600deaeba20b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
