@@ -3,7 +3,7 @@ on early-fs
 
 on fs
     exec_start wait_for_keymaster
-    mount_all /vendor/etc/fstab.ranchu
+    mount_all /vendor/etc/fstab.ranchu --early
 
 on late-fs
     # Mount RW partitions which need run fsck

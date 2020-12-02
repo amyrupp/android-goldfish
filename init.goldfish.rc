@@ -63,7 +63,10 @@ on boot
 # something else.
 
 on fs
-        mount_all /fstab.goldfish
+        mount_all /fstab.goldfish --early
+
+on late-fs
+        mount_all /fstab.goldfish --late
 
 #emulator is not much useful before boot complete
 #start it later
