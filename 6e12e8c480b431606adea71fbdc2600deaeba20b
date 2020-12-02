@@ -34,6 +34,24 @@
       "parentUuid": "42cc93f8_cc5c76b1",
       "revId": "6e12e8c480b431606adea71fbdc2600deaeba20b",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "a23735f1_b2f8e438",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1064128
+      },
+      "writtenOn": "2020-12-02T20:16:29Z",
+      "side": 1,
+      "message": "Do we have any devices that mount /metadata in `fs`?  That\u0027s the only reason that I\u0027d see for why we set up /metadata in `post-fs`.  Assuming that we don\u0027t and that moving the /metadata setup to an earlier stage fixes this issue (and doesn\u0027t require changes to the emulator), then that sounds better to me.",
+      "parentUuid": "5990b8e9_e4554aa8",
+      "revId": "6e12e8c480b431606adea71fbdc2600deaeba20b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
