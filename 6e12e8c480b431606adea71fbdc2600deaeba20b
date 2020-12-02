@@ -106,6 +106,24 @@
       "parentUuid": "7b82a32d_411d3c48",
       "revId": "6e12e8c480b431606adea71fbdc2600deaeba20b",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "6d4904d8_1b8c2d27",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1064128
+      },
+      "writtenOn": "2020-12-02T21:21:55Z",
+      "side": 1,
+      "message": "I talked to dvander@ off line and confirmed that this is an emulator problem.  Metadata encryption should mount /data in `late-fs`, per https://source.android.com/security/encryption/metadata.  No platforms that follow that documentation should have an issue, so there\u0027s no risk of regression.",
+      "parentUuid": "a0f84253_04ea4563",
+      "revId": "6e12e8c480b431606adea71fbdc2600deaeba20b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
