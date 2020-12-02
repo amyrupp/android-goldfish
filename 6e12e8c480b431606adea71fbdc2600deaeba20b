@@ -16,6 +16,24 @@
       "message": "Is this going to be a general problem?  Would other devices also mount /data in `fs` still? (That was the original place where all devices mounted /data, before `late-fs` was added.\n\nAre there other changes in the platform that we can do to fix this issue?\n\nAlternatively: Does this issue only present itself when using virtual A/B, so we\u0027d make it a requirement that virtual A/B devices mount /data in `late-fs`, but allow other devices to continue to mount /data in `fs`?",
       "revId": "6e12e8c480b431606adea71fbdc2600deaeba20b",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "5990b8e9_e4554aa8",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1290458
+      },
+      "writtenOn": "2020-12-02T19:43:35Z",
+      "side": 1,
+      "message": "I think it\u0027s only an issue for metadata encryption, since init.rc sets up /metadata in late-fs, and then vold relies on that being populated. So it\u0027s okay if unencrypted devices keep using \"fs\". Other things that rely on /metadata (like apexd) start in post-fs-data so they\u0027re good as-is.\n\nAlternately, we could move /metadata setup to early-init or fs or something, which might help the ambiguity?",
+      "parentUuid": "42cc93f8_cc5c76b1",
+      "revId": "6e12e8c480b431606adea71fbdc2600deaeba20b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
