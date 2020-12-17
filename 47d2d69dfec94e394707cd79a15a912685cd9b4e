@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "18894bd1_8584d0ff",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1249117
+      },
+      "writtenOn": "2020-12-17T20:22:45Z",
+      "side": 1,
+      "message": "Hi Lingfeng, any details/logs on the targets failed the presubmit check? May make sense to restrict this to fvp_mini.mk...\n\nThanks\nRichard",
+      "revId": "47d2d69dfec94e394707cd79a15a912685cd9b4e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
