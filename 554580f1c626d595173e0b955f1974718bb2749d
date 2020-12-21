@@ -16,6 +16,24 @@
       "message": "Looks like boot tests are failing (LGTM after that)",
       "revId": "554580f1c626d595173e0b955f1974718bb2749d",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "21f3d995_6cb83fc4",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1278660
+      },
+      "writtenOn": "2020-12-21T22:56:31Z",
+      "side": 1,
+      "message": "Boot tests still use 5.4 kernel somehow, figuring this out.",
+      "parentUuid": "375fe51d_790ad5dd",
+      "revId": "554580f1c626d595173e0b955f1974718bb2749d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
