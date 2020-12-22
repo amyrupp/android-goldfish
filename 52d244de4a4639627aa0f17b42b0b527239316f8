@@ -16,6 +16,24 @@
       "message": "What is this unlabeled socket?  You probably want to give it a label.",
       "revId": "52d244de4a4639627aa0f17b42b0b527239316f8",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "b6af1aa8_4804b51e",
+        "filename": "sepolicy/common/adbd.te",
+        "patchSetId": 2
+      },
+      "lineNbr": 5,
+      "author": {
+        "id": 1278660
+      },
+      "writtenOn": "2020-12-22T19:55:33Z",
+      "side": 1,
+      "message": "Alistair, do you know if we can add labels here?",
+      "parentUuid": "eca1da95_3f7def90",
+      "revId": "52d244de4a4639627aa0f17b42b0b527239316f8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
