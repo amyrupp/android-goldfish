@@ -1,0 +1,9 @@
+Code-Review+2: Lingfeng Yang <lfy@google.com>
+Autosubmit+1: Peter Collingbourne <pcc@google.com>
+Lint+1: Lint 🤖 <ayeaye-gerrit@google.com>
+Presubmit-Verified+2: Treehugger Robot <treehugger-gerrit@google.com>
+Submitted-by: Treehugger Robot <treehugger-gerrit@google.com>
+Submitted-at: Tue, 22 Dec 2020 03:10:08 +0000
+Reviewed-on: https://android-review.googlesource.com/c/device/generic/goldfish/+/1534168
+Project: device/generic/goldfish
+Branch: refs/heads/master
