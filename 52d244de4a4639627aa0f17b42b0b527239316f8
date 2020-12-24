@@ -34,6 +34,24 @@
       "parentUuid": "eca1da95_3f7def90",
       "revId": "52d244de4a4639627aa0f17b42b0b527239316f8",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "987fecdb_fbdc832f",
+        "filename": "sepolicy/common/adbd.te",
+        "patchSetId": 2
+      },
+      "lineNbr": 5,
+      "author": {
+        "id": 1293738
+      },
+      "writtenOn": "2020-12-24T19:20:05Z",
+      "side": 1,
+      "message": "Due to known upstream issues, vsock sockets currently cannot be labeled, which is a major reason why access to vsock should remain highly restricted.",
+      "parentUuid": "b6af1aa8_4804b51e",
+      "revId": "52d244de4a4639627aa0f17b42b0b527239316f8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
