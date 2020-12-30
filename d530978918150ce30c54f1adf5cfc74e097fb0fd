@@ -18,6 +18,24 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "a3df9c62_feedb8a1",
+        "filename": "64bitonly/product/vendor.mk",
+        "patchSetId": 2
+      },
+      "lineNbr": 1,
+      "author": {
+        "id": 1046320
+      },
+      "writtenOn": "2020-12-30T19:23:30Z",
+      "side": 1,
+      "message": "it has omx version of hardware decoders removed;\nand likely will diverge more;",
+      "parentUuid": "f0a131a1_79bbc266",
+      "revId": "d530978918150ce30c54f1adf5cfc74e097fb0fd",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "2d8a2917_edc1dfa4",
