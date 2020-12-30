@@ -57,6 +57,30 @@
       },
       "revId": "d530978918150ce30c54f1adf5cfc74e097fb0fd",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "576f4117_b8c8fb1d",
+        "filename": "64bitonly/product/x86_64-vendor.mk",
+        "patchSetId": 2
+      },
+      "lineNbr": 1,
+      "author": {
+        "id": 1046320
+      },
+      "writtenOn": "2020-12-30T19:24:36Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "2d8a2917_edc1dfa4",
+      "range": {
+        "startLine": 1,
+        "startChar": 26,
+        "endLine": 1,
+        "endChar": 29
+      },
+      "revId": "d530978918150ce30c54f1adf5cfc74e097fb0fd",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
