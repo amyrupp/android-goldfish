@@ -1,0 +1,44 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "f0a131a1_79bbc266",
+        "filename": "64bitonly/product/vendor.mk",
+        "patchSetId": 2
+      },
+      "lineNbr": 1,
+      "author": {
+        "id": 1278660
+      },
+      "writtenOn": "2020-12-30T19:14:12Z",
+      "side": 1,
+      "message": "Is this different from our regular vendor.mk?",
+      "revId": "d530978918150ce30c54f1adf5cfc74e097fb0fd",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "2d8a2917_edc1dfa4",
+        "filename": "64bitonly/product/x86_64-vendor.mk",
+        "patchSetId": 2
+      },
+      "lineNbr": 1,
+      "author": {
+        "id": 1278660
+      },
+      "writtenOn": "2020-12-30T19:14:12Z",
+      "side": 1,
+      "message": "5.10",
+      "range": {
+        "startLine": 1,
+        "startChar": 26,
+        "endLine": 1,
+        "endChar": 29
+      },
+      "revId": "d530978918150ce30c54f1adf5cfc74e097fb0fd",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
