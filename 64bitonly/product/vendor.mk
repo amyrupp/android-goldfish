@@ -30,6 +30,7 @@ PRODUCT_SYSTEM_EXT_PROPERTIES += ro.lockscreen.disable.default=1
 DISABLE_RILD_OEM_HOOK := true
 
 DEVICE_MANIFEST_FILE := device/generic/goldfish/64bitonly/manifest.xml
+DEVICE_FRAMEWORK_COMPATIBILITY_MATRIX_FILE = device/generic/goldfish/64bitonly/device_framework_matrix.xml
 PRODUCT_SOONG_NAMESPACES += hardware/google/camera
 PRODUCT_SOONG_NAMESPACES += hardware/google/camera/devices/EmulatedCamera
 
@@ -46,6 +47,7 @@ PRODUCT_PACKAGES += \
     libril-goldfish-fork \
     qemu-props \
     stagefright \
+    codec2play \
     fingerprint.ranchu \
     android.hardware.graphics.composer@2.3-impl \
     android.hardware.graphics.composer@2.3-service \

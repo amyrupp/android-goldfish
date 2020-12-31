@@ -27,6 +27,8 @@ ifeq (sdk_phone64_x86_64,$(TARGET_PRODUCT))
 PRODUCT_ENFORCE_ARTIFACT_PATH_REQUIREMENTS := relaxed
 endif
 
+PRODUCT_ARTIFACT_PATH_REQUIREMENT_ALLOWED_LIST += \
+    system/bin/codec2play
 #
 # All components inherited here go to system_ext image
 #
