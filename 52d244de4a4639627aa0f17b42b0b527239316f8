@@ -52,6 +52,24 @@
       "parentUuid": "b6af1aa8_4804b51e",
       "revId": "52d244de4a4639627aa0f17b42b0b527239316f8",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "41a41fea_5ca31435",
+        "filename": "sepolicy/common/adbd.te",
+        "patchSetId": 2
+      },
+      "lineNbr": 5,
+      "author": {
+        "id": 1278660
+      },
+      "writtenOn": "2021-01-06T19:24:34Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "987fecdb_fbdc832f",
+      "revId": "52d244de4a4639627aa0f17b42b0b527239316f8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
