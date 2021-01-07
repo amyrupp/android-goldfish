@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "b309e1a6_924c2768",
+        "filename": "64bitonly/product/sdk_phone64_arm64.mk",
+        "patchSetId": 2
+      },
+      "lineNbr": 25,
+      "author": {
+        "id": 1278660
+      },
+      "writtenOn": "2021-01-07T23:32:34Z",
+      "side": 1,
+      "message": "Do we need ifeq here?",
+      "range": {
+        "startLine": 25,
+        "startChar": 0,
+        "endLine": 25,
+        "endChar": 4
+      },
+      "revId": "881df344d3c6358dd0a92d9b27e42cf1f0ae32ff",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "db1bc9a5_9e22b558",
+        "filename": "emulator64_arm64/system_ext.prop",
+        "patchSetId": 2
+      },
+      "lineNbr": 5,
+      "author": {
+        "id": 1278660
+      },
+      "writtenOn": "2021-01-07T23:32:34Z",
+      "side": 1,
+      "message": "Do we need this file?",
+      "range": {
+        "startLine": 5,
+        "startChar": 0,
+        "endLine": 5,
+        "endChar": 1
+      },
+      "revId": "881df344d3c6358dd0a92d9b27e42cf1f0ae32ff",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
