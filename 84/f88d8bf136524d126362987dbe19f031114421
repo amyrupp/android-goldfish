@@ -1,0 +1,8 @@
+Lint+1: Lint 🤖 <ayeaye-gerrit@google.com>
+Presubmit-Verified+2: Treehugger Robot <treehugger-gerrit@google.com>
+Code-Review+2: Bo Hu <bohu@google.com>
+Submitted-by: Bo Hu <bohu@google.com>
+Submitted-at: Sat, 09 Jan 2021 18:06:09 +0000
+Reviewed-on: https://android-review.googlesource.com/c/device/generic/goldfish/+/1544650
+Project: device/generic/goldfish
+Branch: refs/heads/master
