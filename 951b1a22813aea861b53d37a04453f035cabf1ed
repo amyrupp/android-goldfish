@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "d0f9b6f9_d8389c93",
+        "filename": "fvpbase/README.md",
+        "patchSetId": 4
+      },
+      "lineNbr": 111,
+      "author": {
+        "id": 1453063
+      },
+      "writtenOn": "2021-01-13T18:07:16Z",
+      "side": 1,
+      "message": "Shouldn\u0027t need both SANITIZE_TARGET AND SANITIZE_TARGET_DIAG?",
+      "range": {
+        "startLine": 111,
+        "startChar": 42,
+        "endLine": 111,
+        "endChar": 69
+      },
+      "revId": "951b1a22813aea861b53d37a04453f035cabf1ed",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
