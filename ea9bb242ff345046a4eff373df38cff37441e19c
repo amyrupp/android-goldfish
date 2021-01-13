@@ -24,6 +24,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "0aa3a3a6_7c48d89f",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 7,
+      "author": {
+        "id": 1005967
+      },
+      "writtenOn": "2021-01-13T01:59:54Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "7a632aba_692cf04f",
+      "range": {
+        "startLine": 7,
+        "startChar": 26,
+        "endLine": 7,
+        "endChar": 37
+      },
+      "revId": "ea9bb242ff345046a4eff373df38cff37441e19c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "8bedb031_21ce192e",
@@ -37,6 +61,24 @@
       "writtenOn": "2021-01-13T01:20:35Z",
       "side": 1,
       "message": "This warning is obsolete now.",
+      "revId": "ea9bb242ff345046a4eff373df38cff37441e19c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "a9cbb148_4567e121",
+        "filename": "fvpbase/README.md",
+        "patchSetId": 1
+      },
+      "lineNbr": 109,
+      "author": {
+        "id": 1005967
+      },
+      "writtenOn": "2021-01-13T01:59:54Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "8bedb031_21ce192e",
       "revId": "ea9bb242ff345046a4eff373df38cff37441e19c",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
