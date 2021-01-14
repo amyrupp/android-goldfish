@@ -207,6 +207,9 @@ PRODUCT_PACKAGES += \
 PRODUCT_PACKAGES += \
     android.hardware.identity-service.example
 
+PRODUCT_COPY_FILES += \
+    hardware/interfaces/identity/aidl/default/android.hardware.identity_credential.xml:$(TARGET_COPY_OUT_VENDOR)/etc/permissions/android.hardware.identity_credential.xml
+
 # Input Classifier HAL
 PRODUCT_PACKAGES += \
     android.hardware.input.classifier@1.0-service.default
