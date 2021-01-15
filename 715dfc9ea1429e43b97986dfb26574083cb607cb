@@ -22,6 +22,30 @@
       },
       "revId": "715dfc9ea1429e43b97986dfb26574083cb607cb",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "28aa5a1e_3613922b",
+        "filename": "sepolicy/common/system_server.te",
+        "patchSetId": 1
+      },
+      "lineNbr": 1,
+      "author": {
+        "id": 1291338
+      },
+      "writtenOn": "2021-01-15T14:18:18Z",
+      "side": 1,
+      "message": "marking as resolved because this doesn\u0027t harm",
+      "parentUuid": "32cec7b4_36633bef",
+      "range": {
+        "startLine": 1,
+        "startChar": 0,
+        "endLine": 1,
+        "endChar": 46
+      },
+      "revId": "715dfc9ea1429e43b97986dfb26574083cb607cb",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
