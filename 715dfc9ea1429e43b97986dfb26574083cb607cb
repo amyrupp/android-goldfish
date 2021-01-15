@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "32cec7b4_36633bef",
+        "filename": "sepolicy/common/system_server.te",
+        "patchSetId": 1
+      },
+      "lineNbr": 1,
+      "author": {
+        "id": 1291338
+      },
+      "writtenOn": "2021-01-15T08:36:24Z",
+      "side": 1,
+      "message": "we can remove this as telephony_config_prop is already readable from coredomain (which includes system_server).",
+      "range": {
+        "startLine": 1,
+        "startChar": 0,
+        "endLine": 1,
+        "endChar": 46
+      },
+      "revId": "715dfc9ea1429e43b97986dfb26574083cb607cb",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
