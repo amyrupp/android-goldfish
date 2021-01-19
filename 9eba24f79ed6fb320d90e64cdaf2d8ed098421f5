@@ -45,6 +45,30 @@
       },
       "revId": "9eba24f79ed6fb320d90e64cdaf2d8ed098421f5",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "2e00f45d_66d6e9ed",
+        "filename": "sepolicy/common/property_contexts",
+        "patchSetId": 2
+      },
+      "lineNbr": 9,
+      "author": {
+        "id": 1121388
+      },
+      "writtenOn": "2021-01-19T18:15:15Z",
+      "side": 1,
+      "message": "This property used by host emulator. I wonder if we need to change it together with host.",
+      "parentUuid": "f4771b9f_b916a1d6",
+      "range": {
+        "startLine": 9,
+        "startChar": 0,
+        "endLine": 9,
+        "endChar": 52
+      },
+      "revId": "9eba24f79ed6fb320d90e64cdaf2d8ed098421f5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
