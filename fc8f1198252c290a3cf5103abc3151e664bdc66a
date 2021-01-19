@@ -16,6 +16,29 @@
       "message": "+ some folks for owner review - thanks in advance!",
       "revId": "fc8f1198252c290a3cf5103abc3151e664bdc66a",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "557693a7_e82da7b2",
+        "filename": "vendor.mk",
+        "patchSetId": 2
+      },
+      "lineNbr": 214,
+      "author": {
+        "id": 1278660
+      },
+      "writtenOn": "2021-01-19T20:22:30Z",
+      "side": 1,
+      "message": "Maybe it is better to put this file into `prebuilt_etc` and then `required` it in `android.hardware.identity-service.example`? No changes will be required here.",
+      "range": {
+        "startLine": 214,
+        "startChar": 0,
+        "endLine": 214,
+        "endChar": 18
+      },
+      "revId": "fc8f1198252c290a3cf5103abc3151e664bdc66a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
