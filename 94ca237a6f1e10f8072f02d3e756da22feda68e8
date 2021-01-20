@@ -16,6 +16,24 @@
       "message": "Why can\u0027t we also change the names of properties?",
       "revId": "94ca237a6f1e10f8072f02d3e756da22feda68e8",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "032ddb84_fd24f59d",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1278660
+      },
+      "writtenOn": "2021-01-20T07:42:45Z",
+      "side": 1,
+      "message": "Our host sets these properties, some additional effort is required to rename them.",
+      "parentUuid": "048c20c2_cc902937",
+      "revId": "94ca237a6f1e10f8072f02d3e756da22feda68e8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
