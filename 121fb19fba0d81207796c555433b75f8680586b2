@@ -33,6 +33,23 @@
       "message": "PTAL, the fvp target fails to build because of this.",
       "revId": "121fb19fba0d81207796c555433b75f8680586b2",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "3e056870_24ceced5",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1322766
+      },
+      "writtenOn": "2021-01-22T13:07:22Z",
+      "side": 1,
+      "message": "Thanks Bo Hu,\n\nIt looks like this one is ready to be submitted.",
+      "revId": "121fb19fba0d81207796c555433b75f8680586b2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
