@@ -39,6 +39,30 @@
       },
       "revId": "fc8f1198252c290a3cf5103abc3151e664bdc66a",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "a4ccd14e_b65846b9",
+        "filename": "vendor.mk",
+        "patchSetId": 2
+      },
+      "lineNbr": 214,
+      "author": {
+        "id": 1076971
+      },
+      "writtenOn": "2021-01-22T00:06:26Z",
+      "side": 1,
+      "message": "Nice, TIL and it seems to work fine doing this way - thanks! Going to remove this from my main topic, will abandon if TH is also happy.",
+      "parentUuid": "557693a7_e82da7b2",
+      "range": {
+        "startLine": 214,
+        "startChar": 0,
+        "endLine": 214,
+        "endChar": 18
+      },
+      "revId": "fc8f1198252c290a3cf5103abc3151e664bdc66a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
