@@ -14,6 +14,16 @@
  * limitations under the License.
  */
 
+package {
+    default_applicable_licenses: ["device_generic_goldfish_gnss_license"],
+}
+
+license {
+    name: "device_generic_goldfish_gnss_license",
+    visibility: [":__subpackages__"],
+    license_kinds: ["SPDX-license-identifier-Apache-2.0"],
+}
+
 cc_binary {
     name: "android.hardware.gnss@2.0-service.ranchu",
     vendor: true,

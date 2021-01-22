@@ -14,6 +14,16 @@
 // limitations under the License.
 //
 
+package {
+    default_applicable_licenses: ["device_generic_goldfish_rro_overlays_TetheringOverlay_license"],
+}
+
+license {
+    name: "device_generic_goldfish_rro_overlays_TetheringOverlay_license",
+    visibility: [":__subpackages__"],
+    license_kinds: ["legacy_notice"],
+}
+
 runtime_resource_overlay {
     name: "EmulatorTetheringConfigOverlay",
     resource_dirs: ["res"],

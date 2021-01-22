@@ -14,6 +14,16 @@
 // limitations under the License.
 //
 
+package {
+    default_applicable_licenses: ["device_generic_goldfish_network_wifi_forwarder_license"],
+}
+
+license {
+    name: "device_generic_goldfish_network_wifi_forwarder_license",
+    visibility: [":__subpackages__"],
+    license_kinds: ["SPDX-license-identifier-Apache-2.0"],
+}
+
 cc_binary {
     name: "wifi_forwarder",
     vendor: true,

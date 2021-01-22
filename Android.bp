@@ -19,3 +19,13 @@ soong_namespace {
         "device/generic/goldfish-opengl",
     ],
 }
+
+package {
+    default_applicable_licenses: ["device_generic_goldfish_license"],
+}
+
+license {
+    name: "device_generic_goldfish_license",
+    visibility: [":__subpackages__"],
+    license_kinds: ["SPDX-license-identifier-Apache-2.0","SPDX-license-identifier-BSD"],
+}

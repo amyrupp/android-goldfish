@@ -15,6 +15,16 @@
 // The ARM FVP binds to all network interfaces for telnet and adb. This library
 // is a workaround to that. The corresponding LD_PRELOAD additions in
 // fvpbase/run_model ensure that we only bind to localhost.
+package {
+    default_applicable_licenses: ["device_generic_goldfish_fvpbase_tools_license"],
+}
+
+license {
+    name: "device_generic_goldfish_fvpbase_tools_license",
+    visibility: [":__subpackages__"],
+    license_kinds: ["SPDX-license-identifier-Apache-2.0"],
+}
+
 cc_library_host_shared {
   name: "bind_to_localhost",
   srcs: ["bind_to_localhost.cpp"],
