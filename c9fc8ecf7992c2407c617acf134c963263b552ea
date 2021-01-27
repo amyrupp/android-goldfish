@@ -16,6 +16,24 @@
       "message": "Hi Roman. I wonder if you have noticed this https://source.corp.google.com/android/device/generic/goldfish/qemu-props/qemu-props.cpp;l\u003d128\n\nIf `vendor` is already added as prefix to certain properties (not all of them), we should also add `vendor` in the property_contexts file.",
       "revId": "c9fc8ecf7992c2407c617acf134c963263b552ea",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "ebc02239_8549646f",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1278660
+      },
+      "writtenOn": "2021-01-27T04:58:31Z",
+      "side": 1,
+      "message": "Yes, there was the \"vendor.qemu\" prefix, but I did not notice any property that is set this way.",
+      "parentUuid": "fd2d00c3_83ccb1f7",
+      "revId": "c9fc8ecf7992c2407c617acf134c963263b552ea",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
