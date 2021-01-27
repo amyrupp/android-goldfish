@@ -34,6 +34,24 @@
       "parentUuid": "fd2d00c3_83ccb1f7",
       "revId": "c9fc8ecf7992c2407c617acf134c963263b552ea",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "ff66deaa_6adff6de",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1121388
+      },
+      "writtenOn": "2021-01-27T05:09:43Z",
+      "side": 1,
+      "message": "I think `qemu.keyboard_layout` is set in emulator host this way by qemu-prop. I should have not asked you to add it in the first place.",
+      "parentUuid": "ebc02239_8549646f",
+      "revId": "c9fc8ecf7992c2407c617acf134c963263b552ea",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
