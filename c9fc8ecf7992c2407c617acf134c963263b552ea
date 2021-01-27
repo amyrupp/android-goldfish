@@ -52,6 +52,24 @@
       "parentUuid": "ebc02239_8549646f",
       "revId": "c9fc8ecf7992c2407c617acf134c963263b552ea",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "c4c5ee07_32a7f5f2",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1121388
+      },
+      "writtenOn": "2021-01-27T05:10:31Z",
+      "side": 1,
+      "message": "Also `qemu.timezone` has been already renamed to `vendor.qemu.timezone` in init ranchu.rc",
+      "parentUuid": "ff66deaa_6adff6de",
+      "revId": "c9fc8ecf7992c2407c617acf134c963263b552ea",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
