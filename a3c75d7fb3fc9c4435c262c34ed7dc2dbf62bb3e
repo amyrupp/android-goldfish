@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "483c6460_37032a97",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1291338
+      },
+      "writtenOn": "2021-01-27T01:06:44Z",
+      "side": 1,
+      "message": "So this shows what properties have to be fixed. Good.",
+      "revId": "a3c75d7fb3fc9c4435c262c34ed7dc2dbf62bb3e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
