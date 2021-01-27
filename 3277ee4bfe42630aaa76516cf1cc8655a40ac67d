@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "923027fe_e905b8ee",
+        "filename": "sepolicy/common/property_contexts",
+        "patchSetId": 2
+      },
+      "lineNbr": 2,
+      "author": {
+        "id": 1278660
+      },
+      "writtenOn": "2021-01-27T17:40:55Z",
+      "side": 0,
+      "message": "Do we need to label \"vendor.\" properties? I see we set \"vendor.qemu.keyboard_layout\" and read \"vendor.qemu.dev.bootcomplete\" and this does not cause denials.",
+      "range": {
+        "startLine": 2,
+        "startChar": 0,
+        "endLine": 2,
+        "endChar": 7
+      },
+      "revId": "3277ee4bfe42630aaa76516cf1cc8655a40ac67d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
