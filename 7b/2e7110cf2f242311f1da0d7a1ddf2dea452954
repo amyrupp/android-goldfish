@@ -1,0 +1,7 @@
+Code-Review+2: Roman Kiryanov <rkir@google.com>
+Bypass-Presubmit+1: Roman Kiryanov <rkir@google.com>
+Submitted-by: Roman Kiryanov <rkir@google.com>
+Submitted-at: Tue, 02 Feb 2021 03:49:40 +0000
+Reviewed-on: https://android-review.googlesource.com/c/device/generic/goldfish/+/1569183
+Project: device/generic/goldfish
+Branch: refs/heads/master
