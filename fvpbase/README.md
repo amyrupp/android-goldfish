@@ -145,8 +145,10 @@ so it may have more bugs.
 
 As of the time of writing, no released version of QEMU can successfully
 boot the system to GUI due to bugs in its MTE support, so a development
-version with bug fixes must be used. The instructions below check
-out a commit that has been successfully tested.
+version with bug fixes must be used. The instructions below check out a
+commit that has been successfully tested. If you would like to see and
+interact with the GUI, you will additionally need to install the
+`libgtk-3-dev` package (on Ubuntu: `sudo apt install libgtk-3-dev`).
 ```
 git clone https://github.com/qemu/qemu
 cd qemu
