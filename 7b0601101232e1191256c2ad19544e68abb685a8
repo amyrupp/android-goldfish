@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "b3118f62_24acfb80",
+        "filename": "fvpbase/BoardConfig.mk",
+        "patchSetId": 1
+      },
+      "lineNbr": 47,
+      "author": {
+        "id": 1550939
+      },
+      "writtenOn": "2021-02-05T12:15:37Z",
+      "side": 1,
+      "message": "Can you add a comment explaining how you arrived at this number?\n\nAlso, can you add a CL that removes this from ART README.arm_fvp.md and make them one topic with this CL?",
+      "range": {
+        "startLine": 47,
+        "startChar": 38,
+        "endLine": 47,
+        "endChar": 48
+      },
+      "revId": "7b0601101232e1191256c2ad19544e68abb685a8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
