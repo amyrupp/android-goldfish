@@ -73,6 +73,7 @@ QemuSensor::QemuSensor(const char *deviceName, uint32_t width, uint32_t height,
         mCapturedBuffers(nullptr),
         mListener(nullptr) {
     mHostCameraVer = property_get_int32(kHostCameraVerString, 0);
+    mUseMinigbm = mGBM->getMapperVersion() == GraphicBufferMapper::Version::GRALLOC_4;
     ALOGV("QemuSensor created with pixel array %d x %d", width, height);
 }
 
@@ -292,7 +293,7 @@ bool QemuSensor::threadLoop() {
                     captureRGB(b.img, b.width, b.height, b.stride, &timestamp);
                     break;
                 case HAL_PIXEL_FORMAT_RGBA_8888:
-                    if (mHostCameraVer == 1) {
+                    if (mHostCameraVer == 1 && !mUseMinigbm) {
                         captureRGBA(b.width, b.height, b.stride, &timestamp, b.buffer);
                     } else {
                         captureRGBA(b.img, b.width, b.height, b.stride, &timestamp);
@@ -312,7 +313,7 @@ bool QemuSensor::threadLoop() {
                         bAux.height = b.height;
                         bAux.format = HAL_PIXEL_FORMAT_YCbCr_420_888;
                         bAux.stride = b.width;
-                        if (mHostCameraVer == 1) {
+                        if (mHostCameraVer == 1 && !mUseMinigbm) {
                             const uint64_t usage =
                                 GRALLOC_USAGE_HW_CAMERA_READ |
                                 GRALLOC_USAGE_HW_CAMERA_WRITE |
@@ -349,7 +350,7 @@ bool QemuSensor::threadLoop() {
                     }
                     break;
                 case HAL_PIXEL_FORMAT_YCbCr_420_888:
-                    if (mHostCameraVer == 1) {
+                    if (mHostCameraVer == 1 && !mUseMinigbm) {
                         captureYU12(b.width, b.height, b.stride, &timestamp, b.buffer);
                     } else {
                         captureYU12(b.img, b.width, b.height, b.stride, &timestamp);
@@ -532,7 +533,7 @@ void QemuSensor::captureYU12(uint8_t *img, uint32_t width, uint32_t height, uint
          * and asks for the video format from the pixFmt parameter, which is
          * V4L2_PIX_FMT_YUV420 in our implementation.
          */
-        uint32_t pixFmt = V4L2_PIX_FMT_YUV420;
+        uint32_t pixFmt = mUseMinigbm ? V4L2_PIX_FMT_NV12 : V4L2_PIX_FMT_YUV420;
         res = mCameraQemuClient.queryStart(pixFmt, width, height);
         if (res == NO_ERROR) {
             mLastRequestWidth = width;
