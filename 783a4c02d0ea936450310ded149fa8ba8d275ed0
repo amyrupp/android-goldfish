@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "c9482969_d3f9f4c2",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1046320
+      },
+      "writtenOn": "2021-02-08T18:45:34Z",
+      "side": 1,
+      "message": "how about the emu_img_zip and goog_emu_imgs.mk ?",
+      "revId": "783a4c02d0ea936450310ded149fa8ba8d275ed0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
