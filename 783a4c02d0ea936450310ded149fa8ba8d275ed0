@@ -16,6 +16,24 @@
       "message": "how about the emu_img_zip and goog_emu_imgs.mk ?",
       "revId": "783a4c02d0ea936450310ded149fa8ba8d275ed0",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "3f89e850_4d211c2d",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1278660
+      },
+      "writtenOn": "2021-02-08T19:15:31Z",
+      "side": 1,
+      "message": "I will update goog_emu_imgs.mk separately. The kernel is ok, the modules had an issue. We probably want to make modules work together instead of excluding them from the image.",
+      "parentUuid": "c9482969_d3f9f4c2",
+      "revId": "783a4c02d0ea936450310ded149fa8ba8d275ed0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
