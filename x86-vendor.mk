@@ -1,7 +1,4 @@
-TARGET_KERNEL_USE ?= 5.10
-BOARD_VENDOR_RAMDISK_KERNEL_MODULES += \
-    $(wildcard kernel/prebuilts/common-modules/virtual-device/$(TARGET_KERNEL_USE)/x86-64/*.ko)
-KERNEL_FILE := kernel/prebuilts/$(TARGET_KERNEL_USE)/x86_64/kernel-$(TARGET_KERNEL_USE)
+include device/generic/goldfish/x86_64-kernel.mk
 
 PRODUCT_PROPERTY_OVERRIDES += \
        vendor.rild.libpath=/vendor/lib/libgoldfish-ril.so
