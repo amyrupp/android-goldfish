@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "e29b3f6b_9b3b8838",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1278660
+      },
+      "writtenOn": "2021-02-10T18:51:35Z",
+      "side": 1,
+      "message": "There should be a topic to include the system/sepolicy change.",
+      "revId": "f351a76ac41f8feca5c752e31cbc7d39ff404d61",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
