@@ -1,0 +1,165 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "9c3a3120_dd0a6c8a",
+        "filename": "fvpbase/README.md",
+        "patchSetId": 1
+      },
+      "lineNbr": 2,
+      "author": {
+        "id": 1453063
+      },
+      "writtenOn": "2021-02-10T22:49:32Z",
+      "side": 1,
+      "message": "nit: QEMU",
+      "range": {
+        "startLine": 2,
+        "startChar": 34,
+        "endLine": 2,
+        "endChar": 38
+      },
+      "revId": "dbef458cf41c1697ef54483afa745d210d15cd91",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "355bed59_c2fde15e",
+        "filename": "fvpbase/README.md",
+        "patchSetId": 1
+      },
+      "lineNbr": 22,
+      "author": {
+        "id": 1453063
+      },
+      "writtenOn": "2021-02-10T22:49:32Z",
+      "side": 1,
+      "message": "nit: QEMU",
+      "range": {
+        "startLine": 22,
+        "startChar": 4,
+        "endLine": 22,
+        "endChar": 8
+      },
+      "revId": "dbef458cf41c1697ef54483afa745d210d15cd91",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "9dd7f88e_98c59557",
+        "filename": "fvpbase/README.md",
+        "patchSetId": 1
+      },
+      "lineNbr": 32,
+      "author": {
+        "id": 1453063
+      },
+      "writtenOn": "2021-02-10T22:49:32Z",
+      "side": 1,
+      "message": "nit: -j$(nproc) (and elsewhere)",
+      "range": {
+        "startLine": 32,
+        "startChar": 61,
+        "endLine": 32,
+        "endChar": 64
+      },
+      "revId": "dbef458cf41c1697ef54483afa745d210d15cd91",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "c40eb13f_3f72b509",
+        "filename": "fvpbase/README.md",
+        "patchSetId": 1
+      },
+      "lineNbr": 76,
+      "author": {
+        "id": 1453063
+      },
+      "writtenOn": "2021-02-10T22:49:32Z",
+      "side": 1,
+      "message": "nit `$TARGET`",
+      "range": {
+        "startLine": 76,
+        "startChar": 6,
+        "endLine": 76,
+        "endChar": 13
+      },
+      "revId": "dbef458cf41c1697ef54483afa745d210d15cd91",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "797deba5_606b5764",
+        "filename": "fvpbase/README.md",
+        "patchSetId": 1
+      },
+      "lineNbr": 76,
+      "author": {
+        "id": 1453063
+      },
+      "writtenOn": "2021-02-10T22:49:32Z",
+      "side": 1,
+      "message": "nit: `fvp-eng`, `fvp-userdebug`, `fvp_mini-eng` or `fvp_mini-userdebug`.",
+      "range": {
+        "startLine": 76,
+        "startChar": 31,
+        "endLine": 76,
+        "endChar": 89
+      },
+      "revId": "dbef458cf41c1697ef54483afa745d210d15cd91",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "d6fc2bc2_4efa473a",
+        "filename": "fvpbase/README.md",
+        "patchSetId": 1
+      },
+      "lineNbr": 92,
+      "author": {
+        "id": 1453063
+      },
+      "writtenOn": "2021-02-10T22:49:32Z",
+      "side": 1,
+      "message": "nit: QEMU\n\nalso: \"Slowdown from QEMU is roughly 10-20x, where ARM\u0027s FVP is 100-200x.\"",
+      "range": {
+        "startLine": 92,
+        "startChar": 85,
+        "endLine": 92,
+        "endChar": 89
+      },
+      "revId": "dbef458cf41c1697ef54483afa745d210d15cd91",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "85e8b233_45dd351e",
+        "filename": "fvpbase/README.md",
+        "patchSetId": 1
+      },
+      "lineNbr": 138,
+      "author": {
+        "id": 1453063
+      },
+      "writtenOn": "2021-02-10T22:49:32Z",
+      "side": 1,
+      "message": "Can we change this while we\u0027re here? Just add it to the commands above:\n\n```\n...\nninja\nexport QEMU_BIN\u003d$(pwd)/qemu-system-aarch64\n```",
+      "range": {
+        "startLine": 137,
+        "startChar": 0,
+        "endLine": 138,
+        "endChar": 44
+      },
+      "revId": "dbef458cf41c1697ef54483afa745d210d15cd91",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
