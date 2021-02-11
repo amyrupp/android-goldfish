@@ -1,0 +1,147 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "05d71529_8a086663",
+        "filename": "fvpbase/README.md",
+        "patchSetId": 2
+      },
+      "lineNbr": 33,
+      "author": {
+        "id": 1697666
+      },
+      "writtenOn": "2021-02-11T20:03:37Z",
+      "side": 1,
+      "message": "This does not work with the android12-5.10 and it should as this is what folks will use for S (also the .config seems wrong for android-mainline wrt MTE/PAC/BTI)",
+      "range": {
+        "startLine": 33,
+        "startChar": 0,
+        "endLine": 33,
+        "endChar": 12
+      },
+      "revId": "46f72c9ebbd3f274e64e2afe4231e596f30c64aa",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "15d2523e_d7f40ac1",
+        "filename": "fvpbase/README.md",
+        "patchSetId": 2
+      },
+      "lineNbr": 44,
+      "author": {
+        "id": 1697666
+      },
+      "writtenOn": "2021-02-11T20:03:37Z",
+      "side": 1,
+      "message": "this repo within repo is slightly confusing. maybe we should make it clear to the reader that the \"$mkdir platform\" is made from the top level. \n\n(I made the foolish mistake of making a new dir inside the kernel repo...)",
+      "revId": "46f72c9ebbd3f274e64e2afe4231e596f30c64aa",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "b3d37682_d1d9cb36",
+        "filename": "fvpbase/README.md",
+        "patchSetId": 2
+      },
+      "lineNbr": 68,
+      "author": {
+        "id": 1697666
+      },
+      "writtenOn": "2021-02-11T20:03:37Z",
+      "side": 1,
+      "message": "This is not defined at this point and it should be. I suggest you move the \"Where \u0027$TARGET\"...\" above this and set $TARGET to fvp-eng",
+      "range": {
+        "startLine": 68,
+        "startChar": 6,
+        "endLine": 68,
+        "endChar": 13
+      },
+      "revId": "46f72c9ebbd3f274e64e2afe4231e596f30c64aa",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "bf241423_f86e5ea9",
+        "filename": "fvpbase/README.md",
+        "patchSetId": 2
+      },
+      "lineNbr": 70,
+      "author": {
+        "id": 1697666
+      },
+      "writtenOn": "2021-02-11T20:03:37Z",
+      "side": 1,
+      "message": "It would be useful to state why we need to do this as it is fairly confusing for someone that is used to \"lunch \u0026\u0026 m\".",
+      "revId": "46f72c9ebbd3f274e64e2afe4231e596f30c64aa",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "105022df_ef99dbc0",
+        "filename": "fvpbase/README.md",
+        "patchSetId": 2
+      },
+      "lineNbr": 105,
+      "author": {
+        "id": 1697666
+      },
+      "writtenOn": "2021-02-11T20:03:37Z",
+      "side": 1,
+      "message": "I did not manage to get this working yet -- see chat message.",
+      "revId": "46f72c9ebbd3f274e64e2afe4231e596f30c64aa",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "517882d0_8b0d58f3",
+        "filename": "fvpbase/README.md",
+        "patchSetId": 2
+      },
+      "lineNbr": 111,
+      "author": {
+        "id": 1697666
+      },
+      "writtenOn": "2021-02-11T20:03:37Z",
+      "side": 1,
+      "message": "what does this do?",
+      "range": {
+        "startLine": 111,
+        "startChar": 3,
+        "endLine": 111,
+        "endChar": 42
+      },
+      "revId": "46f72c9ebbd3f274e64e2afe4231e596f30c64aa",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "39ea7922_21b6b04a",
+        "filename": "fvpbase/README.md",
+        "patchSetId": 2
+      },
+      "lineNbr": 132,
+      "author": {
+        "id": 1697666
+      },
+      "writtenOn": "2021-02-11T20:03:37Z",
+      "side": 1,
+      "message": "we should document what this magic hash represents",
+      "range": {
+        "startLine": 132,
+        "startChar": 1,
+        "endLine": 132,
+        "endChar": 53
+      },
+      "revId": "46f72c9ebbd3f274e64e2afe4231e596f30c64aa",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
