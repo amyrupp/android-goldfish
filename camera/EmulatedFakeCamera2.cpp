@@ -175,7 +175,7 @@ status_t EmulatedFakeCamera2::connectCamera(hw_device_t** device) {
     mConfigureThread = new ConfigureThread(this);
     mReadoutThread = new ReadoutThread(this);
     mControlThread = new ControlThread(this);
-    mSensor = new Sensor(mSensorWidth, mSensorHeight);
+    mSensor = new Sensor(mSensorWidth, mSensorHeight, mGBM);
     mJpegCompressor = new JpegCompressor(mGBM);
 
     mNextStreamId = 1;

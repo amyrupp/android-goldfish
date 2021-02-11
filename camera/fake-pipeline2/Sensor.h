@@ -78,10 +78,10 @@
 #include "utils/Thread.h"
 #include "utils/Mutex.h"
 #include "utils/Timers.h"
+#include <ui/GraphicBufferMapper.h>
 
 #include "Scene.h"
 #include "Base.h"
-
 namespace android {
 
 class EmulatedFakeCamera2;
@@ -91,7 +91,7 @@ class Sensor: private Thread, public virtual RefBase {
 
     // width: Width of pixel array
     // height: Height of pixel array
-    Sensor(uint32_t width, uint32_t height);
+    Sensor(uint32_t width, uint32_t height, GraphicBufferMapper* gbm);
     ~Sensor();
 
     /*
@@ -230,6 +230,7 @@ class Sensor: private Thread, public virtual RefBase {
 
     nsecs_t mNextCaptureTime;
     Buffers *mNextCapturedBuffers;
+    GraphicBufferMapper*    mGBM;
 
     int mSceneWidth;
     int mSceneHeight;
@@ -239,6 +240,7 @@ class Sensor: private Thread, public virtual RefBase {
     void captureRGBA(uint8_t *img, uint32_t gain, uint32_t width, uint32_t height);
     void captureRGB(uint8_t *img, uint32_t gain, uint32_t width, uint32_t height);
     void captureYU12(uint8_t *img, uint32_t gain, uint32_t width, uint32_t height);
+    void captureNV12(uint8_t *img, uint32_t gain, uint32_t width, uint32_t height);
     void captureDepth(uint8_t *img, uint32_t gain, uint32_t width, uint32_t height);
     void captureDepthCloud(uint8_t *img);
 
