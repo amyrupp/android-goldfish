@@ -24,6 +24,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "af8f5f7d_33fe6795",
+        "filename": "fvpbase/README.md",
+        "patchSetId": 1
+      },
+      "lineNbr": 2,
+      "author": {
+        "id": 1005967
+      },
+      "writtenOn": "2021-02-11T21:02:39Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "9c3a3120_dd0a6c8a",
+      "range": {
+        "startLine": 2,
+        "startChar": 34,
+        "endLine": 2,
+        "endChar": 38
+      },
+      "revId": "dbef458cf41c1697ef54483afa745d210d15cd91",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "355bed59_c2fde15e",
@@ -47,6 +71,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "a2065f5e_5fddece2",
+        "filename": "fvpbase/README.md",
+        "patchSetId": 1
+      },
+      "lineNbr": 22,
+      "author": {
+        "id": 1005967
+      },
+      "writtenOn": "2021-02-11T21:02:39Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "355bed59_c2fde15e",
+      "range": {
+        "startLine": 22,
+        "startChar": 4,
+        "endLine": 22,
+        "endChar": 8
+      },
+      "revId": "dbef458cf41c1697ef54483afa745d210d15cd91",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "9dd7f88e_98c59557",
@@ -60,6 +108,30 @@
       "writtenOn": "2021-02-10T22:49:32Z",
       "side": 1,
       "message": "nit: -j$(nproc) (and elsewhere)",
+      "range": {
+        "startLine": 32,
+        "startChar": 61,
+        "endLine": 32,
+        "endChar": 64
+      },
+      "revId": "dbef458cf41c1697ef54483afa745d210d15cd91",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "5d8eb314_603f79ae",
+        "filename": "fvpbase/README.md",
+        "patchSetId": 1
+      },
+      "lineNbr": 32,
+      "author": {
+        "id": 1005967
+      },
+      "writtenOn": "2021-02-11T21:02:39Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "9dd7f88e_98c59557",
       "range": {
         "startLine": 32,
         "startChar": 61,
@@ -116,6 +188,54 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "f2853e8f_b80b3168",
+        "filename": "fvpbase/README.md",
+        "patchSetId": 1
+      },
+      "lineNbr": 76,
+      "author": {
+        "id": 1005967
+      },
+      "writtenOn": "2021-02-11T21:02:39Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "c40eb13f_3f72b509",
+      "range": {
+        "startLine": 76,
+        "startChar": 6,
+        "endLine": 76,
+        "endChar": 13
+      },
+      "revId": "dbef458cf41c1697ef54483afa745d210d15cd91",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "1ebc63f1_11e3073c",
+        "filename": "fvpbase/README.md",
+        "patchSetId": 1
+      },
+      "lineNbr": 76,
+      "author": {
+        "id": 1005967
+      },
+      "writtenOn": "2021-02-11T21:02:39Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "797deba5_606b5764",
+      "range": {
+        "startLine": 76,
+        "startChar": 31,
+        "endLine": 76,
+        "endChar": 89
+      },
+      "revId": "dbef458cf41c1697ef54483afa745d210d15cd91",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "d6fc2bc2_4efa473a",
@@ -139,6 +259,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "d7710101_ce782dab",
+        "filename": "fvpbase/README.md",
+        "patchSetId": 1
+      },
+      "lineNbr": 92,
+      "author": {
+        "id": 1005967
+      },
+      "writtenOn": "2021-02-11T21:02:39Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "d6fc2bc2_4efa473a",
+      "range": {
+        "startLine": 92,
+        "startChar": 85,
+        "endLine": 92,
+        "endChar": 89
+      },
+      "revId": "dbef458cf41c1697ef54483afa745d210d15cd91",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "85e8b233_45dd351e",
@@ -152,6 +296,30 @@
       "writtenOn": "2021-02-10T22:49:32Z",
       "side": 1,
       "message": "Can we change this while we\u0027re here? Just add it to the commands above:\n\n```\n...\nninja\nexport QEMU_BIN\u003d$(pwd)/qemu-system-aarch64\n```",
+      "range": {
+        "startLine": 137,
+        "startChar": 0,
+        "endLine": 138,
+        "endChar": 44
+      },
+      "revId": "dbef458cf41c1697ef54483afa745d210d15cd91",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "d514258f_990d7f71",
+        "filename": "fvpbase/README.md",
+        "patchSetId": 1
+      },
+      "lineNbr": 138,
+      "author": {
+        "id": 1005967
+      },
+      "writtenOn": "2021-02-11T21:02:39Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "85e8b233_45dd351e",
       "range": {
         "startLine": 137,
         "startChar": 0,
