@@ -160,6 +160,24 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "caf37501_1b0a45f6",
+        "filename": "fvpbase/README.md",
+        "patchSetId": 2
+      },
+      "lineNbr": 105,
+      "author": {
+        "id": 1697666
+      },
+      "writtenOn": "2021-02-15T16:53:48Z",
+      "side": 1,
+      "message": "Maybe we should add a note above that MODEL_BIN should point to something like FVP_Base_RevC-2xAEMv8A/models/Linux64_GCC-6.4/FVP_Base_RevC-2xAEMv8A , Otherwise there are just too many models to choose from...",
+      "parentUuid": "105022df_ef99dbc0",
+      "revId": "46f72c9ebbd3f274e64e2afe4231e596f30c64aa",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "517882d0_8b0d58f3",
         "filename": "fvpbase/README.md",
         "patchSetId": 2
@@ -247,6 +265,29 @@
         "startChar": 1,
         "endLine": 132,
         "endChar": 53
+      },
+      "revId": "46f72c9ebbd3f274e64e2afe4231e596f30c64aa",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "57387e95_f3c48b2d",
+        "filename": "fvpbase/README.md",
+        "patchSetId": 2
+      },
+      "lineNbr": 136,
+      "author": {
+        "id": 1697666
+      },
+      "writtenOn": "2021-02-15T16:53:48Z",
+      "side": 1,
+      "message": "I built on a new machine that did not have ninja (maybe we should add ninja-build as a dependency).\n\nI was also missing libpixman-1-0, libpixman-1-dev",
+      "range": {
+        "startLine": 136,
+        "startChar": 0,
+        "endLine": 136,
+        "endChar": 5
       },
       "revId": "46f72c9ebbd3f274e64e2afe4231e596f30c64aa",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"

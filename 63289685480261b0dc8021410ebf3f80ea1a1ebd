@@ -16,6 +16,47 @@
       "message": "This will need to be changed to build.config.virtual_device.aarch64 once aosp/1585315 lands. (Shortly after that I intend to change the build system to use the prebuilt GKI kernel so the instructions for building the kernel may be removed or made optional.)",
       "revId": "63289685480261b0dc8021410ebf3f80ea1a1ebd",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "a868cdec_9a86fd4c",
+        "filename": "fvpbase/README.md",
+        "patchSetId": 3
+      },
+      "lineNbr": 33,
+      "author": {
+        "id": 1697666
+      },
+      "writtenOn": "2021-02-15T16:53:48Z",
+      "side": 1,
+      "message": "+1. Can we also have a known working build.config + prebuilt kernel for the android12-5.10 branch?",
+      "parentUuid": "695abef2_8432884b",
+      "revId": "63289685480261b0dc8021410ebf3f80ea1a1ebd",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "b5b0a105_735fbe4a",
+        "filename": "fvpbase/README.md",
+        "patchSetId": 3
+      },
+      "lineNbr": 150,
+      "author": {
+        "id": 1697666
+      },
+      "writtenOn": "2021-02-15T16:53:48Z",
+      "side": 1,
+      "message": "This does not bring-up any graphics for me. Is that expected or am I missing something?",
+      "range": {
+        "startLine": 150,
+        "startChar": 0,
+        "endLine": 150,
+        "endChar": 40
+      },
+      "revId": "63289685480261b0dc8021410ebf3f80ea1a1ebd",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
