@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "539ff99c_8fdf5638",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1697666
+      },
+      "writtenOn": "2021-02-18T10:28:34Z",
+      "side": 1,
+      "message": "With this QEMU boots to GUI. ",
+      "revId": "c7dd918f224fa52eb5336c78e58fa318584f6333",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
