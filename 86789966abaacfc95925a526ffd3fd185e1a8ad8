@@ -33,6 +33,23 @@
       "message": "lfy - friendly ping",
       "revId": "86789966abaacfc95925a526ffd3fd185e1a8ad8",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "8daae094_12d3cb9d",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1453063
+      },
+      "writtenOn": "2021-02-18T21:55:29Z",
+      "side": 1,
+      "message": "lfy - friendly ping",
+      "revId": "86789966abaacfc95925a526ffd3fd185e1a8ad8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
