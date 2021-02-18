@@ -24,6 +24,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "4f8b11c8_2369d9fb",
+        "filename": "fvpbase/README.md",
+        "patchSetId": 2
+      },
+      "lineNbr": 33,
+      "author": {
+        "id": 1005967
+      },
+      "writtenOn": "2021-02-18T22:32:25Z",
+      "side": 1,
+      "message": "Ack. Lets figure out the android12 issues separately.",
+      "parentUuid": "05d71529_8a086663",
+      "range": {
+        "startLine": 33,
+        "startChar": 0,
+        "endLine": 33,
+        "endChar": 12
+      },
+      "revId": "46f72c9ebbd3f274e64e2afe4231e596f30c64aa",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "15d2523e_d7f40ac1",
@@ -176,6 +200,24 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "7376b511_b6f5f1c9",
+        "filename": "fvpbase/README.md",
+        "patchSetId": 2
+      },
+      "lineNbr": 105,
+      "author": {
+        "id": 1005967
+      },
+      "writtenOn": "2021-02-18T22:32:25Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "caf37501_1b0a45f6",
+      "revId": "46f72c9ebbd3f274e64e2afe4231e596f30c64aa",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "517882d0_8b0d58f3",
@@ -283,6 +325,30 @@
       "writtenOn": "2021-02-15T16:53:48Z",
       "side": 1,
       "message": "I built on a new machine that did not have ninja (maybe we should add ninja-build as a dependency).\n\nI was also missing libpixman-1-0, libpixman-1-dev",
+      "range": {
+        "startLine": 136,
+        "startChar": 0,
+        "endLine": 136,
+        "endChar": 5
+      },
+      "revId": "46f72c9ebbd3f274e64e2afe4231e596f30c64aa",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "35a7b47c_639a70b8",
+        "filename": "fvpbase/README.md",
+        "patchSetId": 2
+      },
+      "lineNbr": 136,
+      "author": {
+        "id": 1005967
+      },
+      "writtenOn": "2021-02-18T22:32:25Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "57387e95_f3c48b2d",
       "range": {
         "startLine": 136,
         "startChar": 0,

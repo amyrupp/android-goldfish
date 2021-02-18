@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "70ce5640_3d5e5e71",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 5
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1005967
+      },
+      "writtenOn": "2021-02-18T22:32:25Z",
+      "side": 1,
+      "message": "PTAL. Lets land this soon and update for the generic kernel config later.",
+      "revId": "5e14f28fece53813c2a64159493bb2ea015813a5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
