@@ -33,6 +33,41 @@
       "message": "Submitting this now and following up SGTM. The outstanding changes that need to be incorporated in the follow-up are aosp/1585315 and aosp/1576607",
       "revId": "5e14f28fece53813c2a64159493bb2ea015813a5",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "ec445922_fe0f31c4",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 5
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1005967
+      },
+      "writtenOn": "2021-02-19T17:53:07Z",
+      "side": 1,
+      "message": "Need a refresh of owners +2 please!",
+      "revId": "5e14f28fece53813c2a64159493bb2ea015813a5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "bb1c19cc_bba2a387",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 5
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1005967
+      },
+      "writtenOn": "2021-02-19T17:53:07Z",
+      "side": 1,
+      "message": "The libgtk-3-dev note is part of this change.",
+      "parentUuid": "3b670250_9ce857d6",
+      "revId": "5e14f28fece53813c2a64159493bb2ea015813a5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
