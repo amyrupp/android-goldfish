@@ -16,6 +16,23 @@
       "message": "PTAL. Lets land this soon and update for the generic kernel config later.",
       "revId": "5e14f28fece53813c2a64159493bb2ea015813a5",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "3b670250_9ce857d6",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 5
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1697666
+      },
+      "writtenOn": "2021-02-19T09:11:03Z",
+      "side": 1,
+      "message": "Submitting this now and following up SGTM. The outstanding changes that need to be incorporated in the follow-up are aosp/1585315 and aosp/1576607",
+      "revId": "5e14f28fece53813c2a64159493bb2ea015813a5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
