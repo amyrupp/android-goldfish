@@ -48,6 +48,8 @@ BOARD_USERDATAIMAGE_PARTITION_SIZE := 1153433600
 
 BOARD_BOOTIMAGE_PARTITION_SIZE := 33554432
 
+DEVICE_IS_SLOW_EMULATOR := true
+
 # Normally, the bootloader is supposed to concatenate the Android initramfs
 # and the initramfs for the kernel modules and let the kernel combine
 # them. However, the bootloader that we're using with FVP (U-Boot) doesn't
