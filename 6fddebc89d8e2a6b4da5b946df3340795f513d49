@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "563e6a36_17b59fe6",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1121388
+      },
+      "writtenOn": "2021-03-01T23:47:47Z",
+      "side": 1,
+      "message": "It seems like dhcpclient needs sys_modules according to the presubmit failure.\n\"03-01 14:35:50.224  1401  1401 I auditd  : type\u003d1400 audit(0.0:19): avc: denied { sys_module } for comm\u003d\"dhcpclient\" capability\u003d16 scontext\u003du:r:dhcpclient:s0 tcontext\u003du:r:dhcpclient:s0\"",
+      "revId": "6fddebc89d8e2a6b4da5b946df3340795f513d49",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
