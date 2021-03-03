@@ -35,7 +35,7 @@ endif
 
 PRODUCT_COPY_FILES += \
     $(EMULATOR_KERNEL_FILE):kernel-ranchu \
-    device/generic/goldfish/data/etc/advancedFeatures.ini.arm:advancedFeatures.ini \
+    device/generic/goldfish/data/etc/google/64bit/userdebug/arm64/advancedFeatures.ini:advancedFeatures.ini \
 
 EMULATOR_VENDOR_NO_GNSS := true
 
