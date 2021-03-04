@@ -46,6 +46,30 @@
       },
       "revId": "2a774e7e50c30c160cc8ce6401ae7e59a0f1a5cf",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "7c3a4f6b_658027ba",
+        "filename": "init.ranchu.rc",
+        "patchSetId": 3
+      },
+      "lineNbr": 106,
+      "author": {
+        "id": 1278660
+      },
+      "writtenOn": "2021-03-04T18:33:33Z",
+      "side": 1,
+      "message": "How do we know it is called at the right time?",
+      "parentUuid": "d5f662ec_adc7c7a9",
+      "range": {
+        "startLine": 106,
+        "startChar": 12,
+        "endLine": 106,
+        "endChar": 33
+      },
+      "revId": "2a774e7e50c30c160cc8ce6401ae7e59a0f1a5cf",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
