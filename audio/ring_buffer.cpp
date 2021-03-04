@@ -39,7 +39,7 @@ size_t RingBuffer::availableToConsume() const {
 
 size_t RingBuffer::makeRoomForProduce(size_t atLeast) {
     std::unique_lock<std::mutex> lock(mMutex);
-    LOG_ALWAYS_FATAL_IF(atLeast >= mCapacity);
+    LOG_ALWAYS_FATAL_IF(atLeast >= static_cast<size_t>(mCapacity));
 
     const size_t toProduce = mCapacity - mAvailableToConsume;
     const size_t toDrop = (atLeast <= toProduce)
