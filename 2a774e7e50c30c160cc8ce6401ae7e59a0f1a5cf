@@ -70,6 +70,30 @@
       },
       "revId": "2a774e7e50c30c160cc8ce6401ae7e59a0f1a5cf",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "20b5f24e_ceaaf8d0",
+        "filename": "init.ranchu.rc",
+        "patchSetId": 3
+      },
+      "lineNbr": 106,
+      "author": {
+        "id": 1121388
+      },
+      "writtenOn": "2021-03-04T19:14:23Z",
+      "side": 1,
+      "message": "I will change the trigger to \n\"on post-fs-data \u0026\u0026 property:ro.kernel.qemu.wifi\u003d1\" \nLet me verify if Wifi still works fine. In this way, we don\u0027t change the timing.",
+      "parentUuid": "7c3a4f6b_658027ba",
+      "range": {
+        "startLine": 106,
+        "startChar": 12,
+        "endLine": 106,
+        "endChar": 33
+      },
+      "revId": "2a774e7e50c30c160cc8ce6401ae7e59a0f1a5cf",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
