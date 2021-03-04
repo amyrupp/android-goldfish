@@ -22,6 +22,30 @@
       },
       "revId": "2a774e7e50c30c160cc8ce6401ae7e59a0f1a5cf",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "d5f662ec_adc7c7a9",
+        "filename": "init.ranchu.rc",
+        "patchSetId": 3
+      },
+      "lineNbr": 106,
+      "author": {
+        "id": 1121388
+      },
+      "writtenOn": "2021-03-04T04:57:37Z",
+      "side": 1,
+      "message": "I have seen a few similar usage in other *.rc. It is set by property_service in init. https://source.corp.google.com/android/system/core/init/init.cpp;l\u003d814?q\u003d%22StartPropertyService%22\u0026ss\u003dpiper%2FGoogle%2Fandroid:system%2Fcore%2Finit%2F",
+      "parentUuid": "7cefd6d5_7d8a84a7",
+      "range": {
+        "startLine": 106,
+        "startChar": 12,
+        "endLine": 106,
+        "endChar": 33
+      },
+      "revId": "2a774e7e50c30c160cc8ce6401ae7e59a0f1a5cf",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
