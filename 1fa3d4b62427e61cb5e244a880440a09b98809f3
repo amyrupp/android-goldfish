@@ -16,6 +16,24 @@
       "message": "FYI, I will also update the source.properties file. \"Pkg.Dependencies\u003demulator#30.0.4\" to \"30.5.3\" once the VirtioWifi feature flag CL is checked in. So I guess you don\u0027t have to change the Pkg.Dependencies here for virtio-vsock",
       "revId": "1fa3d4b62427e61cb5e244a880440a09b98809f3",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "78b08b7d_adbe18a7",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 5
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1121388
+      },
+      "writtenOn": "2021-03-04T16:25:32Z",
+      "side": 1,
+      "message": "30.5.3 is the version that will be in canary this week.",
+      "parentUuid": "955725b3_eac4e284",
+      "revId": "1fa3d4b62427e61cb5e244a880440a09b98809f3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
