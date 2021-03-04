@@ -16,6 +16,24 @@
       "message": "actually, this selinux violation might be caused by running the ranchu-net too early. \n\"There are untracked SELinux denials on boot:\nThere are untracked SELinux denials on boot:\ngo/how-to-track-an-selinux-denial\n03-03 09:20:44.548   209   209 I auditd  : type\u003d1400 audit(0.0:7): avc: denied { read } for comm\u003d\"Binder:209_2\" name\u003d\"wakeup36\" dev\u003d\"sysfs\" ino\u003d21025 scontext\u003du:r:system_suspend:s0 tcontext\u003du:object_r:sysfs:s0 tclass\u003ddir permissive\u003d0\n03-03 09:20:44.552   209   209 I auditd  : type\u003d1400 audit(0.0:8): avc: denied { read } for comm\u003d\"Binder:209_2\" name\u003d\"wakeup30\" dev\u003d\"sysfs\" ino\u003d17478 scontext\u003du:r:system_suspend:s0 tcontext\u003du:object_r:sysfs_rtc:s0 tclass\u003ddir permissive\u003d0\n03-03 09:20:44.556   209   209 I auditd  : type\u003d1400 audit(0.0:9): avc: denied { read } for comm\u003d\"Binder:209_2\" name\u003d\"wakeup37\" dev\u003d\"sysfs\" ino\u003d21085 scontext\u003du:r:system_suspend:s0 tcontext\u003du:object_r:sysfs:s0 tclass\u003ddir permissive\u003d0\"",
       "revId": "d649ece49e9515d0d680a7d3cedcc7c8d7868cae",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "dd44ffe1_4583ae39",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 4
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1278660
+      },
+      "writtenOn": "2021-03-04T06:30:30Z",
+      "side": 1,
+      "message": "Probably the kernel was updated. go/aog/1616656.",
+      "parentUuid": "a9b989fb_667d6348",
+      "revId": "d649ece49e9515d0d680a7d3cedcc7c8d7868cae",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
