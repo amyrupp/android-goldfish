@@ -16,6 +16,24 @@
       "message": "should we update emulator-info.txt to require the emulator to support this feature?",
       "revId": "79fd68577c66d7a8e845a1f782cf60414c416b20",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "2ab40bef_2e349c46",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 9
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1121388
+      },
+      "writtenOn": "2021-03-06T16:40:17Z",
+      "side": 1,
+      "message": "The current version in emulator-info.txt is already update-to-date.",
+      "parentUuid": "3acee637_236a0dfb",
+      "revId": "79fd68577c66d7a8e845a1f782cf60414c416b20",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
