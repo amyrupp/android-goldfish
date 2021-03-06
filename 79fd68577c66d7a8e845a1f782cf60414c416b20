@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "3acee637_236a0dfb",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 9
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1278660
+      },
+      "writtenOn": "2021-03-06T08:46:08Z",
+      "side": 1,
+      "message": "should we update emulator-info.txt to require the emulator to support this feature?",
+      "revId": "79fd68577c66d7a8e845a1f782cf60414c416b20",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
