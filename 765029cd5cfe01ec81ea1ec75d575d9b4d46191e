@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "88f7a03e_74c8c49e",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 6
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1129273
+      },
+      "writtenOn": "2021-03-10T20:59:15Z",
+      "side": 1,
+      "message": "ToT AOSP cannot boot. Kernel log complains\n[   22.876797] init: Control message: Could not find \u0027android.hardware.graphics.composer@2.1::IComposer/default\u0027 for ctl.interface_start from pid: 170 (/system/bin/hwservicemanager)\n",
+      "revId": "765029cd5cfe01ec81ea1ec75d575d9b4d46191e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
