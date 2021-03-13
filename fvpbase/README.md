@@ -15,6 +15,8 @@ cd android-kernel-mainline
 export FVP_KERNEL_PATH=$(pwd)
 repo init -u https://android.googlesource.com/kernel/manifest -b common-android-mainline
 repo sync
+repo start fvp-patches common
+repo download -c common 1634850 # b/182575271.
 ```
 
 To support graphics on FVP, one additional cherry pick is required. This only
@@ -22,7 +24,6 @@ applies to the ``fvp`` target, and not ``fvp_mini``, and it is also not required
 for QEMU.
 
 ```
-repo start android-mainline common
 repo download -c common 1463463
 ```
 
@@ -30,7 +31,7 @@ Then, build the kernel.
 
 ```
 BUILD_CONFIG=common/build.config.gki.aarch64 build/build.sh -j$(nproc)
-BUILD_CONFIG=common-modules/virtual-device/build.config.fvp build/build.sh -j$(nproc)
+BUILD_CONFIG=common-modules/virtual-device/build.config.virtual_device.aarch64 build/build.sh -j$(nproc)
 ```
 
 ## Building the firmware (ARM Trusted Firmware and U-Boot) (FVP only, not required on QEMU)
@@ -133,11 +134,6 @@ QEMU is generally much faster than FVP, but its support for the
 latest ARM architectural features is relatively new compared to FVP,
 so it may have more bugs.
 
-As of the time of writing, no released version of QEMU can successfully
-boot the system to GUI due to bugs in its MTE support, so a development
-version with bug fixes must be used. The instructions below check out a
-commit that has been successfully tested.
-
 Check [QEMU wiki](https://wiki.qemu.org/Hosts/Linux#Building_QEMU_for_Linux) for
 the list of build dependencies. Common missing packages include `ninja-build`,
 `libpixman-1-dev`, and `libgtk-3-dev` for GUI support.
@@ -145,7 +141,6 @@ the list of build dependencies. Common missing packages include `ninja-build`,
 ```
 git clone https://github.com/qemu/qemu
 cd qemu
-git checkout 9cd69f1a270235b652766f00b94114f48a2d603f
 mkdir build
 cd build
 ../configure --target-list=aarch64-softmmu
