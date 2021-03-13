@@ -1,0 +1,38 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "204d5239_2d12edc9",
+        "filename": "fvpbase/README.md",
+        "patchSetId": 4
+      },
+      "lineNbr": 136,
+      "author": {
+        "id": 1067098
+      },
+      "writtenOn": "2021-03-13T03:39:11Z",
+      "side": 0,
+      "message": "I think this is still the case since as far as I know the uaccess fix hasn\u0027t appeared in a release yet. Once there has been a release we can change the below to `git checkout vX.Y.Z` or whatever.",
+      "revId": "45df7bd04bc3164d5f1a8182d63e5da55d567f84",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "ad6d936a_34d20a0f",
+        "filename": "fvpbase/README.md",
+        "patchSetId": 4
+      },
+      "lineNbr": 148,
+      "author": {
+        "id": 1067098
+      },
+      "writtenOn": "2021-03-13T03:39:11Z",
+      "side": 0,
+      "message": "I would replace this with the hash of whichever commit you\u0027ve tested.",
+      "revId": "45df7bd04bc3164d5f1a8182d63e5da55d567f84",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
