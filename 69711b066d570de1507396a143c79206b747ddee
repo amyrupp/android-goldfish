@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "d2eec361_97c65dc1",
+        "filename": "fvpbase/README.md",
+        "patchSetId": 6
+      },
+      "lineNbr": 19,
+      "author": {
+        "id": 1005967
+      },
+      "writtenOn": "2021-03-15T22:23:47Z",
+      "side": 1,
+      "message": "the bug number is in the cl description, no need to repeat it here (especially not in the paste-able commands)",
+      "revId": "69711b066d570de1507396a143c79206b747ddee",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
