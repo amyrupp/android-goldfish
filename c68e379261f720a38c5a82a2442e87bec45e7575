@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "0fc23e8c_b5216d39",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1067098
+      },
+      "writtenOn": "2021-03-17T03:13:51Z",
+      "side": 1,
+      "message": "Before this can go in:\n- aosp/1640120 will need to land.\n- b/182575271 will need to be fixed somehow.\n\nAnd the result of the above will need to make it into the prebuilts.",
+      "revId": "c68e379261f720a38c5a82a2442e87bec45e7575",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
