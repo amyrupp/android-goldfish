@@ -16,6 +16,24 @@
       "message": "The recommended cherry pick already has a merge conflict.",
       "revId": "9a84fc58dc67ce566b2becab7517fc7e79711f9c",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "25869a39_c61ece5c",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 7
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1453063
+      },
+      "writtenOn": "2021-03-18T17:54:29Z",
+      "side": 1,
+      "message": "Delightful, I\u0027m just going to pin it due to that bug and b/182930667.",
+      "parentUuid": "7dd0944f_d01b9f92",
+      "revId": "9a84fc58dc67ce566b2becab7517fc7e79711f9c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
