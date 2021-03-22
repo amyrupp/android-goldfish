@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "5c708eae_e8ad0298",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1626440
+      },
+      "writtenOn": "2021-03-22T14:28:31Z",
+      "side": 1,
+      "message": "This was made necessary by this change: https://android-review.googlesource.com/c/platform/system/core/+/1641659",
+      "revId": "dbb3fcafeb267cfad6ae5b5ac8bf4da401b48c84",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
