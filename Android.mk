@@ -32,4 +32,6 @@ ifeq ($(QEMU_CUSTOMIZATIONS),true)
 
   subdir_makefiles=$(call first-makefiles-under,$(LOCAL_PATH))
   $(foreach mk,$(subdir_makefiles),$(info including $(mk) ...)$(eval include $(mk)))
+
+  include device/generic/goldfish/tasks/emu_img_zip.mk
 endif
