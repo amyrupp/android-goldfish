@@ -22,6 +22,30 @@
       },
       "revId": "fcc112777098a7c368da7f568105e32fc99ab5d8",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "f6d3fd06_d6c6997e",
+        "filename": "init.ranchu.rc",
+        "patchSetId": 1
+      },
+      "lineNbr": 71,
+      "author": {
+        "id": 1278660
+      },
+      "writtenOn": "2021-04-01T18:22:53Z",
+      "side": 1,
+      "message": "Because it is going to debug and since androidboot will be used by all platforms we don\u0027t want qemu names if we can avoid this.",
+      "parentUuid": "5838be30_713adadd",
+      "range": {
+        "startLine": 71,
+        "startChar": 34,
+        "endLine": 71,
+        "endChar": 54
+      },
+      "revId": "fcc112777098a7c368da7f568105e32fc99ab5d8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
