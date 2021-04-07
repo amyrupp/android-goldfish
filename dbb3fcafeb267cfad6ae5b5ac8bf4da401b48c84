@@ -16,6 +16,23 @@
       "message": "This was made necessary by this change: https://android-review.googlesource.com/c/platform/system/core/+/1641659",
       "revId": "dbb3fcafeb267cfad6ae5b5ac8bf4da401b48c84",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "bb6fd711_4b6e0865",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1609068
+      },
+      "writtenOn": "2021-04-07T07:02:04Z",
+      "side": 1,
+      "message": "Are there any problems with this change?\nI see its submit flow stopped for unknown reasons.",
+      "revId": "dbb3fcafeb267cfad6ae5b5ac8bf4da401b48c84",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
