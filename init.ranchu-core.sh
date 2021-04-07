@@ -2,13 +2,13 @@
 
 #init cannot access ro.kernel.android.bootanim,
 #so do a translation into vendor.qemu space
-bootanim=`getprop ro.kernel.android.bootanim`
-case "$bootanim" in
-    "")
-    ;;
-    *) setprop vendor.qemu.android.bootanim 0
-    ;;
-esac
+#bootanim=`getprop ro.kernel.android.bootanim`
+#case "$bootanim" in
+#    "")
+#    ;;
+#    *) setprop vendor.qemu.android.bootanim 0
+#    ;;
+#esac
 
 # take the wake lock
 allowsuspend=`getprop ro.kernel.qemu.allowsuspend`
