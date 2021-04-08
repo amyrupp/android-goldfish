@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "e7382373_a6b024b8",
+        "filename": "sepolicy/common/genfs_contexts",
+        "patchSetId": 1
+      },
+      "lineNbr": 90,
+      "author": {
+        "id": 1278660
+      },
+      "writtenOn": "2021-04-08T03:42:06Z",
+      "side": 1,
+      "message": "Please put these lines after line 84.",
+      "range": {
+        "startLine": 89,
+        "startChar": 0,
+        "endLine": 90,
+        "endChar": 116
+      },
+      "revId": "038aa11a9bc5db01961ea1bc4717998029633d8a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "9f7a9995_e6799003",
+        "filename": "sepolicy/common/genfs_contexts",
+        "patchSetId": 1
+      },
+      "lineNbr": 105,
+      "author": {
+        "id": 1278660
+      },
+      "writtenOn": "2021-04-08T03:42:06Z",
+      "side": 1,
+      "message": "Please put these lines after line 96.",
+      "range": {
+        "startLine": 104,
+        "startChar": 0,
+        "endLine": 105,
+        "endChar": 72
+      },
+      "revId": "038aa11a9bc5db01961ea1bc4717998029633d8a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
