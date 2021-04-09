@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "e9a2409f_e20c5882",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1121388
+      },
+      "writtenOn": "2021-04-09T20:22:45Z",
+      "side": 1,
+      "message": "I changed the feature flag from WiFi to VirtioWifi. This will change the number of mac80211_hwsim device from 2 to 1 first of all and the order of the device creation is also modified. My guess is that wakeup depends on the number of devices and the order they were created. And given different invocations of the emulator, there could be more or less devices which made this complicated. For now, rkir@ suggested we just \"plug the holes\", essentially for rtc-test1 and rtc-test2, we duplicated the paths. This is definitely too hacky. We need to solve this problem with better generalization. ",
+      "revId": "3b331afa6e8f16dbb5c03a5303bd9defc66ccd15",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
