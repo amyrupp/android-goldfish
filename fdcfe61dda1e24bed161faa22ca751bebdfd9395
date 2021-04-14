@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "98ce76e4_b1ddef31",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 5
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1278660
+      },
+      "writtenOn": "2021-04-14T20:13:30Z",
+      "side": 1,
+      "message": "VirtioWifi uses mac_prefix which we should not be doing.",
+      "revId": "fdcfe61dda1e24bed161faa22ca751bebdfd9395",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
