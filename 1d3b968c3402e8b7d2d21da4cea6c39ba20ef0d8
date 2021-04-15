@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "3859a79c_380556bd",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1046320
+      },
+      "writtenOn": "2021-04-15T21:19:09Z",
+      "side": 1,
+      "message": "tested on M1, it boots and loads gnss modules",
+      "revId": "1d3b968c3402e8b7d2d21da4cea6c39ba20ef0d8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
