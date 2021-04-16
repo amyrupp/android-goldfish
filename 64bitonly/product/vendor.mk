@@ -80,10 +80,11 @@ PRODUCT_PACKAGES += \
     libfeature_support_angle.so
 endif
 
-PRODUCT_PACKAGES += \
-    android.hardware.bluetooth@1.1-service.sim \
-    android.hardware.bluetooth.audio@2.0-impl
-PRODUCT_PROPERTY_OVERRIDES += vendor.bt.rootcanal_test_console=off
+# Enable bluetooth
+ PRODUCT_PACKAGES += \
+    bt_vhci_forwarder \
+    android.hardware.bluetooth@1.1-service.btlinux \
+    android.hardware.bluetooth.audio@2.1-impl
 
 PRODUCT_PACKAGES += \
     android.hardware.health@2.1-service \
@@ -308,3 +309,7 @@ PRODUCT_COPY_FILES += \
 # Windowing settings config files
 PRODUCT_COPY_FILES += \
     device/generic/goldfish/display_settings_freeform.xml:$(TARGET_COPY_OUT_DATA)/system/display_settings_freeform.xml
+
+# Bluetooth se policies
+BOARD_SEPOLICY_DIRS += system/bt/vendor_libs/linux/sepolicy
+

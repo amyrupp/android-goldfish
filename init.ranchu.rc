@@ -3,6 +3,7 @@ on early-fs
 
 on fs
     mount_all /vendor/etc/fstab.ranchu --early
+    start bt_vhci_forwarder
 
 on late-fs
     # Mount RW partitions which need run fsck
@@ -189,6 +190,10 @@ service wpa_supplicant /vendor/bin/hw/wpa_supplicant -Dnl80211 -iwlan0 -c/vendor
     group system wifi inet
     oneshot
     disabled
+
+service bt_vhci_forwarder /vendor/bin/bt_vhci_forwarder -virtio_console_dev=/dev/hvc2
+    user bluetooth
+    group bluetooth
 
 # Enable zram only once per boot. From:
 
