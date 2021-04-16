@@ -1,0 +1,73 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "a676750c_ac2859e5",
+        "filename": "64bitonly/product/vendor.mk",
+        "patchSetId": 1
+      },
+      "lineNbr": 84,
+      "author": {
+        "id": 1278660
+      },
+      "writtenOn": "2021-04-16T22:34:50Z",
+      "side": 1,
+      "message": "Please remove this space",
+      "range": {
+        "startLine": 84,
+        "startChar": 0,
+        "endLine": 84,
+        "endChar": 1
+      },
+      "revId": "5e5861b2bd2fdf9865d702c2d185f8f3a8b24876",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "58c51dab_fc98f06e",
+        "filename": "64bitonly/product/vendor.mk",
+        "patchSetId": 1
+      },
+      "lineNbr": 315,
+      "author": {
+        "id": 1278660
+      },
+      "writtenOn": "2021-04-16T22:34:50Z",
+      "side": 1,
+      "message": "Please move this next to bt\u0027s PRODUCT_PACKAGES",
+      "range": {
+        "startLine": 313,
+        "startChar": 0,
+        "endLine": 315,
+        "endChar": 0
+      },
+      "revId": "5e5861b2bd2fdf9865d702c2d185f8f3a8b24876",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "92a33dc1_9277a02d",
+        "filename": "init.ranchu.rc",
+        "patchSetId": 1
+      },
+      "lineNbr": 6,
+      "author": {
+        "id": 1278660
+      },
+      "writtenOn": "2021-04-16T22:34:50Z",
+      "side": 1,
+      "message": "Please use `class` in the service definition.",
+      "range": {
+        "startLine": 6,
+        "startChar": 4,
+        "endLine": 6,
+        "endChar": 27
+      },
+      "revId": "5e5861b2bd2fdf9865d702c2d185f8f3a8b24876",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
