@@ -190,6 +190,11 @@ service wpa_supplicant /vendor/bin/hw/wpa_supplicant -Dnl80211 -iwlan0 -c/vendor
     oneshot
     disabled
 
+service bt_vhci_forwarder /vendor/bin/bt_vhci_forwarder -virtio_console_dev=/dev/hvc2
+    class main
+    user bluetooth
+    group bluetooth
+
 # Enable zram only once per boot. From:
 
 # We want one opportunity per boot to enable zram, so we
