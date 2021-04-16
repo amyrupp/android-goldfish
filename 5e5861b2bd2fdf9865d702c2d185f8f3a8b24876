@@ -24,6 +24,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "4b9f155d_b5caf242",
+        "filename": "64bitonly/product/vendor.mk",
+        "patchSetId": 1
+      },
+      "lineNbr": 84,
+      "author": {
+        "id": 1125918
+      },
+      "writtenOn": "2021-04-16T23:12:49Z",
+      "side": 1,
+      "message": "Ack",
+      "parentUuid": "a676750c_ac2859e5",
+      "range": {
+        "startLine": 84,
+        "startChar": 0,
+        "endLine": 84,
+        "endChar": 1
+      },
+      "revId": "5e5861b2bd2fdf9865d702c2d185f8f3a8b24876",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "58c51dab_fc98f06e",
@@ -47,6 +71,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "7aa26819_e8642acf",
+        "filename": "64bitonly/product/vendor.mk",
+        "patchSetId": 1
+      },
+      "lineNbr": 315,
+      "author": {
+        "id": 1125918
+      },
+      "writtenOn": "2021-04-16T23:12:49Z",
+      "side": 1,
+      "message": "Ack",
+      "parentUuid": "58c51dab_fc98f06e",
+      "range": {
+        "startLine": 313,
+        "startChar": 0,
+        "endLine": 315,
+        "endChar": 0
+      },
+      "revId": "5e5861b2bd2fdf9865d702c2d185f8f3a8b24876",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "92a33dc1_9277a02d",
@@ -60,6 +108,30 @@
       "writtenOn": "2021-04-16T22:34:50Z",
       "side": 1,
       "message": "Please use `class` in the service definition.",
+      "range": {
+        "startLine": 6,
+        "startChar": 4,
+        "endLine": 6,
+        "endChar": 27
+      },
+      "revId": "5e5861b2bd2fdf9865d702c2d185f8f3a8b24876",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "35372678_b49a5b1e",
+        "filename": "init.ranchu.rc",
+        "patchSetId": 1
+      },
+      "lineNbr": 6,
+      "author": {
+        "id": 1125918
+      },
+      "writtenOn": "2021-04-16T23:12:49Z",
+      "side": 1,
+      "message": "Ack",
+      "parentUuid": "92a33dc1_9277a02d",
       "range": {
         "startLine": 6,
         "startChar": 4,
