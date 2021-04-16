@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "35301c1c_3a0b3d26",
+        "filename": "init.ranchu-net.sh",
+        "patchSetId": 1
+      },
+      "lineNbr": 11,
+      "author": {
+        "id": 1278660
+      },
+      "writtenOn": "2021-04-16T16:38:15Z",
+      "side": 1,
+      "message": "Should this be moved under `if`? Or maybe just remove the `if`?",
+      "range": {
+        "startLine": 11,
+        "startChar": 6,
+        "endLine": 11,
+        "endChar": 13
+      },
+      "revId": "a56cfaa305ebf0cbbcbb016fdfca62e710775d2d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
