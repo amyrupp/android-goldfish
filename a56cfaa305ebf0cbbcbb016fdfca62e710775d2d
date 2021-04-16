@@ -22,6 +22,30 @@
       },
       "revId": "a56cfaa305ebf0cbbcbb016fdfca62e710775d2d",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "91971577_a7f2f7b0",
+        "filename": "init.ranchu-net.sh",
+        "patchSetId": 1
+      },
+      "lineNbr": 11,
+      "author": {
+        "id": 1121388
+      },
+      "writtenOn": "2021-04-16T17:36:29Z",
+      "side": 1,
+      "message": "This should not be under if. Because for API 30,  ` vendor.net.wifi_mac_prefix` is not set from emulator and we still rely on mac80211_hwsim.wifi_mac_prefix.",
+      "parentUuid": "35301c1c_3a0b3d26",
+      "range": {
+        "startLine": 11,
+        "startChar": 6,
+        "endLine": 11,
+        "endChar": 13
+      },
+      "revId": "a56cfaa305ebf0cbbcbb016fdfca62e710775d2d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
