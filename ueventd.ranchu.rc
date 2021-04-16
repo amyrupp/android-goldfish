@@ -12,3 +12,8 @@
 
 # logcat virtconsole
 /dev/hvc1                 0660   system     logd
+
+# bluetooth
+/dev/bluetooth            0660   bluetooth bluetooth
+/dev/vhci                 0660   bluetooth bluetooth
+
