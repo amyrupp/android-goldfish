@@ -1,6 +1,23 @@
 {
   "comments": [
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "3fb393bc_1864c861",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1386891
+      },
+      "writtenOn": "2021-04-19T12:17:19Z",
+      "side": 1,
+      "message": "I was curious if it is supposed to be applied only for 64bitonly?",
+      "revId": "8d7137da9ee190946bfdabe701c75bf9d11c698e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "f1add4e6_3eb79233",
