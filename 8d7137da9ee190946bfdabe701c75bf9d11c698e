@@ -18,6 +18,23 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "d13bce30_6e1ca6f9",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1046320
+      },
+      "writtenOn": "2021-04-19T17:17:24Z",
+      "side": 1,
+      "message": "please do not use hvcx in general\n\nthey are slow and chatty, use virtserialport instead, IMO\n\nyou can find example of how to use that by looking at modem simulator\n",
+      "revId": "8d7137da9ee190946bfdabe701c75bf9d11c698e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "f1add4e6_3eb79233",
