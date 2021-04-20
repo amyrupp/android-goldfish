@@ -67,6 +67,24 @@
       "message": "as far as usb pasthru is concerned, doesn\u0027t this enable us too right away? Now I just need to add btusb.ko, and then wouldn\u0027t we get usb passthru without extra work on host?",
       "revId": "8d7137da9ee190946bfdabe701c75bf9d11c698e",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "8a29f842_88e40426",
+        "filename": "64bitonly/product/vendor.mk",
+        "patchSetId": 2
+      },
+      "lineNbr": 86,
+      "author": {
+        "id": 1125918
+      },
+      "writtenOn": "2021-04-20T23:01:44Z",
+      "side": 1,
+      "message": "I\u0027m not sure, perhaps @rkir or @bohu can answer this for you.",
+      "parentUuid": "f1add4e6_3eb79233",
+      "revId": "8d7137da9ee190946bfdabe701c75bf9d11c698e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
