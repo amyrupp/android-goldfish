@@ -1,0 +1,20 @@
+<!--
+    Note:
+      To find display ports:
+          adb shell dumpsys SurfaceFlinger | grep 'Display.*port='
+      To find usb ports:
+          adb shell dumpsys input | grep 'Location'
+-->
+<ports>
+    <port display="0" input="virtio10/input0" />
+    <port display="1" input="virtio11/input0" />
+    <port display="2" input="virtio12/input0" />
+    <port display="3" input="virtio13/input0" />
+    <port display="4" input="virtio14/input0" />
+    <port display="5" input="virtio15/input0" />
+    <port display="6" input="virtio16/input0" />
+    <port display="7" input="virtio17/input0" />
+    <port display="8" input="virtio18/input0" />
+    <port display="9" input="virtio19/input0" />
+    <port display="10" input="virtio20/input0" />
+</ports>
