@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "ccc5a26d_6e4eaf81",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 4
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1046320
+      },
+      "writtenOn": "2021-04-22T03:54:55Z",
+      "side": 1,
+      "message": "please make sure user build still have blue tooth working properly.",
+      "revId": "7dd35feaa8c29ab29354a31d4b083a3a691834ad",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
