@@ -1,0 +1,56 @@
+<?xml version='1.0' encoding='utf-8' standalone='yes' ?>
+<display-settings>
+<!-- Use physical port number instead of local id -->
+<config identifier="1" />
+
+<!-- Display settings for 1st Home-->
+<display name="port:1"
+  shouldShowSystemDecors="true"
+  shouldShowIme="true" />
+
+<!-- Display settings for 2nd Home -->
+<display name="port:2"
+  shouldShowSystemDecors="true"
+  shouldShowIme="true" />
+
+<!-- Display settings for 3rd Home -->
+<display name="port:3"
+  shouldShowSystemDecors="true"
+  shouldShowIme="true" />
+
+<!-- Display settings for 4th Home -->
+<display name="port:4"
+  shouldShowSystemDecors="true"
+  shouldShowIme="true" />
+
+<!-- Display settings for 5th Home -->
+<display name="port:5"
+  shouldShowSystemDecors="true"
+  shouldShowIme="true" />
+
+<!-- Display settings for 6th Home -->
+<display name="port:6"
+  shouldShowSystemDecors="true"
+  shouldShowIme="true" />
+
+<!-- Display settings for 7th Home -->
+<display name="port:7"
+  shouldShowSystemDecors="true"
+  shouldShowIme="true" />
+
+<!-- Display settings for 8th Home -->
+<display name="port:8"
+  shouldShowSystemDecors="true"
+  shouldShowIme="true" />
+
+<!-- Display settings for 9th Home -->
+<display name="port:9"
+  shouldShowSystemDecors="true"
+  shouldShowIme="true" />
+
+<!-- Display settings for 10th Home -->
+<display name="port:10"
+  shouldShowSystemDecors="true"
+  shouldShowIme="true" />
+
+</display-settings>
