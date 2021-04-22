@@ -16,6 +16,23 @@
       "message": "VirtioWifi uses mac_prefix which we should not be doing.",
       "revId": "fdcfe61dda1e24bed161faa22ca751bebdfd9395",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "748ea51d_20a6ffda",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 5
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1121388
+      },
+      "writtenOn": "2021-04-22T17:34:06Z",
+      "side": 1,
+      "message": "This can go in now since we have addressed the issue with Mac80211HwsimUserspace.",
+      "revId": "fdcfe61dda1e24bed161faa22ca751bebdfd9395",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
