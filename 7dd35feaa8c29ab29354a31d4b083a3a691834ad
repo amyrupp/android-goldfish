@@ -16,6 +16,24 @@
       "message": "please make sure user build still have blue tooth working properly.",
       "revId": "7dd35feaa8c29ab29354a31d4b083a3a691834ad",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "fcec4059_6cd4a96e",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 4
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1125918
+      },
+      "writtenOn": "2021-04-23T16:08:25Z",
+      "side": 1,
+      "message": "We will have to wait for qemu support.",
+      "parentUuid": "ccc5a26d_6e4eaf81",
+      "revId": "7dd35feaa8c29ab29354a31d4b083a3a691834ad",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
