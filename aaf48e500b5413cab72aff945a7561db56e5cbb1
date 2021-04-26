@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "fa766b27_a45f5dec",
+        "filename": "input/virtio_input_multi_touch_7.idc",
+        "patchSetId": 3
+      },
+      "lineNbr": 12,
+      "author": {
+        "id": 1121388
+      },
+      "writtenOn": "2021-04-26T16:54:32Z",
+      "side": 1,
+      "message": "Just curious how is the displayId generated?",
+      "revId": "aaf48e500b5413cab72aff945a7561db56e5cbb1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
