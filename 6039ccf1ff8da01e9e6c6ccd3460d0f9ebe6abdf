@@ -16,6 +16,24 @@
       "message": "Could you please put why it is required?",
       "revId": "6039ccf1ff8da01e9e6c6ccd3460d0f9ebe6abdf",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "e83fddf2_6b3a1812",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1278660
+      },
+      "writtenOn": "2021-04-28T19:52:10Z",
+      "side": 1,
+      "message": "unresolve",
+      "parentUuid": "a908ef34_caa19e7e",
+      "revId": "6039ccf1ff8da01e9e6c6ccd3460d0f9ebe6abdf",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
