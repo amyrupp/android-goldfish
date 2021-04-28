@@ -70,6 +70,24 @@
       "parentUuid": "13979793_aa1ec1b7",
       "revId": "6039ccf1ff8da01e9e6c6ccd3460d0f9ebe6abdf",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "1a72fb3f_a83ecc12",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1046320
+      },
+      "writtenOn": "2021-04-28T21:21:08Z",
+      "side": 1,
+      "message": "that is exactly what I want to do, Roman",
+      "parentUuid": "1131a5fd_68047bce",
+      "revId": "6039ccf1ff8da01e9e6c6ccd3460d0f9ebe6abdf",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
