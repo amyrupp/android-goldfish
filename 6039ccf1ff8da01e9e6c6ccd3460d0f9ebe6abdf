@@ -52,6 +52,24 @@
       "parentUuid": "e83fddf2_6b3a1812",
       "revId": "6039ccf1ff8da01e9e6c6ccd3460d0f9ebe6abdf",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "1131a5fd_68047bce",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1278660
+      },
+      "writtenOn": "2021-04-28T20:57:20Z",
+      "side": 1,
+      "message": "This file affects the version used in presubmit and forces our users to update the emulator if they want to run this system image. Is this what you want?",
+      "parentUuid": "13979793_aa1ec1b7",
+      "revId": "6039ccf1ff8da01e9e6c6ccd3460d0f9ebe6abdf",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
