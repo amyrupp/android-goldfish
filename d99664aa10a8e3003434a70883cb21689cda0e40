@@ -22,6 +22,30 @@
       },
       "revId": "d99664aa10a8e3003434a70883cb21689cda0e40",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "acb76e75_91227642",
+        "filename": "init.ranchu.rc",
+        "patchSetId": 6
+      },
+      "lineNbr": 194,
+      "author": {
+        "id": 1125918
+      },
+      "writtenOn": "2021-05-04T18:57:11Z",
+      "side": 1,
+      "message": "qemu/kvm makes this property available when launched with the proper configuration. See https://www.linux-kvm.org/page/VMchannel_Requirements",
+      "parentUuid": "0e72d63b_b1032bea",
+      "range": {
+        "startLine": 194,
+        "startChar": 12,
+        "endLine": 194,
+        "endChar": 42
+      },
+      "revId": "d99664aa10a8e3003434a70883cb21689cda0e40",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
