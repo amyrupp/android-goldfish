@@ -237,11 +237,10 @@ PRODUCT_PACKAGES += \
 PRODUCT_PACKAGES += \
     android.hardware.contexthub@1.1-service.mock
 
-# for 32, 32+64 guest, default using omx, but can be
-# modified at command line as follows
-# -qemu -append qemu.media.ccodec=<value> can override it; default 0
 PRODUCT_PROPERTY_OVERRIDES += \
-    debug.stagefright.ccodec=0
+    debug.stagefright.c2inputsurface=-1 \
+    debug.c2.use_dmabufheaps=1 \
+
 
 # Enable Incremental on the device via kernel driver
 PRODUCT_PROPERTY_OVERRIDES += ro.incremental.enable=yes
