@@ -16,6 +16,121 @@
       "message": "Added additional check to skip the adb key copying if /data/misc/adb/adb_keys already exists.",
       "revId": "be091c01c43eb344bad3bfbf50fafba15e840c1f",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "0529cf50_6a4f2bd3",
+        "filename": "qemu-adb-keys/qemu-adb-keys.cpp",
+        "patchSetId": 3
+      },
+      "lineNbr": 27,
+      "author": {
+        "id": 1046320
+      },
+      "writtenOn": "2021-05-24T20:31:38Z",
+      "side": 1,
+      "message": "change to 0 ?",
+      "range": {
+        "startLine": 27,
+        "startChar": 15,
+        "endLine": 27,
+        "endChar": 16
+      },
+      "revId": "be091c01c43eb344bad3bfbf50fafba15e840c1f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "296df618_c01203b8",
+        "filename": "qemu-adb-keys/qemu-adb-keys.cpp",
+        "patchSetId": 3
+      },
+      "lineNbr": 31,
+      "author": {
+        "id": 1046320
+      },
+      "writtenOn": "2021-05-24T20:31:38Z",
+      "side": 1,
+      "message": "ALOGD ?",
+      "range": {
+        "startLine": 31,
+        "startChar": 22,
+        "endLine": 31,
+        "endChar": 27
+      },
+      "revId": "be091c01c43eb344bad3bfbf50fafba15e840c1f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "2958c7c9_79859967",
+        "filename": "qemu-adb-keys/qemu-adb-keys.cpp",
+        "patchSetId": 3
+      },
+      "lineNbr": 49,
+      "author": {
+        "id": 1046320
+      },
+      "writtenOn": "2021-05-24T20:31:38Z",
+      "side": 1,
+      "message": "change to ALOGE ?",
+      "range": {
+        "startLine": 49,
+        "startChar": 8,
+        "endLine": 49,
+        "endChar": 10
+      },
+      "revId": "be091c01c43eb344bad3bfbf50fafba15e840c1f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "2b8d8a26_f2ac0f93",
+        "filename": "qemu-adb-keys/qemu-adb-keys.cpp",
+        "patchSetId": 3
+      },
+      "lineNbr": 56,
+      "author": {
+        "id": 1046320
+      },
+      "writtenOn": "2021-05-24T20:31:38Z",
+      "side": 1,
+      "message": "change to ALOGE ?",
+      "range": {
+        "startLine": 56,
+        "startChar": 8,
+        "endLine": 56,
+        "endChar": 10
+      },
+      "revId": "be091c01c43eb344bad3bfbf50fafba15e840c1f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "0b7b1eb8_c7ec940a",
+        "filename": "qemu-adb-keys/qemu-adb-keys.cpp",
+        "patchSetId": 3
+      },
+      "lineNbr": 60,
+      "author": {
+        "id": 1046320
+      },
+      "writtenOn": "2021-05-24T20:31:38Z",
+      "side": 1,
+      "message": "change to ALOGV ?",
+      "range": {
+        "startLine": 60,
+        "startChar": 4,
+        "endLine": 60,
+        "endChar": 6
+      },
+      "revId": "be091c01c43eb344bad3bfbf50fafba15e840c1f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
