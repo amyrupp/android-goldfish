@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "707e1692_a2a423ea",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1128973
+      },
+      "writtenOn": "2021-05-24T20:06:55Z",
+      "side": 1,
+      "message": "Added additional check to skip the adb key copying if /data/misc/adb/adb_keys already exists.",
+      "revId": "be091c01c43eb344bad3bfbf50fafba15e840c1f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
