@@ -22,6 +22,30 @@
       },
       "revId": "da7fa16833defc15544ecf109b6d65cbff08059b",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "81c48e14_91b0c54b",
+        "filename": "qemu-adb-keys/qemu-adb-keys.cpp",
+        "patchSetId": 4
+      },
+      "lineNbr": 55,
+      "author": {
+        "id": 1128973
+      },
+      "writtenOn": "2021-05-25T16:03:47Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "87a32b6a_1d0fdca8",
+      "range": {
+        "startLine": 54,
+        "startChar": 1,
+        "endLine": 55,
+        "endChar": 26
+      },
+      "revId": "da7fa16833defc15544ecf109b6d65cbff08059b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
