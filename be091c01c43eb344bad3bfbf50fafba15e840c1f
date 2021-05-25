@@ -41,6 +41,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "5429dea3_555c9ff3",
+        "filename": "qemu-adb-keys/qemu-adb-keys.cpp",
+        "patchSetId": 3
+      },
+      "lineNbr": 27,
+      "author": {
+        "id": 1128973
+      },
+      "writtenOn": "2021-05-25T15:01:38Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "0529cf50_6a4f2bd3",
+      "range": {
+        "startLine": 27,
+        "startChar": 15,
+        "endLine": 27,
+        "endChar": 16
+      },
+      "revId": "be091c01c43eb344bad3bfbf50fafba15e840c1f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "296df618_c01203b8",
@@ -54,6 +78,30 @@
       "writtenOn": "2021-05-24T20:31:38Z",
       "side": 1,
       "message": "ALOGD ?",
+      "range": {
+        "startLine": 31,
+        "startChar": 22,
+        "endLine": 31,
+        "endChar": 27
+      },
+      "revId": "be091c01c43eb344bad3bfbf50fafba15e840c1f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "773d4a4d_33fd44ef",
+        "filename": "qemu-adb-keys/qemu-adb-keys.cpp",
+        "patchSetId": 3
+      },
+      "lineNbr": 31,
+      "author": {
+        "id": 1128973
+      },
+      "writtenOn": "2021-05-25T15:01:38Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "296df618_c01203b8",
       "range": {
         "startLine": 31,
         "startChar": 22,
@@ -87,6 +135,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "10c08e37_e4e1f400",
+        "filename": "qemu-adb-keys/qemu-adb-keys.cpp",
+        "patchSetId": 3
+      },
+      "lineNbr": 49,
+      "author": {
+        "id": 1128973
+      },
+      "writtenOn": "2021-05-25T15:01:38Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "2958c7c9_79859967",
+      "range": {
+        "startLine": 49,
+        "startChar": 8,
+        "endLine": 49,
+        "endChar": 10
+      },
+      "revId": "be091c01c43eb344bad3bfbf50fafba15e840c1f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "2b8d8a26_f2ac0f93",
@@ -110,6 +182,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "7ea047aa_462dcdcf",
+        "filename": "qemu-adb-keys/qemu-adb-keys.cpp",
+        "patchSetId": 3
+      },
+      "lineNbr": 56,
+      "author": {
+        "id": 1128973
+      },
+      "writtenOn": "2021-05-25T15:01:38Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "2b8d8a26_f2ac0f93",
+      "range": {
+        "startLine": 56,
+        "startChar": 8,
+        "endLine": 56,
+        "endChar": 10
+      },
+      "revId": "be091c01c43eb344bad3bfbf50fafba15e840c1f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "0b7b1eb8_c7ec940a",
@@ -123,6 +219,30 @@
       "writtenOn": "2021-05-24T20:31:38Z",
       "side": 1,
       "message": "change to ALOGV ?",
+      "range": {
+        "startLine": 60,
+        "startChar": 4,
+        "endLine": 60,
+        "endChar": 6
+      },
+      "revId": "be091c01c43eb344bad3bfbf50fafba15e840c1f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "ed9fbb44_42311c69",
+        "filename": "qemu-adb-keys/qemu-adb-keys.cpp",
+        "patchSetId": 3
+      },
+      "lineNbr": 60,
+      "author": {
+        "id": 1128973
+      },
+      "writtenOn": "2021-05-25T15:01:38Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "0b7b1eb8_c7ec940a",
       "range": {
         "startLine": 60,
         "startChar": 4,
