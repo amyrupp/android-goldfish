@@ -22,6 +22,30 @@
       },
       "revId": "147f2b304a080b4b8d9efa7f3a6d78ff2d424684",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "061d5d57_54f10421",
+        "filename": "overlay/frameworks/base/packages/overlays/pixel_2_xl/AndroidOverlay/~Android.bp",
+        "patchSetId": 2
+      },
+      "lineNbr": 31,
+      "author": {
+        "id": 1129273
+      },
+      "writtenOn": "2021-05-26T18:23:32Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "7f5ff985_83f1f5e5",
+      "range": {
+        "startLine": 1,
+        "startChar": 0,
+        "endLine": 31,
+        "endChar": 0
+      },
+      "revId": "147f2b304a080b4b8d9efa7f3a6d78ff2d424684",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
