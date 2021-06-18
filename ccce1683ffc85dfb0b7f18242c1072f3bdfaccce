@@ -18,6 +18,24 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "9d8d88c3_31815d31",
+        "filename": "tasks/emu_img_zip.mk",
+        "patchSetId": 1
+      },
+      "lineNbr": 116,
+      "author": {
+        "id": 1139803
+      },
+      "writtenOn": "2021-06-18T07:39:06Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "ea341152_7686ee9a",
+      "revId": "ccce1683ffc85dfb0b7f18242c1072f3bdfaccce",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "027003b9_785cdfee",
@@ -31,6 +49,30 @@
       "writtenOn": "2021-06-18T05:54:51Z",
       "side": 1,
       "message": "If a user builds emu_img_zip and then emu_kernel_zip, would the kernel zip contain extra files?",
+      "range": {
+        "startLine": 117,
+        "startChar": 90,
+        "endLine": 117,
+        "endChar": 122
+      },
+      "revId": "ccce1683ffc85dfb0b7f18242c1072f3bdfaccce",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "aefcd52d_042051f5",
+        "filename": "tasks/emu_img_zip.mk",
+        "patchSetId": 1
+      },
+      "lineNbr": 117,
+      "author": {
+        "id": 1139803
+      },
+      "writtenOn": "2021-06-18T07:39:06Z",
+      "side": 1,
+      "message": "It\u0027s possible. I\u0027ve used another directory for kernel files now.",
+      "parentUuid": "027003b9_785cdfee",
       "range": {
         "startLine": 117,
         "startChar": 90,
