@@ -19,11 +19,13 @@ PRODUCT_MAKEFILES := \
     $(LOCAL_DIR)/sdk_car_arm.mk \
     $(LOCAL_DIR)/sdk_car_x86.mk \
     $(LOCAL_DIR)/sdk_car_x86_64.mk \
+    $(LOCAL_DIR)/sdk_car_policy_configurable_x86_64.mk \
 
 COMMON_LUNCH_CHOICES := \
     sdk_car_arm-userdebug \
     sdk_car_arm64-userdebug \
     sdk_car_x86-userdebug \
     sdk_car_x86_64-userdebug \
+    sdk_car_policy_configurable_x86_64-userdebug \
 
 EMULATOR_VENDOR_NO_SOUND_TRIGGER := false
