@@ -1,0 +1,38 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "efd9f1c3_b549f495",
+        "filename": "fvp.mk",
+        "patchSetId": 2
+      },
+      "lineNbr": 70,
+      "author": {
+        "id": 1067098
+      },
+      "writtenOn": "2021-07-07T21:55:09Z",
+      "side": 1,
+      "message": "Nit: keep the backslash at the end",
+      "revId": "30ba0ddcfdac737ae4183031477946fed3f02875",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "233ec3dc_ec2ff134",
+        "filename": "fvp.mk",
+        "patchSetId": 2
+      },
+      "lineNbr": 116,
+      "author": {
+        "id": 1067098
+      },
+      "writtenOn": "2021-07-07T21:55:09Z",
+      "side": 1,
+      "message": "Nit: keep the backslash at the end",
+      "revId": "30ba0ddcfdac737ae4183031477946fed3f02875",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
