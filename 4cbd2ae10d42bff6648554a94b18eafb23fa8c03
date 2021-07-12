@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "3546c3c1_3396a11f",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1121388
+      },
+      "writtenOn": "2021-07-12T18:17:47Z",
+      "side": 1,
+      "message": "jisshin@ I am wondering if it would be okay to move the config to car emulator specific mk files? Turning on usb host hardware feature will turn on Ethernet Service by default in Android. This caused some issue with WiFi. See more details in https://buganizer.corp.google.com/issues/193418404",
+      "revId": "4cbd2ae10d42bff6648554a94b18eafb23fa8c03",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
