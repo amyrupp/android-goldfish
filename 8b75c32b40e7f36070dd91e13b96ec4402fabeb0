@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "3a981c76_e0d146fa",
+        "filename": "fvpbase/README.md",
+        "patchSetId": 2
+      },
+      "lineNbr": 30,
+      "author": {
+        "id": 1067098
+      },
+      "writtenOn": "2021-07-20T17:55:13Z",
+      "side": 1,
+      "message": "Should this be kernel/common or just common?",
+      "revId": "8b75c32b40e7f36070dd91e13b96ec4402fabeb0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
