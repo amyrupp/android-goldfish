@@ -16,6 +16,24 @@
       "message": "Should this be kernel/common or just common?",
       "revId": "8b75c32b40e7f36070dd91e13b96ec4402fabeb0",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "c79488bb_a0547db2",
+        "filename": "fvpbase/README.md",
+        "patchSetId": 2
+      },
+      "lineNbr": 30,
+      "author": {
+        "id": 1453063
+      },
+      "writtenOn": "2021-07-20T17:58:03Z",
+      "side": 1,
+      "message": "Repo cherry-pick button on the patchset says kernel/common. I believe both work.",
+      "parentUuid": "3a981c76_e0d146fa",
+      "revId": "8b75c32b40e7f36070dd91e13b96ec4402fabeb0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
