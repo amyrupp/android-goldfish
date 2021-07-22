@@ -35,6 +35,24 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "c9c8ec7f_345c88e1",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1067098
+      },
+      "writtenOn": "2021-07-22T20:45:10Z",
+      "side": 1,
+      "message": "Yes, this looks good as long as you make the repo commands consistent.",
+      "parentUuid": "a8d73d6a_1ba4d3f2",
+      "revId": "8b75c32b40e7f36070dd91e13b96ec4402fabeb0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "3a981c76_e0d146fa",
