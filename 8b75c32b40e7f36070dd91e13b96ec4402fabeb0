@@ -18,6 +18,23 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "1e07de0e_e8232caf",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1005967
+      },
+      "writtenOn": "2021-07-22T20:34:18Z",
+      "side": 1,
+      "message": "Verified works great with qemu.",
+      "revId": "8b75c32b40e7f36070dd91e13b96ec4402fabeb0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "3a981c76_e0d146fa",
@@ -49,6 +66,24 @@
       "side": 1,
       "message": "Repo cherry-pick button on the patchset says kernel/common. I believe both work.",
       "parentUuid": "3a981c76_e0d146fa",
+      "revId": "8b75c32b40e7f36070dd91e13b96ec4402fabeb0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "d1d47864_9a83a321",
+        "filename": "fvpbase/README.md",
+        "patchSetId": 2
+      },
+      "lineNbr": 30,
+      "author": {
+        "id": 1005967
+      },
+      "writtenOn": "2021-07-22T20:34:18Z",
+      "side": 1,
+      "message": "You have \"common\" at line 38, use the same here, or kernel/common down there for consistency.",
+      "parentUuid": "c79488bb_a0547db2",
       "revId": "8b75c32b40e7f36070dd91e13b96ec4402fabeb0",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
