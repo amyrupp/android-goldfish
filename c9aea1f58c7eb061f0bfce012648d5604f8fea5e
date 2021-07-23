@@ -22,6 +22,30 @@
       },
       "revId": "c9aea1f58c7eb061f0bfce012648d5604f8fea5e",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "90f354c0_98442480",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 7,
+      "author": {
+        "id": 1278660
+      },
+      "writtenOn": "2021-07-23T23:47:05Z",
+      "side": 1,
+      "message": "\u003e to keep around the uncal gyro sensor type for apps to use on goldfish\n\nSince it passes CTS, I believe apps can\u0027t complain.",
+      "parentUuid": "7c5a63b8_2eac3409",
+      "range": {
+        "startLine": 7,
+        "startChar": 0,
+        "endLine": 7,
+        "endChar": 36
+      },
+      "revId": "c9aea1f58c7eb061f0bfce012648d5604f8fea5e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
