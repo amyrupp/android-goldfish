@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "7c5a63b8_2eac3409",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 7,
+      "author": {
+        "id": 1094493
+      },
+      "writtenOn": "2021-07-23T23:44:19Z",
+      "side": 1,
+      "message": "Note that you could also inject a small bias which you can \"correct\" with runtime calibration (e.g. uncal-\u003ex +\u003d 0.001f; uncal-\u003ex_bias \u003d -0.001f; in parseQemuSensorEvent()), in case there is a reason to keep around the uncal gyro sensor type for apps to use on goldfish.",
+      "range": {
+        "startLine": 7,
+        "startChar": 0,
+        "endLine": 7,
+        "endChar": 36
+      },
+      "revId": "c9aea1f58c7eb061f0bfce012648d5604f8fea5e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
