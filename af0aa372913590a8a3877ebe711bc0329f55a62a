@@ -16,6 +16,23 @@
       "message": "This is a cherry-pick CL as bug 19307895 comment #6 that Roman mentiones that we can also apply on AOSP if it could.\n\nPTAL～",
       "revId": "af0aa372913590a8a3877ebe711bc0329f55a62a",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "1b3c5e0a_b78125ff",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1315793
+      },
+      "writtenOn": "2021-07-27T15:30:39Z",
+      "side": 1,
+      "message": "Forgot that in AOSP is still use the legacy way to show IME on the target display by using \"shouldShowIme\" boolean config rather than using \"imePolicy\" integer config.\n\nPlease hold until I update the new patchset for display_settings.xml. ",
+      "revId": "af0aa372913590a8a3877ebe711bc0329f55a62a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
