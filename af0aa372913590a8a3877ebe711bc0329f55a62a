@@ -33,6 +33,24 @@
       "message": "Forgot that in AOSP is still use the legacy way to show IME on the target display by using \"shouldShowIme\" boolean config rather than using \"imePolicy\" integer config.\n\nPlease hold until I update the new patchset for display_settings.xml. ",
       "revId": "af0aa372913590a8a3877ebe711bc0329f55a62a",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "9d1f6f07_efa694ad",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1315793
+      },
+      "writtenOn": "2021-07-28T12:17:09Z",
+      "side": 1,
+      "message": "OK. \n\nNow updated the patchset to modify display_settings.xml by using the legacy way with \"shouldShowIme\" boolean config (because the new approach in patchset #1 requires the next version of the platform release). \n\nThis can ensure the AOSP emulator built by the current released AOSP source tree can read the display configratuion correctly without any problem.",
+      "parentUuid": "1b3c5e0a_b78125ff",
+      "revId": "af0aa372913590a8a3877ebe711bc0329f55a62a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
