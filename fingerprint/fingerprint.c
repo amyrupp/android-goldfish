@@ -42,6 +42,14 @@
 
 #include <poll.h>
 
+// #define DEBUG_FINGER_PRINT 1
+
+#ifdef DEBUG_FINGER_PRINT
+#define DDD(fmt,...) ALOGD("function: %s line: %d: " fmt, __func__, __LINE__, ##__VA_ARGS__);
+#else
+#define DDD(fmt,...) ((void)0)
+#endif
+
 #define FINGERPRINT_LISTEN_SERVICE_NAME "fingerprintlisten"
 #define FINGERPRINT_FILENAME "emufp.bin"
 #define AUTHENTICATOR_ID_FILENAME "emuauthid.bin"
@@ -156,9 +164,9 @@ static FILE* openForWrite(const char* filename) {
     return fp;
 }
 
-static void saveAuthenticatorId(const char* filename, uint64_t authenid) {
+static void saveAuthenticatorId(qemu_fingerprint_device_t* qdev, int idx, uint64_t authenid) {
     ALOGD("----------------> %s ----------------->", __FUNCTION__);
-    FILE* fp = openForWrite(filename);
+    FILE* fp = openForWrite(qdev->listener.authid_filename);
     if (!fp) {
         ALOGE("Failed to open emulator storage file to save authenticator id");
         return;
@@ -166,6 +174,12 @@ static void saveAuthenticatorId(const char* filename, uint64_t authenid) {
 
     rewind(fp);
 
+    if (fseek(fp, (idx) * sizeof(uint64_t), SEEK_SET) < 0) {
+        ALOGE("Failed while seeking for authenticator id %d in emulator storage",
+              idx);
+        fclose(fp);
+        return;
+    }
     int na = fwrite(&authenid, sizeof(authenid), 1, fp);
     if (na != 1) {
         ALOGE("Failed while writing authenticator id in emulator storage");
@@ -176,18 +190,40 @@ static void saveAuthenticatorId(const char* filename, uint64_t authenid) {
     fclose(fp);
 }
 
-static void loadAuthenticatorId(const char* authid_filename, uint64_t* pauthenid) {
+
+static void loadAuthenticatorId(qemu_fingerprint_device_t* qdev, const int fid, uint64_t* pauthenid) {
     ALOGD("----------------> %s ----------------->", __FUNCTION__);
-    FILE* fp = fopen(authid_filename, "r");
+    int idx = 0;
+    bool found = false;
+    for (; idx < MAX_NUM_FINGERS; idx++) {
+        if (qdev->listener.fingerid[idx] == fid) {
+            found = true;
+            break;
+        }
+    }
+
+    if (!found) {
+        *pauthenid = 0;
+        return;
+    }
+
+    FILE* fp = fopen(qdev->listener.authid_filename, "r");
     if (fp == NULL) {
         ALOGE("Could not load authenticator id from storage at %s; "
               "it has not yet been created.",
-              authid_filename);
+              qdev->listener.authid_filename);
         perror("Failed to open/create file");
         return;
     }
 
     rewind(fp);
+
+    if (fseek(fp, (idx) * sizeof(uint64_t), SEEK_SET) < 0) {
+        ALOGE("Failed while seeking for authenticator id %d in emulator storage",
+              idx);
+        fclose(fp);
+        return;
+    }
 
     int na = fread(pauthenid, sizeof(*pauthenid), 1, fp);
     if (na != 1)
@@ -264,17 +300,7 @@ static int fingerprint_set_active_group(struct fingerprint_device *device, uint3
             "%s/%s", path, FINGERPRINT_FILENAME);
     snprintf(qdev->listener.authid_filename, sizeof(qdev->listener.authid_filename),
             "%s/%s", path, AUTHENTICATOR_ID_FILENAME);
-    uint64_t authenticator_id = 0;
     loadFingerprints(&qdev->listener);
-    loadAuthenticatorId(qdev->listener.authid_filename, &authenticator_id);
-    if (authenticator_id == 0) {
-        // firs time, create an authenticator id
-        authenticator_id = get_64bit_rand();
-        // save it to disk
-        saveAuthenticatorId(qdev->listener.authid_filename, authenticator_id);
-    }
-
-    qdev->authenticator_id = authenticator_id;
     pthread_mutex_unlock(&qdev->lock);
 
     return 0;
@@ -293,6 +319,7 @@ static int fingerprint_authenticate(struct fingerprint_device *device,
 
     pthread_mutex_lock(&qdev->lock);
     qdev->op_id = operation_id;
+    DDD("here operation_id is 0x%" PRIx64, operation_id);
     qdev->listener.state = STATE_SCAN;
     pthread_mutex_unlock(&qdev->lock);
 
@@ -372,6 +399,8 @@ static uint64_t fingerprint_pre_enroll(struct fingerprint_device *device) {
 
     pthread_mutex_lock(&qdev->lock);
     qdev->challenge = challenge;
+    qdev->authenticator_id = get_64bit_rand();
+    DDD("enroll challenge is 0x%" PRIx64, challenge);
     pthread_mutex_unlock(&qdev->lock);
 
     return challenge;
@@ -529,6 +558,7 @@ static int fingerprint_remove(struct fingerprint_device *device,
         qdev->listener.secureid[idx] = 0;
         qdev->listener.fingerid[idx] = 0;
         saveFingerprint(&qdev->listener, idx);
+        saveAuthenticatorId(qdev, idx, 0);
 
         qdev->listener.state = STATE_IDLE;
         pthread_mutex_unlock(&qdev->lock);
@@ -579,6 +609,8 @@ static void send_scan_notice(qemu_fingerprint_device_t* qdev, int fid) {
     acqu_msg.type = FINGERPRINT_ACQUIRED;
     acqu_msg.data.acquired.acquired_info = FINGERPRINT_ACQUIRED_GOOD;
 
+    uint64_t authenticator_id=0;
+    loadAuthenticatorId(qdev, fid, &authenticator_id);
     // authenticated message
     fingerprint_msg_t auth_msg = {0, {0}};
     auth_msg.type = FINGERPRINT_AUTHENTICATED;
@@ -588,13 +620,16 @@ static void send_scan_notice(qemu_fingerprint_device_t* qdev, int fid) {
     auth_msg.data.authenticated.hat.authenticator_type =
             htobe32(HW_AUTH_FINGERPRINT);
     auth_msg.data.authenticated.hat.challenge = qdev->op_id;
-    auth_msg.data.authenticated.hat.authenticator_id = qdev->authenticator_id;
+    auth_msg.data.authenticated.hat.authenticator_id = authenticator_id;
     auth_msg.data.authenticated.hat.user_id = qdev->secure_user_id;
     struct timespec ts;
     clock_gettime(CLOCK_MONOTONIC, &ts);
     auth_msg.data.authenticated.hat.timestamp =
             htobe64((uint64_t)ts.tv_sec * 1000 + ts.tv_nsec / 1000000);
 
+    DDD("auth hat challenge is %" PRId64, auth_msg.data.authenticated.hat.challenge);
+    DDD("auth hat authenticator id is %" PRId64, auth_msg.data.authenticated.hat.authenticator_id);
+    DDD("auth hat user id is %" PRId64, auth_msg.data.authenticated.hat.user_id);
     //  pthread_mutex_lock(&qdev->lock);
     qdev->device.notify(&acqu_msg);
     qdev->device.notify(&auth_msg);
@@ -637,6 +672,7 @@ static void send_enroll_notice(qemu_fingerprint_device_t* qdev, int fid) {
         qdev->listener.secureid[idx] = qdev->secure_user_id;
         qdev->listener.fingerid[idx] = fid;
         saveFingerprint(&qdev->listener, idx);
+        saveAuthenticatorId(qdev, idx, qdev->authenticator_id);
         qdev->listener.state = STATE_IDLE;
     }
     pthread_mutex_unlock(&qdev->lock);
