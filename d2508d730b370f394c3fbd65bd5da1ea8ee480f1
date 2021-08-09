@@ -16,6 +16,46 @@
       "message": "Thanks a lot, Kevin!\n\nI have updated the impl. and the test still passes :-D",
       "revId": "d2508d730b370f394c3fbd65bd5da1ea8ee480f1",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "aeefefc9_ae925f66",
+        "filename": "fingerprint/fingerprint.c",
+        "patchSetId": 3
+      },
+      "lineNbr": 275,
+      "author": {
+        "id": 1157913
+      },
+      "writtenOn": "2021-08-09T22:46:11Z",
+      "side": 1,
+      "message": "this should be removed, since authenticator_id can be 0 if there are no enrollments.\n\ntheoretically, we should perform a check like:\n\nboolean authenticatorIdIsZero \u003d authenticator_id \u003d\u003d 0\nboolean noneEnrolled \u003d ...\nassert(authenticatorIdIsZero \u003d\u003d noneEnrolled)",
+      "range": {
+        "startLine": 270,
+        "startChar": 4,
+        "endLine": 275,
+        "endChar": 5
+      },
+      "revId": "d2508d730b370f394c3fbd65bd5da1ea8ee480f1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "07900b30_37a7be62",
+        "filename": "fingerprint/fingerprint.c",
+        "patchSetId": 3
+      },
+      "lineNbr": 528,
+      "author": {
+        "id": 1157913
+      },
+      "writtenOn": "2021-08-09T22:46:11Z",
+      "side": 1,
+      "message": "if there are no enrollments left, we should set the authenticatorId to 0",
+      "revId": "d2508d730b370f394c3fbd65bd5da1ea8ee480f1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
