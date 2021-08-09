@@ -1,0 +1,90 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "d4620b67_26f083e0",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1157913
+      },
+      "writtenOn": "2021-08-09T19:27:02Z",
+      "side": 1,
+      "message": "almost - just a few comments below, feel free to ping me on hangouts if needed",
+      "revId": "214f14d2e8e04072b26c2853d775df99f24f8d74",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "fcf1824e_33b10c49",
+        "filename": "fingerprint/fingerprint.c",
+        "patchSetId": 2
+      },
+      "lineNbr": 167,
+      "author": {
+        "id": 1157913
+      },
+      "writtenOn": "2021-08-09T19:27:02Z",
+      "side": 1,
+      "message": "IIUC, you\u0027re saving an authenticatorId for each fingerprint \"slot\", is that right? If so, it\u0027s unnecessary - there is only ever one authenticatorId; authenticatorId is associated to the current \"set\" of enrollments. e.g.\n\n1) enroll first finger  --\u003e authenticatorId \u003d rand.getNext()\n2) enroll second finger --\u003e authenticatorId \u003d rand.getNext()",
+      "range": {
+        "startLine": 167,
+        "startChar": 69,
+        "endLine": 167,
+        "endChar": 72
+      },
+      "revId": "214f14d2e8e04072b26c2853d775df99f24f8d74",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "e5448352_450906c6",
+        "filename": "fingerprint/fingerprint.c",
+        "patchSetId": 2
+      },
+      "lineNbr": 194,
+      "author": {
+        "id": 1157913
+      },
+      "writtenOn": "2021-08-09T19:27:02Z",
+      "side": 1,
+      "message": "nit: line wrap",
+      "range": {
+        "startLine": 194,
+        "startChar": 101,
+        "endLine": 194,
+        "endChar": 102
+      },
+      "revId": "214f14d2e8e04072b26c2853d775df99f24f8d74",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "715b309f_01d40efe",
+        "filename": "fingerprint/fingerprint.c",
+        "patchSetId": 2
+      },
+      "lineNbr": 402,
+      "author": {
+        "id": 1157913
+      },
+      "writtenOn": "2021-08-09T19:27:02Z",
+      "side": 1,
+      "message": "pre_enroll is only responsible for generating the random challenge. the authenticatorId should only be updated if enrollment actually completes (around line 674 on the right side of this diff)\n\nalso, don\u0027t confuse \"finish enrolling\" with fingerprint_post_enroll(), which invalidates the challenge generated here",
+      "range": {
+        "startLine": 402,
+        "startChar": 4,
+        "endLine": 402,
+        "endChar": 46
+      },
+      "revId": "214f14d2e8e04072b26c2853d775df99f24f8d74",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
