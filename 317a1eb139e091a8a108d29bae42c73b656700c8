@@ -26,6 +26,30 @@
     {
       "unresolved": false,
       "key": {
+        "uuid": "d8e37ec3_8d591910",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 5
+      },
+      "lineNbr": 14,
+      "author": {
+        "id": 1125918
+      },
+      "writtenOn": "2021-08-09T15:33:51Z",
+      "side": 1,
+      "message": "That would be the /dev/vhci device.",
+      "parentUuid": "ba71fd69_b9916e86",
+      "range": {
+        "startLine": 14,
+        "startChar": 1,
+        "endLine": 14,
+        "endChar": 59
+      },
+      "revId": "317a1eb139e091a8a108d29bae42c73b656700c8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
         "uuid": "87b143ca_002ea811",
         "filename": "/PATCHSET_LEVEL",
         "patchSetId": 5
