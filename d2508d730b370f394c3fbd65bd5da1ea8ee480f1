@@ -41,6 +41,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "172abbdb_afac98ae",
+        "filename": "fingerprint/fingerprint.c",
+        "patchSetId": 3
+      },
+      "lineNbr": 275,
+      "author": {
+        "id": 1046320
+      },
+      "writtenOn": "2021-08-09T23:19:37Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "aeefefc9_ae925f66",
+      "range": {
+        "startLine": 270,
+        "startChar": 4,
+        "endLine": 275,
+        "endChar": 5
+      },
+      "revId": "d2508d730b370f394c3fbd65bd5da1ea8ee480f1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "07900b30_37a7be62",
@@ -54,6 +78,24 @@
       "writtenOn": "2021-08-09T22:46:11Z",
       "side": 1,
       "message": "if there are no enrollments left, we should set the authenticatorId to 0",
+      "revId": "d2508d730b370f394c3fbd65bd5da1ea8ee480f1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "fed1d774_9bed546f",
+        "filename": "fingerprint/fingerprint.c",
+        "patchSetId": 3
+      },
+      "lineNbr": 528,
+      "author": {
+        "id": 1046320
+      },
+      "writtenOn": "2021-08-09T23:19:37Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "07900b30_37a7be62",
       "revId": "d2508d730b370f394c3fbd65bd5da1ea8ee480f1",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
