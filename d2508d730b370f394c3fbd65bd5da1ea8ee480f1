@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "aa283cc5_0edeab31",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1046320
+      },
+      "writtenOn": "2021-08-09T22:31:39Z",
+      "side": 1,
+      "message": "Thanks a lot, Kevin!\n\nI have updated the impl. and the test still passes :-D",
+      "revId": "d2508d730b370f394c3fbd65bd5da1ea8ee480f1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}

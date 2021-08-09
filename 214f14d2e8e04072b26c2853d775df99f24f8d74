@@ -41,6 +41,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "fcd21416_716789c8",
+        "filename": "fingerprint/fingerprint.c",
+        "patchSetId": 2
+      },
+      "lineNbr": 167,
+      "author": {
+        "id": 1046320
+      },
+      "writtenOn": "2021-08-09T22:31:39Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "fcf1824e_33b10c49",
+      "range": {
+        "startLine": 167,
+        "startChar": 69,
+        "endLine": 167,
+        "endChar": 72
+      },
+      "revId": "214f14d2e8e04072b26c2853d775df99f24f8d74",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "e5448352_450906c6",
@@ -64,6 +88,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "89236e29_424cfbb2",
+        "filename": "fingerprint/fingerprint.c",
+        "patchSetId": 2
+      },
+      "lineNbr": 194,
+      "author": {
+        "id": 1046320
+      },
+      "writtenOn": "2021-08-09T22:31:39Z",
+      "side": 1,
+      "message": "Ack",
+      "parentUuid": "e5448352_450906c6",
+      "range": {
+        "startLine": 194,
+        "startChar": 101,
+        "endLine": 194,
+        "endChar": 102
+      },
+      "revId": "214f14d2e8e04072b26c2853d775df99f24f8d74",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "715b309f_01d40efe",
@@ -77,6 +125,30 @@
       "writtenOn": "2021-08-09T19:27:02Z",
       "side": 1,
       "message": "pre_enroll is only responsible for generating the random challenge. the authenticatorId should only be updated if enrollment actually completes (around line 674 on the right side of this diff)\n\nalso, don\u0027t confuse \"finish enrolling\" with fingerprint_post_enroll(), which invalidates the challenge generated here",
+      "range": {
+        "startLine": 402,
+        "startChar": 4,
+        "endLine": 402,
+        "endChar": 46
+      },
+      "revId": "214f14d2e8e04072b26c2853d775df99f24f8d74",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "de7ba6aa_7d97d914",
+        "filename": "fingerprint/fingerprint.c",
+        "patchSetId": 2
+      },
+      "lineNbr": 402,
+      "author": {
+        "id": 1046320
+      },
+      "writtenOn": "2021-08-09T22:31:39Z",
+      "side": 1,
+      "message": "Ack",
+      "parentUuid": "715b309f_01d40efe",
       "range": {
         "startLine": 402,
         "startChar": 4,
