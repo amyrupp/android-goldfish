@@ -16,6 +16,23 @@
       "message": "This bumps the required emulator version, the builds contain the updated required features:\n\n```\n$ unzip sdk-repo-linux-system-images-P25341761.zip\n$ cat x86_64/advancedFeatures.ini\nBluetoothEmulation \u003d on\n```",
       "revId": "b19409d50d716648a74338c2d7e4f1920d8e14e3",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "34c6a821_fd2955fa",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1278660
+      },
+      "writtenOn": "2021-08-16T18:16:13Z",
+      "side": 1,
+      "message": "You want to update emulator-info.txt to include your emulator build requirement.",
+      "revId": "b19409d50d716648a74338c2d7e4f1920d8e14e3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
