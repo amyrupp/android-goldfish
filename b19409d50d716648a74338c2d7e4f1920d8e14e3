@@ -33,6 +33,24 @@
       "message": "You want to update emulator-info.txt to include your emulator build requirement.",
       "revId": "b19409d50d716648a74338c2d7e4f1920d8e14e3",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "466bc06a_176d3c20",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1278660
+      },
+      "writtenOn": "2021-08-16T18:18:08Z",
+      "side": 1,
+      "message": "Ah, it is updated.",
+      "parentUuid": "34c6a821_fd2955fa",
+      "revId": "b19409d50d716648a74338c2d7e4f1920d8e14e3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
