@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "9b024944_bec08795",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1125918
+      },
+      "writtenOn": "2021-08-16T18:13:58Z",
+      "side": 1,
+      "message": "This bumps the required emulator version, the builds contain the updated required features:\n\n```\n$ unzip sdk-repo-linux-system-images-P25341761.zip\n$ cat x86_64/advancedFeatures.ini\nBluetoothEmulation \u003d on\n```",
+      "revId": "b19409d50d716648a74338c2d7e4f1920d8e14e3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
