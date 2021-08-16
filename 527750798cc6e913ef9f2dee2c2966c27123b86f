@@ -22,6 +22,30 @@
       },
       "revId": "527750798cc6e913ef9f2dee2c2966c27123b86f",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "d8a7d6fb_779cf252",
+        "filename": "emulator-info.txt",
+        "patchSetId": 2
+      },
+      "lineNbr": 2,
+      "author": {
+        "id": 1125918
+      },
+      "writtenOn": "2021-08-16T22:17:46Z",
+      "side": 1,
+      "message": "Ack",
+      "parentUuid": "feadf430_d7928774",
+      "range": {
+        "startLine": 2,
+        "startChar": 25,
+        "endLine": 2,
+        "endChar": 32
+      },
+      "revId": "527750798cc6e913ef9f2dee2c2966c27123b86f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
