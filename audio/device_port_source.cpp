@@ -33,7 +33,7 @@
 namespace android {
 namespace hardware {
 namespace audio {
-namespace V6_0 {
+namespace V7_0 {
 namespace implementation {
 
 namespace {
@@ -44,15 +44,15 @@ struct TinyalsaSource : public DevicePortSource {
     TinyalsaSource(unsigned pcmCard, unsigned pcmDevice,
                    const AudioConfig &cfg, uint64_t &frames)
             : mStartNs(systemTime(SYSTEM_TIME_MONOTONIC))
-            , mSampleRateHz(cfg.sampleRateHz)
-            , mFrameSize(util::countChannels(cfg.channelMask) * sizeof(int16_t))
+            , mSampleRateHz(cfg.base.sampleRateHz)
+            , mFrameSize(util::countChannels(cfg.base.channelMask) * sizeof(int16_t))
             , mReadSizeFrames(cfg.frameCount)
             , mFrames(frames)
             , mRingBuffer(mFrameSize * cfg.frameCount * 3)
             , mMixer(pcmCard)
             , mPcm(talsa::pcmOpen(pcmCard, pcmDevice,
-                                  util::countChannels(cfg.channelMask),
-                                  cfg.sampleRateHz,
+                                  util::countChannels(cfg.base.channelMask),
+                                  cfg.base.sampleRateHz,
                                   cfg.frameCount,
                                   false /* isOut */)) {
         mProduceThread = std::thread(&TinyalsaSource::producerThread, this);
@@ -218,8 +218,8 @@ template <class G> struct GeneratedSource : public DevicePortSource {
             : mWriteBuffer(writerBufferSizeHint / sizeof(int16_t))
             , mFrames(frames)
             , mStartNs(systemTime(SYSTEM_TIME_MONOTONIC))
-            , mSampleRateHz(cfg.sampleRateHz)
-            , mNChannels(util::countChannels(cfg.channelMask))
+            , mSampleRateHz(cfg.base.sampleRateHz)
+            , mNChannels(util::countChannels(cfg.base.channelMask))
             , mGenerator(std::move(generator)) {}
 
     Result getCapturePosition(uint64_t &frames, uint64_t &time) override {
@@ -398,37 +398,35 @@ std::unique_ptr<DevicePortSource>
 DevicePortSource::create(size_t writerBufferSizeHint,
                          const DeviceAddress &address,
                          const AudioConfig &cfg,
-                         const hidl_bitfield<AudioOutputFlag> &flags,
+                         const hidl_vec<AudioInOutFlag> &flags,
                          uint64_t &frames) {
     (void)flags;
 
-    if (cfg.format != AudioFormat::PCM_16_BIT) {
-        ALOGE("%s:%d Only PCM_16_BIT is supported", __func__, __LINE__);
+    if (cfg.base.format != "AUDIO_FORMAT_PCM_16_BIT") {
+        ALOGE("%s:%d Only AUDIO_FORMAT_PCM_16_BIT is supported", __func__, __LINE__);
         return FAILURE(nullptr);
     }
 
-    switch (address.device) {
-    case AudioDevice::IN_BUILTIN_MIC:
+    if (address.deviceType == "AUDIO_DEVICE_IN_BUILTIN_MIC") {
         return TinyalsaSource::create(talsa::kPcmCard, talsa::kPcmDevice,
                                       cfg, writerBufferSizeHint, frames);
-
-    case AudioDevice::IN_TELEPHONY_RX:
+    } else if (address.deviceType == "AUDIO_DEVICE_IN_TELEPHONY_RX") {
         return createGeneratedSource(cfg, writerBufferSizeHint, frames,
-                                     BusySignalGenerator(cfg.sampleRateHz));
-
-    case AudioDevice::IN_FM_TUNER:
+                                     BusySignalGenerator(cfg.base.sampleRateHz));
+    } else if (address.deviceType == "AUDIO_DEVICE_IN_FM_TUNER") {
         return createGeneratedSource(
             cfg, writerBufferSizeHint, frames,
-            RepeatGenerator(generateSinePattern(cfg.sampleRateHz, 440.0, 1.0)));
-
-    default:
-        ALOGE("%s:%d unsupported device: %x", __func__, __LINE__, address.device);
-        return FAILURE(nullptr);
+            RepeatGenerator(generateSinePattern(cfg.base.sampleRateHz, 440.0, 1.0)));
+    } else {
+        ALOGW("%s:%d unsupported device: %s", __func__, __LINE__, address.deviceType.c_str());
+        return createGeneratedSource(
+            cfg, writerBufferSizeHint, frames,
+            RepeatGenerator(generateSinePattern(cfg.base.sampleRateHz, 220.0, 1.0)));
     }
 }
 
 }  // namespace implementation
-}  // namespace V6_0
+}  // namespace V7_0
 }  // namespace audio
 }  // namespace hardware
 }  // namespace android

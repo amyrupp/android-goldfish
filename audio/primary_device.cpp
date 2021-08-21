@@ -25,7 +25,7 @@
 namespace android {
 namespace hardware {
 namespace audio {
-namespace V6_0 {
+namespace V7_0 {
 namespace implementation {
 
 constexpr size_t kInBufferDurationMs = 15;
@@ -78,73 +78,61 @@ Return<void> PrimaryDevice::getMasterMute(getMasterMute_cb _hidl_cb) {
 
 Return<void> PrimaryDevice::getInputBufferSize(const AudioConfig& config,
                                                getInputBufferSize_cb _hidl_cb) {
-    AudioConfig suggestedConfig;
-    if (util::checkAudioConfig(false, kInBufferDurationMs, config, suggestedConfig)) {
-        const size_t sz =
-            suggestedConfig.frameCount
-            * util::countChannels(suggestedConfig.channelMask)
-            * util::getBytesPerSample(suggestedConfig.format);
+    const AudioConfig suggestedConfig =
+        util::checkAudioConfig(kInBufferDurationMs, config);
 
-        _hidl_cb(Result::OK, sz);
-    } else {
-        ALOGE("PrimaryDevice::%s:%d failed", __func__, __LINE__);
-        _hidl_cb(FAILURE(Result::INVALID_ARGUMENTS), 0);
-    }
+    const size_t sz =
+        suggestedConfig.frameCount
+        * util::countChannels(suggestedConfig.base.channelMask)
+        * util::getBytesPerSample(suggestedConfig.base.format);
 
+    _hidl_cb(Result::OK, sz);
     return Void();
 }
 
 Return<void> PrimaryDevice::openOutputStream(int32_t ioHandle,
                                              const DeviceAddress& device,
                                              const AudioConfig& config,
-                                             hidl_bitfield<AudioOutputFlag> flags,
+                                             const hidl_vec<AudioInOutFlag>& flags,
                                              const SourceMetadata& sourceMetadata,
                                              openOutputStream_cb _hidl_cb) {
-    AudioConfig suggestedConfig;
-    if (util::checkAudioConfig(true, kOutBufferDurationMs, config, suggestedConfig)) {
-        auto stream = std::make_unique<StreamOut>(
-            this, ioHandle, device, suggestedConfig, flags, sourceMetadata);
+    const AudioConfig suggestedConfig =
+        util::checkAudioConfig(kOutBufferDurationMs, config);
 
-        stream->setMasterVolume(mMasterMute ? 0.0f : mMasterVolume);
+    auto stream = std::make_unique<StreamOut>(
+        this, ioHandle, device, suggestedConfig, flags, sourceMetadata);
 
-        {
-            std::lock_guard<std::mutex> guard(mMutex);
-            LOG_ALWAYS_FATAL_IF(!mOutputStreams.insert(stream.get()).second);
-        }
+    stream->setMasterVolume(mMasterMute ? 0.0f : mMasterVolume);
 
-        _hidl_cb(Result::OK, stream.release(), config);
-    } else {
-        ALOGE("PrimaryDevice::%s:%d failed", __func__, __LINE__);
-        _hidl_cb(FAILURE(Result::INVALID_ARGUMENTS), nullptr, suggestedConfig);
+    {
+        std::lock_guard<std::mutex> guard(mMutex);
+        LOG_ALWAYS_FATAL_IF(!mOutputStreams.insert(stream.get()).second);
     }
 
+    _hidl_cb(Result::OK, stream.release(), config);
     return Void();
 }
 
 Return<void> PrimaryDevice::openInputStream(int32_t ioHandle,
                                             const DeviceAddress& device,
                                             const AudioConfig& config,
-                                            hidl_bitfield<AudioInputFlag> flags,
+                                            const hidl_vec<AudioInOutFlag>& flags,
                                             const SinkMetadata& sinkMetadata,
                                             openInputStream_cb _hidl_cb) {
-    AudioConfig suggestedConfig;
-    if (util::checkAudioConfig(false, kInBufferDurationMs, config, suggestedConfig)) {
-        auto stream = std::make_unique<StreamIn>(
-            this, ioHandle, device, suggestedConfig, flags, sinkMetadata);
+    const AudioConfig suggestedConfig =
+        util::checkAudioConfig(kInBufferDurationMs, config);
 
-        stream->setMicMute(mMicMute);
+    auto stream = std::make_unique<StreamIn>(
+        this, ioHandle, device, suggestedConfig, flags, sinkMetadata);
 
-        {
-            std::lock_guard<std::mutex> guard(mMutex);
-            LOG_ALWAYS_FATAL_IF(!mInputStreams.insert(stream.get()).second);
-        }
+    stream->setMicMute(mMicMute);
 
-        _hidl_cb(Result::OK, stream.release(), config);
-    } else {
-        ALOGE("PrimaryDevice::%s:%d failed", __func__, __LINE__);
-        _hidl_cb(FAILURE(Result::INVALID_ARGUMENTS), nullptr, suggestedConfig);
+    {
+        std::lock_guard<std::mutex> guard(mMutex);
+        LOG_ALWAYS_FATAL_IF(!mInputStreams.insert(stream.get()).second);
     }
 
+    _hidl_cb(Result::OK, stream.release(), config);
     return Void();
 }
 
@@ -385,7 +373,7 @@ void PrimaryDevice::updateInputStreamMicMute(bool micMute) const {
 }
 
 }  // namespace implementation
-}  // namespace V6_0
+}  // namespace V7_0
 }  // namespace audio
 }  // namespace hardware
 }  // namespace android

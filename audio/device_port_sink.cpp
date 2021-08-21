@@ -29,7 +29,7 @@
 namespace android {
 namespace hardware {
 namespace audio {
-namespace V6_0 {
+namespace V7_0 {
 namespace implementation {
 
 namespace {
@@ -41,15 +41,15 @@ struct TinyalsaSink : public DevicePortSink {
                  const AudioConfig &cfg,
                  uint64_t &frames)
             : mStartNs(systemTime(SYSTEM_TIME_MONOTONIC))
-            , mSampleRateHz(cfg.sampleRateHz)
-            , mFrameSize(util::countChannels(cfg.channelMask) * sizeof(int16_t))
+            , mSampleRateHz(cfg.base.sampleRateHz)
+            , mFrameSize(util::countChannels(cfg.base.channelMask) * sizeof(int16_t))
             , mWriteSizeFrames(cfg.frameCount)
             , mFrames(frames)
             , mRingBuffer(mFrameSize * cfg.frameCount * 3)
             , mMixer(pcmCard)
             , mPcm(talsa::pcmOpen(pcmCard, pcmDevice,
-                                  util::countChannels(cfg.channelMask),
-                                  cfg.sampleRateHz,
+                                  util::countChannels(cfg.base.channelMask),
+                                  cfg.base.sampleRateHz,
                                   cfg.frameCount,
                                   true /* isOut */)) {
         mConsumeThread = std::thread(&TinyalsaSink::consumeThread, this);
@@ -212,8 +212,8 @@ private:
 struct NullSink : public DevicePortSink {
     NullSink(const AudioConfig &cfg, uint64_t &frames)
             : mFrames(frames)
-            , mSampleRateHz(cfg.sampleRateHz)
-            , mNChannels(util::countChannels(cfg.channelMask))
+            , mSampleRateHz(cfg.base.sampleRateHz)
+            , mNChannels(util::countChannels(cfg.base.channelMask))
             , mTimestamp(systemTime(SYSTEM_TIME_MONOTONIC)) {}
 
     Result getPresentationPosition(uint64_t &frames, TimeSpec &ts) override {
@@ -276,38 +276,33 @@ std::unique_ptr<DevicePortSink>
 DevicePortSink::create(size_t readerBufferSizeHint,
                        const DeviceAddress &address,
                        const AudioConfig &cfg,
-                       const hidl_bitfield<AudioOutputFlag> &flags,
+                       const hidl_vec<AudioInOutFlag> &flags,
                        uint64_t &frames) {
     (void)flags;
 
-    if (cfg.format != AudioFormat::PCM_16_BIT) {
-        ALOGE("%s:%d Only PCM_16_BIT is supported", __func__, __LINE__);
+    if (cfg.base.format != "AUDIO_FORMAT_PCM_16_BIT") {
+        ALOGE("%s:%d Only AUDIO_FORMAT_PCM_16_BIT is supported", __func__, __LINE__);
         return FAILURE(nullptr);
     }
 
-    switch (address.device) {
-    case AudioDevice::OUT_SPEAKER:
-        {
-            auto sinkptr = TinyalsaSink::create(talsa::kPcmCard, talsa::kPcmDevice, cfg, readerBufferSizeHint, frames);
-            if (sinkptr == nullptr) {
-                ALOGW("%s:%d failed to create alsa sink; created nullsink instead.", __func__, __LINE__);
-                return NullSink::create(cfg, readerBufferSizeHint, frames);
-            } else {
-                return sinkptr;
-            }
+    if (address.deviceType == "AUDIO_DEVICE_OUT_SPEAKER") {
+        auto sinkptr = TinyalsaSink::create(talsa::kPcmCard, talsa::kPcmDevice, cfg, readerBufferSizeHint, frames);
+        if (sinkptr == nullptr) {
+            ALOGW("%s:%d failed to create alsa sink; created nullsink instead.", __func__, __LINE__);
+            return NullSink::create(cfg, readerBufferSizeHint, frames);
+        } else {
+            return sinkptr;
         }
-
-    case AudioDevice::OUT_TELEPHONY_TX:
+    } else if (address.deviceType == "AUDIO_DEVICE_OUT_TELEPHONY_TX") {
         return NullSink::create(cfg, readerBufferSizeHint, frames);
-
-    default:
-        ALOGW("%s:%d unsupported device: %x created nullsink", __func__, __LINE__, address.device);
+    } else {
+        ALOGW("%s:%d unsupported device: %s", __func__, __LINE__, address.deviceType.c_str());
         return NullSink::create(cfg, readerBufferSizeHint, frames);
     }
 }
 
 }  // namespace implementation
-}  // namespace V6_0
+}  // namespace V7_0
 }  // namespace audio
 }  // namespace hardware
 }  // namespace android

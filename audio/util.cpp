@@ -26,17 +26,17 @@
 namespace android {
 namespace hardware {
 namespace audio {
-namespace V6_0 {
+namespace V7_0 {
 namespace implementation {
 namespace util {
 
 namespace {
 
-const std::array<uint32_t, 8> kSupportedRatesHz = {
+/*const std::array<uint32_t, 8> kSupportedRatesHz = {
     8000, 11025, 16000, 22050, 24000, 32000, 44100, 48000
-};
+};*/
 
-const std::array<hidl_bitfield<AudioChannelMask>, 4> kSupportedInChannelMask = {
+/*const std::array<hidl_bitfield<AudioChannelMask>, 4> kSupportedInChannelMask = {
     AudioChannelMask::IN_LEFT | 0,
     AudioChannelMask::IN_RIGHT | 0,
     AudioChannelMask::IN_FRONT | 0,
@@ -52,9 +52,9 @@ const std::array<hidl_bitfield<AudioChannelMask>, 4> kSupportedOutChannelMask = 
 
 const std::array<AudioFormat, 1> kSupportedAudioFormats = {
     AudioFormat::PCM_16_BIT,
-};
+};*/
 
-bool checkSampleRateHz(uint32_t value, uint32_t &suggest) {
+/*bool checkSampleRateHz(uint32_t value, uint32_t &suggest) {
     for (const uint32_t supported : kSupportedRatesHz) {
         if (value <= supported) {
             suggest = supported;
@@ -64,7 +64,7 @@ bool checkSampleRateHz(uint32_t value, uint32_t &suggest) {
 
     suggest = kSupportedRatesHz.back();
     return FAILURE(false);
-}
+}*/
 
 size_t align(size_t v, size_t a) {
     return (v + a - 1) / a * a;
@@ -97,56 +97,36 @@ MicrophoneInfo getMicrophoneInfo() {
     return mic;
 }
 
-size_t countChannels(hidl_bitfield<AudioChannelMask> mask) {
-    return popcount(mask);
+size_t countChannels(const AudioChannelMask &mask) {
+    if (mask == "AUDIO_CHANNEL_OUT_MONO") {
+        return 1;
+    } else if (mask == "AUDIO_CHANNEL_OUT_STEREO") {
+        return 2;
+    } else if (mask == "AUDIO_CHANNEL_IN_MONO") {
+        return 1;
+    } else if (mask == "AUDIO_CHANNEL_IN_STEREO") {
+        return 2;
+    } else {
+        ALOGE("util::%s:%d unknown mask, '%s'", __func__, __LINE__, mask.c_str());
+        return 0;
+    }
 }
 
-size_t getBytesPerSample(AudioFormat format) {
-    return audio_bytes_per_sample(static_cast<audio_format_t>(format));
+size_t getBytesPerSample(const AudioFormat &format) {
+    if (format == "AUDIO_FORMAT_PCM_16_BIT") {
+        return 2;
+    } else {
+        ALOGE("util::%s:%d unknown format, '%s'", __func__, __LINE__, format.c_str());
+        return 0;
+    }
+//    return audio_bytes_per_sample(static_cast<audio_format_t>(format));
 }
 
-bool checkAudioConfig(bool isOut,
-                      size_t duration_ms,
-                      const AudioConfig &cfg,
-                      AudioConfig &suggested) {
-    bool valid = checkSampleRateHz(cfg.sampleRateHz, suggested.sampleRateHz);
-
-    if (isOut) {
-        if (std::find(kSupportedOutChannelMask.begin(),
-                      kSupportedOutChannelMask.end(),
-                      cfg.channelMask) == kSupportedOutChannelMask.end()) {
-            suggested.channelMask = AudioChannelMask::OUT_STEREO | 0;
-            valid = FAILURE(false);
-        } else {
-            suggested.channelMask = cfg.channelMask;
-        }
-    } else {
-        if (std::find(kSupportedInChannelMask.begin(),
-                      kSupportedInChannelMask.end(),
-                      cfg.channelMask) == kSupportedInChannelMask.end()) {
-            suggested.channelMask = AudioChannelMask::IN_STEREO | 0;
-            valid = FAILURE(false);
-        } else {
-            suggested.channelMask = cfg.channelMask;
-        }
+AudioConfig checkAudioConfig(size_t duration_ms, AudioConfig cfg) {
+    if (cfg.frameCount == 0) {
+        cfg.frameCount = getBufferSizeFrames(duration_ms, cfg.base.sampleRateHz);
     }
-
-    if (std::find(kSupportedAudioFormats.begin(),
-                  kSupportedAudioFormats.end(),
-                  cfg.format) == kSupportedAudioFormats.end()) {
-        suggested.format = AudioFormat::PCM_16_BIT;
-        valid = FAILURE(false);
-    } else {
-        suggested.format = cfg.format;
-    }
-
-    suggested.offloadInfo = cfg.offloadInfo;    // don't care
-
-    suggested.frameCount = (cfg.frameCount == 0)
-        ? getBufferSizeFrames(duration_ms, suggested.sampleRateHz)
-        : cfg.frameCount;
-
-    return valid;
+    return cfg;
 }
 
 TimeSpec nsecs2TimeSpec(nsecs_t ns) {
@@ -163,7 +143,7 @@ void setThreadPriority(int prio) {
 
 }  // namespace util
 }  // namespace implementation
-}  // namespace V6_0
+}  // namespace V7_0
 }  // namespace audio
 }  // namespace hardware
 }  // namespace android
