@@ -26,17 +26,17 @@
 namespace android {
 namespace hardware {
 namespace audio {
-namespace V6_0 {
+namespace V7_0 {
 namespace implementation {
 namespace util {
 
 namespace {
 
-const std::array<uint32_t, 8> kSupportedRatesHz = {
+/*const std::array<uint32_t, 8> kSupportedRatesHz = {
     8000, 11025, 16000, 22050, 24000, 32000, 44100, 48000
-};
+};*/
 
-const std::array<hidl_bitfield<AudioChannelMask>, 4> kSupportedInChannelMask = {
+/*const std::array<hidl_bitfield<AudioChannelMask>, 4> kSupportedInChannelMask = {
     AudioChannelMask::IN_LEFT | 0,
     AudioChannelMask::IN_RIGHT | 0,
     AudioChannelMask::IN_FRONT | 0,
@@ -52,9 +52,9 @@ const std::array<hidl_bitfield<AudioChannelMask>, 4> kSupportedOutChannelMask = 
 
 const std::array<AudioFormat, 1> kSupportedAudioFormats = {
     AudioFormat::PCM_16_BIT,
-};
+};*/
 
-bool checkSampleRateHz(uint32_t value, uint32_t &suggest) {
+/*bool checkSampleRateHz(uint32_t value, uint32_t &suggest) {
     for (const uint32_t supported : kSupportedRatesHz) {
         if (value <= supported) {
             suggest = supported;
@@ -64,16 +64,16 @@ bool checkSampleRateHz(uint32_t value, uint32_t &suggest) {
 
     suggest = kSupportedRatesHz.back();
     return FAILURE(false);
-}
+}*/
 
-size_t align(size_t v, size_t a) {
+/*size_t align(size_t v, size_t a) {
     return (v + a - 1) / a * a;
-}
+}*/
 
-size_t getBufferSizeFrames(size_t duration_ms, uint32_t sample_rate) {
+/*size_t getBufferSizeFrames(size_t duration_ms, uint32_t sample_rate) {
     // AudioFlinger requires the buffer to be aligned by 16 frames
     return align(sample_rate * duration_ms / 1000, 16);
-}
+}*/
 
 }  // namespace
 
@@ -97,19 +97,27 @@ MicrophoneInfo getMicrophoneInfo() {
     return mic;
 }
 
-size_t countChannels(hidl_bitfield<AudioChannelMask> mask) {
-    return popcount(mask);
+size_t countChannels(const hidl_string &mask) {
+    return mask.size(); // TODO
 }
 
-size_t getBytesPerSample(AudioFormat format) {
-    return audio_bytes_per_sample(static_cast<audio_format_t>(format));
+size_t getBytesPerSample(const AudioFormat &format) {
+    return format.size();
+//    return audio_bytes_per_sample(static_cast<audio_format_t>(format));
 }
 
 bool checkAudioConfig(bool isOut,
                       size_t duration_ms,
                       const AudioConfig &cfg,
                       AudioConfig &suggested) {
-    bool valid = checkSampleRateHz(cfg.sampleRateHz, suggested.sampleRateHz);
+    (void)isOut;
+    (void)duration_ms;
+    suggested = cfg;
+    return true;
+#if 0
+    TODO
+
+    bool valid = checkSampleRateHz(cfg.base.sampleRateHz, suggested.base.sampleRateHz);
 
     if (isOut) {
         if (std::find(kSupportedOutChannelMask.begin(),
@@ -147,6 +155,7 @@ bool checkAudioConfig(bool isOut,
         : cfg.frameCount;
 
     return valid;
+#endif
 }
 
 TimeSpec nsecs2TimeSpec(nsecs_t ns) {
@@ -163,7 +172,7 @@ void setThreadPriority(int prio) {
 
 }  // namespace util
 }  // namespace implementation
-}  // namespace V6_0
+}  // namespace V7_0
 }  // namespace audio
 }  // namespace hardware
 }  // namespace android

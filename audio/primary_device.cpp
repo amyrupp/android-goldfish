@@ -25,7 +25,7 @@
 namespace android {
 namespace hardware {
 namespace audio {
-namespace V6_0 {
+namespace V7_0 {
 namespace implementation {
 
 constexpr size_t kInBufferDurationMs = 15;
@@ -82,8 +82,8 @@ Return<void> PrimaryDevice::getInputBufferSize(const AudioConfig& config,
     if (util::checkAudioConfig(false, kInBufferDurationMs, config, suggestedConfig)) {
         const size_t sz =
             suggestedConfig.frameCount
-            * util::countChannels(suggestedConfig.channelMask)
-            * util::getBytesPerSample(suggestedConfig.format);
+            * util::countChannels(suggestedConfig.base.channelMask)
+            * util::getBytesPerSample(suggestedConfig.base.format);
 
         _hidl_cb(Result::OK, sz);
     } else {
@@ -97,7 +97,7 @@ Return<void> PrimaryDevice::getInputBufferSize(const AudioConfig& config,
 Return<void> PrimaryDevice::openOutputStream(int32_t ioHandle,
                                              const DeviceAddress& device,
                                              const AudioConfig& config,
-                                             hidl_bitfield<AudioOutputFlag> flags,
+                                             const hidl_vec<AudioInOutFlag>& flags,
                                              const SourceMetadata& sourceMetadata,
                                              openOutputStream_cb _hidl_cb) {
     AudioConfig suggestedConfig;
@@ -124,7 +124,7 @@ Return<void> PrimaryDevice::openOutputStream(int32_t ioHandle,
 Return<void> PrimaryDevice::openInputStream(int32_t ioHandle,
                                             const DeviceAddress& device,
                                             const AudioConfig& config,
-                                            hidl_bitfield<AudioInputFlag> flags,
+                                            const hidl_vec<AudioInOutFlag>& flags,
                                             const SinkMetadata& sinkMetadata,
                                             openInputStream_cb _hidl_cb) {
     AudioConfig suggestedConfig;
@@ -385,7 +385,7 @@ void PrimaryDevice::updateInputStreamMicMute(bool micMute) const {
 }
 
 }  // namespace implementation
-}  // namespace V6_0
+}  // namespace V7_0
 }  // namespace audio
 }  // namespace hardware
 }  // namespace android
