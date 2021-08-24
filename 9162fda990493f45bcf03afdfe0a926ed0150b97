@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "c0fcd91e_204f8d1c",
+        "filename": "audio/primary_device.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 119,
+      "author": {
+        "id": 1042638
+      },
+      "writtenOn": "2021-08-24T23:55:46Z",
+      "side": 1,
+      "message": "Is it intentional to use separate \u0027if\u0027 statements instead of combining into one?",
+      "range": {
+        "startLine": 107,
+        "startChar": 4,
+        "endLine": 119,
+        "endChar": 0
+      },
+      "revId": "9162fda990493f45bcf03afdfe0a926ed0150b97",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "ea2af799_1b3ff749",
+        "filename": "audio/primary_device.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 158,
+      "author": {
+        "id": 1042638
+      },
+      "writtenOn": "2021-08-24T23:55:46Z",
+      "side": 1,
+      "message": "Same here.",
+      "range": {
+        "startLine": 146,
+        "startChar": 0,
+        "endLine": 158,
+        "endChar": 0
+      },
+      "revId": "9162fda990493f45bcf03afdfe0a926ed0150b97",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
