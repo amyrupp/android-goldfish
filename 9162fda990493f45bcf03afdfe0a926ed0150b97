@@ -24,6 +24,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "c44984c9_be6af65b",
+        "filename": "audio/primary_device.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 119,
+      "author": {
+        "id": 1278660
+      },
+      "writtenOn": "2021-08-24T23:58:24Z",
+      "side": 1,
+      "message": "The `FAILURE` macro logs where it was called, so it is easier to debug.",
+      "parentUuid": "c0fcd91e_204f8d1c",
+      "range": {
+        "startLine": 107,
+        "startChar": 4,
+        "endLine": 119,
+        "endChar": 0
+      },
+      "revId": "9162fda990493f45bcf03afdfe0a926ed0150b97",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "ea2af799_1b3ff749",
@@ -37,6 +61,30 @@
       "writtenOn": "2021-08-24T23:55:46Z",
       "side": 1,
       "message": "Same here.",
+      "range": {
+        "startLine": 146,
+        "startChar": 0,
+        "endLine": 158,
+        "endChar": 0
+      },
+      "revId": "9162fda990493f45bcf03afdfe0a926ed0150b97",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "95651352_ef2fd2a1",
+        "filename": "audio/primary_device.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 158,
+      "author": {
+        "id": 1278660
+      },
+      "writtenOn": "2021-08-24T23:58:24Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "ea2af799_1b3ff749",
       "range": {
         "startLine": 146,
         "startChar": 0,
