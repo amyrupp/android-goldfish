@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "0cb06740_5fba8ae1",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1278660
+      },
+      "writtenOn": "2021-08-26T22:11:36Z",
+      "side": 1,
+      "message": "Maybe this should be fixed on the automotive side?",
+      "revId": "e44dcf03d9cda68d39576d67a5dacf02eae2b4c0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
