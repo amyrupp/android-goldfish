@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "ca656104_4e5cf53f",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1512908
+      },
+      "writtenOn": "2021-08-26T22:37:44Z",
+      "side": 1,
+      "message": "Do you mind if I finish running the test first? Would like to figure out if this solutions does not break other things too.",
+      "revId": "691b20df929ef5204d103bc05a05654a8751c4ae",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
