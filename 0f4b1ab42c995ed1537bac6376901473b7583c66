@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "5a9c60ed_1f5c09e9",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1322766
+      },
+      "writtenOn": "2021-09-08T11:04:33Z",
+      "side": 1,
+      "message": "Gentle ping. The fvp build is broken without this and:\nhttps://android-review.googlesource.com/c/device/generic/goldfish/+/1818093/1",
+      "revId": "0f4b1ab42c995ed1537bac6376901473b7583c66",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
