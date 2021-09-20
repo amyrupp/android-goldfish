@@ -30,7 +30,11 @@ allowxperm netmgr self:packet_socket ioctl { SIOCGIFINDEX SIOCGIFHWADDR };
 
 # Allow netmgr to run ip and modify route table to block unblock traffic
 allow netmgr goldfish_ip_exec:file execute_no_trans;
-allow netmgr self:netlink_route_socket nlmsg_write;
+allow netmgr self:netlink_route_socket { nlmsg_write bind nlmsg_readpriv nlmsg_getneigh };
+# Audit access the MAC address and link information for potential removal (b/192350019)
+userdebug_or_eng(`
+  auditallow netmgr self:netlink_route_socket { nlmsg_readpriv nlmsg_getneigh };
+')
 # Packet socket for wifi forwarding
 allow netmgr self:packet_socket { bind create read setopt write };
 allow netmgr self:capability sys_module;

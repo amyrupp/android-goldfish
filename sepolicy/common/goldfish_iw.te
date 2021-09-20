@@ -4,3 +4,8 @@ type goldfish_iw_exec, exec_type, vendor_file_type, file_type;
 init_daemon_domain(goldfish_iw)
 net_domain(goldfish_iw)
 
+# Audit access the MAC address and link information for potential removal (b/192350019)
+allow goldfish_iw self:netlink_route_socket { bind nlmsg_readpriv nlmsg_getneigh };
+userdebug_or_eng(`
+  auditallow goldfish_iw self:netlink_route_socket { bind nlmsg_readpriv nlmsg_getneigh };
+')

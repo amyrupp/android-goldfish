@@ -11,7 +11,11 @@ set_prop(dhcpclient, vendor_net_wlan0_prop);
 set_prop(dhcpclient, vendor_net_eth0_prop);
 set_prop(dhcpclient, vendor_net_radio0_prop);
 allow dhcpclient self:capability { net_admin net_raw sys_module };
-allow dhcpclient self:netlink_route_socket { ioctl write nlmsg_write };
+allow dhcpclient self:netlink_route_socket { ioctl write nlmsg_write bind nlmsg_readpriv nlmsg_getneigh };
+# Audit access the MAC address and link information for potential removal (b/192350019)
+userdebug_or_eng(`
+  auditallow dhcpclient self:netlink_route_socket { bind nlmsg_readpriv nlmsg_getneigh };
+')
 allow dhcpclient varrun_file:dir search;
 allow dhcpclient self:packet_socket { create bind write read };
 allowxperm dhcpclient self:netlink_route_socket ioctl { SIOCGIFFLAGS
