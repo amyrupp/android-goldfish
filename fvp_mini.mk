@@ -41,12 +41,17 @@ FVP_MULTILIB_BUILD ?= true
 SKIP_BOOT_JARS_CHECK ?= true
 
 PRODUCT_PACKAGES += \
-    com.android.runtime \
     gdbserver \
     init_vendor \
     ip \
     ping \
     selinux_policy_nonsystem \
+
+apexes := com.android.runtime
+
+PRODUCT_PACKAGES += $(apexes)
+PRODUCT_INSTALL_APEXES += $(apexes)
+apexes :=
 
 PRODUCT_HOST_PACKAGES += \
     bind_to_localhost
