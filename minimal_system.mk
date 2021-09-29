@@ -23,8 +23,6 @@ PRODUCT_PACKAGES += \
     apexd \
     boringssl_self_test \
     cgroups.json \
-    com.android.adbd \
-    com.android.conscrypt \
     debuggerd \
     hwservicemanager \
     init.environ.rc \
@@ -46,6 +44,10 @@ PRODUCT_PACKAGES += \
     shell_and_utilities_system \
     tombstoned \
     vold \
+
+PRODUCT_INSTALL_APEXES += \
+    com.android.adbd \
+    com.android.conscrypt \
 
 PRODUCT_HOST_PACKAGES += \
     adb \
