@@ -1,3 +1,4 @@
+typeattribute priv_app vsock_creation_violators;
 #TODO: b/62908025
 dontaudit priv_app firstboot_prop:file { getattr open };
 dontaudit priv_app device:dir { open read };

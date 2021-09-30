@@ -1,5 +1,6 @@
 # Wifi manager
 type netmgr, domain;
+typeattribute netmgr vsock_creation_violators;
 type netmgr_exec, exec_type, vendor_file_type, file_type;
 
 init_daemon_domain(netmgr)

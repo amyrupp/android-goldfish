@@ -1,5 +1,6 @@
 # Wifi forwarder
 type wifi_forwarder, domain;
+typeattribute wifi_forwarder vsock_creation_violators;
 type wifi_forwarder_exec, exec_type, vendor_file_type, file_type;
 
 init_daemon_domain(wifi_forwarder)

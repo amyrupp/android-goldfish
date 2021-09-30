@@ -1,3 +1,4 @@
+typeattribute hal_graphics_allocator_default vsock_creation_violators;
 allow hal_graphics_allocator_default graphics_device:dir search;
 allow hal_graphics_allocator_default graphics_device:chr_file { ioctl open read write map rw_file_perms };
 allow hal_graphics_allocator_default gpu_device:dir search;
