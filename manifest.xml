@@ -78,11 +78,19 @@
         </interface>
     </hal>
     <hal format="hidl">
+<<<<<<< HEAD   (560989 Merge "Snap for 6948038 from a3fdef4e60d9e2692e46c3f8a97eedf)
         <name>android.hardware.graphics.composer</name>
         <transport>hwbinder</transport>
         <version>2.3</version>
         <interface>
             <name>IComposer</name>
+=======
+        <name>android.hardware.media.c2</name>
+        <transport>hwbinder</transport>
+        <version>1.0</version>
+        <interface>
+            <name>IComponentStore</name>
+>>>>>>> CHANGE (88cde0 Remove hwcomposer manifest snippet to avoid conflict)
             <instance>default</instance>
         </interface>
     </hal>
