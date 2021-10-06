@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "a8bd83ec_d9a8558d",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1869780
+      },
+      "writtenOn": "2021-10-06T20:49:03Z",
+      "side": 1,
+      "message": "This patch has already been reverted. See also https://android-review.googlesource.com/c/device/generic/goldfish/+/1838334.",
+      "revId": "7f2ca614618022d6b5916eab006a0b76a31ace78",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
