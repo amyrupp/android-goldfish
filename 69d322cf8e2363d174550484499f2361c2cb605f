@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "bc0408ca_124bd1d7",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1121388
+      },
+      "writtenOn": "2021-10-18T18:11:07Z",
+      "side": 1,
+      "message": "Need to cherry-pick this CL from git-master to avoid merge conflicts.",
+      "revId": "69d322cf8e2363d174550484499f2361c2cb605f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
