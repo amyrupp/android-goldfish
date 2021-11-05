@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "f9fa604b_ebe74078",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1067098
+      },
+      "writtenOn": "2021-11-05T17:08:10Z",
+      "side": 1,
+      "message": "I wonder if we can do something like\n\nBOARD_BOOTIMAGE_PARTITION_SIZE :\u003d $(stat -c %s kernel) + x\n\nso we don\u0027t need to keep bumping this?",
+      "revId": "a80ae1e8e638c923c4c796e8c82bb143ea5fcfef",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
