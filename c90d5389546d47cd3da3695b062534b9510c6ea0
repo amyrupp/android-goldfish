@@ -1,6 +1,24 @@
 {
   "comments": [
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "9aa962fa_77e70d5e",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1905250
+      },
+      "writtenOn": "2021-11-17T17:50:58Z",
+      "side": 1,
+      "message": "Простите не понимаю",
+      "tag": "mailMessageId\u003d\u003cCAJgPuwKQh6hF7Xbt6jTW+3D4g6-oTn_EtvRpfyfUq55WnhSJLA@mail.gmail.com\u003e",
+      "revId": "c90d5389546d47cd3da3695b062534b9510c6ea0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "718f3cf0_b145ee0b",
