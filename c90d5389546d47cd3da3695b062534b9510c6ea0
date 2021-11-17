@@ -90,6 +90,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "d3af2f24_3f8f8b97",
+        "filename": "arm64-kernel.mk",
+        "patchSetId": 1
+      },
+      "lineNbr": 7,
+      "author": {
+        "id": 1121388
+      },
+      "writtenOn": "2021-11-17T17:54:23Z",
+      "side": 1,
+      "message": "will do.",
+      "parentUuid": "d63cadf2_78c64aa2",
+      "range": {
+        "startLine": 6,
+        "startChar": 0,
+        "endLine": 7,
+        "endChar": 45
+      },
+      "revId": "c90d5389546d47cd3da3695b062534b9510c6ea0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "2d4034cb_af6293c6",
