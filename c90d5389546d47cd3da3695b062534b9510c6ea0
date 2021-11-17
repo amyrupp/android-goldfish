@@ -24,6 +24,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "ab17636e_62c70013",
+        "filename": "arm64-kernel.mk",
+        "patchSetId": 1
+      },
+      "lineNbr": 7,
+      "author": {
+        "id": 1121388
+      },
+      "writtenOn": "2021-11-17T17:39:52Z",
+      "side": 1,
+      "message": "Actually, it is safe to remove this since API 31. Reference https://b.corp.google.com/issues/179688123",
+      "parentUuid": "718f3cf0_b145ee0b",
+      "range": {
+        "startLine": 6,
+        "startChar": 0,
+        "endLine": 7,
+        "endChar": 45
+      },
+      "revId": "c90d5389546d47cd3da3695b062534b9510c6ea0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "2d4034cb_af6293c6",
