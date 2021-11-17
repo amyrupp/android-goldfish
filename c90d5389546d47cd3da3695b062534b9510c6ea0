@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "718f3cf0_b145ee0b",
+        "filename": "arm64-kernel.mk",
+        "patchSetId": 1
+      },
+      "lineNbr": 7,
+      "author": {
+        "id": 1278660
+      },
+      "writtenOn": "2021-11-17T17:29:48Z",
+      "side": 1,
+      "message": "Weilun, can we remove these lines?",
+      "range": {
+        "startLine": 6,
+        "startChar": 0,
+        "endLine": 7,
+        "endChar": 45
+      },
+      "revId": "c90d5389546d47cd3da3695b062534b9510c6ea0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "2d4034cb_af6293c6",
+        "filename": "arm64-kernel.mk",
+        "patchSetId": 1
+      },
+      "lineNbr": 8,
+      "author": {
+        "id": 1278660
+      },
+      "writtenOn": "2021-11-17T17:29:48Z",
+      "side": 1,
+      "message": "Why do we need to exclude this one?",
+      "range": {
+        "startLine": 8,
+        "startChar": 27,
+        "endLine": 8,
+        "endChar": 37
+      },
+      "revId": "c90d5389546d47cd3da3695b062534b9510c6ea0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
