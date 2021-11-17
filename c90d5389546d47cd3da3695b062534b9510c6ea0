@@ -19,6 +19,23 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "555d33c7_6e26ccc5",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1293738
+      },
+      "writtenOn": "2021-11-17T18:07:03Z",
+      "side": 1,
+      "message": "FYI, we are removing virt_wifi-sim, but virt_wifi will be around for a while as a backup for the new wifi stack.",
+      "revId": "c90d5389546d47cd3da3695b062534b9510c6ea0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "718f3cf0_b145ee0b",
