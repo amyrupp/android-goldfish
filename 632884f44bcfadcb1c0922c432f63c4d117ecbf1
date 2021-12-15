@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "91b93a3f_8fa30513",
+        "filename": "tools/Android.mk",
+        "patchSetId": 1
+      },
+      "lineNbr": 17,
+      "author": {
+        "id": 1130827
+      },
+      "writtenOn": "2021-12-15T09:23:11Z",
+      "side": 1,
+      "message": "Add emulator_",
+      "range": {
+        "startLine": 17,
+        "startChar": 33,
+        "endLine": 17,
+        "endChar": 34
+      },
+      "revId": "632884f44bcfadcb1c0922c432f63c4d117ecbf1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
