@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "246e4e66_287e48d7",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1344584
+      },
+      "writtenOn": "2021-12-16T01:44:36Z",
+      "side": 1,
+      "message": "I don\u0027t see where the new file is included. How does it work?",
+      "revId": "88a0abf1169b0a17f8a9c8d2c453dcb1ed2b9807",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
