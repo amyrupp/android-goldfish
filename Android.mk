@@ -32,7 +32,7 @@ ifeq ($(QEMU_CUSTOMIZATIONS),true)
   $(call dist-for-goals, sdk, $(INSTALLED_EMULATOR_INFO_TXT_TARGET))
 
   subdir_makefiles=$(call first-makefiles-under,$(LOCAL_PATH))
-  $(foreach mk,$(subdir_makefiles),$(info including $(mk) ...)$(eval include $(mk)))
+  $(foreach mk,$(subdir_makefiles),$(if $(ANDROID_QUIET_BUILD),,$(info including $(mk) ...))$(eval include $(mk)))
 
   include device/generic/goldfish/tasks/emu_img_zip.mk
 endif
