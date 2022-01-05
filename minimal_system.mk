@@ -43,6 +43,7 @@ PRODUCT_PACKAGES += \
     odsign \
     remount \
     run-as \
+    sanitizer-status \
     selinux_policy_system \
     servicemanager \
     shell_and_utilities_system \
