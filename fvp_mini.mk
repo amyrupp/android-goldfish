@@ -46,6 +46,7 @@ PRODUCT_PACKAGES += \
     ip \
     ping \
     selinux_policy_nonsystem \
+    sanitizer-status
 
 PRODUCT_HOST_PACKAGES += \
     bind_to_localhost
