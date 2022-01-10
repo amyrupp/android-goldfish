@@ -22,6 +22,30 @@
       },
       "revId": "1f6c882173276e36b0a823f00289bbd70f140096",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "c0818cbc_c78195f0",
+        "filename": "vendor.mk",
+        "patchSetId": 1
+      },
+      "lineNbr": 107,
+      "author": {
+        "id": 1833664
+      },
+      "writtenOn": "2022-01-10T19:11:33Z",
+      "side": 1,
+      "message": "Done, thanks -- IIUC, I can test sdk_phone64_x86_64 to verify this change?\n\nI also saw more references to and even older keymaster, but wasn\u0027t sure if these needed changing as well (I don\u0027t know what \"fvp\" is for):\n  fvpbase/manifest.xml:81:        \u003cname\u003eandroid.hardware.keymaster\u003c/name\u003e\n  fvp.mk:67:    android.hardware.keymaster@4.0-service \\\n  fvp.mk:68:    android.hardware.keymaster@4.0-impl \\",
+      "parentUuid": "9ca3cf10_5a4ea6fb",
+      "range": {
+        "startLine": 107,
+        "startChar": 18,
+        "endLine": 107,
+        "endChar": 27
+      },
+      "revId": "1f6c882173276e36b0a823f00289bbd70f140096",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
