@@ -46,6 +46,30 @@
       },
       "revId": "1f6c882173276e36b0a823f00289bbd70f140096",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "9bf1428c_8fc68a6b",
+        "filename": "vendor.mk",
+        "patchSetId": 1
+      },
+      "lineNbr": 107,
+      "author": {
+        "id": 1046320
+      },
+      "writtenOn": "2022-01-10T19:19:10Z",
+      "side": 1,
+      "message": "I added pcc@\n\nsdk_phone64_x86_64 is the right one to test 64bit only.",
+      "parentUuid": "c0818cbc_c78195f0",
+      "range": {
+        "startLine": 107,
+        "startChar": 18,
+        "endLine": 107,
+        "endChar": 27
+      },
+      "revId": "1f6c882173276e36b0a823f00289bbd70f140096",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
