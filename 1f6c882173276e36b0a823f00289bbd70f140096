@@ -70,6 +70,30 @@
       },
       "revId": "1f6c882173276e36b0a823f00289bbd70f140096",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "8c97c1fb_24d7f564",
+        "filename": "vendor.mk",
+        "patchSetId": 1
+      },
+      "lineNbr": 107,
+      "author": {
+        "id": 1833664
+      },
+      "writtenOn": "2022-01-14T18:00:43Z",
+      "side": 1,
+      "message": "I\u0027m not going to touch fvp for now.\n\nI managed to kind of get it to boot with keymint, but couldn\u0027t get an adb shell to run any tests, which makes me think it may be in a bad state.\n\nGiven that fvp is already more than a release behind (wrt the keymaster HAL), I don\u0027t feel a lot of onus to move it forward.",
+      "parentUuid": "9bf1428c_8fc68a6b",
+      "range": {
+        "startLine": 107,
+        "startChar": 18,
+        "endLine": 107,
+        "endChar": 27
+      },
+      "revId": "1f6c882173276e36b0a823f00289bbd70f140096",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
