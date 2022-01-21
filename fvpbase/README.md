@@ -41,8 +41,8 @@ repo download -c kernel/common 1768866
 Then, build the kernel.
 
 ```
-BUILD_CONFIG=common/build.config.gki.aarch64 build/build.sh -j$(nproc)
-BUILD_CONFIG=common-modules/virtual-device/build.config.virtual_device.aarch64 build/build.sh -j$(nproc)
+BUILD_CONFIG=common/build.config.gki.aarch64 LTO=none build/build.sh -j$(nproc)
+BUILD_CONFIG=common-modules/virtual-device/build.config.virtual_device.aarch64 LTO=none build/build.sh -j$(nproc)
 ```
 
 ## Building the firmware (ARM Trusted Firmware and U-Boot) (FVP only, not required on QEMU)
