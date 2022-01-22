@@ -19,6 +19,7 @@
 #include <chrono>
 #include <thread>
 #include <log/log.h>
+#include <inttypes.h>
 #include <utils/Timers.h>
 #include <utils/ThreadDefs.h>
 #include "device_port_sink.h"
@@ -53,6 +54,7 @@ struct TinyalsaSink : public DevicePortSink {
             , mFrameSize(util::countChannels(cfg.base.channelMask) * sizeof(int16_t))
             , mWriteSizeFrames(cfg.frameCount)
             , mFrames(frames)
+            , mIniFrames(frames)
             , mRingBuffer(mFrameSize * cfg.frameCount * 3)
             , mMixer(pcmCard)
             , mPcm(talsa::pcmOpen(pcmCard, pcmDevice,
@@ -71,8 +73,7 @@ struct TinyalsaSink : public DevicePortSink {
     Result getPresentationPosition(uint64_t &frames, TimeSpec &ts) override {
         const nsecs_t nowNs = systemTime(SYSTEM_TIME_MONOTONIC);
         const uint64_t nowFrames = getPresentationFrames(nowNs);
-        mFrames += (nowFrames - mPreviousFrames);
-        mPreviousFrames = nowFrames;
+        mFrames = std::min(nowFrames - mMissedFrames, mReceivedFrames) + mIniFrames;
 
         frames = mFrames;
         ts = util::nsecs2TimeSpec(nowNs);
@@ -83,23 +84,26 @@ struct TinyalsaSink : public DevicePortSink {
         return uint64_t(mSampleRateHz) * ns2us(nowNs - mStartNs) / 1000000;
     }
 
-    uint64_t getAvailableFrames(const nsecs_t nowNs) const {
-        return getPresentationFrames(nowNs) - mReceivedFrames;
+    size_t calcAvailableFramesNow() {
+        const nsecs_t nowNs = systemTime(SYSTEM_TIME_MONOTONIC);
+        ssize_t pendingFrames = mReceivedFrames + mMissedFrames - getPresentationFrames(nowNs);
+        if (pendingFrames < 0) {
+            // There has been an underrun
+            mMissedFrames += -pendingFrames;
+            pendingFrames = 0;
+        }
+        return mRingBuffer.capacity()/mFrameSize - pendingFrames;
     }
 
-    uint64_t getAvailableFramesNow() const {
-        return getAvailableFrames(systemTime(SYSTEM_TIME_MONOTONIC));
-    }
-
-    size_t getWaitFramesNow(const size_t requestedFrames) const {
-        const size_t availableFrames = getAvailableFramesNow();
+    size_t calcWaitFramesNow(const size_t requestedFrames) {
+        const size_t availableFrames = calcAvailableFramesNow();
         return (requestedFrames > availableFrames)
             ? (requestedFrames - availableFrames) : 0;
     }
 
     size_t write(float volume, size_t bytesToWrite, IReader &reader) {
         size_t framesLost = 0;
-        const size_t waitFrames = getWaitFramesNow(bytesToWrite / mFrameSize);
+        const size_t waitFrames = calcWaitFramesNow(bytesToWrite / mFrameSize);
         const auto blockUntil =
             std::chrono::high_resolution_clock::now() +
                 + std::chrono::microseconds(waitFrames * 1000000 / mSampleRateHz);
@@ -208,7 +212,8 @@ private:
     const unsigned mFrameSize;
     const unsigned mWriteSizeFrames;
     uint64_t &mFrames;
-    uint64_t mPreviousFrames = 0;
+    const uint64_t mIniFrames;
+    uint64_t mMissedFrames = 0;
     uint64_t mReceivedFrames = 0;
     RingBuffer mRingBuffer;
     talsa::Mixer mMixer;
