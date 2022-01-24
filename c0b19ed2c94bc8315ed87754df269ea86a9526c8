@@ -69,6 +69,24 @@
       "parentUuid": "5d4458a2_1bb3c4b1",
       "revId": "c0b19ed2c94bc8315ed87754df269ea86a9526c8",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "6e2bc5a9_c2d7885b",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1110304
+      },
+      "writtenOn": "2022-01-24T22:48:03Z",
+      "side": 1,
+      "message": "The tests finished, most passed except for two, that were failing already:\nhttps://android-build.googleplex.com/builds/tests/view?invocationId\u003dI36200010011560140\u0026testResultId\u003dTR45027869729823291\u0026redirect\u003dhttp://sponge2/98b205bb-3825-495f-a057-cb153d9ca965\nhttps://android-build.googleplex.com/builds/tests/view?invocationId\u003dI36200010011560140\u0026testResultId\u003dTR00927869729650578\nhttps://android-build.googleplex.com/builds/tests/view?invocationId\u003dI36200010011560140\u0026testResultId\u003dTR49927869729580486",
+      "parentUuid": "3ed929d6_cff7d28d",
+      "revId": "c0b19ed2c94bc8315ed87754df269ea86a9526c8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
