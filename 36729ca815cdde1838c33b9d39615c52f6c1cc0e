@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "bee93a42_45d15b23",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1278660
+      },
+      "writtenOn": "2022-01-24T18:51:57Z",
+      "side": 1,
+      "message": "Thank you for fixing this. If there are two separate issues here, could you please split this change into two parts?",
+      "revId": "36729ca815cdde1838c33b9d39615c52f6c1cc0e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
