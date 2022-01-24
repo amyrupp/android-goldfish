@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "04363ec9_044ca54c",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1110304
+      },
+      "writtenOn": "2022-01-24T22:48:57Z",
+      "side": 1,
+      "message": "Re-running presubmit since the failure seems unrelated to these Cls",
+      "revId": "5fbfc93067079d4f15f2d80722a103458725d960",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
