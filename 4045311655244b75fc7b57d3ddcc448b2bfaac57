@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "f3252ac5_7c0ca502",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1040213
+      },
+      "writtenOn": "2022-01-24T20:12:07Z",
+      "side": 1,
+      "message": "looks fine - getAvailableFrames() computation appears non-negative to me.",
+      "revId": "4045311655244b75fc7b57d3ddcc448b2bfaac57",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
