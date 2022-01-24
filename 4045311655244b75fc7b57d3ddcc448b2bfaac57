@@ -16,6 +16,24 @@
       "message": "looks fine - getAvailableFrames() computation appears non-negative to me.",
       "revId": "4045311655244b75fc7b57d3ddcc448b2bfaac57",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "2e011a8b_f1fe1f80",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1110304
+      },
+      "writtenOn": "2022-01-24T20:21:15Z",
+      "side": 1,
+      "message": "It looks that way at first glance, but it isn\u0027t:\n\n* pendingFrames will not be negative because of the check in the ternary operator.\n\n* pendingFrames will never be greater than the frame capacity of the ring buffer because mReceivedFrames is only incremented when there is capacity in the buffer and that is calculated based on clock time",
+      "parentUuid": "f3252ac5_7c0ca502",
+      "revId": "4045311655244b75fc7b57d3ddcc448b2bfaac57",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
