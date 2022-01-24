@@ -16,6 +16,23 @@
       "message": "Could you please run CTS with your changes, e.g. CtsMediaTestCases?",
       "revId": "c0b19ed2c94bc8315ed87754df269ea86a9526c8",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "5a047676_67c324fc",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1040213
+      },
+      "writtenOn": "2022-01-24T19:37:38Z",
+      "side": 1,
+      "message": "look good, thanks for resolving this.  note: those \"auto\" variables will be unsigned, but the values appear always non-negative to me.",
+      "revId": "c0b19ed2c94bc8315ed87754df269ea86a9526c8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
