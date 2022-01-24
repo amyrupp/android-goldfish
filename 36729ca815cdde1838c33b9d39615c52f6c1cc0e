@@ -16,6 +16,52 @@
       "message": "Thank you for fixing this. If there are two separate issues here, could you please split this change into two parts?",
       "revId": "36729ca815cdde1838c33b9d39615c52f6c1cc0e",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "762c48ab_a495cb86",
+        "filename": "audio/device_port_sink.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 57,
+      "author": {
+        "id": 1040213
+      },
+      "writtenOn": "2022-01-24T19:36:05Z",
+      "side": 1,
+      "message": "nit: mInitialFrames?",
+      "range": {
+        "startLine": 57,
+        "startChar": 14,
+        "endLine": 57,
+        "endChar": 24
+      },
+      "revId": "36729ca815cdde1838c33b9d39615c52f6c1cc0e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "9fe524bd_5b9bb393",
+        "filename": "audio/device_port_sink.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 215,
+      "author": {
+        "id": 1040213
+      },
+      "writtenOn": "2022-01-24T19:36:05Z",
+      "side": 1,
+      "message": "nit: would prefer const to be initialized first (constructor / destructor order).",
+      "range": {
+        "startLine": 215,
+        "startChar": 0,
+        "endLine": 215,
+        "endChar": 10
+      },
+      "revId": "36729ca815cdde1838c33b9d39615c52f6c1cc0e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
