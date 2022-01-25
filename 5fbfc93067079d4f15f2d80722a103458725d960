@@ -16,6 +16,23 @@
       "message": "Re-running presubmit since the failure seems unrelated to these Cls",
       "revId": "5fbfc93067079d4f15f2d80722a103458725d960",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "3fe1def2_16eb5e13",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1110304
+      },
+      "writtenOn": "2022-01-25T17:59:02Z",
+      "side": 1,
+      "message": "The presubmit error is on a test that has been failing consistently in postsubmit, so it\u0027s not related to this change.",
+      "revId": "5fbfc93067079d4f15f2d80722a103458725d960",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
