@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "344276e5_9770c5fa",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1125923
+      },
+      "writtenOn": "2022-01-28T20:55:08Z",
+      "side": 1,
+      "message": "Hi Roman, would you be able to review this cleanup change?",
+      "revId": "889bf7863a6ec63c086688bcf758cc340c47b3db",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
