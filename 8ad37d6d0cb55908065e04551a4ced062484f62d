@@ -39,6 +39,30 @@
       },
       "revId": "8ad37d6d0cb55908065e04551a4ced062484f62d",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "5244e64f_02a0fe9c",
+        "filename": "fvp_mini.mk",
+        "patchSetId": 1
+      },
+      "lineNbr": 21,
+      "author": {
+        "id": 1067098
+      },
+      "writtenOn": "2022-02-02T17:27:59Z",
+      "side": 1,
+      "message": "That and the low level C++ parts of the system (shell, adb, etc.)",
+      "parentUuid": "b398cd5b_8eb2aaca",
+      "range": {
+        "startLine": 21,
+        "startChar": 50,
+        "endLine": 21,
+        "endChar": 64
+      },
+      "revId": "8ad37d6d0cb55908065e04551a4ced062484f62d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
