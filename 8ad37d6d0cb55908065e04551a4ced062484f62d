@@ -63,6 +63,30 @@
       },
       "revId": "8ad37d6d0cb55908065e04551a4ced062484f62d",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "aa0db481_35d6d163",
+        "filename": "fvp_mini.mk",
+        "patchSetId": 1
+      },
+      "lineNbr": 21,
+      "author": {
+        "id": 1046320
+      },
+      "writtenOn": "2022-02-02T17:32:14Z",
+      "side": 1,
+      "message": "Thanks Peter,\nI think that would be a very useful state for ndk related development and testing.",
+      "parentUuid": "5244e64f_02a0fe9c",
+      "range": {
+        "startLine": 21,
+        "startChar": 50,
+        "endLine": 21,
+        "endChar": 64
+      },
+      "revId": "8ad37d6d0cb55908065e04551a4ced062484f62d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
