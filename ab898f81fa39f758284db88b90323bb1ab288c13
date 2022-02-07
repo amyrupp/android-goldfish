@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "5cfefe03_d582b6d7",
+        "filename": "fvp_mini.mk",
+        "patchSetId": 1
+      },
+      "lineNbr": 49,
+      "author": {
+        "id": 1067098
+      },
+      "writtenOn": "2022-02-07T21:38:36Z",
+      "side": 1,
+      "message": "Can we add it to minimal_system.mk instead?",
+      "revId": "ab898f81fa39f758284db88b90323bb1ab288c13",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
