@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "c0a4bcb0_66481bae",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 2
+      },
+      "lineNbr": 16,
+      "author": {
+        "id": 1067098
+      },
+      "writtenOn": "2022-02-07T23:35:17Z",
+      "side": 1,
+      "message": "Do you mean \"open\"?",
+      "revId": "fe1eda91177b096af520524bae93d1262dbd87d9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
