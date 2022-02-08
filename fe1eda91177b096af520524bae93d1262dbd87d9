@@ -16,6 +16,24 @@
       "message": "Do you mean \"open\"?",
       "revId": "fe1eda91177b096af520524bae93d1262dbd87d9",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "29ce09c9_cf9fa172",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 2
+      },
+      "lineNbr": 16,
+      "author": {
+        "id": 1453063
+      },
+      "writtenOn": "2022-02-08T18:12:30Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "c0a4bcb0_66481bae",
+      "revId": "fe1eda91177b096af520524bae93d1262dbd87d9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
