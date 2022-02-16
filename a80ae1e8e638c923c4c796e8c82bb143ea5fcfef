@@ -52,6 +52,24 @@
       "parentUuid": "09b4aceb_c74c2658",
       "revId": "a80ae1e8e638c923c4c796e8c82bb143ea5fcfef",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "4b7e1a50_32ad079d",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1067098
+      },
+      "writtenOn": "2022-02-16T23:18:00Z",
+      "side": 1,
+      "message": "r.android.com/1989746 (and its dependents) fixes this properly by removing the definition of this variable.",
+      "parentUuid": "a67ca505_aeadff97",
+      "revId": "a80ae1e8e638c923c4c796e8c82bb143ea5fcfef",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
