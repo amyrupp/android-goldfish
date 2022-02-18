@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "78ce277f_9a7fa180",
+        "filename": "init.ranchu.rc",
+        "patchSetId": 2
+      },
+      "lineNbr": 14,
+      "author": {
+        "id": 1684060
+      },
+      "writtenOn": "2022-02-18T14:32:20Z",
+      "side": 1,
+      "message": "Hi,\n\nThis is necessary only if gralloc0 hwmodule used.\nLine can be removed I believe.",
+      "revId": "320a6b007968e5d285b2432bf60d12fe540a28a3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
