@@ -16,6 +16,24 @@
       "message": "Hi,\n\nThis is necessary only if gralloc0 hwmodule used.\nLine can be removed I believe.",
       "revId": "320a6b007968e5d285b2432bf60d12fe540a28a3",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "955eb5b5_e93b9e5a",
+        "filename": "init.ranchu.rc",
+        "patchSetId": 2
+      },
+      "lineNbr": 14,
+      "author": {
+        "id": 1129273
+      },
+      "writtenOn": "2022-02-18T17:17:17Z",
+      "side": 1,
+      "message": "Thank you for the hint. It seems also needed by HostConnection.cpp.",
+      "parentUuid": "78ce277f_9a7fa180",
+      "revId": "320a6b007968e5d285b2432bf60d12fe540a28a3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
