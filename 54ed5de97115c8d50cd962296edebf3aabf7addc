@@ -1,4 +1,27 @@
 {
-  "comments": [],
-  "submitRequirementResults": []
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "2c82a0a6_ae2ac2c1",
+        "filename": "audio/device_port_sink.cpp",
+        "patchSetId": 3
+      },
+      "lineNbr": 244,
+      "author": {
+        "id": 1042638
+      },
+      "writtenOn": "2022-02-22T19:05:18Z",
+      "side": 1,
+      "message": "It\u0027s generally advised to mark the fields protected by the mutex with \u0027GUARDED_BY\u0027 annotation. Even if automatic thread safety checking by the compiler isn\u0027t enabled for the project, these annotations are helpful at least for humans when considering whether all usages of the variables are guarded and whether spans of critical sections are minimized.",
+      "range": {
+        "startLine": 244,
+        "startChar": 23,
+        "endLine": 244,
+        "endChar": 42
+      },
+      "revId": "54ed5de97115c8d50cd962296edebf3aabf7addc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
 }
