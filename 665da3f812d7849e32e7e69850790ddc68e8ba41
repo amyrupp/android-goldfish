@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "50a2cbfb_0818a09b",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1581772
+      },
+      "writtenOn": "2022-02-24T08:56:26Z",
+      "side": 1,
+      "message": "I\u0027m not sure this is the right thing to do, but I didn\u0027t find a better solution to get things booting again.",
+      "revId": "665da3f812d7849e32e7e69850790ddc68e8ba41",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
