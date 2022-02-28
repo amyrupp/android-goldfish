@@ -33,7 +33,23 @@
       "message": "Adding lfy@ and bohu@ for a Code-Owner review.",
       "revId": "665da3f812d7849e32e7e69850790ddc68e8ba41",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "9ad1f675_6046d3f2",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1581772
+      },
+      "writtenOn": "2022-02-28T18:03:15Z",
+      "side": 1,
+      "message": "Thanks!",
+      "revId": "665da3f812d7849e32e7e69850790ddc68e8ba41",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
-  ],
-  "submitRequirementResults": []
+  ]
 }
