@@ -152,6 +152,30 @@
       },
       "revId": "c90d5389546d47cd3da3695b062534b9510c6ea0",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "85e6d9d5_57564c6c",
+        "filename": "arm64-kernel.mk",
+        "patchSetId": 1
+      },
+      "lineNbr": 8,
+      "author": {
+        "id": 1293738
+      },
+      "writtenOn": "2022-03-09T20:55:30Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "2d4034cb_af6293c6",
+      "range": {
+        "startLine": 8,
+        "startChar": 27,
+        "endLine": 8,
+        "endChar": 37
+      },
+      "revId": "c90d5389546d47cd3da3695b062534b9510c6ea0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
