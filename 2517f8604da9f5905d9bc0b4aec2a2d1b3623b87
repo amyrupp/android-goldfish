@@ -16,6 +16,24 @@
       "message": "is a \u0027Merged-In:\u0027 clause needed here?",
       "revId": "2517f8604da9f5905d9bc0b4aec2a2d1b3623b87",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "34ecd1fd_19225d71",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 25,
+      "author": {
+        "id": 1293738
+      },
+      "writtenOn": "2022-03-21T20:56:49Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "e1072aea_f04d07b0",
+      "revId": "2517f8604da9f5905d9bc0b4aec2a2d1b3623b87",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
