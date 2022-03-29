@@ -46,6 +46,30 @@
       },
       "revId": "0b3bdfce720413d91a2ab94d03ea9bfe33b18d4a",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "46ebb2e5_e957de75",
+        "filename": "audio/talsa.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 117,
+      "author": {
+        "id": 1110304
+      },
+      "writtenOn": "2022-03-29T22:46:09Z",
+      "side": 1,
+      "message": "can you try this instead?:\n```\nperiod_size \u003d frame_count;\nperiod_count \u003d min(16 * sampleRateHz / 100 / period_size, 8);\n```\nThat would allow you to keep the `period_count` at 8 except when the virtio-snd buffer isn\u0027t big enough",
+      "parentUuid": "a87306be_83a172cf",
+      "range": {
+        "startLine": 117,
+        "startChar": 28,
+        "endLine": 117,
+        "endChar": 32
+      },
+      "revId": "0b3bdfce720413d91a2ab94d03ea9bfe33b18d4a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
