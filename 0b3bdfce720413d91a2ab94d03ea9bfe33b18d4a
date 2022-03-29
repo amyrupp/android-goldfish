@@ -22,6 +22,30 @@
       },
       "revId": "0b3bdfce720413d91a2ab94d03ea9bfe33b18d4a",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "a87306be_83a172cf",
+        "filename": "audio/talsa.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 117,
+      "author": {
+        "id": 1278660
+      },
+      "writtenOn": "2022-03-29T18:51:50Z",
+      "side": 1,
+      "message": "From debugging, it is mentioned in the description.",
+      "parentUuid": "4458b5aa_2d89126a",
+      "range": {
+        "startLine": 117,
+        "startChar": 28,
+        "endLine": 117,
+        "endChar": 32
+      },
+      "revId": "0b3bdfce720413d91a2ab94d03ea9bfe33b18d4a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
