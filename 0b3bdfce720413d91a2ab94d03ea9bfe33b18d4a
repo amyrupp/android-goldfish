@@ -70,6 +70,30 @@
       },
       "revId": "0b3bdfce720413d91a2ab94d03ea9bfe33b18d4a",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "f97475dc_15d41ab8",
+        "filename": "audio/talsa.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 117,
+      "author": {
+        "id": 1278660
+      },
+      "writtenOn": "2022-03-30T00:49:42Z",
+      "side": 1,
+      "message": "I don\u0027t think we want to put that much of driver\u0027s implementation details here.",
+      "parentUuid": "46ebb2e5_e957de75",
+      "range": {
+        "startLine": 117,
+        "startChar": 28,
+        "endLine": 117,
+        "endChar": 32
+      },
+      "revId": "0b3bdfce720413d91a2ab94d03ea9bfe33b18d4a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
