@@ -94,6 +94,30 @@
       },
       "revId": "0b3bdfce720413d91a2ab94d03ea9bfe33b18d4a",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "7f09d431_9625d0de",
+        "filename": "audio/talsa.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 117,
+      "author": {
+        "id": 1278660
+      },
+      "writtenOn": "2022-03-30T05:58:25Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "f97475dc_15d41ab8",
+      "range": {
+        "startLine": 117,
+        "startChar": 28,
+        "endLine": 117,
+        "endChar": 32
+      },
+      "revId": "0b3bdfce720413d91a2ab94d03ea9bfe33b18d4a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
