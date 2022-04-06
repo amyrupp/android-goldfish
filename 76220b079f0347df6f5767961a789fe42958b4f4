@@ -22,6 +22,30 @@
       },
       "revId": "76220b079f0347df6f5767961a789fe42958b4f4",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "4b933812_593b1d28",
+        "filename": "tools/mk_combined_img.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 52,
+      "author": {
+        "id": 1535516
+      },
+      "writtenOn": "2022-04-06T17:51:08Z",
+      "side": 1,
+      "message": "Good idea, done.",
+      "parentUuid": "5af6b268_4bce28e9",
+      "range": {
+        "startLine": 52,
+        "startChar": 68,
+        "endLine": 52,
+        "endChar": 83
+      },
+      "revId": "76220b079f0347df6f5767961a789fe42958b4f4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
