@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "5af6b268_4bce28e9",
+        "filename": "tools/mk_combined_img.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 52,
+      "author": {
+        "id": 1878380
+      },
+      "writtenOn": "2022-04-06T09:08:03Z",
+      "side": 1,
+      "message": "nit: \nReplacing `/` with `//` is the proper conversion to py3, but I think something like below is easier to read\n```\nsizeByMb \u003d str(math.ceil(os.path.getsize(line[0])/1024/1024))\n```",
+      "range": {
+        "startLine": 52,
+        "startChar": 68,
+        "endLine": 52,
+        "endChar": 83
+      },
+      "revId": "76220b079f0347df6f5767961a789fe42958b4f4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
