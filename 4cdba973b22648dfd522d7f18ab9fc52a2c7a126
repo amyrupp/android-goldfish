@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "21ebb545_fcd5d4aa",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1881539
+      },
+      "writtenOn": "2022-04-12T08:15:58Z",
+      "side": 1,
+      "message": "The failing test seems to be broken http://b/228638339",
+      "revId": "4cdba973b22648dfd522d7f18ab9fc52a2c7a126",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
