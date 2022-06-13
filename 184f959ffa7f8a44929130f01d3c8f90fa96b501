@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "ea39b663_1cd8b057",
+        "filename": "audio/device_port_sink.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 68,
+      "author": {
+        "id": 1042638
+      },
+      "writtenOn": "2022-06-13T18:30:57Z",
+      "side": 1,
+      "message": "Should we add some logging so this case can be identified?",
+      "range": {
+        "startLine": 68,
+        "startChar": 15,
+        "endLine": 68,
+        "endChar": 16
+      },
+      "revId": "184f959ffa7f8a44929130f01d3c8f90fa96b501",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "00f63257_8baaa540",
+        "filename": "audio/device_port_sink.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 79,
+      "author": {
+        "id": 1042638
+      },
+      "writtenOn": "2022-06-13T18:30:57Z",
+      "side": 1,
+      "message": "Is there a guarantee that `start` and `stop` will not be called when `mPcm` is null?",
+      "range": {
+        "startLine": 79,
+        "startChar": 14,
+        "endLine": 79,
+        "endChar": 42
+      },
+      "revId": "184f959ffa7f8a44929130f01d3c8f90fa96b501",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
