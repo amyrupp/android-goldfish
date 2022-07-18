@@ -22,6 +22,30 @@
       },
       "revId": "3be8d9eccfbce23afdb6243c7f6042348b373f60",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "8fd31ddf_16790ea9",
+        "filename": "qemud/qemud.cpp",
+        "patchSetId": 3
+      },
+      "lineNbr": 41,
+      "author": {
+        "id": 1928706
+      },
+      "writtenOn": "2022-07-18T18:07:01Z",
+      "side": 1,
+      "message": "Yep.",
+      "parentUuid": "9543c044_c7bba71e",
+      "range": {
+        "startLine": 41,
+        "startChar": 12,
+        "endLine": 41,
+        "endChar": 13
+      },
+      "revId": "3be8d9eccfbce23afdb6243c7f6042348b373f60",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
