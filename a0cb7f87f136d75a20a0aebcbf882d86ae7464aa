@@ -24,6 +24,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "c6e22366_e125c32c",
+        "filename": "qemud/qemud.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 41,
+      "author": {
+        "id": 1928706
+      },
+      "writtenOn": "2022-07-18T17:46:30Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "6379fae3_fb095984",
+      "range": {
+        "startLine": 41,
+        "startChar": 16,
+        "endLine": 41,
+        "endChar": 17
+      },
+      "revId": "a0cb7f87f136d75a20a0aebcbf882d86ae7464aa",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "d9613517_0bc78c7c",
@@ -70,6 +94,54 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "698cf915_ead42e73",
+        "filename": "qemud/qemud.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 42,
+      "author": {
+        "id": 1928706
+      },
+      "writtenOn": "2022-07-18T17:46:30Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "e83b0453_c2e7b648",
+      "range": {
+        "startLine": 42,
+        "startChar": 40,
+        "endLine": 42,
+        "endChar": 50
+      },
+      "revId": "a0cb7f87f136d75a20a0aebcbf882d86ae7464aa",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "aaabce8a_7e704f1d",
+        "filename": "qemud/qemud.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 42,
+      "author": {
+        "id": 1928706
+      },
+      "writtenOn": "2022-07-18T17:46:30Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "d9613517_0bc78c7c",
+      "range": {
+        "startLine": 42,
+        "startChar": 17,
+        "endLine": 42,
+        "endChar": 24
+      },
+      "revId": "a0cb7f87f136d75a20a0aebcbf882d86ae7464aa",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "d0ce5364_834644c9",
@@ -83,6 +155,30 @@
       "writtenOn": "2022-07-18T17:36:57Z",
       "side": 1,
       "message": "Please put a space after commas to match other places.",
+      "range": {
+        "startLine": 43,
+        "startChar": 21,
+        "endLine": 43,
+        "endChar": 22
+      },
+      "revId": "a0cb7f87f136d75a20a0aebcbf882d86ae7464aa",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "78b9f439_c0b9d315",
+        "filename": "qemud/qemud.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 43,
+      "author": {
+        "id": 1928706
+      },
+      "writtenOn": "2022-07-18T17:46:30Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "d0ce5364_834644c9",
       "range": {
         "startLine": 43,
         "startChar": 21,
