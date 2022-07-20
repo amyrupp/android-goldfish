@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "13a24119_72730ab2",
+        "filename": "audio/device_port_sink.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 50,
+      "author": {
+        "id": 1042638
+      },
+      "writtenOn": "2022-07-20T17:44:47Z",
+      "side": 1,
+      "message": "I think, it would be helpful to explain how these values were chosen.",
+      "range": {
+        "startLine": 49,
+        "startChar": 0,
+        "endLine": 50,
+        "endChar": 57
+      },
+      "revId": "44eb7a911acb27de27281d4b377da7ea3a4bef42",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "0df09b1f_085626e0",
+        "filename": "audio/device_port_sink.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 84,
+      "author": {
+        "id": 1042638
+      },
+      "writtenOn": "2022-07-20T17:44:47Z",
+      "side": 1,
+      "message": "In order to avoid overflows it helps to do some divisions before multiplications, for example: `kPcmPeriodSizeMultiplier * cfg.frameCount / ((kPcmPeriodCount * cfg.base.sampleRateHz) / 1000)`",
+      "range": {
+        "startLine": 83,
+        "startChar": 15,
+        "endLine": 84,
+        "endChar": 54
+      },
+      "revId": "44eb7a911acb27de27281d4b377da7ea3a4bef42",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
