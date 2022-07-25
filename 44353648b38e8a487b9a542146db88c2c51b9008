@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "cf084128_f48f5b6d",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 4
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1061057
+      },
+      "writtenOn": "2022-07-25T19:50:53Z",
+      "side": 1,
+      "message": "for fixing build break on aosp_x86_64 on android11-gsi",
+      "revId": "44353648b38e8a487b9a542146db88c2c51b9008",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
