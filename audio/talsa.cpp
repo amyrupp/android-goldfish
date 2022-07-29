@@ -34,6 +34,8 @@ int gMixerRefcounter0 = 0;
 std::mutex gMixerMutex;
 const PcmPeriodSettings kDefaultPcmPeriodSettings = { 4, 1 };
 PcmPeriodSettings gPcmPeriodSettings;
+const unsigned kDefaultPcmHostLatencyMs = 2;
+unsigned gPcmHostLatencyMs;
 
 void mixerSetValueAll(struct mixer_ctl *ctl, int value) {
     const unsigned int n = mixer_ctl_get_num_values(ctl);
@@ -118,10 +120,18 @@ void init() {
     gPcmPeriodSettings.periodSizeMultiplier =
         readUnsignedProperty("ro.hardware.audio.tinyalsa.period_size_multiplier",
                              kDefaultPcmPeriodSettings.periodSizeMultiplier);
+
+    gPcmHostLatencyMs =
+        readUnsignedProperty("ro.hardware.audio.tinyalsa.host_latency_ms",
+                             kDefaultPcmHostLatencyMs);
 }
 
 PcmPeriodSettings pcmGetPcmPeriodSettings() {
     return gPcmPeriodSettings;
+}
+
+unsigned pcmGetHostLatencyMs() {
+    return gPcmHostLatencyMs;
 }
 
 void PcmDeleter::operator()(pcm_t *x) const {
