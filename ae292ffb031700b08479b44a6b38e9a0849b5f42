@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "96c20f8e_fd11e393",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1741425
+      },
+      "writtenOn": "2022-08-08T22:15:57Z",
+      "side": 1,
+      "message": "Cherry-pick the fix http://ag/14336548 from cutterfish to goldfish.",
+      "revId": "ae292ffb031700b08479b44a6b38e9a0849b5f42",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
