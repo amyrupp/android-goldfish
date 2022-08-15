@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "0cb318c9_4f0b6293",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1121388
+      },
+      "writtenOn": "2022-08-15T15:27:51Z",
+      "side": 1,
+      "message": "Wait until this CL aosp/2183678 has been merged because adding USB_HOST feature will promote Ethernet over Wi-Fi.",
+      "revId": "3d1969cbca27c36e4b3289dee87114469c24634d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
