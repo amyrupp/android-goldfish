@@ -1,0 +1,73 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "5938e726_fc1e96a6",
+        "filename": "audio/talsa.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 159,
+      "author": {
+        "id": 1763691
+      },
+      "writtenOn": "2022-08-15T07:41:34Z",
+      "side": 1,
+      "message": "nitpick: use explicitly nullptr check could show your intention of the check.",
+      "range": {
+        "startLine": 159,
+        "startChar": 9,
+        "endLine": 159,
+        "endChar": 15
+      },
+      "revId": "d2318598f27660b138e74d26cde8be1516dde206",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "52cdbaa3_0cf3ce91",
+        "filename": "audio/talsa.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 159,
+      "author": {
+        "id": 1763691
+      },
+      "writtenOn": "2022-08-15T07:41:34Z",
+      "side": 1,
+      "message": "pcm_open returns \u0026bad_pcm instead of nullptr when open failed.",
+      "range": {
+        "startLine": 159,
+        "startChar": 15,
+        "endLine": 159,
+        "endChar": 16
+      },
+      "revId": "d2318598f27660b138e74d26cde8be1516dde206",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "643816bd_6aeb6325",
+        "filename": "audio/talsa.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 183,
+      "author": {
+        "id": 1763691
+      },
+      "writtenOn": "2022-08-15T07:41:34Z",
+      "side": 1,
+      "message": "nitpick: pcm is not used by others before return statement. Creating it here probably avoids misleading.",
+      "range": {
+        "startLine": 183,
+        "startChar": 11,
+        "endLine": 183,
+        "endChar": 14
+      },
+      "revId": "d2318598f27660b138e74d26cde8be1516dde206",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
