@@ -95,6 +95,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": true,
+      "key": {
+        "uuid": "d6e734e1_bb9c106d",
+        "filename": "audio/talsa.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 159,
+      "author": {
+        "id": 1763691
+      },
+      "writtenOn": "2022-08-16T00:51:03Z",
+      "side": 1,
+      "message": "It is mentioned in pcm.c. There is a doc comment before pcm_open.\n```\n/** Opens a PCM.\n...\n * @returns A PCM structure.\n *  If an error occurs, the pointer of bad_pcm is returned.\n *  Otherwise, it returns the pointer of PCM object.\n *  Client code should check that the PCM opened properly by calling @ref pcm_is_ready.\n *  If @ref pcm_is_ready returns false, check @ref pcm_get_error for more information.\n...\n */\n```",
+      "parentUuid": "dab8a549_5c0b9957",
+      "range": {
+        "startLine": 159,
+        "startChar": 15,
+        "endLine": 159,
+        "endChar": 16
+      },
+      "revId": "d2318598f27660b138e74d26cde8be1516dde206",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": false,
       "key": {
         "uuid": "643816bd_6aeb6325",
