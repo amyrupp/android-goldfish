@@ -26,7 +26,10 @@
 
 #include <gralloc_cb_bp.h>
 #include <qemu_pipe_bp.h>
-
+#include <cros_gralloc_handle.h>
+#include <xf86drm.h>
+#include <virtgpu_drm.h>
+#include "cutils/properties.h"
 #include "utils/Log.h"
 #include "nativehelper/JNIHelp.h"
 #include <nativehelper/ScopedLocalRef.h>
@@ -43,6 +46,85 @@ static const uint8_t ADD = 1;
 static const uint8_t DEL = 2;
 static const uint8_t QUERY = 3;
 static const uint8_t BIND = 4;
+static int virtioGpuFd = -1;
+
+static bool isMinigbm() {
+    char value[PROPERTY_VALUE_MAX] = "";
+    property_get("ro.hardware.gralloc", value, "");
+    if (!strcmp("minigbm", value))
+        return true;
+    return false;
+}
+
+static uint32_t getHostHandle(native_handle_t const* handle) {
+    struct drm_virtgpu_resource_info info;
+    memset(&info, 0x0, sizeof(info));
+    if (virtioGpuFd < 0) {
+        virtioGpuFd = drmOpenRender(128);
+        if (virtioGpuFd < 0) {
+            ALOGE("%s Failed to open virtio gpu device: %s\n", __func__, strerror(errno));
+            return 0;
+        }
+    }
+
+    struct drm_gem_close gem_close;
+    memset(&gem_close, 0x0, sizeof(gem_close));
+
+    cros_gralloc_handle const* cros_handle =
+        reinterpret_cast<cros_gralloc_handle const*>(handle);
+
+    uint32_t prime_handle;
+    int ret = drmPrimeFDToHandle(virtioGpuFd, cros_handle->fds[0], &prime_handle);
+    if (ret) {
+        ALOGE("%s: DRM_IOCTL_PRIME_FD_TO_HANDLE failed: %s (errno %d)\n",
+              __func__, strerror(errno), errno);
+        return 0;
+    }
+    struct ManagedDrmGem {
+        ManagedDrmGem(const ManagedDrmGem&) = delete;
+        ~ManagedDrmGem() {
+            struct drm_gem_close gem_close {
+                .handle = m_prime_handle,
+                .pad = 0,
+            };
+            int ret = drmIoctl(m_fd, DRM_IOCTL_GEM_CLOSE, &gem_close);
+            if (ret) {
+                ALOGE("%s: DRM_IOCTL_GEM_CLOSE failed on handle %" PRIu32 ": %s(%d).",
+                      __func__, m_prime_handle, strerror(errno), errno);
+            }
+        }
+
+        int m_fd;
+        uint32_t m_prime_handle;
+    } managed_prime_handle{
+        .m_fd = virtioGpuFd,
+        .m_prime_handle = prime_handle,
+    };
+
+    info.bo_handle = managed_prime_handle.m_prime_handle;
+
+    struct drm_virtgpu_3d_wait virtgpuWait{
+        .handle = managed_prime_handle.m_prime_handle,
+        .flags = 0,
+    };
+    // This only works for host resources by VIRTGPU_RESOURCE_CREATE ioctl.
+    // We need to use a different mechanism to synchonize with the host if
+    // the minigbm gralloc swiches to virtio-gpu blobs or cross-domain
+    // backend.
+    ret = drmIoctl(virtioGpuFd, DRM_IOCTL_VIRTGPU_WAIT, &virtgpuWait);
+    if (ret) {
+        ALOGE("%s: DRM_IOCTL_VIRTGPU_WAIT failed: %s(%d)", __func__, strerror(errno), errno);
+        return 0;
+    }
+
+    ret = drmIoctl(virtioGpuFd, DRM_IOCTL_VIRTGPU_RESOURCE_INFO, &info);
+    if (ret) {
+        ALOGE("%s: DRM_IOCTL_VIRTGPU_RESOURCE_INFO failed: %s (errno %d)\n",
+              __func__, strerror(errno), errno);
+        return 0;
+    }
+    return info.res_handle;
+}
 
 static void fillMsg(std::vector<uint8_t>& buf, uint8_t cmd, uint8_t* data, uint32_t size) {
     // msg format is size(4B) + cmd(1B) + data(size B)
@@ -64,11 +146,17 @@ public:
         BufferItem bufferItem;
         mConsumer->acquireBuffer(&bufferItem, 0);
         ANativeWindowBuffer* b = bufferItem.mGraphicBuffer->getNativeBuffer();
+        uint32_t hostHandle = 0;
         if (b && b->handle) {
-            const cb_handle_t* cb = cb_handle_t::from(b->handle);
-            if (mCb != cb->hostHandle) {
-                ALOGI("sent cb %d", cb->hostHandle);
-                mCb = cb->hostHandle;
+            if (isMinigbm()) {
+                hostHandle = getHostHandle(b->handle);
+            } else {
+                const cb_handle_t* cb = cb_handle_t::from(b->handle);
+                hostHandle = cb->hostHandle;
+            }
+            if (hostHandle > 0 && mCb != hostHandle) {
+                ALOGI("sent cb %d", hostHandle);
+                mCb = hostHandle;
                 uint32_t data[] = {mId, mCb};
                 std::vector<uint8_t> buf;
                 fillMsg(buf, BIND, (uint8_t*)data, sizeof(data));

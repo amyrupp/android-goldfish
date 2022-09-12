@@ -34,6 +34,7 @@ cc_library_shared {
         "liblog",
         "libui",
         "libgui",
+        "libdrm",
     ],
 
     static_libs: [
@@ -42,6 +43,11 @@ cc_library_shared {
 
     header_libs: [
         "libgralloc_cb.ranchu",
+    ],
+
+    include_dirs: [
+        "external/libdrm",
+        "external/minigbm/cros_gralloc"
     ],
 
     cflags: [
