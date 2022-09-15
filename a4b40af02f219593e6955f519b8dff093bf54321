@@ -70,6 +70,24 @@
       "parentUuid": "45327180_434e2d14",
       "revId": "a4b40af02f219593e6955f519b8dff093bf54321",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "e5a14b5b_1e510713",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1087303
+      },
+      "writtenOn": "2022-09-15T22:05:01Z",
+      "side": 1,
+      "message": "Actually let\u0027s merge it next week, after it has been rolled out to g3",
+      "parentUuid": "ab7af720_2af31d98",
+      "revId": "a4b40af02f219593e6955f519b8dff093bf54321",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
