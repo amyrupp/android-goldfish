@@ -16,6 +16,24 @@
       "message": "This will break g3 folks.",
       "revId": "a4b40af02f219593e6955f519b8dff093bf54321",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "6c9dc15c_cf287115",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1087303
+      },
+      "writtenOn": "2022-09-15T21:33:54Z",
+      "side": 1,
+      "message": "Would you talk about more details? This is supposed to fix a guest/host issue that just broke g3",
+      "parentUuid": "ed98f111_ac49afea",
+      "revId": "a4b40af02f219593e6955f519b8dff093bf54321",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
