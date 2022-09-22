@@ -88,6 +88,24 @@
       "parentUuid": "ab7af720_2af31d98",
       "revId": "a4b40af02f219593e6955f519b8dff093bf54321",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "33667a55_14ba68de",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1087303
+      },
+      "writtenOn": "2022-09-22T18:08:19Z",
+      "side": 1,
+      "message": "g3 has been updated to newer than 9070145, so this CL should be good to merge.",
+      "parentUuid": "e5a14b5b_1e510713",
+      "revId": "a4b40af02f219593e6955f519b8dff093bf54321",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
