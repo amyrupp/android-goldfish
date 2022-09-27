@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "197a7e01_5ba7d15d",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1386891
+      },
+      "writtenOn": "2022-09-27T04:02:47Z",
+      "side": 1,
+      "message": "what happens if mac80211_hwsim doesn\u0027t support pmsr but a user passes pmsr flag for create_radios?",
+      "revId": "74a52cb3f50b75d1d359dc3805a1e3b7d5d60916",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
