@@ -32,6 +32,8 @@ import android.os.Process;
 import android.os.RemoteException;
 import android.os.ServiceManager;
 import android.os.SystemProperties;
+import android.os.UserHandle;
+import android.os.UserManager;
 import android.telephony.TelephonyManager;
 import android.util.Log;
 import android.view.InputDevice;
@@ -48,6 +50,9 @@ public abstract class ProvisionActivity extends Activity {
             preProvivion();
             doProvision();
             postProvision();
+        } else {
+            Log.w(TAG(), "Already provisioned, remove itself.");
+            removeSelf();
         }
 
         finish();  // terminate the activity.
@@ -60,14 +65,18 @@ public abstract class ProvisionActivity extends Activity {
         mStatusBarManager.setDisabledForSetup(true);
     }
 
+    protected void removeSelf() {
+        // remove this activity from the package manager.
+        getPackageManager().setComponentEnabledSetting(
+                new ComponentName(this, this.getClass()),
+                PackageManager.COMPONENT_ENABLED_STATE_DISABLED,
+                PackageManager.DONT_KILL_APP);
+    }
+
     protected void postProvision() {
         mStatusBarManager.setDisabledForSetup(false);
 
-        // remove this activity from the package manager.
-        getPackageManager().setComponentEnabledSetting(
-            new ComponentName(this, this.getClass()),
-            PackageManager.COMPONENT_ENABLED_STATE_DISABLED,
-            PackageManager.DONT_KILL_APP);
+        removeSelf();
 
         // Add a persistent setting to allow other apps to know the device has been provisioned.
         Settings.Secure.putInt(getContentResolver(), Settings.Secure.USER_SETUP_COMPLETE, 1);
