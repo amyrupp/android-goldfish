@@ -16,6 +16,24 @@
       "message": "Can you put these files into device/generic/car?",
       "revId": "294fb526d3c4c48e15de6e83a8b37f8b6457b052",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "c57bf3b0_46404a9d",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1011530
+      },
+      "writtenOn": "2022-10-04T08:00:16Z",
+      "side": 1,
+      "message": "Sure.",
+      "parentUuid": "aa0a35a3_f2638ff4",
+      "revId": "294fb526d3c4c48e15de6e83a8b37f8b6457b052",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
