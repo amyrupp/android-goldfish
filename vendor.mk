@@ -151,6 +151,8 @@ PRODUCT_PROPERTY_OVERRIDES += ro.hardware.power=ranchu
 PRODUCT_PROPERTY_OVERRIDES += ro.crypto.volume.filenames_mode=aes-256-cts
 PRODUCT_VENDOR_PROPERTIES += graphics.gpu.profiler.support=true
 
+PRODUCT_VENDOR_PROPERTIES += fs_mgr.overlayfs.data_scratch_size_mb=512
+
 PRODUCT_PROPERTY_OVERRIDES += persist.sys.zram_enabled=1 \
 
 # Prevent logcat from getting canceled early on in boot
