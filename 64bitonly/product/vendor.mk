@@ -13,6 +13,8 @@
 # See the License for the specific language governing permissions and
 # limitations under the License.
 
+PRODUCT_VENDOR_PROPERTIES += fs_mgr.overlayfs.data_scratch_size_mb=512
+
 #
 # This file is to configure vendor/data partitions of emulator-related products
 #
