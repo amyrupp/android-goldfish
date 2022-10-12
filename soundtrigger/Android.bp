@@ -22,6 +22,7 @@ package {
     default_applicable_licenses: ["device_generic_goldfish_license"],
 }
 
+// Not used, consider retiring or upgrading to AIDL.
 cc_library_shared {
     name: "android.hardware.soundtrigger@2.2-impl.ranchu",
     vendor: true,
