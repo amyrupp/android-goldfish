@@ -69,6 +69,24 @@
       "parentUuid": "3da35e10_35508a9d",
       "revId": "74a52cb3f50b75d1d359dc3805a1e3b7d5d60916",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "13d89883_447e7a96",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1121388
+      },
+      "writtenOn": "2022-10-14T11:47:52Z",
+      "side": 1,
+      "message": "Yes, goldfish emulator is also interested in adding RTT support. I am happy to have more discussions and",
+      "parentUuid": "212c49af_5e66285f",
+      "revId": "74a52cb3f50b75d1d359dc3805a1e3b7d5d60916",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
