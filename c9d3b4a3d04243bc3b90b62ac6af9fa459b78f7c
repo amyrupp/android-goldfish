@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "d039d39e_763aabc6",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1293738
+      },
+      "writtenOn": "2022-10-14T19:11:34Z",
+      "side": 1,
+      "message": "I think new boards only need .ex, like arm64 64bitonly.",
+      "revId": "c9d3b4a3d04243bc3b90b62ac6af9fa459b78f7c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
