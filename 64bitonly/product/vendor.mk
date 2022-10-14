@@ -246,7 +246,7 @@ PRODUCT_PACKAGES += \
     android.hardware.power-service.example \
     android.hardware.power.stats-service.example \
     android.hardware.rebootescrow-service.default \
-    android.hardware.thermal@2.0-service.mock \
+    android.hardware.thermal-service.example \
     android.hardware.vibrator-service.example
 
 PRODUCT_COPY_FILES += \
