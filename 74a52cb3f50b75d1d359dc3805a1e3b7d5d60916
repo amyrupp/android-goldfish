@@ -51,6 +51,24 @@
       "message": "Could you be more specific on how to test this new RTT change? I am glad to try it myself on goldfish emulator.",
       "revId": "74a52cb3f50b75d1d359dc3805a1e3b7d5d60916",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "212c49af_5e66285f",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1019013
+      },
+      "writtenOn": "2022-10-14T05:28:35Z",
+      "side": 1,
+      "message": "Unfortunately this CL doesn\u0027t enables RTT in (cuttlefish|goldfish). More CLs are required for RTT support because this CL only creates mac80211_hwsim in kernel with RTT feature enabled, which is necessary for kernel to receive RTT commands.\n\nI\u0027m currently thinking of getting the position information from wmediumd which is only available in cuttlefish (Correct me if I\u0027m wrong.). This CL is added to goldfish because goldfish and cuttlefish shares Wi-Fi HAL. Feel free to tell if if you\u0027re interested in RTT support in goldfish. I can help to make relevant changes.",
+      "parentUuid": "3da35e10_35508a9d",
+      "revId": "74a52cb3f50b75d1d359dc3805a1e3b7d5d60916",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
