@@ -105,6 +105,24 @@
       "parentUuid": "13d89883_447e7a96",
       "revId": "74a52cb3f50b75d1d359dc3805a1e3b7d5d60916",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "0a871cab_5ff4b824",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1386891
+      },
+      "writtenOn": "2022-10-17T04:48:07Z",
+      "side": 1,
+      "message": "Out of curiosity, does goldfish emulator support(or plan to support) multi-devices in terms of Wi-Fi?",
+      "parentUuid": "3f2d9704_db57e0b4",
+      "revId": "74a52cb3f50b75d1d359dc3805a1e3b7d5d60916",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
