@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "a273a5aa_5582e3e6",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1121388
+      },
+      "writtenOn": "2022-10-18T17:56:08Z",
+      "side": 1,
+      "message": "Let me build a version of system image with this change and make sure emulator wifi doesn\u0027t have regression.",
+      "revId": "e6434a16b0a587b57ad8af4c1b417d9f0968eb98",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
