@@ -34,6 +34,24 @@
       "parentUuid": "d039d39e_763aabc6",
       "revId": "c9d3b4a3d04243bc3b90b62ac6af9fa459b78f7c",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "911c966a_00049fba",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2022-10-25T17:02:09Z",
+      "side": 1,
+      "message": "since gerrit makes it harder to submit external contributions after you modify them, and no-one leaped forward with a definitive answer here, i\u0027ll leave this as-is for now and we can come back to it. (but feel free to assign to me if the non-.ex file is definitely something we should remove!)",
+      "parentUuid": "dc4715af_f75b6188",
+      "revId": "c9d3b4a3d04243bc3b90b62ac6af9fa459b78f7c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ],
   "submitRequirementResults": [
