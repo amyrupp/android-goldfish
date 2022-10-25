@@ -52,6 +52,24 @@
       "parentUuid": "dc4715af_f75b6188",
       "revId": "c9d3b4a3d04243bc3b90b62ac6af9fa459b78f7c",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "c1a21deb_0c88ad62",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1046320
+      },
+      "writtenOn": "2022-10-25T17:43:17Z",
+      "side": 1,
+      "message": "thanks Elliott,\nit is harmless, definitely need some clean up later on.\nI have no hardware to test this, so leave it to the owner to follow up.",
+      "parentUuid": "911c966a_00049fba",
+      "revId": "c9d3b4a3d04243bc3b90b62ac6af9fa459b78f7c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ],
   "submitRequirementResults": [
