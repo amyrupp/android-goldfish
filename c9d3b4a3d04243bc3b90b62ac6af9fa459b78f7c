@@ -70,6 +70,24 @@
       "parentUuid": "911c966a_00049fba",
       "revId": "c9d3b4a3d04243bc3b90b62ac6af9fa459b78f7c",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "e891f4f4_d89a343a",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2022-10-25T20:35:56Z",
+      "side": 1,
+      "message": "\u003e it is harmless, definitely need some clean up later on.\n\nokay, https://android-review.googlesource.com/c/device/generic/goldfish/+/2269374 removes the non-.ex files. (easier to just do it now than to add it to my list of \"things we need to clean up later\" :-) )\n\n\u003e I have no hardware to test this, so leave it to the owner to follow up.\n\n(insert joke about emulator teams and hardware here...)",
+      "parentUuid": "c1a21deb_0c88ad62",
+      "revId": "c9d3b4a3d04243bc3b90b62ac6af9fa459b78f7c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ],
   "submitRequirementResults": [
