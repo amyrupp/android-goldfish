@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "ecd5123f_f7d6cc0b",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1125918
+      },
+      "writtenOn": "2022-11-03T16:08:55Z",
+      "side": 1,
+      "message": "This organizes the imports and sets all the LE related flags to false.",
+      "revId": "9800654c1b238558fcbdd29925ea694c385d28a8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
