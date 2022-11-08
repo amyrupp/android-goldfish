@@ -200,6 +200,7 @@ on property:vendor.qemu.vport.bluetooth=*
 
 service bt_vhci_forwarder /vendor/bin/bt_vhci_forwarder -virtio_console_dev=/dev/bluetooth0
     class main
+    oneshot
     user bluetooth
     group root bluetooth
 
