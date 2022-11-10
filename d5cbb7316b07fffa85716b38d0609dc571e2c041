@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "dc625c45_fc10c342",
+        "filename": "tools/Android.mk",
+        "patchSetId": 1
+      },
+      "lineNbr": 17,
+      "author": {
+        "id": 1002751
+      },
+      "writtenOn": "2022-11-10T22:16:51Z",
+      "side": 0,
+      "message": "Removing `generic` makes sense if you are removing arm support, I\u0027m not sure about `generic_%`.",
+      "revId": "d5cbb7316b07fffa85716b38d0609dc571e2c041",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
