@@ -102,7 +102,8 @@ PRODUCT_PACKAGES += \
     android.hardware.bluetooth.audio-impl \
 
 # Bluetooth hardware properties.
-TARGET_PRODUCT_PROP := $(LOCAL_PATH)/../../bluetooth.prop
+EMULATOR_PRODUCT_PROPERTIES ?= device/generic/goldfish/bluetooth.prop
+TARGET_PRODUCT_PROP := $(EMULATOR_PRODUCT_PROPERTIES)
 
 # Bluetooth se policies
 BOARD_SEPOLICY_DIRS += system/bt/vendor_libs/linux/sepolicy
