@@ -101,7 +101,7 @@ PRODUCT_PACKAGES += \
     android.hardware.bluetooth@1.1-service.btlinux \
     android.hardware.bluetooth.audio-impl \
 
-TARGET_PRODUCT_PROP := $(LOCAL_PATH)/bluetooth.prop
+TARGET_PRODUCT_PROP ?= $(LOCAL_PATH)/bluetooth.prop
 
 # Bluetooth se policies
 BOARD_SEPOLICY_DIRS += system/bt/vendor_libs/linux/sepolicy
