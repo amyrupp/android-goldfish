@@ -101,7 +101,9 @@ PRODUCT_PACKAGES += \
     android.hardware.bluetooth@1.1-service.btlinux \
     android.hardware.bluetooth.audio-impl \
 
+ifneq ($(EMULATOR_DISABLE_BLUETOOTH_HW_PROPERTIES),true)
 TARGET_PRODUCT_PROP := $(LOCAL_PATH)/bluetooth.prop
+endif # EMULATOR_DISABLE_BLUETOOTH_PROP
 
 # Bluetooth se policies
 BOARD_SEPOLICY_DIRS += system/bt/vendor_libs/linux/sepolicy
