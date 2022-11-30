@@ -16,6 +16,23 @@
       "message": "Updated based on our discussion with rkir@. Please take a look.",
       "revId": "79ef5e2d8c5daeaaafa7f9a30156777efc9256d5",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "26e6e87a_ea8f1e46",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1229163
+      },
+      "writtenOn": "2022-11-30T07:17:20Z",
+      "side": 1,
+      "message": "Using \"?\u003d\" didn\u0027t work in patchset #2, breaks targets.\nMoving to another way that I had in an earlier CL.",
+      "revId": "79ef5e2d8c5daeaaafa7f9a30156777efc9256d5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
