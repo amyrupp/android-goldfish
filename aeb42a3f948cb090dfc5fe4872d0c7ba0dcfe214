@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "d50977f0_a7aff072",
+        "filename": "64bitonly/product/vendor.mk",
+        "patchSetId": 3
+      },
+      "lineNbr": 106,
+      "author": {
+        "id": 1278660
+      },
+      "writtenOn": "2022-11-30T07:20:19Z",
+      "side": 1,
+      "message": "this is not bluetooth",
+      "range": {
+        "startLine": 106,
+        "startChar": 34,
+        "endLine": 106,
+        "endChar": 43
+      },
+      "revId": "aeb42a3f948cb090dfc5fe4872d0c7ba0dcfe214",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
