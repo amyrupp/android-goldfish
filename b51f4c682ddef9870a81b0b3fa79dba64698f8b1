@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "7ac650bc_885525af",
+        "filename": "camera/Thumbnail.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 112,
+      "author": {
+        "id": 1964400
+      },
+      "writtenOn": "2022-12-03T00:00:03Z",
+      "side": 1,
+      "message": "Minor comment:\nAny reason to call this thumbnailBits and not thumbnailData.\nIt might be just in my mind, but a name like thumbnailBits might express more a size in bits and not a data pointer.",
+      "range": {
+        "startLine": 112,
+        "startChar": 10,
+        "endLine": 112,
+        "endChar": 23
+      },
+      "revId": "b51f4c682ddef9870a81b0b3fa79dba64698f8b1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
