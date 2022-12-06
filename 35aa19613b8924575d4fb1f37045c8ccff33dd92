@@ -22,6 +22,30 @@
       },
       "revId": "35aa19613b8924575d4fb1f37045c8ccff33dd92",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "3bf6159c_b4f55da1",
+        "filename": "init.ranchu.rc",
+        "patchSetId": 5
+      },
+      "lineNbr": 23,
+      "author": {
+        "id": 1278660
+      },
+      "writtenOn": "2022-12-06T20:57:06Z",
+      "side": 1,
+      "message": "Yes, `debug.sf.nobootanimation` is set via `-no-boot-anim` via `${ro.boot.debug.sf.nobootanimation}`.",
+      "parentUuid": "b9b66891_3791ebec",
+      "range": {
+        "startLine": 16,
+        "startChar": 5,
+        "endLine": 23,
+        "endChar": 72
+      },
+      "revId": "35aa19613b8924575d4fb1f37045c8ccff33dd92",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
