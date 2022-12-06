@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "b9b66891_3791ebec",
+        "filename": "init.ranchu.rc",
+        "patchSetId": 5
+      },
+      "lineNbr": 23,
+      "author": {
+        "id": 1046320
+      },
+      "writtenOn": "2022-12-06T15:49:09Z",
+      "side": 1,
+      "message": "at early init stage, are those properties available already ?",
+      "range": {
+        "startLine": 16,
+        "startChar": 5,
+        "endLine": 23,
+        "endChar": 72
+      },
+      "revId": "35aa19613b8924575d4fb1f37045c8ccff33dd92",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
