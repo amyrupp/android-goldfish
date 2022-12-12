@@ -295,7 +295,7 @@ void EmulatedCameraFactory::findQemuCameras(
     while (lineEnd != std::string::npos) {
         std::string cameraStr = cameraListStr.substr(lineBegin, lineEnd - lineBegin);
         // Parse the 'name', 'framedims', and 'dir' tokens.
-        char *name, *frameDims, *dir;
+        char *name = nullptr, *frameDims = nullptr, *dir = nullptr;
         if (getTokenValue(kListNameToken, cameraStr, &name) &&
                 getTokenValue(kListDimsToken, cameraStr, &frameDims) &&
                 getTokenValue(kListDirToken, cameraStr, &dir)) {
@@ -306,6 +306,9 @@ void EmulatedCameraFactory::findQemuCameras(
                 .dir = dir,
             });
         } else {
+            delete [] name;
+            delete [] frameDims;
+            delete [] dir;
             ALOGW("%s: Bad camera information: %s", __FUNCTION__,
                     cameraStr.c_str());
         }
