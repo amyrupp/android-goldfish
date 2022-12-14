@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "873eaf1b_03f890b0",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1046320
+      },
+      "writtenOn": "2022-12-14T17:33:21Z",
+      "side": 1,
+      "message": "AFAIK, android emulator does not use this mk file\nadded pcc",
+      "revId": "38c8ee9653e941f2cd116c874328b5109e0e00f5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
