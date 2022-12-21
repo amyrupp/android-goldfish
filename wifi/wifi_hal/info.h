@@ -16,25 +16,35 @@
 
 #pragma once
 
-#include <functional>
-#include <vector>
-#include <hardware_legacy/wifi_hal.h>
+#include "generic_netlink.h"
 #include "interface.h"
 #include "netlink.h"
+#include <functional>
+#include <hardware_legacy/rtt.h>
+#include <hardware_legacy/wifi_hal.h>
+#include <vector>
 
 class Info {
 public:
     using StopHandler = std::function<void ()>;
     Info();
+    ~Info();
 
     bool init();
-    void eventLoop();
+    bool eventLoop();
     void stop(StopHandler stopHandler);
     wifi_error getInterfaces(int* num, wifi_interface_handle** interfaces);
 
 private:
+    bool readControlMessage();
+
     Netlink mNetlink;
+    GenericNetlink mGenericNetlink;
     std::vector<wifi_interface_handle> mInterfaceHandles;
     std::vector<Interface> mInterfaces;
+
+    int mControlPipe[2];
+    std::mutex mStopHandlerMutex;
+    StopHandler mStopHandler;
 };
 

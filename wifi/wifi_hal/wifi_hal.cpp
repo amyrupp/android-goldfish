@@ -396,6 +396,37 @@ wifi_error wifi_stop_sending_offloaded_packet(wifi_request_id id,
     return asInterface(handle)->stopSendingOffloadedPacket(id);
 }
 
+wifi_error
+wifi_rtt_range_request(wifi_request_id id, wifi_interface_handle handle,
+                       unsigned num_rtt_config, wifi_rtt_config rtt_config[],
+                       wifi_rtt_event_handler handler) {
+    if (handle == nullptr) {
+        return WIFI_ERROR_INVALID_ARGS;
+    }
+
+    return asInterface(handle)->rttRangeRequest(id, num_rtt_config, rtt_config,
+                                                handler);
+}
+
+wifi_error
+wifi_rtt_range_cancel(wifi_request_id id, wifi_interface_handle handle,
+                      unsigned num_devices, mac_addr addr[]) {
+    if (handle == nullptr) {
+        return WIFI_ERROR_INVALID_ARGS;
+    }
+
+    return asInterface(handle)->rttRangeCancel(id, num_devices, addr);
+}
+
+wifi_error wifi_get_rtt_capabilities(wifi_interface_handle handle,
+                                     wifi_rtt_capabilities* capabilities) {
+    if (handle == nullptr) {
+        return WIFI_ERROR_INVALID_ARGS;
+    }
+
+    return asInterface(handle)->getRttCapabilities(capabilities);
+}
+
 wifi_error init_wifi_vendor_hal_func_table(wifi_hal_fn* fn)
 {
     if (fn == NULL) {
@@ -438,6 +469,10 @@ wifi_error init_wifi_vendor_hal_func_table(wifi_hal_fn* fn)
         = wifi_start_sending_offloaded_packet;
     fn->wifi_stop_sending_offloaded_packet = wifi_stop_sending_offloaded_packet;
 
+    fn->wifi_rtt_range_request = wifi_rtt_range_request;
+    fn->wifi_rtt_range_cancel = wifi_rtt_range_cancel;
+    fn->wifi_get_rtt_capabilities = wifi_get_rtt_capabilities;
+
     // These function will either return WIFI_ERROR_NOT_SUPPORTED or do nothing
     notSupported(fn->wifi_set_nodfs_flag);
     notSupported(fn->wifi_get_concurrency_matrix);
@@ -449,9 +484,6 @@ wifi_error init_wifi_vendor_hal_func_table(wifi_hal_fn* fn)
     notSupported(fn->wifi_set_significant_change_handler);
     notSupported(fn->wifi_reset_significant_change_handler);
     notSupported(fn->wifi_get_gscan_capabilities);
-    notSupported(fn->wifi_rtt_range_request);
-    notSupported(fn->wifi_rtt_range_cancel);
-    notSupported(fn->wifi_get_rtt_capabilities);
     notSupported(fn->wifi_rtt_get_responder_info);
     notSupported(fn->wifi_enable_responder);
     notSupported(fn->wifi_disable_responder);
