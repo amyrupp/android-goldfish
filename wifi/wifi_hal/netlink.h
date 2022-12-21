@@ -32,29 +32,26 @@ public:
     ~Netlink();
 
     bool init();
-    void stop(StopHandler stopHandler);
 
-    bool eventLoop();
+    void handleEvent();
 
     uint32_t getSequenceNumber();
 
     bool sendMessage(const NetlinkMessage& message, ReplyHandler handler);
+
+    int getSocket() { return mSocket; }
+
 private:
     Netlink(const Netlink&) = delete;
     Netlink& operator=(const Netlink&) = delete;
 
-    bool readNetlinkMessage(int fd);
-    bool readControlMessage();
-
+    bool handleMessage();
     void notifyHandler(const char* data, size_t size);
 
     std::atomic<uint32_t> mNextSequenceNumber;
     int mSocket;
-    int mControlPipe[2];
     // Map sequence number to reply handler
     std::unordered_map<uint32_t, ReplyHandler> mHandlers;
     std::mutex mHandlersMutex;
-    std::mutex mStopHandlerMutex;
-    StopHandler mStopHandler;
 };
 

@@ -22,10 +22,12 @@
 
 class Netlink;
 class NetlinkMessage;
+class GenericNetlink;
+class GenericNetlinkMessage;
 
 class Interface {
 public:
-    Interface(Netlink& netlink, const char* name);
+    Interface(Netlink& netlink, GenericNetlink& gnericNetlink, const char* name);
     Interface(Interface&& other) noexcept;
 
     bool init();
@@ -79,6 +81,17 @@ public:
                                            u32 period_msec);
     wifi_error stopSendingOffloadedPacket(wifi_request_id id);
 
+    wifi_error rttRangeRequest(wifi_request_id id,
+                               unsigned num_rtt_config,
+                               wifi_rtt_config **rtt_config,
+                               wifi_rtt_event_handler handler);
+
+    wifi_error rttRangeCancel(wifi_request_id id,
+                              unsigned num_devices,
+                              mac_addr addr[]);
+
+    wifi_error getRttCapabilities(wifi_rtt_capabilities *capabilities);
+
 private:
     Interface(const Interface&) = delete;
     Interface& operator=(const Interface&) = delete;
@@ -88,7 +101,8 @@ private:
                           const NetlinkMessage& reply);
 
     Netlink& mNetlink;
+    GenericNetlink& mGenericNetlink;
     std::string mName;
     uint32_t mInterfaceIndex;
+    uint32_t mDeviceIndex;
 };
-

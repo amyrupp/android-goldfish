@@ -29,11 +29,14 @@ cc_library_static {
         "-Werror",
     ],
     srcs: [
+        "generic_netlink.cpp",
+        "generic_netlinkmessage.cpp",
         "halstate.cpp",
         "info.cpp",
         "interface.cpp",
         "netlink.cpp",
         "netlinkmessage.cpp",
+        "rtt_utils.cpp",
         "wifi_hal.cpp",
     ],
     shared_libs: [

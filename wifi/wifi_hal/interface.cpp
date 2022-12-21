@@ -17,12 +17,18 @@
 #include "interface.h"
 
 #include "log.h"
+
 #include "netlink.h"
 #include "netlinkmessage.h"
+#include "generic_netlink.h"
+#include "generic_netlinkmessage.h"
+#include "utils.h"
 
 #include <linux/rtnetlink.h>
+#include <linux/nl80211.h>
 
 #include <future>
+#include <memory>
 
 // Provide some arbitrary firmware and driver versions for now
 static const char kFirmwareVersion[] = "1.0";
@@ -46,27 +52,40 @@ static const wifi_channel k2p4Channels[] = {
     2484
 };
 
+static const auto kRttTimeout = std::chrono::seconds(3);
+
 template<typename T, size_t N>
 constexpr size_t arraySize(const T (&)[N]) {
     return N;
 }
 
-Interface::Interface(Netlink& netlink, const char* name)
+Interface::Interface(Netlink& netlink,
+                     GenericNetlink& genericNetlink,
+                     const char* name)
     : mNetlink(netlink)
+    , mGenericNetlink(genericNetlink)
     , mName(name)
-    , mInterfaceIndex(0) {
+    , mInterfaceIndex(0)
+    , mDeviceIndex(0) {
 }
 
 Interface::Interface(Interface&& other) noexcept
     : mNetlink(other.mNetlink)
+    , mGenericNetlink(other.mGenericNetlink)
     , mName(std::move(other.mName))
-    , mInterfaceIndex(other.mInterfaceIndex) {
+    , mInterfaceIndex(other.mInterfaceIndex)
+    , mDeviceIndex(other.mDeviceIndex) {
 }
 
 bool Interface::init() {
     mInterfaceIndex = if_nametoindex(mName.c_str());
     if (mInterfaceIndex == 0) {
         ALOGE("Unable to get interface index for %s", mName.c_str());
+        return false;
+    }
+    mDeviceIndex = utils::lookupDeviceIndex(mName.c_str());
+    if (mDeviceIndex < 0) {
+        ALOGE("Unable to get device index for %s", mName.c_str());
         return false;
     }
     return true;
@@ -286,6 +305,72 @@ wifi_error Interface::startSendingOffloadedPacket(wifi_request_id /*id*/,
 
 wifi_error Interface::stopSendingOffloadedPacket(wifi_request_id /*id*/) {
     return WIFI_SUCCESS;
+}
+
+// Wifi legacy HAL implicitly assumes only one rtt rquest.
+// Therefore, only need to keep the last valid request.
+// see: WifiLegacyHal::startRttRangeRequest()
+wifi_error Interface::rttRangeRequest(wifi_request_id id,
+                                      unsigned numRttConfig,
+                                      wifi_rtt_config **rttConfig,
+                                      wifi_rtt_event_handler handler) {
+    std::unique_ptr<GenericNetlinkMessage> message =
+            GenericNetlinkMessage::createRttRangeCapabiltiesRequest(
+                    mInterfaceIndex, numRttConfig, rttConfig);
+
+    auto callback = [requestId, &handler] (auto reply) {
+        int numRttResults;
+        auto rttResults;
+        wifi_error err = reply.parseRttResult(&numRttResults, &rttResults);
+        if (err) {
+            ALOGE("Failed to parse returned RTT result, err=%d", err);
+            // fallthrough
+        }
+        // Wifi legacy HAL implementation expects callbacks
+        // regardless of the returned result.
+        handler(id, rttResults->size(), rttResults->data());
+    };
+
+    return mGenericNetlink.sendMessage(id, message, callback);
+}
+
+// Wifi legacy HAL implicitly assumes to cancel whole request or not.
+// Therefore, only need to check request id, and not addr.
+// See: WifiLegacyHal::cancelRttRangeRquest()
+wifi_error Interface::rttRangeCancel(wifi_request_id id,
+                                     unsigned /*numDevices*/,
+                                     mac_addr */*addr*/) {
+    // Kernel doesn't support canceling RTT range request,
+    // so no need to propagate to any further.
+    return mGenericNetlink.removePendingReplyHandler(id,
+                                                     NL80211_CMD_PEER_MEASUREMENT_START);
+}
+
+wifi_error Interface::getRttCapabilities(wifi_rtt_capabilities *capabilities) {
+    std::unique_ptr<GenericNetlinkMessage> message =
+            GenericNetlinkMessage::createRttCapabiltiesRequest(mDeviceIndex);
+
+    std::promise<void> p;
+    wifi_error ret;
+
+    auto callback = [&capabilities, &ret, &p] (auto reply) {
+        ret = reply.parseRttCapabilities(capabilities);
+        p.set_value();
+    };
+
+    enum nl80211_commands cmd = message->getCmd();
+    ret = mGenericNetlink.sendMessage(message, callback);
+    // Only wait when callback will be invoked. Therefore, test if the message
+    // is sent successfully first.
+    if (!ret) {
+        if (p.get_future().wait_for(kRttTimeout) != std::future_status::ready) {
+            ALOGE("RTT capabilities reply is timed out");
+            mGenericNetlink.removePendingReplyHandler(cmd);
+            ret = WIFI_ERROR_UNKNOWN;
+        }
+    }
+
+    return ret;
 }
 
 void Interface::onLinkStatsReply(wifi_request_id requestId,
