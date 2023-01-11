@@ -16,6 +16,29 @@
       "message": "From https://android-build.googleplex.com/builds/pending/P47469766/errorprone/latest/view/logs/build_error.log\n```\ndevice/generic/goldfish/slim/FakeSystemApp/src/com/android/fakesystemapp/launcher/FallbackHome.java:81: Error: This intent matches an internal non-exported component.\nIf you are trying to invoke the component matching the action android.intent.action.MAIN,\nthen you should use an explicit intent. [UnsafeImplicitIntentLaunch]\n            final Intent homeIntent \u003d new Intent(Intent.ACTION_MAIN)\n                                      ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\n```",
       "revId": "ccdd7089011f53eca523eec51ff2977030b5ae4d",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "ff801d74_3de06edf",
+        "filename": "slim/FakeSystemApp/src/com/android/fakesystemapp/launcher/FallbackHome.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 83,
+      "author": {
+        "id": 1014814
+      },
+      "writtenOn": "2023-01-11T20:57:47Z",
+      "side": 1,
+      "message": "I don\u0027t think this is desired behavior. This code block should be looking for a activity from any package that is a home intent. \n\nThis logic is intended to match this class\nhttps://source.corp.google.com/android-internal/packages/apps/Settings/src/com/android/settings/FallbackHome.java;rcl\u003d2b860e009f61e75e2fca929640a8b2fed18117cd;l\u003d170\n\nI think in this situation we want an implicit intent. What is the lint check trying to validate?",
+      "range": {
+        "startLine": 83,
+        "startChar": 32,
+        "endLine": 83,
+        "endChar": 46
+      },
+      "revId": "ccdd7089011f53eca523eec51ff2977030b5ae4d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
