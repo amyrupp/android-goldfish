@@ -79,7 +79,8 @@ public final class FallbackHome extends Activity {
     private void maybeFinish() {
         if (getSystemService(UserManager.class).isUserUnlocked()) {
             final Intent homeIntent = new Intent(Intent.ACTION_MAIN)
-                    .addCategory(Intent.CATEGORY_HOME);
+                    .addCategory(Intent.CATEGORY_HOME)
+                    .setPackage(getPackageName());
             final ResolveInfo homeInfo = getPackageManager().resolveActivity(homeIntent, 0);
             if (Objects.equals(this.getClass().getName(), homeInfo.activityInfo.name)) {
                 if (UserManager.isSplitSystemUser()
