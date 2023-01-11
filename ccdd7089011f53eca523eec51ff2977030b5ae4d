@@ -63,6 +63,30 @@
       },
       "revId": "ccdd7089011f53eca523eec51ff2977030b5ae4d",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "5d899da6_191c78d6",
+        "filename": "slim/FakeSystemApp/src/com/android/fakesystemapp/launcher/FallbackHome.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 83,
+      "author": {
+        "id": 1014814
+      },
+      "writtenOn": "2023-01-11T21:40:36Z",
+      "side": 1,
+      "message": "That appears to be an incorrect assumption in this case. This code block is only resolving an activity from an intent, not launching the activity.",
+      "parentUuid": "2d4837d1_5becbc20",
+      "range": {
+        "startLine": 83,
+        "startChar": 32,
+        "endLine": 83,
+        "endChar": 46
+      },
+      "revId": "ccdd7089011f53eca523eec51ff2977030b5ae4d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
