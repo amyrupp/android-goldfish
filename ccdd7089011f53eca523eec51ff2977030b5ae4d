@@ -39,6 +39,30 @@
       },
       "revId": "ccdd7089011f53eca523eec51ff2977030b5ae4d",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "2d4837d1_5becbc20",
+        "filename": "slim/FakeSystemApp/src/com/android/fakesystemapp/launcher/FallbackHome.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 83,
+      "author": {
+        "id": 1944168
+      },
+      "writtenOn": "2023-01-11T21:20:51Z",
+      "side": 1,
+      "message": "The lint tries to validate whether an app is trying to launch one of its own components with an implicit intent, which is no longer allowed in U+.\n\nIn this case, the lint detector checked the AndroidManifest and found this action in an intent filter: `\u003caction android:name\u003d\"android.intent.action.MAIN\"/\u003e`. Since the intent was built and passed this action, it assumed that the app is using an implicit intent to launch one of its components.",
+      "parentUuid": "ff801d74_3de06edf",
+      "range": {
+        "startLine": 83,
+        "startChar": 32,
+        "endLine": 83,
+        "endChar": 46
+      },
+      "revId": "ccdd7089011f53eca523eec51ff2977030b5ae4d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
