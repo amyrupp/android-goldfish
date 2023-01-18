@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "063cdd77_dde983d5",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1042638
+      },
+      "writtenOn": "2023-01-18T23:47:33Z",
+      "side": 1,
+      "message": "Did you verify that this change does not break the HIDL HAL on CF?",
+      "revId": "ca877a7dda6b68d2ba67af2020bf6b6ce9224aaa",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
