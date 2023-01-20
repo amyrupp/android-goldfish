@@ -69,6 +69,24 @@
       "message": "More a question than a comment: When does the year change?",
       "revId": "ccc75dc0e5458a52135e5e2a306020d9172bac11",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "bd328aa2_d751aa43",
+        "filename": "camera/AFStateMachine.h",
+        "patchSetId": 2
+      },
+      "lineNbr": 2,
+      "author": {
+        "id": 1278660
+      },
+      "writtenOn": "2023-01-20T00:05:36Z",
+      "side": 1,
+      "message": "I guess it should be 2023.",
+      "parentUuid": "a2df4818_03d0a3c3",
+      "revId": "ccc75dc0e5458a52135e5e2a306020d9172bac11",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
