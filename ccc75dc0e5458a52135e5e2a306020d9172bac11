@@ -122,6 +122,40 @@
       "parentUuid": "5089adf6_7e3fd49a",
       "revId": "ccc75dc0e5458a52135e5e2a306020d9172bac11",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "d7bda725_fd525c1c",
+        "filename": "camera/exif.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 49,
+      "author": {
+        "id": 1964400
+      },
+      "writtenOn": "2023-01-20T00:41:31Z",
+      "side": 1,
+      "message": "What\u0027s missing in the TODO here? Would you need more properties in the EXIF Data?",
+      "revId": "ccc75dc0e5458a52135e5e2a306020d9172bac11",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "0e9d9fc5_27294efb",
+        "filename": "camera/metadata_utils.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 73,
+      "author": {
+        "id": 1964400
+      },
+      "writtenOn": "2023-01-20T00:41:31Z",
+      "side": 1,
+      "message": "Are the \"-\" correct in  strerror(-err) and the printout of  -err ?",
+      "revId": "ccc75dc0e5458a52135e5e2a306020d9172bac11",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
