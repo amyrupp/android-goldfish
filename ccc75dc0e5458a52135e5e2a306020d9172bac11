@@ -89,6 +89,24 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "7d86de5b_d6749c16",
+        "filename": "camera/AFStateMachine.h",
+        "patchSetId": 2
+      },
+      "lineNbr": 2,
+      "author": {
+        "id": 1278660
+      },
+      "writtenOn": "2023-01-20T01:57:51Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "bd328aa2_d751aa43",
+      "revId": "ccc75dc0e5458a52135e5e2a306020d9172bac11",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "5089adf6_7e3fd49a",
@@ -120,6 +138,24 @@
       "side": 1,
       "message": "Goog point.",
       "parentUuid": "5089adf6_7e3fd49a",
+      "revId": "ccc75dc0e5458a52135e5e2a306020d9172bac11",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "15fe5df0_e1b34609",
+        "filename": "camera/Android.bp",
+        "patchSetId": 2
+      },
+      "lineNbr": 83,
+      "author": {
+        "id": 1278660
+      },
+      "writtenOn": "2023-01-20T01:57:51Z",
+      "side": 1,
+      "message": "This flag will be used to log into logcat.",
+      "parentUuid": "1573dd90_062d82ee",
       "revId": "ccc75dc0e5458a52135e5e2a306020d9172bac11",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
@@ -159,6 +195,24 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "3a98ff9d_3c1b98b8",
+        "filename": "camera/exif.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 49,
+      "author": {
+        "id": 1278660
+      },
+      "writtenOn": "2023-01-20T01:57:51Z",
+      "side": 1,
+      "message": "Ack",
+      "parentUuid": "4b5e50de_66b73ee8",
+      "revId": "ccc75dc0e5458a52135e5e2a306020d9172bac11",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "0e9d9fc5_27294efb",
@@ -172,6 +226,24 @@
       "writtenOn": "2023-01-20T00:41:31Z",
       "side": 1,
       "message": "Are the \"-\" correct in  strerror(-err) and the printout of  -err ?",
+      "revId": "ccc75dc0e5458a52135e5e2a306020d9172bac11",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "196bbcfb_2c4a4b3c",
+        "filename": "camera/metadata_utils.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 73,
+      "author": {
+        "id": 1278660
+      },
+      "writtenOn": "2023-01-20T01:57:51Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "0e9d9fc5_27294efb",
       "revId": "ccc75dc0e5458a52135e5e2a306020d9172bac11",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
