@@ -143,6 +143,24 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "4b5e50de_66b73ee8",
+        "filename": "camera/exif.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 49,
+      "author": {
+        "id": 1278660
+      },
+      "writtenOn": "2023-01-20T00:50:59Z",
+      "side": 1,
+      "message": "I still need to populate a bunch of exif fields here, it is like a different flavor of metadata.",
+      "parentUuid": "d7bda725_fd525c1c",
+      "revId": "ccc75dc0e5458a52135e5e2a306020d9172bac11",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "0e9d9fc5_27294efb",
         "filename": "camera/metadata_utils.cpp",
         "patchSetId": 2
