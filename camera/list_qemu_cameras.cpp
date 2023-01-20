@@ -14,9 +14,11 @@
  * limitations under the License.
  */
 
+#include <algorithm>
 #include <charconv>
 #include <numeric>
 #include <string_view>
+#include <math.h>
 
 #include <log/log.h>
 
@@ -97,6 +99,31 @@ bool parseResolutions(const std::string_view str, std::vector<Rect<uint16_t>>* s
     return true;
 }
 
+size_t calcGCD(size_t a, size_t b) {
+    while (a != b) {
+        if (a > b) {
+            a -= b;
+        } else {
+            b -= a;
+        }
+    }
+    return a;
+}
+
+Rect<uint16_t> getAspectRatio(Rect<uint16_t> image) {
+    const size_t gcd = calcGCD(image.width, image.height);
+    return {uint16_t(image.width / gcd), uint16_t(image.height / gcd)};
+}
+
+Rect<uint16_t> calcThumbnailSize(const Rect<uint16_t> aspectRatio,
+                                 const size_t targetArea) {
+    const size_t area = size_t(aspectRatio.width) * aspectRatio.height;
+    const double m = sqrt(double(targetArea) / area);
+    const size_t height16 = ((size_t(aspectRatio.height * m) + 15) >> 4) << 4;
+    const double m16 = double(height16) / aspectRatio.height;
+    return {uint16_t(aspectRatio.width * m16), uint16_t(height16)};
+}
+
 } // namespace
 
 std::vector<HwCameraFactory> listQemuCameras() {
@@ -149,10 +176,41 @@ std::vector<HwCameraFactory> listQemuCameras() {
         } else {
             std::sort(params.supportedResolutions.begin(),
                       params.supportedResolutions.end(),
-                      [](const Rect<uint16_t>& lhs, const Rect<uint16_t>& rhs){
-                          return (uint32_t(lhs.width) * lhs.height) <
-                                 (uint32_t(rhs.width) * rhs.height);
+                      [](const Rect<uint16_t> lhs, const Rect<uint16_t> rhs){
+                          return (size_t(lhs.width) * lhs.height) <
+                                 (size_t(rhs.width) * rhs.height);
             });
+
+            std::vector<Rect<uint16_t>> thumbnailSizes;
+            thumbnailSizes.push_back({0, 0});
+
+            for (const Rect<uint16_t> res : params.supportedResolutions) {
+                const Rect<uint16_t> aspectRatio = getAspectRatio(res);
+                thumbnailSizes.push_back(calcThumbnailSize(aspectRatio, 77000));
+                thumbnailSizes.push_back(calcThumbnailSize(aspectRatio, 25000));
+                thumbnailSizes.push_back(calcThumbnailSize(aspectRatio, 8000));
+            }
+
+            std::sort(thumbnailSizes.begin(),
+                      thumbnailSizes.end(),
+                      [](const Rect<uint16_t> lhs, const Rect<uint16_t> rhs){
+                          const size_t lArea = size_t(lhs.width) * lhs.height;
+                          const size_t rArea = size_t(rhs.width) * rhs.height;
+
+                          if (lArea < rArea) {
+                              return true;
+                          } else if (lArea > rArea) {
+                              return false;
+                          } else {
+                              return lhs.width < rhs.width;
+                          }
+            });
+
+            thumbnailSizes.erase(std::unique(thumbnailSizes.begin(),
+                                             thumbnailSizes.end()),
+                                 thumbnailSizes.end());
+
+            params.availableThumbnailSizes = std::move(thumbnailSizes);
         }
 
         ALOGD("%s:%d found a '%.*s' QEMU camera, dir=%.*s framedims=%.*s",

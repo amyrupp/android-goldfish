@@ -39,6 +39,7 @@ struct QemuCamera : public HwCamera {
     struct Parameters {
         std::string name;
         std::vector<Rect<uint16_t>> supportedResolutions;
+        std::vector<Rect<uint16_t>> availableThumbnailSizes;
         Rect<uint16_t> sensorSize;
         bool isBackFacing;
     };
