@@ -16,6 +16,24 @@
       "message": "Shouldn\u0027t we check the \"0\" case here?\nSure, a picture with 0 width or height is non realistic, not nothing in the types would prevent it. Hence one may have a division by zero here.",
       "revId": "0ad1e5008372adbc900d8ff71a7e32f53e705155",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "151b3067_7fe57d38",
+        "filename": "camera/list_qemu_cameras.cpp",
+        "patchSetId": 6
+      },
+      "lineNbr": 114,
+      "author": {
+        "id": 1278660
+      },
+      "writtenOn": "2023-01-21T00:13:55Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "9f6c85a2_4e0ee742",
+      "revId": "0ad1e5008372adbc900d8ff71a7e32f53e705155",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
