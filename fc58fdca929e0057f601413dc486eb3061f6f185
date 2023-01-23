@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "82852d0e_a31a6e3a",
+        "filename": "camera/list_qemu_cameras.cpp",
+        "patchSetId": 4
+      },
+      "lineNbr": 108,
+      "author": {
+        "id": 1964400
+      },
+      "writtenOn": "2023-01-23T02:12:48Z",
+      "side": 1,
+      "message": "The comment is \"round to a multiple of 16, a tad down\"\nBut as we have a \"+7\", don\u0027t we mean \"a tad up\"?",
+      "revId": "fc58fdca929e0057f601413dc486eb3061f6f185",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
