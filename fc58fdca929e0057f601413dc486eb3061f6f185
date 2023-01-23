@@ -16,6 +16,24 @@
       "message": "The comment is \"round to a multiple of 16, a tad down\"\nBut as we have a \"+7\", don\u0027t we mean \"a tad up\"?",
       "revId": "fc58fdca929e0057f601413dc486eb3061f6f185",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "ae2a40c2_e4c87d80",
+        "filename": "camera/list_qemu_cameras.cpp",
+        "patchSetId": 4
+      },
+      "lineNbr": 108,
+      "author": {
+        "id": 1278660
+      },
+      "writtenOn": "2023-01-23T02:33:26Z",
+      "side": 1,
+      "message": "24 will be \"rounded\" to 16 instead of 32.\n\n24 + 7 \u003d 31\n(31 \u003e\u003e 4) \u003d 1\n(1 \u003c\u003c 4) \u003d 16",
+      "parentUuid": "82852d0e_a31a6e3a",
+      "revId": "fc58fdca929e0057f601413dc486eb3061f6f185",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
