@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "30eb77c1_87426802",
+        "filename": "camera/QemuCamera.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 143,
+      "author": {
+        "id": 1964400
+      },
+      "writtenOn": "2023-01-23T02:29:09Z",
+      "side": 1,
+      "message": "Question here: Shouldn\u0027t we also test for the value of \"usage\"?",
+      "revId": "4def0d730d657913502e618b046a7b708fa44f9f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
