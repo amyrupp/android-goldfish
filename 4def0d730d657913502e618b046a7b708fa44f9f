@@ -34,6 +34,24 @@
       "parentUuid": "30eb77c1_87426802",
       "revId": "4def0d730d657913502e618b046a7b708fa44f9f",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "4ae0f26f_a698971f",
+        "filename": "camera/QemuCamera.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 143,
+      "author": {
+        "id": 1278660
+      },
+      "writtenOn": "2023-01-23T17:02:16Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "da520c1d_e1c7cc5c",
+      "revId": "4def0d730d657913502e618b046a7b708fa44f9f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
