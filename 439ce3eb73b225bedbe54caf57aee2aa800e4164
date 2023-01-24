@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "bc38f2c8_c2ad7e5b",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1278660
+      },
+      "writtenOn": "2023-01-24T07:05:55Z",
+      "side": 1,
+      "message": "I think you want to merge in internal first and then cp here.",
+      "revId": "439ce3eb73b225bedbe54caf57aee2aa800e4164",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
