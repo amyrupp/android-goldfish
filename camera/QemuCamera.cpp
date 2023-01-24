@@ -138,8 +138,6 @@ QemuCamera::QemuCamera(const Parameters& params)
         : mParams(params)
         , mAFStateMachine(200, 1, 2) {}
 
-QemuCamera::~QemuCamera() {}
-
 std::tuple<PixelFormat, BufferUsage, Dataspace, int32_t>
 QemuCamera::overrideStreamParams(const PixelFormat format,
                                  const BufferUsage usage,
