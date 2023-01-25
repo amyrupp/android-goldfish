@@ -16,6 +16,24 @@
       "message": "Should we check the returned value for false/true?",
       "revId": "6b719a3eb63f755023e17cd9ffe636ee9529fd6f",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "8b767016_c776618b",
+        "filename": "camera/main.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 33,
+      "author": {
+        "id": 1278660
+      },
+      "writtenOn": "2023-01-25T22:16:47Z",
+      "side": 1,
+      "message": "I think it should be ok to ignore it. I added a return type to make the `FAILURE` macro happy.",
+      "parentUuid": "ea441b25_a9ab7dbf",
+      "revId": "6b719a3eb63f755023e17cd9ffe636ee9529fd6f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
