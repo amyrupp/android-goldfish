@@ -34,6 +34,24 @@
       "parentUuid": "ea441b25_a9ab7dbf",
       "revId": "6b719a3eb63f755023e17cd9ffe636ee9529fd6f",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "9c4a315b_07ecb369",
+        "filename": "camera/main.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 33,
+      "author": {
+        "id": 1964400
+      },
+      "writtenOn": "2023-01-25T22:27:27Z",
+      "side": 1,
+      "message": "Sure. But the compiler might give us a warning about not checking the returned value",
+      "parentUuid": "8b767016_c776618b",
+      "revId": "6b719a3eb63f755023e17cd9ffe636ee9529fd6f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
