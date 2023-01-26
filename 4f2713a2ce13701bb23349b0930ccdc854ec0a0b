@@ -22,6 +22,30 @@
       },
       "revId": "4f2713a2ce13701bb23349b0930ccdc854ec0a0b",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "498ded95_3171039b",
+        "filename": "sensors/sensor_list.h",
+        "patchSetId": 3
+      },
+      "lineNbr": 40,
+      "author": {
+        "id": 1229163
+      },
+      "writtenOn": "2023-01-26T21:26:53Z",
+      "side": 1,
+      "message": "Sure, i just added it there because it took me a while to figure out what\u0027s missing from there. Removed.",
+      "parentUuid": "d8282edc_6c0ceecd",
+      "range": {
+        "startLine": 40,
+        "startChar": 0,
+        "endLine": 40,
+        "endChar": 37
+      },
+      "revId": "4f2713a2ce13701bb23349b0930ccdc854ec0a0b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
