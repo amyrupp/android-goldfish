@@ -47,13 +47,8 @@ struct CachedStreamBuffer {
 
     void importAcquireFence(const NativeHandle& fence);
     bool waitAcquireFence(unsigned timeoutMs);
-    base::unique_fd takeAcquireFence() { return std::move(mAcquireFence); }
 
-    void* lock(BufferUsage lockUsage);
-    android_ycbcr lockYCbCr(BufferUsage lockUsage);
-    base::unique_fd unlock();
-
-    void markProcesssed() { mProcessed = true; }
+    StreamBuffer finish(bool success);
 
     const StreamInfo si;
 
