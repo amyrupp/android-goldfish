@@ -74,6 +74,30 @@
       },
       "revId": "cc8ce5e335cdca80dfdd520d04c637391d54bebc",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "f838f175_3b354dd4",
+        "filename": "sensors/multihal_sensors_qemu.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 145,
+      "author": {
+        "id": 1229163
+      },
+      "writtenOn": "2023-01-26T21:13:46Z",
+      "side": 1,
+      "message": "Done.\nIt is still passing the relevant sensor tests.",
+      "parentUuid": "7ca1be17_6960492f",
+      "range": {
+        "startLine": 143,
+        "startChar": 0,
+        "endLine": 145,
+        "endChar": 54
+      },
+      "revId": "cc8ce5e335cdca80dfdd520d04c637391d54bebc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
