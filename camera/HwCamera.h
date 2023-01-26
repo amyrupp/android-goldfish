@@ -77,7 +77,7 @@ struct HwCamera {
                        std::vector<DelayedStreamBuffer>>
         processCaptureRequest(CameraMetadata, Span<CachedStreamBuffer*>) = 0;
 
-    static void addCompletedBuffer(std::pair<bool, base::unique_fd> res,
+    static void addCompletedBuffer(bool success,
                                    CachedStreamBuffer* csb,
                                    std::vector<StreamBuffer>* outputBuffers);
     static StreamBuffer makeFailedStreamBuffer(CachedStreamBuffer* csb);

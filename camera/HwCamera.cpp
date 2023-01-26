@@ -37,10 +37,10 @@ constexpr float kDefaultFocalLength = 1.0;
 constexpr int32_t kDefaultSensorSensitivity = 100;
 }  // namespace
 
-void HwCamera::addCompletedBuffer(std::pair<bool, base::unique_fd> res,
+void HwCamera::addCompletedBuffer(const bool success,
                                   CachedStreamBuffer* csb,
                                   std::vector<StreamBuffer>* outputBuffers) {
-    auto [success, releaseFence] = std::move(res);
+    base::unique_fd releaseFence;
     if (!success) {
         releaseFence = std::move(csb->takeAcquireFence());
     }
