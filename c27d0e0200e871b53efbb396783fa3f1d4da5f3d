@@ -33,6 +33,24 @@
       "message": "Is jpegBufferSize a \"const\" ?\nI see it as a \"const\" line 43 of camera/HwCamera.cpp",
       "revId": "c27d0e0200e871b53efbb396783fa3f1d4da5f3d",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "56fa7040_a9bf6792",
+        "filename": "camera/HwCamera.h",
+        "patchSetId": 1
+      },
+      "lineNbr": 89,
+      "author": {
+        "id": 1278660
+      },
+      "writtenOn": "2023-01-29T02:50:14Z",
+      "side": 1,
+      "message": "This `const` is redundant for header files.",
+      "parentUuid": "5abca0a1_9d80e0ba",
+      "revId": "c27d0e0200e871b53efbb396783fa3f1d4da5f3d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
