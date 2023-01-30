@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "2d92ffae_84bcee00",
+        "filename": "camera/QemuCamera.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 189,
+      "author": {
+        "id": 1964400
+      },
+      "writtenOn": "2023-01-30T20:02:46Z",
+      "side": 1,
+      "message": "Is it at level of \"E\" or lower?",
+      "revId": "13cecad86139b770c2cf96ab2c2507cec3c59358",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
