@@ -16,6 +16,24 @@
       "message": "Is it at level of \"E\" or lower?",
       "revId": "13cecad86139b770c2cf96ab2c2507cec3c59358",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "f345c858_cb2679ac",
+        "filename": "camera/QemuCamera.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 189,
+      "author": {
+        "id": 1278660
+      },
+      "writtenOn": "2023-01-30T20:06:37Z",
+      "side": 1,
+      "message": "I think this should be an error. This means the framework asked the HAL for a stream that was not configured.",
+      "parentUuid": "2d92ffae_84bcee00",
+      "revId": "13cecad86139b770c2cf96ab2c2507cec3c59358",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
