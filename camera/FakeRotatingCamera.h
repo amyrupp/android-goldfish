@@ -20,8 +20,9 @@
 
 #include <android-base/unique_fd.h>
 
+#include <EGL/egl.h>
+#include <EGL/eglext.h>
 #include <GLES/gl.h>
-#include <GLES/egl.h>
 
 #include "HwCamera.h"
 #include "AFStateMachine.h"
@@ -35,6 +36,7 @@ namespace hw {
 
 struct FakeRotatingCamera : public HwCamera {
     explicit FakeRotatingCamera(bool isBackFacing);
+    ~FakeRotatingCamera();
 
     std::tuple<PixelFormat, BufferUsage, Dataspace, int32_t>
         overrideStreamParams(PixelFormat, BufferUsage, Dataspace) const override;
@@ -64,7 +66,6 @@ struct FakeRotatingCamera : public HwCamera {
 
 private:
     struct StreamInfo {
-        BufferUsage usage;
         Rect<uint16_t> size;
         PixelFormat pixelFormat;
         uint32_t blobBufferSize;
@@ -76,29 +77,23 @@ private:
         float rotation[3];
     };
 
+    void closeImpl(bool everything);
+
     void captureFrame(const StreamInfo& si,
                       const SensorValues& sensorValues,
                       CachedStreamBuffer* csb,
                       std::vector<StreamBuffer>* outputBuffers,
                       std::vector<DelayedStreamBuffer>* delayedOutputBuffers) const;
-    bool captureFrameYUV(const StreamInfo& si,
-                         const SensorValues& sensorValues,
-                         CachedStreamBuffer* dst) const;
-    bool captureFrameRGBA(const StreamInfo& si,
+    bool captureFrameRGBA(Rect<uint16_t> imageSize,
                           const SensorValues& sensorValues,
                           CachedStreamBuffer* dst) const;
+    bool captureFrameYUV(Rect<uint16_t> imageSize,
+                         const SensorValues& sensorValues,
+                         CachedStreamBuffer* dst) const;
     DelayedStreamBuffer captureFrameJpeg(const StreamInfo& si,
                                          const SensorValues& sensorValues,
                                          CachedStreamBuffer* csb) const;
-    const native_handle_t* captureFrameForCompressing(const StreamInfo& si,
-                                                      const SensorValues& sensorValues) const;
-    bool renderIntoYUV(const StreamInfo& si,
-                       const SensorValues& sensorValues,
-                       const native_handle_t* buffer) const;
-    bool renderIntoRGBA(const StreamInfo& si,
-                        const SensorValues& sensorValues,
-                        const native_handle_t* buffer) const;
-    void drawScene(const StreamInfo& si,
+    void drawScene(Rect<uint16_t> imageSize,
                    const SensorValues& sensorValues) const;
     CameraMetadata applyMetadata(const CameraMetadata& metadata);
     CameraMetadata updateCaptureResultMetadata();
@@ -109,8 +104,10 @@ private:
     std::unordered_map<int32_t, StreamInfo> mStreamInfoCache;
     base::unique_fd mQemuChannel;
     EGLDisplay mEglDisplay = EGL_NO_DISPLAY;
-    EGLSurface mEglSurface = EGL_NO_SURFACE;
+    EGLConfig mEglConfig = EGL_NO_CONFIG_KHR;
     EGLContext mEglContext = EGL_NO_CONTEXT;
+    EGLSurface mEglSurface = EGL_NO_SURFACE;
+    std::unique_ptr<uint32_t[]> mImageBuffer;
     GLuint mTestPatternTexture = EGL_NO_TEXTURE;
 
     CameraMetadata mCaptureResultMetadata;
