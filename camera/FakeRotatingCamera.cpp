@@ -16,6 +16,8 @@
 
 #define FAILURE_DEBUG_PREFIX "FakeRotatingCamera"
 
+#include <chrono>
+
 #include <log/log.h>
 #include <sync/sync.h>
 #include <system/camera_metadata.h>
@@ -23,26 +25,26 @@
 #include <ui/GraphicBufferAllocator.h>
 #include <ui/GraphicBufferMapper.h>
 
+#include <libyuv/convert.h>
+
 #include <gralloc_cb_bp.h>
 #include <qemu_pipe_bp.h>
 
-#define GL_GLEXT_PROTOTYPES
 #define EGL_EGLEXT_PROTOTYPES
+#define GL_GLEXT_PROTOTYPES
 #include <EGL/egl.h>
-#include <EGL/eglext.h>
 #include <GLES/gl.h>
-#include <GLES/glext.h>
-#include <GLES2/gl2.h>
-//#include <GLES2/gl2ext.h>
-#undef EGL_EGLEXT_PROTOTYPES
 #undef GL_GLEXT_PROTOTYPES
+#undef EGL_EGLEXT_PROTOTYPES
 
 #include "acircles_pattern_1280_720.h"
+#include "converters.h"
 #include "debug.h"
+#include "FakeRotatingCamera.h"
 #include "jpeg.h"
 #include "metadata_utils.h"
-#include "FakeRotatingCamera.h"
 #include "utils.h"
+#include "yuv.h"
 
 namespace android {
 namespace hardware {
@@ -100,8 +102,8 @@ GLuint loadTestPatternTexture() {
     glTexImage2D(GL_TEXTURE_2D, 0, GL_RGB, kTexSize, kTexSize, 0,
                  GL_RGB, GL_UNSIGNED_SHORT_5_6_5, pixels.data());
     glTexEnvi(GL_TEXTURE_ENV, GL_TEXTURE_ENV_MODE, GL_REPLACE);
-//    glTexParameteri(GL_TEXTURE_2D, GL_TEXTURE_MIN_FILTER, GL_LINEAR);
-//    glTexParameteri(GL_TEXTURE_2D, GL_TEXTURE_MAG_FILTER, GL_LINEAR);
+    glTexParameteri(GL_TEXTURE_2D, GL_TEXTURE_MIN_FILTER, GL_LINEAR);
+    glTexParameteri(GL_TEXTURE_2D, GL_TEXTURE_MAG_FILTER, GL_LINEAR);
 
     return tex;
 }
@@ -112,30 +114,42 @@ FakeRotatingCamera::FakeRotatingCamera(const bool isBackFacing)
         : mIsBackFacing(isBackFacing)
         , mAFStateMachine(200, 1, 2) {}
 
+FakeRotatingCamera::~FakeRotatingCamera() {
+    closeImpl(true);
+}
+
 std::tuple<PixelFormat, BufferUsage, Dataspace, int32_t>
 FakeRotatingCamera::overrideStreamParams(const PixelFormat format,
                                          const BufferUsage usage,
                                          const Dataspace dataspace) const {
-    constexpr BufferUsage kExtraUsage = usageOr(BufferUsage::CAMERA_OUTPUT,
-                                                BufferUsage::GPU_RENDER_TARGET);
-
     switch (format) {
+    case PixelFormat::IMPLEMENTATION_DEFINED:
+        if (usageTest(usage, BufferUsage::VIDEO_ENCODER)) {
+            return {PixelFormat::YCBCR_420_888,
+                    usage, //usageOr(usage, BufferUsage::CAMERA_OUTPUT),
+                    Dataspace::JFIF, 8};
+        } else {
+            return {PixelFormat::RGBA_8888,
+                    usage, //usageOr(usage, BufferUsage::CAMERA_OUTPUT),
+                    Dataspace::SRGB_LINEAR, 4};
+        }
+
     case PixelFormat::YCBCR_420_888:
         return {PixelFormat::YCBCR_420_888,
-                usageOr(usage, kExtraUsage),
+                usage, //usageOr(usage, BufferUsage::CAMERA_OUTPUT),
                 Dataspace::JFIF,
                 (usageTest(usage, BufferUsage::VIDEO_ENCODER) ? 8 : 4)};
 
-    case PixelFormat::IMPLEMENTATION_DEFINED:
     case PixelFormat::RGBA_8888:
         return {PixelFormat::RGBA_8888,
-                usageOr(usage, kExtraUsage),
+                usage, //usageOr(usage, BufferUsage::CAMERA_OUTPUT),
                 Dataspace::SRGB_LINEAR, 4};
 
     case PixelFormat::BLOB:
         switch (dataspace) {
         case Dataspace::JFIF:
-            return {PixelFormat::BLOB, BufferUsage::CAMERA_OUTPUT,
+            return {PixelFormat::BLOB,
+                    usage, // BufferUsage::CAMERA_OUTPUT,
                     Dataspace::JFIF, 4};  // JPEG
         default:
             return {format, usage, dataspace, FAILURE(kErrorBadDataspace)};
@@ -152,143 +166,150 @@ bool FakeRotatingCamera::configure(const CameraMetadata& sessionParams,
                                    const HalStream* halStreams) {
     applyMetadata(sessionParams);
 
+    closeImpl(false);
+
     if (!mQemuChannel.ok()) {
-        mEglDisplay = eglGetDisplay(EGL_DEFAULT_DISPLAY);
-        if (mEglDisplay == EGL_NO_DISPLAY) {
-            ALOGE("%s:%d eglGetDisplay failed", __func__, __LINE__);
-            goto errorReturn;
+        static const char kPipeName[] = "FakeRotatingCameraSensor";
+        mQemuChannel.reset(qemu_pipe_open_ns(NULL, kPipeName, O_RDWR));
+        if (!mQemuChannel.ok()) {
+            return FAILURE(false);
+        }
+    }
+
+    if (mEglContext == EGL_NO_CONTEXT) {
+        LOG_ALWAYS_FATAL_IF(mEglDisplay != EGL_NO_DISPLAY);
+
+        const EGLDisplay display = eglGetDisplay(EGL_DEFAULT_DISPLAY);
+        if (display == EGL_NO_DISPLAY) {
+            return FAILURE(false);
         }
 
         EGLint major, minor;
-        if (!eglInitialize(mEglDisplay, &major, &minor)) {
-            ALOGE("%s:%d eglInitialize failed", __func__, __LINE__);
-            goto errorReturn;
+        if (!eglInitialize(display, &major, &minor)) {
+            return FAILURE(false);
         }
-        ALOGD("%s:%d: Initialized EGL, version %d.%d", __func__, __LINE__,
+        
+        ALOGD("%s:%s:%d: Initialized EGL, version %d.%d",
+              "FakeRotatingCamera", __func__, __LINE__,
               static_cast<int>(major), static_cast<int>(minor));
 
         static const EGLint configAttrs[] = {
             EGL_SURFACE_TYPE,       EGL_PBUFFER_BIT,
-            EGL_RENDERABLE_TYPE,    EGL_OPENGL_ES2_BIT,
-            EGL_CONFIG_CAVEAT,      EGL_NONE,
             EGL_RED_SIZE,           8,
             EGL_GREEN_SIZE,         8,
             EGL_BLUE_SIZE,          8,
             EGL_ALPHA_SIZE,         8,
+            EGL_CONFIG_CAVEAT,      EGL_NONE,
             EGL_NONE
         };
 
         EGLint numConfigs = 1;
-        EGLConfig myConfig = EGL_NO_CONFIG_KHR;
-        if (!eglChooseConfig(mEglDisplay, configAttrs, &myConfig, 1, &numConfigs) ||
-                (myConfig == EGL_NO_CONFIG_KHR) || (numConfigs != 1)) {
-            ALOGE("%s:%d eglChooseConfig failed", __func__, __LINE__);
-            goto errorDestroyDisplay;
+        EGLConfig config = EGL_NO_CONFIG_KHR;
+        if (!eglChooseConfig(display, configAttrs, &config, 1, &numConfigs) ||
+                (config == EGL_NO_CONFIG_KHR) || (numConfigs != 1)) {
+            eglTerminate(display);
+            return FAILURE(false);
         }
 
         static const EGLint contextAttrs[] = {
-            EGL_CONTEXT_CLIENT_VERSION, 2,
             EGL_NONE
         };
 
-        mEglContext = eglCreateContext(mEglDisplay, myConfig, EGL_NO_CONTEXT, contextAttrs);
-        if (mEglContext == EGL_NO_CONTEXT) {
-            ALOGE("%s:%d eglCreateContext failed", __func__, __LINE__);
-            goto errorDestroySurface;
+        const EGLContext context = eglCreateContext(display, config, EGL_NO_CONTEXT, contextAttrs);
+        if (context == EGL_NO_CONTEXT) {
+            eglTerminate(display);
+            return FAILURE(false);
         }
 
-        const EGLint surfaceAttrs[] = {
-            EGL_WIDTH,  1,
-            EGL_HEIGHT, 1,
-            EGL_NONE
-        };
-        mEglSurface = eglCreatePbufferSurface(mEglDisplay, myConfig, surfaceAttrs);
-        if (mEglSurface == EGL_NO_SURFACE) {
-            ALOGE("%s:%d eglCreatePbufferSurface failed", __func__, __LINE__);
-            goto errorDestroyDisplay;
-        }
-
-        if (!eglMakeCurrent(mEglDisplay, mEglSurface, mEglSurface, mEglContext)) {
-            ALOGE("%s:%d eglMakeCurrent failed", __func__, __LINE__);
-            goto errorDestroyContext;
-        }
-
-        mTestPatternTexture = loadTestPatternTexture();
-        if (!mTestPatternTexture) {
-            goto errorUnsetContext;
-        }
-
-        static const char kPipeName[] = "FakeRotatingCameraSensor";
-        mQemuChannel.reset(qemu_pipe_open_ns(NULL, kPipeName, O_RDWR));
-        if (!mQemuChannel.ok()) {
-            ALOGE("%s:%d qemu_pipe_open_ns failed for '%s'", __func__, __LINE__, kPipeName);
-            goto errorDestroyTexture;
-        }
+        mEglDisplay = display;
+        mEglConfig = config;
+        mEglContext = context;
     }
 
-    for (const auto& kv : mStreamInfoCache) {
-        // TODO: close all stuff in kv.second
-    }
     mStreamInfoCache.clear();
+    Rect<uint16_t> surfaceSize(0, 0);
+
     for (; nStreams > 0; --nStreams, ++streams, ++halStreams) {
         const int32_t id = streams->id;
         LOG_ALWAYS_FATAL_IF(halStreams->id != id);
         StreamInfo& si = mStreamInfoCache[id];
-        si.usage = halStreams->producerUsage;
-        si.size.width = streams->width;
-        si.size.height = streams->height;
         si.pixelFormat = halStreams->overrideFormat;
         si.blobBufferSize = streams->bufferSize;
+        si.size.width = streams->width;
+        if (si.size.width > surfaceSize.width) {
+            surfaceSize.width = si.size.width;
+        }
+
+        si.size.height = streams->height;
+        if (si.size.height > surfaceSize.height) {
+            surfaceSize.height = si.size.height;
+        }
+    }
+
+    const EGLint surfaceAttrs[] = {
+        EGL_WIDTH,  surfaceSize.width,
+        EGL_HEIGHT, surfaceSize.height,
+        EGL_NONE
+    };
+    mEglSurface = eglCreatePbufferSurface(mEglDisplay, mEglConfig, surfaceAttrs);
+    if (mEglSurface == EGL_NO_SURFACE) {
+        return FAILURE(false);
+    }
+
+    if (!eglMakeCurrent(mEglDisplay, mEglSurface, mEglSurface, mEglContext)) {
+        eglDestroySurface(mEglDisplay, mEglSurface);
+        mEglSurface = EGL_NO_SURFACE;
+        return FAILURE(false);
+    }
+
+    mTestPatternTexture = loadTestPatternTexture();
+    if (!mTestPatternTexture) {
+        eglDestroySurface(mEglDisplay, mEglSurface);
+        mEglSurface = EGL_NO_SURFACE;
+        eglMakeCurrent(mEglDisplay, EGL_NO_SURFACE, EGL_NO_SURFACE, EGL_NO_CONTEXT);
+        return FAILURE(false);
     }
 
     eglMakeCurrent(mEglDisplay, EGL_NO_SURFACE, EGL_NO_SURFACE, EGL_NO_CONTEXT);
+
+    mImageBuffer.reset(new uint32_t[surfaceSize.area()]);
     return true;
+}
 
-errorDestroyTexture:
-    glDeleteTextures(1, &mTestPatternTexture);
-    mTestPatternTexture = EGL_NO_TEXTURE;
+void FakeRotatingCamera::closeImpl(const bool everything) {
+    if (mTestPatternTexture != EGL_NO_TEXTURE) {
+        LOG_ALWAYS_FATAL_IF(mEglSurface == EGL_NO_SURFACE);
+        LOG_ALWAYS_FATAL_IF(mEglContext == EGL_NO_CONTEXT);
+        LOG_ALWAYS_FATAL_IF(mEglDisplay == EGL_NO_DISPLAY);
 
-errorUnsetContext:
-    eglMakeCurrent(mEglDisplay, EGL_NO_SURFACE, EGL_NO_SURFACE, EGL_NO_CONTEXT);
+        mImageBuffer.reset();
 
-errorDestroySurface:
-    eglDestroySurface(mEglDisplay, mEglSurface);
-    mEglSurface = EGL_NO_SURFACE;
+        eglMakeCurrent(mEglDisplay, mEglSurface, mEglSurface, mEglContext);
+        glDeleteTextures(1, &mTestPatternTexture);
+        mTestPatternTexture = EGL_NO_TEXTURE;
+        eglMakeCurrent(mEglDisplay, EGL_NO_SURFACE, EGL_NO_SURFACE, EGL_NO_CONTEXT);
 
-errorDestroyContext:
-    eglDestroyContext(mEglDisplay, mEglContext);
-    mEglContext = EGL_NO_CONTEXT;
+        eglDestroySurface(mEglDisplay, mEglSurface);
+        mEglSurface = EGL_NO_SURFACE;
+    }
 
-errorDestroyDisplay:
-    eglTerminate(mEglDisplay);
-    mEglDisplay = EGL_NO_DISPLAY;
+    if (everything) {
+        if (mEglContext != EGL_NO_CONTEXT) {
+            LOG_ALWAYS_FATAL_IF(mEglDisplay == EGL_NO_DISPLAY);
 
-errorReturn:
-    return false;
+            eglDestroyContext(mEglDisplay, mEglContext);
+            mEglContext = EGL_NO_CONTEXT;
+            mEglConfig = EGL_NO_CONFIG_KHR;
+            eglTerminate(mEglDisplay);
+            mEglDisplay = EGL_NO_DISPLAY;
+        }
+
+        mQemuChannel.reset();
+    }
 }
 
 void FakeRotatingCamera::close() {
-    if (!mQemuChannel.ok()) {
-        return;
-    }
-
-    eglMakeCurrent(mEglDisplay, mEglSurface, mEglSurface, mEglContext);
-
-    glDeleteTextures(1, &mTestPatternTexture);
-    mTestPatternTexture = EGL_NO_TEXTURE;
-
-    eglMakeCurrent(mEglDisplay, EGL_NO_SURFACE, EGL_NO_SURFACE, EGL_NO_CONTEXT);
-
-    eglDestroySurface(mEglDisplay, mEglSurface);
-    mEglSurface = EGL_NO_SURFACE;
-
-    eglDestroyContext(mEglDisplay, mEglContext);
-    mEglContext = EGL_NO_CONTEXT;
-
-    eglTerminate(mEglDisplay);
-    mEglDisplay = EGL_NO_DISPLAY;
-
-    mQemuChannel.reset();
+    closeImpl(true);
 }
 
 std::tuple<int64_t, CameraMetadata,
@@ -365,12 +386,12 @@ void FakeRotatingCamera::captureFrame(const StreamInfo& si,
                                       std::vector<StreamBuffer>* outputBuffers,
                                       std::vector<DelayedStreamBuffer>* delayedOutputBuffers) const {
     switch (si.pixelFormat) {
-    case PixelFormat::YCBCR_420_888:
-        outputBuffers->push_back(csb->finish(captureFrameYUV(si, sensorValues, csb)));
+    case PixelFormat::RGBA_8888:
+        outputBuffers->push_back(csb->finish(captureFrameRGBA(si.size, sensorValues, csb)));
         break;
 
-    case PixelFormat::RGBA_8888:
-        outputBuffers->push_back(csb->finish(captureFrameRGBA(si, sensorValues, csb)));
+    case PixelFormat::YCBCR_420_888:
+        outputBuffers->push_back(csb->finish(captureFrameYUV(si.size, sensorValues, csb)));
         break;
 
     case PixelFormat::BLOB:
@@ -378,164 +399,130 @@ void FakeRotatingCamera::captureFrame(const StreamInfo& si,
         break;
 
     default:
-        ALOGE("QemuCamera:%s:%d: unexpected pixelFormat=%u", __func__, __LINE__,
+        ALOGE("%s:%s:%d: unexpected pixelFormat=0x%" PRIx32,
+              "FakeRotatingCamera", __func__, __LINE__,
               static_cast<uint32_t>(si.pixelFormat));
         outputBuffers->push_back(csb->finish(false));
         break;
     }
 }
 
-
-bool FakeRotatingCamera::captureFrameYUV(const StreamInfo& si,
-                                         const SensorValues& sensorValues,
-                                         CachedStreamBuffer* csb) const {
-    if (csb->waitAcquireFence(mFrameDurationNs / 2000000)) {
-        return renderIntoYUV(si, sensorValues, csb->getBuffer());
-    } else {
-        return FAILURE(false);
-    }
-}
-
-bool FakeRotatingCamera::captureFrameRGBA(const StreamInfo& si,
+bool FakeRotatingCamera::captureFrameRGBA(const Rect<uint16_t> imageSize,
                                           const SensorValues& sensorValues,
                                           CachedStreamBuffer* csb) const {
-    if (csb->waitAcquireFence(mFrameDurationNs / 2000000)) {
-        return renderIntoRGBA(si, sensorValues, csb->getBuffer());
-    } else {
+    if (!csb->waitAcquireFence(mFrameDurationNs / 2000000)) {
         return FAILURE(false);
     }
+
+    drawScene(imageSize, sensorValues);
+
+    const native_handle_t* dstBuffer = csb->getBuffer();
+    void* mem = nullptr;
+    if (GraphicBufferMapper::get().lock(
+            dstBuffer, static_cast<uint32_t>(BufferUsage::CPU_WRITE_OFTEN),
+            {imageSize.width, imageSize.height}, &mem) != NO_ERROR) {
+        return FAILURE(false);
+    }
+    glReadPixels(0, 0, imageSize.width, imageSize.height,
+                 GL_RGBA, GL_UNSIGNED_BYTE, mem);
+    LOG_ALWAYS_FATAL_IF(GraphicBufferMapper::get().unlock(dstBuffer) != NO_ERROR);
+
+    return true;
+}
+
+bool FakeRotatingCamera::captureFrameYUV(const Rect<uint16_t> imageSize,
+                                         const SensorValues& sensorValues,
+                                         CachedStreamBuffer* csb) const {
+    if (!csb->waitAcquireFence(mFrameDurationNs / 2000000)) {
+        return FAILURE(false);
+    }
+
+    LOG_ALWAYS_FATAL_IF(!mImageBuffer);
+
+    drawScene(imageSize, sensorValues);
+    glReadPixels(0, 0, imageSize.width, imageSize.height,
+                 GL_RGBA, GL_UNSIGNED_BYTE, mImageBuffer.get());
+
+    const native_handle_t* dstBuffer = csb->getBuffer();
+    android_ycbcr imageYcbcr;
+    if (GraphicBufferMapper::get().lockYCbCr(
+            dstBuffer, static_cast<uint32_t>(BufferUsage::CPU_WRITE_OFTEN),
+            {imageSize.width, imageSize.height}, &imageYcbcr) != NO_ERROR) {
+        return FAILURE(false);
+    }
+
+    bool success;
+    if (imageYcbcr.chroma_step == 1) {
+        success = (libyuv::ABGRToI420(
+            reinterpret_cast<const uint8_t*>(mImageBuffer.get()), imageSize.width,
+            static_cast<uint8_t*>(imageYcbcr.y), imageYcbcr.ystride,
+            static_cast<uint8_t*>(imageYcbcr.cb), imageYcbcr.cstride,
+            static_cast<uint8_t*>(imageYcbcr.cr), imageYcbcr.cstride,
+            imageSize.width, imageSize.height) == 0);
+    } else {
+        // `libyuv::ABGRToI420` is about 5 times faster than `conv::rgba2yuv`
+        // but `conv::rgba2yuv` supports arbitrary `chroma_step`.
+        success = conv::rgba2yuv(imageSize.width, imageSize.height,
+                                 mImageBuffer.get(), imageYcbcr);
+    }
+
+    LOG_ALWAYS_FATAL_IF(GraphicBufferMapper::get().unlock(dstBuffer) != NO_ERROR);
+
+    return success;
 }
 
 DelayedStreamBuffer FakeRotatingCamera::captureFrameJpeg(const StreamInfo& si,
                                                          const SensorValues& sensorValues,
                                                          CachedStreamBuffer* csb) const {
-    const native_handle_t* const image = captureFrameForCompressing(si, sensorValues);
+    const auto imageSize = si.size;
+    drawScene(imageSize, sensorValues);
+    glReadPixels(0, 0, imageSize.width, imageSize.height,
+                 GL_RGBA, GL_UNSIGNED_BYTE, mImageBuffer.get());
 
-    const Rect<uint16_t> imageSize = si.size;
-    const uint32_t jpegBufferSize = si.blobBufferSize;
-    const int64_t frameDurationNs = mFrameDurationNs;
-    CameraMetadata metadata = mCaptureResultMetadata;
+    // we convert to YUV here is because RGBA uses 4bytes per pixel while
+    // YUV uses 1.5bytes and `glReadPixels` takes 10x more time than
+    // `libyuv::RGBAToI420`
+    std::vector<uint8_t> yuvData(yuv::NV21size(imageSize.width,
+                                               imageSize.height));
+    const android_ycbcr imageYcbcr =
+        yuv::NV21init(imageSize.width, imageSize.height, yuvData.data());
+    const bool success = (libyuv::RGBAToI420(
+        reinterpret_cast<const uint8_t*>(mImageBuffer.get()), imageSize.width,
+        static_cast<uint8_t*>(imageYcbcr.y), imageYcbcr.ystride,
+        static_cast<uint8_t*>(imageYcbcr.cr), imageYcbcr.cstride,
+        static_cast<uint8_t*>(imageYcbcr.cb), imageYcbcr.cstride,
+        imageSize.width, imageSize.height) == 0);
 
-    return [csb, imageSize, image, metadata = std::move(metadata), jpegBufferSize,
-            frameDurationNs](const bool ok) -> StreamBuffer {
-        StreamBuffer sb =
-            (ok && image && csb->waitAcquireFence(frameDurationNs / 1000000))
-                ? compressJpeg(imageSize, image, metadata, csb, jpegBufferSize)
-                : csb->finish(false);
+    if (success) {
+        const uint32_t jpegBufferSize = si.blobBufferSize;
+        const int64_t frameDurationNs = mFrameDurationNs;
+        CameraMetadata metadata = mCaptureResultMetadata;
 
-        if (image) {
-            GraphicBufferAllocator::get().free(image);
-        }
-
-        return sb;
-    };
+        return [csb, imageSize, yuvData = std::move(yuvData), imageYcbcr,
+                metadata = std::move(metadata), jpegBufferSize,
+                frameDurationNs](const bool ok) -> StreamBuffer {
+            if (ok && csb->waitAcquireFence(frameDurationNs / 1000000)) {
+                return compressJpeg(imageSize, imageYcbcr, metadata, csb,
+                                    jpegBufferSize);
+            } else {
+                return csb->finish(false);
+            }
+        };
+    } else {
+        return [csb](const bool ok) -> StreamBuffer {
+            return csb->finish(false);
+        };
+    }
 }
 
-const native_handle_t*
-FakeRotatingCamera::captureFrameForCompressing(const StreamInfo& si,
-                                               const SensorValues& sensorValues) const {
-    GraphicBufferAllocator& gba = GraphicBufferAllocator::get();
-    const native_handle_t* buffer = nullptr;
-    uint32_t stride;
-
-    gba.allocate(si.size.width, si.size.height,
-                 static_cast<int>(PixelFormat::YCBCR_420_888), 1,
-                 static_cast<uint64_t>(BufferUsage::GPU_TEXTURE),
-                 &buffer, &stride, "FakeRotatingCamera");
-    if (!buffer) {
-        return FAILURE(nullptr);
-    }
-
-    if (!renderIntoYUV(si, sensorValues, buffer)) {
-        gba.free(buffer);
-        return nullptr;
-    }
-
-    return buffer;
-}
-
-void FakeRotatingCamera::drawScene(const StreamInfo& si,
+void FakeRotatingCamera::drawScene(const Rect<uint16_t> imageSize,
                                    const SensorValues& sensorValues) const {
-    ALOGE("%s:%d rkir555", __func__, __LINE__);
-    glViewport(0, 0, si.size.width, si.size.height);
+    glViewport(0, 0, imageSize.width, imageSize.height);
     glDisable(GL_DITHER);
     glEnable(GL_CULL_FACE);
     glClearColor(.5, .2, 1, 1.0);
     glClear(GL_COLOR_BUFFER_BIT);
-    ALOGE("%s:%d rkir555", __func__, __LINE__);
-}
-
-bool FakeRotatingCamera::renderIntoYUV(const StreamInfo& si,
-                                       const SensorValues& sensorValues,
-                                       const native_handle_t* buffer) const {
-    drawScene(si, sensorValues);
-    // TODO
-    return FAILURE(false);
-}
-
-bool FakeRotatingCamera::renderIntoRGBA(const StreamInfo& si,
-                                        const SensorValues& sensorValues,
-                                        const native_handle_t* dstBuffer) const {
-    const cb_handle_t* const cb = cb_handle_t::from(dstBuffer);
-    if (!cb) {
-        return FAILURE(false);
-    }
-
-    ALOGE("%s:%d size=%ux%u usage=%" PRIx64 " pixelFormat=%x stride=%u",
-          __func__, __LINE__, si.size.width, si.size.height,
-          static_cast<uint64_t>(si.usage), static_cast<int>(si.pixelFormat),
-          cb->stride);
-
-    const auto gb = sp<GraphicBuffer>::make(
-        dstBuffer, GraphicBuffer::WRAP_HANDLE, si.size.width,
-        si.size.height, static_cast<int>(si.pixelFormat), 1,
-        static_cast<uint64_t>(si.usage), cb->stride);
-
-    const EGLClientBuffer clientBuf =
-        eglGetNativeClientBufferANDROID(gb->toAHardwareBuffer());
-    if (!clientBuf) {
-        return FAILURE(false);
-    }
-
-    static const EGLint imageAttrs[] = {EGL_IMAGE_PRESERVED_KHR, EGL_TRUE, EGL_NONE};
-    const EGLImageKHR eglImage = eglCreateImageKHR(
-        mEglDisplay, EGL_NO_CONTEXT, EGL_NATIVE_BUFFER_ANDROID, clientBuf, imageAttrs);
-    if (eglImage == EGL_NO_IMAGE_KHR) {
-        return FAILURE(false);
-    }
-
-    GLuint tex = EGL_NO_TEXTURE;
-    GLuint fb = EGL_NO_FRAMEBUFFER;
-
-    glGenTextures(1, &tex);
-    if (!tex) {
-        ALOGE("%s:%d: glGenTextures", __func__, __LINE__);
-        goto errorDestroyEglImage;
-    }
-    glBindTexture(GL_TEXTURE_2D, tex);
-    glEGLImageTargetTexture2DOES(GL_TEXTURE_2D, eglImage);
-
-    glGenFramebuffers(1, &fb);
-    if (!fb) {
-        ALOGE("%s:%d: glGenFramebuffersOES", __func__, __LINE__);
-        goto errorDestroyTexture;
-    }
-    glBindFramebuffer(GL_FRAMEBUFFER, fb);
-    glFramebufferTexture2D(GL_FRAMEBUFFER, GL_COLOR_ATTACHMENT0, GL_TEXTURE_2D,
-                           tex, 0);
-
-    drawScene(si, sensorValues);
-
-    glDeleteFramebuffers(1, &fb);
-    glDeleteTextures(1, &tex);
-    eglDestroyImageKHR(mEglDisplay, eglImage);
-    return true;
-
-errorDestroyTexture:
-    glDeleteTextures(1, &tex);
-errorDestroyEglImage:
-    eglDestroyImageKHR(mEglDisplay, eglImage);
-    return false;
+    glFinish();
 }
 
 bool FakeRotatingCamera::readSensors(SensorValues* vals) {
