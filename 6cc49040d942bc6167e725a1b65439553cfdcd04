@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "3d7502c4_96ed0d71",
+        "filename": "camera/list_qemu_cameras.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 111,
+      "author": {
+        "id": 1964400
+      },
+      "writtenOn": "2023-01-31T22:24:12Z",
+      "side": 1,
+      "message": "OK, \n(i+1) \u0026 -2 , can also round up to even but \n((i+1) \u003e\u003e1 ) \u003c\u003c 1   is ok too (and I\u0027d think more readable)",
+      "revId": "6cc49040d942bc6167e725a1b65439553cfdcd04",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
