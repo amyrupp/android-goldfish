@@ -22,6 +22,30 @@
       },
       "revId": "006210c071742d66b5d9c4bee36a854759f7082c",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "9de14fe5_ccaa551c",
+        "filename": "camera/jpeg.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 209,
+      "author": {
+        "id": 1278660
+      },
+      "writtenOn": "2023-01-31T21:17:38Z",
+      "side": 1,
+      "message": "I think we want to clamp it to 100.",
+      "parentUuid": "30b98495_b2ec22ac",
+      "range": {
+        "startLine": 209,
+        "startChar": 8,
+        "endLine": 209,
+        "endChar": 14
+      },
+      "revId": "006210c071742d66b5d9c4bee36a854759f7082c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
