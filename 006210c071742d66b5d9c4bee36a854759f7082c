@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "30b98495_b2ec22ac",
+        "filename": "camera/jpeg.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 209,
+      "author": {
+        "id": 1964400
+      },
+      "writtenOn": "2023-01-31T21:15:29Z",
+      "side": 1,
+      "message": "This statement looks new, as I can not find the same logic in the previous code. I get that you want to sanitize the result, but what are the conditions when quality is higher then 100 ?",
+      "range": {
+        "startLine": 209,
+        "startChar": 8,
+        "endLine": 209,
+        "endChar": 14
+      },
+      "revId": "006210c071742d66b5d9c4bee36a854759f7082c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
