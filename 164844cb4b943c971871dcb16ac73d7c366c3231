@@ -1,0 +1,73 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "bb1a0454_868b8dd0",
+        "filename": "camera/abc3d.cpp",
+        "patchSetId": 8
+      },
+      "lineNbr": 147,
+      "author": {
+        "id": 1087303
+      },
+      "writtenOn": "2023-02-07T22:44:52Z",
+      "side": 1,
+      "message": "Please avoid calling eglTerminate within EglContext class. Because multiple EGLContexts can share the same display. Most of the time EGLDisplay should own the life cycle of EGLContext.",
+      "range": {
+        "startLine": 147,
+        "startChar": 8,
+        "endLine": 147,
+        "endChar": 20
+      },
+      "revId": "164844cb4b943c971871dcb16ac73d7c366c3231",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "7a8395b3_aa5a9323",
+        "filename": "camera/abc3d.cpp",
+        "patchSetId": 8
+      },
+      "lineNbr": 461,
+      "author": {
+        "id": 1087303
+      },
+      "writtenOn": "2023-02-07T22:44:52Z",
+      "side": 1,
+      "message": "Please fix this WARNING reported by Check Contents: Please remove the trailing whitespace.\n\nAnalyzer Description: Validates that changes do not have prohibited expressions in them.\nOwner: ayeaye-team@google.com\n\nPlease remove the trailing whitespace.",
+      "range": {
+        "startLine": 461,
+        "startChar": 2,
+        "endLine": 461,
+        "endChar": 3
+      },
+      "revId": "164844cb4b943c971871dcb16ac73d7c366c3231",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "2046b2db_76122940",
+        "filename": "camera/abc3d.h",
+        "patchSetId": 8
+      },
+      "lineNbr": 162,
+      "author": {
+        "id": 1087303
+      },
+      "writtenOn": "2023-02-07T22:44:52Z",
+      "side": 1,
+      "message": "are you going to draw a complex scene or something with 3d rotation on the guest? this looks overkill for drawing one texture",
+      "range": {
+        "startLine": 150,
+        "startChar": 0,
+        "endLine": 162,
+        "endChar": 66
+      },
+      "revId": "164844cb4b943c971871dcb16ac73d7c366c3231",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
