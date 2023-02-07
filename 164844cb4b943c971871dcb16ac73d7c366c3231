@@ -24,6 +24,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "f429e761_6d7663f0",
+        "filename": "camera/abc3d.cpp",
+        "patchSetId": 8
+      },
+      "lineNbr": 147,
+      "author": {
+        "id": 1278660
+      },
+      "writtenOn": "2023-02-07T23:01:44Z",
+      "side": 1,
+      "message": "Here it is one thing, display, context and an optional surface. Should be safe.",
+      "parentUuid": "bb1a0454_868b8dd0",
+      "range": {
+        "startLine": 147,
+        "startChar": 8,
+        "endLine": 147,
+        "endChar": 20
+      },
+      "revId": "164844cb4b943c971871dcb16ac73d7c366c3231",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "7a8395b3_aa5a9323",
@@ -47,6 +71,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "325c25dc_d4d18905",
+        "filename": "camera/abc3d.cpp",
+        "patchSetId": 8
+      },
+      "lineNbr": 461,
+      "author": {
+        "id": 1278660
+      },
+      "writtenOn": "2023-02-07T23:01:44Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "7a8395b3_aa5a9323",
+      "range": {
+        "startLine": 461,
+        "startChar": 2,
+        "endLine": 461,
+        "endChar": 3
+      },
+      "revId": "164844cb4b943c971871dcb16ac73d7c366c3231",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "2046b2db_76122940",
@@ -60,6 +108,30 @@
       "writtenOn": "2023-02-07T22:44:52Z",
       "side": 1,
       "message": "are you going to draw a complex scene or something with 3d rotation on the guest? this looks overkill for drawing one texture",
+      "range": {
+        "startLine": 150,
+        "startChar": 0,
+        "endLine": 162,
+        "endChar": 66
+      },
+      "revId": "164844cb4b943c971871dcb16ac73d7c366c3231",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "faf4bd56_b7469fd4",
+        "filename": "camera/abc3d.h",
+        "patchSetId": 8
+      },
+      "lineNbr": 162,
+      "author": {
+        "id": 1278660
+      },
+      "writtenOn": "2023-02-07T23:01:44Z",
+      "side": 1,
+      "message": "We have to support rotations in the FakeRotatingCamera, it is called \"rotating\" for a reason.",
+      "parentUuid": "2046b2db_76122940",
       "range": {
         "startLine": 150,
         "startChar": 0,
