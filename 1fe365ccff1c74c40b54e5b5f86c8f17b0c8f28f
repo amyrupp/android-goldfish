@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "7439fa17_5573debc",
+        "filename": "camera/FakeRotatingCamera.h",
+        "patchSetId": 1
+      },
+      "lineNbr": 89,
+      "author": {
+        "id": 1964400
+      },
+      "writtenOn": "2023-02-08T23:22:04Z",
+      "side": 1,
+      "message": "I think this triplet is called a \"frustum\"",
+      "revId": "1fe365ccff1c74c40b54e5b5f86c8f17b0c8f28f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
