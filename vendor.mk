@@ -118,9 +118,8 @@ endif
 
 # Enable bluetooth
 PRODUCT_PACKAGES += \
+    android.hardware.bluetooth-service.default \
     bt_vhci_forwarder \
-    android.hardware.bluetooth@1.1-service.btlinux \
-    android.hardware.bluetooth.audio-impl \
 
 # Bluetooth hardware properties.
 ifeq ($(TARGET_PRODUCT_PROP),)
