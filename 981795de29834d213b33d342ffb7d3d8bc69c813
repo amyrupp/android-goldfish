@@ -18,6 +18,24 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "c653e5c9_2848b3f5",
+        "filename": "camera/jpeg.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 78,
+      "author": {
+        "id": 1278660
+      },
+      "writtenOn": "2023-02-17T00:32:52Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "150e512a_0db75ea5",
+      "revId": "981795de29834d213b33d342ffb7d3d8bc69c813",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "cd4b1fb3_e78d424c",
@@ -31,6 +49,24 @@
       "writtenOn": "2023-02-17T00:12:34Z",
       "side": 1,
       "message": "as we know that imageSize.width is not a multiple of kJpegMCUSize, I wouldn\u0027t think we need the \"-1\" in this case",
+      "revId": "981795de29834d213b33d342ffb7d3d8bc69c813",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "14afd244_48e813ff",
+        "filename": "camera/jpeg.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 201,
+      "author": {
+        "id": 1278660
+      },
+      "writtenOn": "2023-02-17T00:32:52Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "cd4b1fb3_e78d424c",
       "revId": "981795de29834d213b33d342ffb7d3d8bc69c813",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
