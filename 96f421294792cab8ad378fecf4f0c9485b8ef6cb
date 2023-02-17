@@ -16,6 +16,24 @@
       "message": "(this is not part of the new code, as it was in the previous version too) \nWhat if right and left, or top\u0026bottom , etc... have the same value, like if they were both 0 for example. In that case we would have a DIV0 \nAre those cases possible?",
       "revId": "96f421294792cab8ad378fecf4f0c9485b8ef6cb",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "d4df9796_01cf7bef",
+        "filename": "camera/abc3d.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 431,
+      "author": {
+        "id": 1278660
+      },
+      "writtenOn": "2023-02-17T20:05:17Z",
+      "side": 1,
+      "message": "I think it is ok for this function to assume that arguments are good.",
+      "parentUuid": "a3f20a0d_e071e443",
+      "revId": "96f421294792cab8ad378fecf4f0c9485b8ef6cb",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
