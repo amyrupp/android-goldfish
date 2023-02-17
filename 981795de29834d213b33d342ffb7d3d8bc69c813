@@ -3,6 +3,23 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "150e512a_0db75ea5",
+        "filename": "camera/jpeg.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 78,
+      "author": {
+        "id": 1964400
+      },
+      "writtenOn": "2023-02-17T00:17:07Z",
+      "side": 1,
+      "message": "minor: I would think a set of  comments in front of each functions (compressYUVImplPixels[Fast|Slow]) and would be welcome\n\nlike \n// Multiple of kJpegMCUSize needed for compressYUVImplPixelsFast\nand \n// compressYUVImplPixelsSlow must be used instead of compressYUVImplPixelsFast only if the width isn\u0027t a multiple of kJpegMCUSize",
+      "revId": "981795de29834d213b33d342ffb7d3d8bc69c813",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "cd4b1fb3_e78d424c",
         "filename": "camera/jpeg.cpp",
         "patchSetId": 1
