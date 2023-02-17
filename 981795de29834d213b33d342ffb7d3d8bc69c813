@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "cd4b1fb3_e78d424c",
+        "filename": "camera/jpeg.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 201,
+      "author": {
+        "id": 1964400
+      },
+      "writtenOn": "2023-02-17T00:12:34Z",
+      "side": 1,
+      "message": "as we know that imageSize.width is not a multiple of kJpegMCUSize, I wouldn\u0027t think we need the \"-1\" in this case",
+      "revId": "981795de29834d213b33d342ffb7d3d8bc69c813",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
