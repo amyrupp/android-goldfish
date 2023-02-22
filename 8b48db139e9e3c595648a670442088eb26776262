@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "e0531066_f425ab16",
+        "filename": "camera/HwCamera.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 64,
+      "author": {
+        "id": 1964400
+      },
+      "writtenOn": "2023-02-22T20:56:10Z",
+      "side": 1,
+      "message": "Check the formula",
+      "revId": "8b48db139e9e3c595648a670442088eb26776262",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
