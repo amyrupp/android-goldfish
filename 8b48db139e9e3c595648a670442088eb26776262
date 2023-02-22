@@ -16,6 +16,23 @@
       "message": "Check the formula",
       "revId": "8b48db139e9e3c595648a670442088eb26776262",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "64e01a14_85c1c8d4",
+        "filename": "camera/HwCamera.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 65,
+      "author": {
+        "id": 1964400
+      },
+      "writtenOn": "2023-02-22T20:58:32Z",
+      "side": 1,
+      "message": "if would be safer to check the case of fps \u003d\u003d0 here.",
+      "revId": "8b48db139e9e3c595648a670442088eb26776262",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
