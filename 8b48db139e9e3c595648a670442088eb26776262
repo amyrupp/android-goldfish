@@ -18,6 +18,24 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "73f5d8d3_89aa247a",
+        "filename": "camera/HwCamera.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 64,
+      "author": {
+        "id": 1278660
+      },
+      "writtenOn": "2023-02-22T21:10:07Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "e0531066_f425ab16",
+      "revId": "8b48db139e9e3c595648a670442088eb26776262",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "64e01a14_85c1c8d4",
@@ -31,6 +49,24 @@
       "writtenOn": "2023-02-22T20:58:32Z",
       "side": 1,
       "message": "if would be safer to check the case of fps \u003d\u003d0 here.",
+      "revId": "8b48db139e9e3c595648a670442088eb26776262",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "aafd3588_bf9dc954",
+        "filename": "camera/HwCamera.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 65,
+      "author": {
+        "id": 1278660
+      },
+      "writtenOn": "2023-02-22T21:10:07Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "64e01a14_85c1c8d4",
       "revId": "8b48db139e9e3c595648a670442088eb26776262",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
