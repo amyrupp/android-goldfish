@@ -16,21 +16,25 @@
 
 #pragma once
 #include <android-base/unique_fd.h>
+#include <future>
 #include <mutex>
 #include <thread>
-#include "data_sink.h"
+#include <android/hardware/gnss/2.0/IGnssCallback.h>
 
 namespace goldfish {
 using ::android::base::unique_fd;
+using ::android::hardware::gnss::V2_0::IGnssCallback;
+using ::android::sp;
 
 class GnssHwConn {
 public:
-    explicit GnssHwConn(const DataSink* sink);
+    explicit GnssHwConn(sp<IGnssCallback> callback);
     ~GnssHwConn();
 
     bool ok() const;
     bool start();
     bool stop();
+    void waitReady();
 
 private:
     bool sendWorkerThreadCommand(char cmd) const;
@@ -38,6 +42,7 @@ private:
     unique_fd m_devFd;      // Goldfish GPS QEMU device
     unique_fd m_callersFd;  // a channel to talk to the thread
     std::thread m_thread;
+    std::future<void> m_isReady;
 };
 
 }  // namespace goldfish
