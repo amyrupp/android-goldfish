@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "0fb134af_fd08e26f",
+        "filename": "gnss/gnss_hw_listener.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 80,
+      "author": {
+        "id": 1964400
+      },
+      "writtenOn": "2023-03-08T23:43:50Z",
+      "side": 1,
+      "message": "Question about 3500ms\nWhat would be the reason of this value? I think the reason behind the 3.5seconds latency should be put in comment",
+      "range": {
+        "startLine": 80,
+        "startChar": 55,
+        "endLine": 80,
+        "endChar": 61
+      },
+      "revId": "9c268353448d59cf70e7fe0cf71991730074d45f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
