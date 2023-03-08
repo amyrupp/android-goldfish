@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "00b2fd3b_522efd49",
+        "filename": "wifi/wifi_hal/info.cpp",
+        "patchSetId": 3
+      },
+      "lineNbr": 23,
+      "author": {
+        "id": 1278660
+      },
+      "writtenOn": "2023-03-08T23:08:21Z",
+      "side": 1,
+      "message": "static const char* const kInterfaceNames[]",
+      "range": {
+        "startLine": 23,
+        "startChar": 0,
+        "endLine": 23,
+        "endChar": 36
+      },
+      "revId": "16f56564ab8201bc9e5dcb9ebb2f253e05f7f5b0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
