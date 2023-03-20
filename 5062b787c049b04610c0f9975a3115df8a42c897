@@ -16,6 +16,24 @@
       "message": "I didn\u0027t put this comment on the previous files, like gnss/Agnss.h or gnss/Agnss.cpp, but for the files that are newly created, shouldn\u0027t the year be 2023?",
       "revId": "5062b787c049b04610c0f9975a3115df8a42c897",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "83acdee1_b07965c6",
+        "filename": "gnss/GnssAntennaInfo.h",
+        "patchSetId": 2
+      },
+      "lineNbr": 2,
+      "author": {
+        "id": 1278660
+      },
+      "writtenOn": "2023-03-20T23:45:47Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "645af1b8_28545ef5",
+      "revId": "5062b787c049b04610c0f9975a3115df8a42c897",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
