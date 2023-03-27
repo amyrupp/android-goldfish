@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "d4ded046_2c258e1f",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1046320
+      },
+      "writtenOn": "2023-03-27T15:59:41Z",
+      "side": 1,
+      "message": "Thanks Roman,\nI will do some experiments with those cls, should be done by end of tomorrow",
+      "revId": "0c907432141c5614b9e247c96a3e713712ed1bf2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
