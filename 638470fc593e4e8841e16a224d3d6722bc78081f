@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "a3f25a2d_498c71a5",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1121388
+      },
+      "writtenOn": "2023-04-06T22:31:14Z",
+      "side": 1,
+      "message": "Do you think it\u0027s ok to make the channel number an option based on properties? It was set to 2 because we tried to pass another CTS Wifi Test Case. https://android-review.git.corp.google.com/c/device/generic/goldfish/+/1692650",
+      "revId": "638470fc593e4e8841e16a224d3d6722bc78081f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
