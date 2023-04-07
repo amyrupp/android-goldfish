@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "f62f04ff_3f564745",
+        "filename": "wifi/wifi_hal/interface.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 260,
+      "author": {
+        "id": 1291337
+      },
+      "writtenOn": "2023-04-07T19:16:40Z",
+      "side": 1,
+      "message": "This seems wrong to change in isolation, considering that [`wifi_set_packet_filter` is unsupported](https://cs.android.com/android/platform/superproject/+/refs/heads/master:device/generic/goldfish/wifi/wifi_hal/wifi_hal.cpp;l\u003d464;drc\u003d7346c436e5a11ce08f6a80dcfeb8ef941ca30176), returning `WIFI_ERROR_NOT_SUPPORTED`.",
+      "range": {
+        "startLine": 260,
+        "startChar": 15,
+        "endLine": 260,
+        "endChar": 17
+      },
+      "revId": "12caa347e42b10914af2ef45af8f738328af0610",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
