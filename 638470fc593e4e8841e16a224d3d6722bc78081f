@@ -33,6 +33,42 @@
       "message": "I think we can make the default value to be 1 and I can add a CL later on to make the channel number based on qemu property if provided.",
       "revId": "638470fc593e4e8841e16a224d3d6722bc78081f",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "af3fd41e_bc3dcd82",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1386891
+      },
+      "writtenOn": "2023-04-07T13:16:55Z",
+      "side": 1,
+      "message": "resolved because it will be changed via qemu property.",
+      "parentUuid": "a3f25a2d_498c71a5",
+      "revId": "638470fc593e4e8841e16a224d3d6722bc78081f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "eda9e248_ecdf1752",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1386891
+      },
+      "writtenOn": "2023-04-07T13:16:55Z",
+      "side": 1,
+      "message": "got it, thanks!",
+      "parentUuid": "178468ed_7c168ea6",
+      "revId": "638470fc593e4e8841e16a224d3d6722bc78081f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
