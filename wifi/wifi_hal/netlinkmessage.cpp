@@ -50,15 +50,17 @@ NetlinkMessage::NetlinkMessage(const char* data, size_t size)
     : mData(data, data + size) {
 }
 
-bool NetlinkMessage::getAttribute(int attributeId, void* data, size_t size) const {
+bool NetlinkMessage::getAttribute(int attributeId, void* const data, const size_t size) const {
     const void* value = nullptr;
     const auto attr = nlmsg_find_attr((struct nlmsghdr*)mData.data(), sizeof(ifinfomsg), attributeId);
     if (!attr) {
         return false;
     }
     value = (const uint8_t*) attr + NLA_HDRLEN;
-    size = attr->nla_len;
-    memcpy(data, value, size);
+    if (attr->nla_len > size) {
+        return false;
+    }
+    memcpy(data, value, attr->nla_len);
     return true;
 }
 
