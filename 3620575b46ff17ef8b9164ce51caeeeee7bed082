@@ -16,6 +16,24 @@
       "message": "Some of those files are executables. Are there any reasons why?",
       "revId": "3620575b46ff17ef8b9164ce51caeeeee7bed082",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "7ef849f9_6a530d84",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1278660
+      },
+      "writtenOn": "2023-04-19T02:25:01Z",
+      "side": 1,
+      "message": "There is no good reason for this, but it was not affected in this change.",
+      "parentUuid": "d5e05f13_930bf159",
+      "revId": "3620575b46ff17ef8b9164ce51caeeeee7bed082",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
