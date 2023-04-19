@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "963aa6f1_41103f5a",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1046320
+      },
+      "writtenOn": "2023-04-19T23:52:35Z",
+      "side": 1,
+      "message": "thanks Roman,\n\ncan you shorten the name of \"emulator64_x86_64_riscv64\"\nas it will make build fingerprint too long and sometime will fail\nthe build when internal sparse builds are later involved.\n\nI have being using emu64x, emu64xa or emu64a, FYI.",
+      "revId": "84421590d6ef53eec0e9502679791c04948fc467",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
