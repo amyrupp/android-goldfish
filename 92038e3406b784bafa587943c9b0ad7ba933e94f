@@ -34,6 +34,24 @@
       "parentUuid": "17d9c3b0_98b5b8f7",
       "revId": "92038e3406b784bafa587943c9b0ad7ba933e94f",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "dd4fff0a_71705835",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1067098
+      },
+      "writtenOn": "2023-04-20T23:15:45Z",
+      "side": 1,
+      "message": "Please see instructions here: https://cs.android.com/android/platform/superproject/+/master:device/generic/goldfish/fvpbase/README.md",
+      "parentUuid": "1fdb6a97_4719a10a",
+      "revId": "92038e3406b784bafa587943c9b0ad7ba933e94f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
