@@ -16,6 +16,24 @@
       "message": "A fix for the build error landed: aosp/2550810\n\nCan you please check that fvp_mini still builds and boots with this change?",
       "revId": "92038e3406b784bafa587943c9b0ad7ba933e94f",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "1fdb6a97_4719a10a",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1415877
+      },
+      "writtenOn": "2023-04-20T23:12:20Z",
+      "side": 1,
+      "message": "Sure. I\u0027ve never used fvp_mini. How can I test boot?",
+      "parentUuid": "17d9c3b0_98b5b8f7",
+      "revId": "92038e3406b784bafa587943c9b0ad7ba933e94f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
