@@ -70,6 +70,24 @@
       "parentUuid": "dd4fff0a_71705835",
       "revId": "92038e3406b784bafa587943c9b0ad7ba933e94f",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "fdcb7a00_48d00e03",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1067098
+      },
+      "writtenOn": "2023-04-20T23:22:45Z",
+      "side": 1,
+      "message": "Probably the easiest way to test is by using QEMU. That way you won\u0027t need to build the firmware components. You might not have noticed that you don\u0027t need to build the kernel with `fvp_mini` either.",
+      "parentUuid": "c8d9b0d2_f03d407f",
+      "revId": "92038e3406b784bafa587943c9b0ad7ba933e94f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
