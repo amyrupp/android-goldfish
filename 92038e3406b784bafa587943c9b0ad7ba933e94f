@@ -52,6 +52,24 @@
       "parentUuid": "1fdb6a97_4719a10a",
       "revId": "92038e3406b784bafa587943c9b0ad7ba933e94f",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "c8d9b0d2_f03d407f",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1415877
+      },
+      "writtenOn": "2023-04-20T23:18:48Z",
+      "side": 1,
+      "message": "Wow, how complicated! I expected there\u0027s some command like `launch_cvd` for CF.",
+      "parentUuid": "dd4fff0a_71705835",
+      "revId": "92038e3406b784bafa587943c9b0ad7ba933e94f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
