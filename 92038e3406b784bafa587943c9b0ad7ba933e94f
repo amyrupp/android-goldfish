@@ -88,6 +88,24 @@
       "parentUuid": "c8d9b0d2_f03d407f",
       "revId": "92038e3406b784bafa587943c9b0ad7ba933e94f",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "98f664b5_510b3e98",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1415877
+      },
+      "writtenOn": "2023-04-21T03:28:15Z",
+      "side": 1,
+      "message": "\u003e Can you please check that fvp_mini still builds and boots with this change?\n\nUsing QEMU, I was able to boot fvp_mini and connect to the shell via adb.",
+      "parentUuid": "fdcb7a00_48d00e03",
+      "revId": "92038e3406b784bafa587943c9b0ad7ba933e94f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
