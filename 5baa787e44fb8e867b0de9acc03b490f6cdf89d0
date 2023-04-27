@@ -22,6 +22,30 @@
       },
       "revId": "5baa787e44fb8e867b0de9acc03b490f6cdf89d0",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "4f90140c_d3d8d963",
+        "filename": "tools/Android.mk",
+        "patchSetId": 1
+      },
+      "lineNbr": 81,
+      "author": {
+        "id": 1386891
+      },
+      "writtenOn": "2023-04-27T01:19:25Z",
+      "side": 1,
+      "message": "thanks for catching that, made it use `dist-for-goals-with-filenametag` instead",
+      "parentUuid": "41462b4b_115fcfa8",
+      "range": {
+        "startLine": 81,
+        "startChar": 90,
+        "endLine": 81,
+        "endChar": 91
+      },
+      "revId": "5baa787e44fb8e867b0de9acc03b490f6cdf89d0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
