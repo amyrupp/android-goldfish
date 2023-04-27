@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "41462b4b_115fcfa8",
+        "filename": "tools/Android.mk",
+        "patchSetId": 1
+      },
+      "lineNbr": 81,
+      "author": {
+        "id": 1074628
+      },
+      "writtenOn": "2023-04-27T00:45:22Z",
+      "side": 1,
+      "message": "It\u0027s been a while since I looked this deeply into the make parser, but I think you need a comma here",
+      "range": {
+        "startLine": 81,
+        "startChar": 90,
+        "endLine": 81,
+        "endChar": 91
+      },
+      "revId": "5baa787e44fb8e867b0de9acc03b490f6cdf89d0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
