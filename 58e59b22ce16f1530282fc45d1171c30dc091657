@@ -33,6 +33,23 @@
       "message": "I think bohu will have to take a look.",
       "revId": "58e59b22ce16f1530282fc45d1171c30dc091657",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "e3cbaea1_3f40cd70",
+        "filename": "tasks/emu_img_zip.mk",
+        "patchSetId": 4
+      },
+      "lineNbr": 66,
+      "author": {
+        "id": 1000701
+      },
+      "writtenOn": "2023-05-20T15:33:39Z",
+      "side": 1,
+      "message": "This appears to only be used once, so you could just replace $(name) on line 69 with this.  But don\u0027t bother if it makes you re-upload this CL.",
+      "revId": "58e59b22ce16f1530282fc45d1171c30dc091657",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
