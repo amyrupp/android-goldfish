@@ -51,6 +51,24 @@
       "message": "Just to confirm\nThis comment is still relevant, right? \nthe host does not support them, and this change is to post an event on change. Is that correct?\n(I just want to make sure that this comment is still relevant) \nThanks",
       "revId": "6a47488550f44ee705039073e33d877535b4fa75",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "3ef570fe_204ad670",
+        "filename": "sensors/multihal_sensors.h",
+        "patchSetId": 1
+      },
+      "lineNbr": 81,
+      "author": {
+        "id": 1278660
+      },
+      "writtenOn": "2023-06-30T00:30:12Z",
+      "side": 1,
+      "message": "Yes, our host does not support on-change sensors, it reports values continiously. We have to detect changes in the guest right now.",
+      "parentUuid": "d51ca0c4_2a04814a",
+      "revId": "6a47488550f44ee705039073e33d877535b4fa75",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
