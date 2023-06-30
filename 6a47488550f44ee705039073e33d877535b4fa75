@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "f9e43950_8f7529d7",
+        "filename": "sensors/multihal_sensors.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 219,
+      "author": {
+        "id": 1964400
+      },
+      "writtenOn": "2023-06-30T00:10:07Z",
+      "side": 1,
+      "message": "Just curious\nCan you confirm (by ack) that this is \"FATAL\" and not just an error message here?",
+      "revId": "6a47488550f44ee705039073e33d877535b4fa75",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
