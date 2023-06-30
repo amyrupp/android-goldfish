@@ -1,0 +1,44 @@
+<device-state-config>
+    <device-state>
+        <identifier>0</identifier>
+        <name>CLOSED</name>
+        <conditions>
+            <sensor>
+                <type>android.sensor.hinge_angle</type>
+                <name>Goldfish hinge sensor0 (in degrees)</name>
+                <value>
+                    <min-inclusive>0</min-inclusive>
+                    <max-inclusive>30</max-inclusive>
+                </value>
+            </sensor>
+        </conditions>
+    </device-state>
+    <device-state>
+        <identifier>1</identifier>
+        <name>HALF_OPENED</name>
+        <conditions>
+            <sensor>
+                <type>android.sensor.hinge_angle</type>
+                <name>Goldfish hinge sensor0 (in degrees)</name>
+                <value>
+                    <min-inclusive>30</min-inclusive>
+                    <max-inclusive>150</max-inclusive>
+                </value>
+            </sensor>
+        </conditions>
+    </device-state>
+    <device-state>
+        <identifier>2</identifier>
+        <name>OPENED</name>
+            <conditions>
+                <sensor>
+                    <type>android.sensor.hinge_angle</type>
+                    <name>Goldfish hinge sensor0 (in degrees)</name>
+                    <value>
+                        <min-inclusive>150</min-inclusive>
+                        <max-inclusive>180</max-inclusive>
+                    </value>
+                    </sensor>
+            </conditions>
+    </device-state>
+</device-state-config>
