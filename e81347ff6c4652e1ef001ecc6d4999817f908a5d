@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "e5c686c2_0f597c0e",
+        "filename": "audio/device_port_sink.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 206,
+      "author": {
+        "id": 1964400
+      },
+      "writtenOn": "2023-07-19T21:15:05Z",
+      "side": 1,
+      "message": "```suggestion\n                    // into RingBuffer and pcm_writei takes too long to hold\n```",
+      "revId": "e81347ff6c4652e1ef001ecc6d4999817f908a5d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
