@@ -16,6 +16,24 @@
       "message": "```suggestion\n                    // into RingBuffer and pcm_writei takes too long to hold\n```",
       "revId": "e81347ff6c4652e1ef001ecc6d4999817f908a5d",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "22f88039_80dbb879",
+        "filename": "audio/device_port_sink.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 206,
+      "author": {
+        "id": 1278660
+      },
+      "writtenOn": "2023-07-19T21:16:25Z",
+      "side": 1,
+      "message": "Let\u0027s keep it as is, otherwise there will be merge conflicts.",
+      "parentUuid": "e5c686c2_0f597c0e",
+      "revId": "e81347ff6c4652e1ef001ecc6d4999817f908a5d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
