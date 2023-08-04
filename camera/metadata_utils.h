@@ -43,6 +43,12 @@ struct CameraMetadataValue {
         return *this;
     }
 
+    CameraMetadataValue& operator=(std::vector<uint8_t> v) {
+        data = std::move(v);
+        count = data.size();
+        return *this;
+    }
+
     template <class T, size_t N> CameraMetadataValue& operator=(const T (&a)[N]) {
         static_assert(std::is_trivial<T>::value);
         const uint8_t* v8 = reinterpret_cast<const uint8_t*>(&a[0]);

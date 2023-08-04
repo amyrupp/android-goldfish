@@ -45,7 +45,8 @@ using ndk::ScopedAStatus;
 struct CameraProvider;
 
 struct CameraDevice : public BnCameraDevice {
-    CameraDevice(hw::HwCameraFactoryProduct hwCamera);
+    CameraDevice(int logicalCameraId, int physicalCameraId,
+                 hw::HwCameraFactoryProduct hwCamera);
     ~CameraDevice() override;
 
     ScopedAStatus getCameraCharacteristics(CameraMetadata* metadata) override;
@@ -65,11 +66,21 @@ struct CameraDevice : public BnCameraDevice {
 
     CameraMetadataMap constructDefaultRequestSettings(RequestTemplate tpl) const;
 
+    ScopedAStatus getCameraCharacteristicsImpl(bool logicalMetadataRequest,
+                                               int physicalId,
+                                               CameraMetadata* metadata) const;
+
+    static std::string formatCameraDeviceAddress(int logicalId,
+                                                 std::optional<int> physicalId = std::nullopt);
+    static std::optional<std::pair<int, int>> parseCameraDeviceAddress(const char* address);
+
 private:
     friend struct CameraProvider;
 
     hw::HwCameraFactoryProduct mHwCamera;
     std::weak_ptr<CameraDevice> mSelf;
+    const int mLogicalCameraId;
+    int mPhysicalCameraId;
 };
 
 }  // namespace implementation

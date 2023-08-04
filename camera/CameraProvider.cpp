@@ -14,8 +14,6 @@
  * limitations under the License.
  */
 
-#include <charconv>
-
 #include <inttypes.h>
 
 #include <log/log.h>
@@ -30,35 +28,6 @@ namespace hardware {
 namespace camera {
 namespace provider {
 namespace implementation {
-namespace {
-constexpr char kCameraIdPrefix[] = "device@1.0/internal/";
-
-std::string getLogicalCameraId(const int index) {
-    char buf[sizeof(kCameraIdPrefix) + 8];
-    snprintf(buf, sizeof(buf), "%s%d", kCameraIdPrefix, index);
-    return buf;
-}
-
-std::optional<int> parseLogicalCameraId(const std::string_view str) {
-    if (str.size() < sizeof(kCameraIdPrefix)) {
-        return FAILURE(std::nullopt);
-    }
-
-    if (memcmp(str.data(), kCameraIdPrefix, sizeof(kCameraIdPrefix) - 1) != 0) {
-        return FAILURE(std::nullopt);
-    }
-
-    int index;
-    const auto r = std::from_chars(&str[sizeof(kCameraIdPrefix) - 1],
-                                   &*str.end(), index, 10);
-    if (r.ec == std::errc()) {
-        return index;
-    } else {
-        return FAILURE(std::nullopt);
-    }
-}
-}  // namespace
-
 using aidl::android::hardware::camera::common::Status;
 
 CameraProvider::CameraProvider(const int deviceIdBase,
@@ -83,7 +52,7 @@ ScopedAStatus CameraProvider::getCameraIdList(std::vector<std::string>* camera_i
     camera_ids->reserve(mAvailableCameras.size());
 
     for (int i = 0; i < mAvailableCameras.size(); ++i) {
-        camera_ids->push_back(getLogicalCameraId(mDeviceIdBase + i));
+        camera_ids->push_back(CameraDevice::formatCameraDeviceAddress(mDeviceIdBase + i));
     }
 
     return ScopedAStatus::ok();
@@ -92,17 +61,20 @@ ScopedAStatus CameraProvider::getCameraIdList(std::vector<std::string>* camera_i
 ScopedAStatus CameraProvider::getCameraDeviceInterface(
         const std::string& name,
         std::shared_ptr<ICameraDevice>* device) {
-    const std::optional<int> maybeIndex = parseLogicalCameraId(name);
-    if (!maybeIndex) {
+    const std::optional<std::pair<int, int>> maybeAddress =
+        CameraDevice::parseCameraDeviceAddress(name.c_str());
+    if (!maybeAddress) {
         return toScopedAStatus(FAILURE(Status::ILLEGAL_ARGUMENT));
     }
+    const auto [logicalId, physicalId] = maybeAddress.value();
 
-    const int index = maybeIndex.value() - mDeviceIdBase;
+    const int index = logicalId - mDeviceIdBase;
     if ((index >= 0) && (index < mAvailableCameras.size())) {
         auto hwCamera = mAvailableCameras[index]();
 
-        if (hwCamera) {
-            auto p = ndk::SharedRefBase::make<CameraDevice>(std::move(hwCamera));
+        if (hwCamera && (physicalId < hwCamera->getNumPhysicalCameras())) {
+            auto p = ndk::SharedRefBase::make<CameraDevice>(
+                logicalId, physicalId, std::move(hwCamera));
             p->mSelf = p;
             *device = std::move(p);
             return ScopedAStatus::ok();
