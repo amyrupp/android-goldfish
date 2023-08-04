@@ -124,6 +124,8 @@ struct HwCamera {
     virtual std::pair<int32_t, int32_t> getSensorSensitivityRange() const;
     virtual std::pair<int64_t, int64_t> getSensorExposureTimeRange() const = 0;
     virtual int64_t getSensorMaxFrameDuration() const = 0;
+    virtual int getNumPhysicalCameras() const;
+    virtual int getMultiCameraSyncType() const;
 
     ////////////////////////////////////////////////////////////////////////////
     virtual std::pair<int32_t, int32_t> getDefaultTargetFpsRange(RequestTemplate) const = 0;

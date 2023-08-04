@@ -272,6 +272,14 @@ std::pair<int32_t, int32_t> HwCamera::getSensorSensitivityRange() const {
     return {kDefaultSensorSensitivity / 4, kDefaultSensorSensitivity * 8};
 }
 
+int HwCamera::getNumPhysicalCameras() const {
+    return 1;
+}
+
+int HwCamera::getMultiCameraSyncType() const {
+    return ANDROID_LOGICAL_MULTI_CAMERA_SENSOR_SYNC_TYPE_APPROXIMATE;
+}
+
 float HwCamera::getDefaultAperture() const {
     return kDefaultAperture;
 }

@@ -61,6 +61,7 @@ struct FakeRotatingCamera : public HwCamera {
     uint8_t getSensorColorFilterArrangement() const override;
     std::pair<int64_t, int64_t> getSensorExposureTimeRange() const override;
     int64_t getSensorMaxFrameDuration() const override;
+    int getNumPhysicalCameras() const override;
     std::pair<int32_t, int32_t> getDefaultTargetFpsRange(RequestTemplate) const override;
     int64_t getDefaultSensorExpTime() const override;
     int64_t getDefaultSensorFrameDuration() const override;

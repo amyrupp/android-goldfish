@@ -16,8 +16,6 @@
 
 #define FAILURE_DEBUG_PREFIX "CameraDevice"
 
-#include <string_view>
-
 #include <system/camera_metadata.h>
 #include <system/graphics.h>
 
@@ -31,6 +29,8 @@ namespace camera {
 namespace provider {
 namespace implementation {
 namespace {
+constexpr char kCameraDeviceAddressPrefix[] = "device@1.0/internal/";
+
 const uint32_t kExtraResultKeys[] = {
     ANDROID_CONTROL_AE_STATE,
     ANDROID_CONTROL_AF_STATE,
@@ -80,12 +80,18 @@ MapRequestTemplateToIntent(const RequestTemplate tpl) {
 using aidl::android::hardware::camera::common::Status;
 using hw::HwCameraFactoryProduct;
 
-CameraDevice::CameraDevice(HwCameraFactoryProduct hwCamera)
-        : mHwCamera(std::move(hwCamera)) {}
+CameraDevice::CameraDevice(const int logicalCameraId,
+                           const int physicalCameraId,
+                           HwCameraFactoryProduct hwCamera)
+        : mHwCamera(std::move(hwCamera))
+        , mLogicalCameraId(logicalCameraId)
+        , mPhysicalCameraId(physicalCameraId) {}
 
 CameraDevice::~CameraDevice() {}
 
-ScopedAStatus CameraDevice::getCameraCharacteristics(CameraMetadata* metadata) {
+ScopedAStatus CameraDevice::getCameraCharacteristicsImpl(const bool logicalMetadataRequest,
+                                                         const int physicalId,
+                                                         CameraMetadata* metadata) const {
     CameraMetadataMap m;
 
     {
@@ -221,7 +227,9 @@ ScopedAStatus CameraDevice::getCameraCharacteristics(CameraMetadata* metadata) {
         {
             auto& availableCaps = m[ANDROID_REQUEST_AVAILABLE_CAPABILITIES];
             uint32_t availableCapsBitmap =
-                mHwCamera->getAvailableCapabilitiesBitmap();
+                mHwCamera->getAvailableCapabilitiesBitmap() |
+                ((mHwCamera->getNumPhysicalCameras() >= 2) <<
+                    ANDROID_REQUEST_AVAILABLE_CAPABILITIES_LOGICAL_MULTI_CAMERA);
 
             for (int i = 0; availableCapsBitmap; ++i, availableCapsBitmap >>= 1) {
                 if (availableCapsBitmap & 1) {
@@ -373,6 +381,21 @@ ScopedAStatus CameraDevice::getCameraCharacteristics(CameraMetadata* metadata) {
     {   // ANDROID_SYNC_
         m[ANDROID_SYNC_MAX_LATENCY] = ANDROID_SYNC_MAX_LATENCY_UNKNOWN;
     }
+    {   // ANDROID_LOGICAL_MULTI_CAMERA_...
+        const int numPhysicalCameras = mHwCamera->getNumPhysicalCameras();
+        if (numPhysicalCameras >= 2) {
+            std::vector<uint8_t> value;  // strings separated by '\0'
+            for (int i = 0; i < numPhysicalCameras; ++i) {
+                const std::string id = formatCameraDeviceAddress(mLogicalCameraId, i);
+                value.insert(value.end(), id.begin(), id.end());
+                value.push_back(0);
+            }
+
+            m[ANDROID_LOGICAL_MULTI_CAMERA_PHYSICAL_IDS] = std::move(value);
+            m[ANDROID_LOGICAL_MULTI_CAMERA_SENSOR_SYNC_TYPE] =
+                uint8_t(mHwCamera->getMultiCameraSyncType());
+        }
+    }
     {   // ANDROID_DISTORTION_CORRECTION_...
         m[ANDROID_DISTORTION_CORRECTION_AVAILABLE_MODES]
             .add<uint8_t>(ANDROID_DISTORTION_CORRECTION_MODE_OFF);
@@ -419,9 +442,25 @@ ScopedAStatus CameraDevice::getCameraCharacteristics(CameraMetadata* metadata) {
     }
 }
 
+ScopedAStatus CameraDevice::getCameraCharacteristics(CameraMetadata* metadata) {
+    return getCameraCharacteristicsImpl(true, mPhysicalCameraId, metadata);
+}
+
 ScopedAStatus CameraDevice::getPhysicalCameraCharacteristics(
-        const std::string& /*physicalCameraId*/, CameraMetadata* /*metadata*/) {
-    return toScopedAStatus(FAILURE(Status::OPERATION_NOT_SUPPORTED));
+        const std::string& physicalCameraId, CameraMetadata* metadata) {
+    const auto maybeAddress = parseCameraDeviceAddress(physicalCameraId.c_str());
+    if (!maybeAddress) {
+        return toScopedAStatus(FAILURE(Status::ILLEGAL_ARGUMENT));
+    }
+    const auto [logicalId, physicalId] = maybeAddress.value();
+    if (logicalId != mLogicalCameraId) {
+        return toScopedAStatus(FAILURE(Status::ILLEGAL_ARGUMENT));
+    }
+    if (physicalId >= mHwCamera->getNumPhysicalCameras()) {
+        return toScopedAStatus(FAILURE(Status::ILLEGAL_ARGUMENT));
+    }
+
+    return getCameraCharacteristicsImpl(false, physicalId, metadata);
 }
 
 ScopedAStatus CameraDevice::getResourceCost(CameraResourceCost* cost) {
@@ -537,10 +576,50 @@ CameraMetadataMap CameraDevice::constructDefaultRequestSettings(const RequestTem
         uint8_t(ANDROID_STATISTICS_LENS_SHADING_MAP_MODE_OFF);
 
     m[ANDROID_BLACK_LEVEL_LOCK] = uint8_t(ANDROID_BLACK_LEVEL_LOCK_OFF);
+    {
+        if (mHwCamera->getNumPhysicalCameras() >= 2) {
+            const std::string id = formatCameraDeviceAddress(mLogicalCameraId,
+                                                             mPhysicalCameraId);
+            std::vector<uint8_t> value(id.begin(), id.end());
+            value.push_back(0);
+            m[ANDROID_LOGICAL_MULTI_CAMERA_ACTIVE_PHYSICAL_ID] = std::move(value);
+        }
+    }
     m[ANDROID_DISTORTION_CORRECTION_MODE] =
         uint8_t(ANDROID_DISTORTION_CORRECTION_MODE_OFF);
 
     return m;
+}
+
+std::string CameraDevice::formatCameraDeviceAddress(const int logicalId,
+                                                    const std::optional<int> physicalId) {
+    char str[sizeof(kCameraDeviceAddressPrefix) + 24];
+    if (physicalId.has_value()) {
+        snprintf(str, sizeof(str), "%s%d.%d", kCameraDeviceAddressPrefix,
+                 logicalId, physicalId.value());
+    } else {
+        snprintf(str, sizeof(str), "%s%d", kCameraDeviceAddressPrefix, logicalId);
+    }
+    return str;
+}
+
+std::optional<std::pair<int, int>>
+CameraDevice::parseCameraDeviceAddress(const char* address) {
+    if (strncmp(address, kCameraDeviceAddressPrefix,
+                sizeof(kCameraDeviceAddressPrefix) - 1)) {
+        return std::nullopt;
+    }
+    address += sizeof(kCameraDeviceAddressPrefix) - 1;
+
+    unsigned logical;
+    unsigned physical;
+    if (sscanf(address, "%u.%u", &logical, &physical) == 2) {
+        return std::make_pair<int, int>(logical, physical);
+    } else if (sscanf(address, "%u", &logical) == 1) {
+        return std::make_pair<int, int>(logical, 0);
+    } else {
+        return std::nullopt;
+    }
 }
 
 }  // namespace implementation

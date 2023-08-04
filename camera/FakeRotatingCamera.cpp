@@ -957,6 +957,10 @@ int64_t FakeRotatingCamera::getSensorMaxFrameDuration() const {
     return kMaxFrameDurationNs;
 }
 
+int FakeRotatingCamera::getNumPhysicalCameras() const {
+    return 2;
+}
+
 Span<const Rect<uint16_t>> FakeRotatingCamera::getSupportedResolutions() const {
     static const Rect<uint16_t> supportedResolutions[] = {
         {176, 144},
