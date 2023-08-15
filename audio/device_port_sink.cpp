@@ -212,7 +212,8 @@ struct TinyalsaSink : public DevicePortSink {
                 const uint8_t *data8 = writeBuffer.data();
                 while (szBytes > 0) {
                     const int n = talsa::pcmWrite(mPcm.get(), data8, szBytes, mFrameSize);
-                    LOG_ALWAYS_FATAL_IF(n > szBytes);
+                    LOG_ALWAYS_FATAL_IF(n > szBytes, "n=%d szBytes=%zu mFrameSize=%u",
+                                        n, szBytes, mFrameSize);
                     if (n < 0) {
                         break;
                     }
