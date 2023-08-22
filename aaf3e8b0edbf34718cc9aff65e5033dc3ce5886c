@@ -51,6 +51,24 @@
       "parentUuid": "fec813c7_7bdf044e",
       "revId": "aaf3e8b0edbf34718cc9aff65e5033dc3ce5886c",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "7838ce66_e87c0d28",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1415877
+      },
+      "writtenOn": "2023-08-22T01:43:19Z",
+      "side": 1,
+      "message": "And, thank you Roman for the quick review ;)",
+      "parentUuid": "40dd4945_3935d64c",
+      "revId": "aaf3e8b0edbf34718cc9aff65e5033dc3ce5886c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
