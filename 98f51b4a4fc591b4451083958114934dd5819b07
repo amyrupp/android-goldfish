@@ -34,6 +34,24 @@
       "parentUuid": "3e3caf47_5fce3c7f",
       "revId": "98f51b4a4fc591b4451083958114934dd5819b07",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "af228ce1_69ba71d2",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1644679
+      },
+      "writtenOn": "2023-08-24T19:48:31Z",
+      "side": 1,
+      "message": "`GraphicBufferMapper` was updated to use the new mapper5. I don\u0027t see any mapper3/mapper4 references in camera: https://cs.android.com/search?q\u003dmapper\u0026ss\u003dandroid%2Fplatform%2Fsuperproject%2Fmain:device%2Fgeneric%2Fgoldfish%2Fcamera%2F",
+      "parentUuid": "73fecf48_71eba16f",
+      "revId": "98f51b4a4fc591b4451083958114934dd5819b07",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
