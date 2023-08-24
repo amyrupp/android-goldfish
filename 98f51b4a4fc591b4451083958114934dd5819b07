@@ -16,6 +16,24 @@
       "message": "Let me try it it still works. We are on gralloc3.",
       "revId": "98f51b4a4fc591b4451083958114934dd5819b07",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "73fecf48_71eba16f",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1278660
+      },
+      "writtenOn": "2023-08-24T19:38:01Z",
+      "side": 1,
+      "message": "unresolve",
+      "parentUuid": "3e3caf47_5fce3c7f",
+      "revId": "98f51b4a4fc591b4451083958114934dd5819b07",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
