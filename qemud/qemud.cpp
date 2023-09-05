@@ -25,7 +25,7 @@
 
 #include <arpa/inet.h>
 
-int qemud_channel_open(const char*  name) {
+int qemud_channel_open(const char* name) {
     return qemu_pipe_open_ns("qemud", name, O_RDWR);
 }
 

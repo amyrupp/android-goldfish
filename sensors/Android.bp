@@ -29,16 +29,17 @@ cc_library_shared {
     relative_install_path: "hw",
     defaults: ["hidl_defaults"],
     srcs: [
-        "multihal_sensors.cpp",
+        "entry.cpp",
         "multihal_sensors_epoll.cpp",
         "multihal_sensors_qemu.cpp",
+        "multihal_sensors_transport.cpp",
+        "multihal_sensors.cpp",
         "sensor_list.cpp",
-        "entry.cpp"
     ],
     shared_libs: [
+        "android.hardware.sensors@2.0-ScopedWakelock",
         "android.hardware.sensors@2.0",
         "android.hardware.sensors@2.1",
-        "android.hardware.sensors@2.0-ScopedWakelock",
         "libbase",
         "libhidlbase",
         "liblog",
