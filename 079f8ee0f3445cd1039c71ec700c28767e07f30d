@@ -24,6 +24,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "9f7353fb_69241ea8",
+        "filename": "sensors/Android.bp",
+        "patchSetId": 1
+      },
+      "lineNbr": 32,
+      "author": {
+        "id": 1893074
+      },
+      "writtenOn": "2023-09-06T14:17:02Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "75e58d0e_6aba3731",
+      "range": {
+        "startLine": 32,
+        "startChar": 8,
+        "endLine": 32,
+        "endChar": 20
+      },
+      "revId": "079f8ee0f3445cd1039c71ec700c28767e07f30d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "4f26e293_0f708f8c",
@@ -37,6 +61,30 @@
       "writtenOn": "2023-09-06T07:12:22Z",
       "side": 1,
       "message": "Can you keep it const?",
+      "range": {
+        "startLine": 116,
+        "startChar": 38,
+        "endLine": 116,
+        "endChar": 56
+      },
+      "revId": "079f8ee0f3445cd1039c71ec700c28767e07f30d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "c9af411b_a7500409",
+        "filename": "sensors/multihal_sensors.h",
+        "patchSetId": 1
+      },
+      "lineNbr": 116,
+      "author": {
+        "id": 1893074
+      },
+      "writtenOn": "2023-09-06T14:17:02Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "4f26e293_0f708f8c",
       "range": {
         "startLine": 116,
         "startChar": 38,
