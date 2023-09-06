@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "88135422_4f2eff8b",
+        "filename": "qemud/qemud.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 28,
+      "author": {
+        "id": 1278660
+      },
+      "writtenOn": "2023-09-06T07:12:22Z",
+      "side": 0,
+      "message": "Please move the whitespace changes into a separate cl.",
+      "range": {
+        "startLine": 28,
+        "startChar": 35,
+        "endLine": 28,
+        "endChar": 36
+      },
+      "revId": "ed5adda1fd8cfdf5a71e3f97c44297f5d946f223",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
