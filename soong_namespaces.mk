@@ -14,5 +14,6 @@
 # limitations under the License.
 
 PRODUCT_SOONG_NAMESPACES += \
+    packages/modules/NeuralNetworks/driver/apex \
     device/generic/goldfish \
     device/generic/goldfish-opengl
