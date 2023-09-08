@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "1552cb13_866bec07",
+        "filename": "input/qwerty.kl",
+        "patchSetId": 2
+      },
+      "lineNbr": 133,
+      "author": {
+        "id": 1149384
+      },
+      "writtenOn": "2023-09-08T21:34:22Z",
+      "side": 1,
+      "message": "Would prefer to get this remapped so that it matches Generic.kl, but will leave it up to you. Not sure how much effort this will be.",
+      "range": {
+        "startLine": 133,
+        "startChar": 4,
+        "endLine": 133,
+        "endChar": 7
+      },
+      "revId": "4f148b12df92862fdcfd1e52de3e8635754eb1e0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
