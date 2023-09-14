@@ -43,6 +43,24 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "6f95966b_513a9692",
+        "filename": "sensors/include/multihal_sensors.h",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1893074
+      },
+      "writtenOn": "2023-09-14T22:52:42Z",
+      "side": 1,
+      "message": "Since we\u0027re going to get rid of `multihal_sensors_transport_qemud.h` we don\u0027t have any other headers, so I think we can export \".\" instead of \"include\" but I would keep include folder because:\n\n1. We may want to add header we don\u0027t want to export in the future, in this case we will need to create separate folder anyway\n2. This approach is widely used not only inside [goldfish codebase](https://cs.android.com/android/platform/superproject/+/master:device/generic/goldfish/qemud/Android.bp) but also in [common android modueles](https://cs.android.com/android/platform/superproject/+/master:hardware/interfaces/audio/core/all-versions/default/Android.bp;l\u003d23)\n\nWhat do you think?",
+      "parentUuid": "a0e7420d_061896a0",
+      "revId": "0f4d9243177444e0903d71aeb17ebb1f60802e28",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "865dda7c_43821547",
         "filename": "sensors/include/multihal_sensors.h",
         "patchSetId": 1
@@ -77,6 +95,30 @@
       "writtenOn": "2023-09-14T21:27:03Z",
       "side": 1,
       "message": "Should this be \u003c\u003e?",
+      "range": {
+        "startLine": 21,
+        "startChar": 9,
+        "endLine": 21,
+        "endChar": 10
+      },
+      "revId": "0f4d9243177444e0903d71aeb17ebb1f60802e28",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "ebfeb431_3e8635ee",
+        "filename": "sensors/multihal_sensors_transport_qemud.h",
+        "patchSetId": 1
+      },
+      "lineNbr": 21,
+      "author": {
+        "id": 1893074
+      },
+      "writtenOn": "2023-09-14T22:52:42Z",
+      "side": 1,
+      "message": "I think it\u0027s a little tricky here since we use the headers from the current project, but from Android.bp perspective the headers are in the separate module.\n\nIn the Cuttlefish codebase we use \"\" in those cases, but [Goldfish qemud uses \u003c\u003e type of include](https://cs.android.com/android/platform/superproject/+/master:device/generic/goldfish/qemud/qemud.cpp;l\u003d22).\n\nTaking all of that into account I would choose to use \u003c\u003e to match existing codebase. What do you think?",
+      "parentUuid": "5a0f8cc6_d9a4c49c",
       "range": {
         "startLine": 21,
         "startChar": 9,
