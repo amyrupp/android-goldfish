@@ -97,6 +97,24 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "2ac8f174_73aecfb0",
+        "filename": "sensors/include/multihal_sensors.h",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1893074
+      },
+      "writtenOn": "2023-09-14T23:06:06Z",
+      "side": 1,
+      "message": "Ah, now I see, I misunderstood your original question, sorry for that.\nSince every flavour has it\u0027s own `entry.cpp` we also need to export \"multihal_sensors.h\" to create the instance. Please refer to https://android-review.git.corp.google.com/c/device/google/cuttlefish/+/2753165/2/shared/sensors/multihal/entry.cpp",
+      "parentUuid": "bcb276f4_03fc7ddd",
+      "revId": "0f4d9243177444e0903d71aeb17ebb1f60802e28",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "865dda7c_43821547",
         "filename": "sensors/include/multihal_sensors.h",
         "patchSetId": 1
