@@ -17,22 +17,12 @@
 #pragma once
 
 #include <android-base/unique_fd.h>
-#include <qemud.h>
+
+#include "multihal_sensors_transport.h"
 
 namespace goldfish {
 
 using ::android::base::unique_fd;
-
-class SensorsTransport {
- public:
-    virtual int Send(const void* msg, int size) = 0;
-    virtual int Receive(void* msg, int maxsize) = 0;
-    virtual bool Ok() const = 0;
-    virtual int Fd() const = 0;
-    virtual const char* Name() const = 0;
-
-    virtual ~SensorsTransport() = default;
-};
 
 class QemudSensorsTransport : public SensorsTransport {
  public:

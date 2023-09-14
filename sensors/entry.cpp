@@ -16,11 +16,13 @@
 
 #include <log/log.h>
 #include "multihal_sensors.h"
+#include "multihal_sensors_transport_qemud.h"
 
 using ::android::hardware::sensors::V2_1::implementation::ISensorsSubHal;
 
 namespace {
-goldfish::MultihalSensors impl;
+goldfish::MultihalSensors impl(
+    std::move(std::make_unique<goldfish::QemudSensorsTransport>("qemud")));
 }
 
 extern "C" ISensorsSubHal* sensorsHalGetSubHal_2_1(uint32_t* version) {

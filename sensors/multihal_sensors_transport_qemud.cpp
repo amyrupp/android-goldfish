@@ -14,7 +14,9 @@
  * limitations under the License.
  */
 
-#include "multihal_sensors_transport.h"
+#include "multihal_sensors_transport_qemud.h"
+
+#include <qemud.h>
 
 namespace goldfish {
 
