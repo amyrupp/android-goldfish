@@ -79,6 +79,24 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "bcb276f4_03fc7ddd",
+        "filename": "sensors/include/multihal_sensors.h",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1278660
+      },
+      "writtenOn": "2023-09-14T23:01:59Z",
+      "side": 1,
+      "message": "Please don\u0027t export \".\". I think we don\u0027t need to export this file. We need to export the transport interface only.",
+      "parentUuid": "879a79ae_f7895a87",
+      "revId": "0f4d9243177444e0903d71aeb17ebb1f60802e28",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "865dda7c_43821547",
         "filename": "sensors/include/multihal_sensors.h",
         "patchSetId": 1
