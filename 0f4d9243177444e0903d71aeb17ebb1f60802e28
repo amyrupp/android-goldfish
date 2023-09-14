@@ -1,0 +1,73 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "68b4497c_e7ddc043",
+        "filename": "sensors/Android.bp",
+        "patchSetId": 1
+      },
+      "lineNbr": 69,
+      "author": {
+        "id": 1278660
+      },
+      "writtenOn": "2023-09-14T21:27:03Z",
+      "side": 1,
+      "message": "Maybe move this thing into entry.cpp and remove its header?",
+      "range": {
+        "startLine": 69,
+        "startChar": 9,
+        "endLine": 69,
+        "endChar": 41
+      },
+      "revId": "0f4d9243177444e0903d71aeb17ebb1f60802e28",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "865dda7c_43821547",
+        "filename": "sensors/include/multihal_sensors.h",
+        "patchSetId": 1
+      },
+      "lineNbr": 52,
+      "author": {
+        "id": 1278660
+      },
+      "writtenOn": "2023-09-14T21:27:03Z",
+      "side": 1,
+      "message": "const is redundant here",
+      "range": {
+        "startLine": 52,
+        "startChar": 20,
+        "endLine": 52,
+        "endChar": 25
+      },
+      "revId": "0f4d9243177444e0903d71aeb17ebb1f60802e28",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "5a0f8cc6_d9a4c49c",
+        "filename": "sensors/multihal_sensors_transport_qemud.h",
+        "patchSetId": 1
+      },
+      "lineNbr": 21,
+      "author": {
+        "id": 1278660
+      },
+      "writtenOn": "2023-09-14T21:27:03Z",
+      "side": 1,
+      "message": "Should this be \u003c\u003e?",
+      "range": {
+        "startLine": 21,
+        "startChar": 9,
+        "endLine": 21,
+        "endChar": 10
+      },
+      "revId": "0f4d9243177444e0903d71aeb17ebb1f60802e28",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
