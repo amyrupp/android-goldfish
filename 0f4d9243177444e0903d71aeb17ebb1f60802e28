@@ -61,6 +61,24 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "879a79ae_f7895a87",
+        "filename": "sensors/include/multihal_sensors.h",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1893074
+      },
+      "writtenOn": "2023-09-14T22:59:44Z",
+      "side": 1,
+      "message": "Im wrong and we still have \"sensor_list.h\" that we don\u0027t want to export ATM",
+      "parentUuid": "6f95966b_513a9692",
+      "revId": "0f4d9243177444e0903d71aeb17ebb1f60802e28",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "865dda7c_43821547",
         "filename": "sensors/include/multihal_sensors.h",
         "patchSetId": 1
