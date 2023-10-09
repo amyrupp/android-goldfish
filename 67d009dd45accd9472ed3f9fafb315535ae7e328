@@ -70,6 +70,24 @@
       "parentUuid": "d2bb8939_b183aafa",
       "revId": "67d009dd45accd9472ed3f9fafb315535ae7e328",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "4deda8f0_238ad6e8",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1278660
+      },
+      "writtenOn": "2023-10-09T23:19:53Z",
+      "side": 1,
+      "message": "Fixed in aosp/2779549.",
+      "parentUuid": "18f501f7_538054c9",
+      "revId": "67d009dd45accd9472ed3f9fafb315535ae7e328",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
