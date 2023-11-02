@@ -64,20 +64,19 @@ PRODUCT_PACKAGES += \
     android.hardware.drm@1.0-impl \
     android.hardware.drm-service.clearkey \
     android.hardware.gatekeeper@1.0-service.software \
-    android.hardware.graphics.allocator@2.0-service \
-    android.hardware.graphics.allocator@2.0-impl \
-    android.hardware.graphics.composer@2.1-service \
-    android.hardware.graphics.mapper@2.0-impl \
+    android.hardware.graphics.allocator-service.minigbm \
+    android.hardware.graphics.composer@2.4-service \
+    android.hardware.graphics.mapper@4.0-impl.minigbm \
     android.hardware.health@2.0-service \
     android.hardware.neuralnetworks@1.3-service-sample-all \
     android.hardware.neuralnetworks@1.3-service-sample-limited \
     android.hardware.keymaster@4.0-service \
     android.hardware.keymaster@4.0-impl \
-    gralloc.minigbm \
-    hwcomposer.drm_minigbm \
+    hwcomposer.drm \
     libEGL_angle \
     libGLESv1_CM_angle \
     libGLESv2_angle \
+    mapper.minigbm \
     vulkan.pastel \
 
 PRODUCT_HOST_PACKAGES += bind_to_localhost

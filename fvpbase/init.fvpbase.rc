@@ -1,2 +1,7 @@
 on fs
     mount_all /vendor/etc/fstab.fvpbase
+
+on early-init
+    setprop ro.hardware.gralloc minigbm
+    setprop ro.hardware.hwcomposer drm
+    setprop ro.sf.lcd_density 150

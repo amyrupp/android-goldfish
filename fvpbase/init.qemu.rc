@@ -3,5 +3,5 @@ on fs
 
 on early-init
     setprop ro.hardware.gralloc minigbm
-    setprop ro.hardware.hwcomposer drm_minigbm
+    setprop ro.hardware.hwcomposer drm
     setprop ro.sf.lcd_density 150
