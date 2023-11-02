@@ -14,7 +14,7 @@
 # limitations under the License.
 #
 
-PRODUCT_SHIPPING_API_LEVEL := 29
+PRODUCT_SHIPPING_API_LEVEL := 34
 PRODUCT_USE_DYNAMIC_PARTITIONS := true
 PRODUCT_FULL_TREBLE_OVERRIDE := true
 PRODUCT_OTA_ENFORCE_VINTF_KERNEL_REQUIREMENTS := false
@@ -60,18 +60,14 @@ PRODUCT_PACKAGES += \
     android.hardware.audio.effect@6.0-impl:32 \
     audio.primary.default \
     audio.r_submix.default \
-    android.hardware.drm@1.0-service \
-    android.hardware.drm@1.0-impl \
     android.hardware.drm-service.clearkey \
     android.hardware.gatekeeper@1.0-service.software \
     android.hardware.graphics.allocator-service.minigbm \
     android.hardware.graphics.composer@2.4-service \
     android.hardware.graphics.mapper@4.0-impl.minigbm \
-    android.hardware.health@2.0-service \
-    android.hardware.neuralnetworks@1.3-service-sample-all \
-    android.hardware.neuralnetworks@1.3-service-sample-limited \
-    android.hardware.keymaster@4.0-service \
-    android.hardware.keymaster@4.0-impl \
+    android.hardware.health-service.example \
+    android.hardware.health.storage-service.default \
+    android.hardware.security.keymint-service \
     hwcomposer.drm \
     libEGL_angle \
     libGLESv1_CM_angle \
@@ -90,6 +86,7 @@ PRODUCT_MODEL := AOSP on FVP
 
 PRODUCT_COPY_FILES += \
     frameworks/native/data/etc/android.hardware.ethernet.xml:$(TARGET_COPY_OUT_VENDOR)/etc/permissions/android.hardware.ethernet.xml \
+    frameworks/native/data/etc/android.hardware.keystore.app_attest_key.xml:$(TARGET_COPY_OUT_VENDOR)/etc/permissions/android.hardware.keystore.app_attest_key.xml \
     frameworks/native/data/etc/android.hardware.wifi.xml:$(TARGET_COPY_OUT_VENDOR)/etc/permissions/android.hardware.wifi.xml \
     frameworks/native/data/etc/android.hardware.usb.host.xml:$(TARGET_COPY_OUT_VENDOR)/etc/permissions/android.hardware.usb.host.xml \
     frameworks/native/data/etc/android.software.app_widgets.xml:$(TARGET_COPY_OUT_VENDOR)/etc/permissions/android.software.app_widgets.xml \
