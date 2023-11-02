@@ -50,7 +50,7 @@ BOARD_VENDORIMAGE_FILE_SYSTEM_TYPE := ext4
 BOARD_USERDATAIMAGE_PARTITION_SIZE := 1153433600
 QEMU_IMAGE_HAS_USERDATA_PARTITION := true
 
-TARGET_KERNEL_USE ?= 5.10
+TARGET_KERNEL_USE ?= 6.1
 
 PRODUCT_COPY_FILES += kernel/prebuilts/$(TARGET_KERNEL_USE)/arm64/kernel-$(TARGET_KERNEL_USE):kernel
 
@@ -66,7 +66,7 @@ BOARD_KERNEL_CMDLINE := \
 	console=ttyAMA0 \
 	earlycon=pl011,0x1c090000 \
 	androidboot.hardware=fvpbase \
-	androidboot.boot_device=bus@8000000/bus@8000000:motherboard-bus/bus@8000000:motherboard-bus:iofpga-bus@300000000/1c130000.virtio-block \
+	androidboot.boot_devices=bus@8000000/bus@8000000:motherboard-bus@8000000/bus@8000000:motherboard-bus@8000000:iofpga-bus@300000000/1c130000.virtio \
 	loglevel=9 \
 
 BOARD_SEPOLICY_DIRS += device/generic/goldfish/fvpbase/sepolicy
