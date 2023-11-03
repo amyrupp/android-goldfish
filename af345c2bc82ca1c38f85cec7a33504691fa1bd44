@@ -16,6 +16,24 @@
       "message": "Shouldn\u0027t this stay as is since you\u0027re also moving minimal_system.mk?",
       "revId": "af345c2bc82ca1c38f85cec7a33504691fa1bd44",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "b2d245bf_a38934d6",
+        "filename": "fvpbase/fvp_mini.mk",
+        "patchSetId": 1
+      },
+      "lineNbr": 17,
+      "author": {
+        "id": 1278660
+      },
+      "writtenOn": "2023-11-03T00:45:35Z",
+      "side": 1,
+      "message": "Good catch. Thank you.",
+      "parentUuid": "66f092bc_bab00241",
+      "revId": "af345c2bc82ca1c38f85cec7a33504691fa1bd44",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
