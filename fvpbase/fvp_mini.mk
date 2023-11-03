@@ -14,7 +14,7 @@
 # limitations under the License.
 #
 
-$(call inherit-product, $(LOCAL_PATH)/minimal_system.mk)
+$(call inherit-product, $(LOCAL_PATH)/fvpbase/minimal_system.mk)
 
 $(call inherit-product, $(SRC_TARGET_DIR)/product/updatable_apex.mk)
 
