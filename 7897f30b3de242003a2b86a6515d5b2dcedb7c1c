@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "c41dda46_954a660a",
+        "filename": "overlay/frameworks/base/packages/overlays/pixel_4_xl/AndroidOverlay/Android.bp",
+        "patchSetId": 3
+      },
+      "lineNbr": 2,
+      "author": {
+        "id": 1318142
+      },
+      "writtenOn": "2023-11-08T10:05:01Z",
+      "side": 1,
+      "message": "let\u0027s keep the copyright year 2019 used in android.mk files instead of changing to 2023.",
+      "range": {
+        "startLine": 2,
+        "startChar": 14,
+        "endLine": 2,
+        "endChar": 18
+      },
+      "revId": "7897f30b3de242003a2b86a6515d5b2dcedb7c1c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
