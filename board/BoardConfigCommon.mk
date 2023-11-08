@@ -16,8 +16,6 @@
 
 include build/make/target/board/BoardConfigGsiCommon.mk
 
-BOARD_SEPOLICY_DIRS += device/generic/goldfish/sepolicy
-
 TARGET_BOOTLOADER_BOARD_NAME := goldfish_$(TARGET_ARCH)
 
 NUM_FRAMEBUFFER_SURFACE_BUFFERS := 3

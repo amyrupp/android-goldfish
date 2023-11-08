@@ -23,6 +23,7 @@ $(call inherit-product, $(SRC_TARGET_DIR)/product/emulated_storage.mk)
 
 PRODUCT_SHIPPING_API_LEVEL := 34
 DEVICE_MANIFEST_FILE += device/generic/goldfish/manifest.xml
+BOARD_VENDOR_SEPOLICY_DIRS += device/generic/goldfish/sepolicy/vendor
 
 PRODUCT_SOONG_NAMESPACES += \
     device/generic/goldfish \
