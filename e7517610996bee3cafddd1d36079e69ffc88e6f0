@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "7e9e1dba_a5f5531f",
+        "filename": "overlay/frameworks/base/packages/overlays/pixel_2_xl/AndroidOverlay/Android.bp",
+        "patchSetId": 3
+      },
+      "lineNbr": 22,
+      "author": {
+        "id": 1318142
+      },
+      "writtenOn": "2023-11-08T09:56:23Z",
+      "side": 1,
+      "message": "these lines can be removed since we\u0027ve changed the line below to apache 2.0 license.",
+      "range": {
+        "startLine": 19,
+        "startChar": 0,
+        "endLine": 22,
+        "endChar": 43
+      },
+      "revId": "e7517610996bee3cafddd1d36079e69ffc88e6f0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
