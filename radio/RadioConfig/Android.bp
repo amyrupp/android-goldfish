@@ -24,3 +24,17 @@ prebuilt_etc {
     src: "com.android.emulator.radio.config.xml",
     filename_from_src: true,
 }
+
+android_app {
+    privileged: true,
+    srcs: ["**/*.java"],
+    name: "EmulatorRadioConfig",
+    platform_apis: true,
+    certificate: "platform",
+    system_ext_specific: true,
+    required: ["privapp_whitelist_com.android.emulator.radio.config"],
+    optimize: {
+        enabled: false,
+    },
+}
+
