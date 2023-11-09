@@ -22,6 +22,30 @@
       },
       "revId": "a84f20e6c967871c52afd6234da647494cf5a3d0",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "2a483cb3_4ef7e32b",
+        "filename": "radio/RadioConfig/Android.bp",
+        "patchSetId": 1
+      },
+      "lineNbr": 31,
+      "author": {
+        "id": 1307893
+      },
+      "writtenOn": "2023-11-09T07:25:29Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "55a52d85_c5f5a32a",
+      "range": {
+        "startLine": 31,
+        "startChar": 4,
+        "endLine": 31,
+        "endChar": 8
+      },
+      "revId": "a84f20e6c967871c52afd6234da647494cf5a3d0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
