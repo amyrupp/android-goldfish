@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "55a52d85_c5f5a32a",
+        "filename": "radio/RadioConfig/Android.bp",
+        "patchSetId": 1
+      },
+      "lineNbr": 31,
+      "author": {
+        "id": 1318142
+      },
+      "writtenOn": "2023-11-09T07:17:58Z",
+      "side": 1,
+      "message": "better to make \"name\" the first property in modules.",
+      "range": {
+        "startLine": 31,
+        "startChar": 4,
+        "endLine": 31,
+        "endChar": 8
+      },
+      "revId": "a84f20e6c967871c52afd6234da647494cf5a3d0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
