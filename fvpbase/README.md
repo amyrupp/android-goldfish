@@ -18,60 +18,39 @@ follow the instructions below.
 ```
 mkdir android-kernel-mainline
 cd android-kernel-mainline
-repo init -u https://android.googlesource.com/kernel/manifest -b common-android-mainline
-```
-
-Now, update the kernel and setup for building:
-```
 export FVP_KERNEL_PATH=$(pwd)
-# Remove any old fvp-patches cherry-pick branch.
-cd common && git checkout aosp/android-mainline && \
-  git branch -D fvp-patches 2> /dev/null; cd ..
-repo sync -j$(nproc) -q
-# One cherrypick currently required due to a bug with BoundsSan+EHCI.
-repo start fvp-patches common
-repo download -c kernel/common 1634850
+
+repo init -u https://android.googlesource.com/kernel/manifest -b common-android-mainline --depth=1
+repo sync
 ```
 
-To support graphics on FVP, one additional cherry pick is required. This only
-applies to the ``fvp`` target, and not ``fvp_mini``, and it is also not required
-for QEMU.
+Then, build the kernel and modules.
 
 ```
-repo download -c kernel/common 1768866
-```
-
-Then, build the kernel.
-
-```
-BUILD_CONFIG=common/build.config.gki.aarch64 build/build.sh -j$(nproc)
-BUILD_CONFIG=common-modules/virtual-device/build.config.virtual_device.aarch64 build/build.sh -j$(nproc)
+./tools/bazel run --config=fast //common-modules/virtual-device:virtual_device_aarch64_dist
 ```
 
 ## Building the firmware (ARM Trusted Firmware and U-Boot) (FVP only, not required on QEMU)
 
 First, install ``dtc``, the device tree compiler. On Debian, this is in the
 ``device-tree-compiler`` package. Return to the top level directory (`cd ..`), and run:
-```
-mkdir platform
-cd platform
-export FVP_FIRMWARE_PATH=$(pwd)
-repo init -u https://git.linaro.org/landing-teams/working/arm/manifest.git -m pinned-uboot.xml -b 20.01
-repo sync
 
-# The included copy of U-Boot is incompatible with this version of AOSP, switch to a recent upstream checkout.
+```
+wget https://developer.arm.com/-/media/Files/downloads/gnu/13.2.rel1/binrel/arm-gnu-toolchain-13.2.rel1-x86_64-aarch64-none-elf.tar.xz
+tar xf arm-gnu-toolchain-13.2.rel1-x86_64-aarch64-none-elf.tar.xz
+export CROSS_COMPILE=$(pwd)/arm-gnu-toolchain-13.2.Rel1-x86_64-aarch64-none-elf/bin/aarch64-none-elf-
+
+git clone https://source.denx.de/u-boot/u-boot.git -b v2023.10 --depth=1
 cd u-boot
-git fetch https://gitlab.denx.de/u-boot/u-boot.git/ master
-git checkout 18b9c98024ec89e00a57707f07ff6ada06089d26
+make vexpress_aemv8a_semi_defconfig
+make -j$(nproc)
 cd ..
 
-mkdir -p tools/gcc
-cd tools/gcc
-wget https://releases.linaro.org/components/toolchain/binaries/6.2-2016.11/aarch64-linux-gnu/gcc-linaro-6.2.1-2016.11-x86_64_aarch64-linux-gnu.tar.xz
-tar -xJf gcc-linaro-6.2.1-2016.11-x86_64_aarch64-linux-gnu.tar.xz
-cd ../..
-
-build-scripts/build-test-uboot.sh -p fvp all
+git clone https://git.trustedfirmware.org/TF-A/trusted-firmware-a.git -b v2.10.0 --depth=1
+cd trusted-firmware-a
+export FVP_FIRMWARE_PATH=$(pwd)
+make PLAT=fvp CTX_INCLUDE_AARCH32_REGS=0 BL33=../u-boot/u-boot.bin bl1 fip -j$(nproc)
+cd ..
 ```
 
 ## Building userspace
@@ -96,17 +75,17 @@ is not required when using QEMU.
 
 ```
 mkdir -p $ANDROID_PRODUCT_OUT
-cp $FVP_FIRMWARE_PATH/output/fvp/fvp-uboot/uboot/{bl1,fip}.bin $ANDROID_PRODUCT_OUT/
+cp $FVP_FIRMWARE_PATH/build/fvp/release/{bl1,fip}.bin $ANDROID_PRODUCT_OUT/
 ```
 
 If you built a custom kernel, copy or symlink the newly built kernel into your
 source tree. For example:
 ```
 mkdir -p kernel/prebuilts/mykernel/arm64
-ln -s $FVP_KERNEL_PATH/out/android-mainline/dist/Image kernel/prebuilts/mykernel/arm64/kernel-mykernel
+ln -s $FVP_KERNEL_PATH/out/virtual_device_aarch64/dist/Image kernel/prebuilts/mykernel/arm64/kernel-mykernel
 
 mkdir -p kernel/prebuilts/common-modules/virtual-device/mykernel
-ln -s $FVP_KERNEL_PATH/out/android-mainline/dist kernel/prebuilts/common-modules/virtual-device/mykernel/arm64
+ln -s $FVP_KERNEL_PATH/out/virtual_device_aarch64/dist kernel/prebuilts/common-modules/virtual-device/mykernel/arm64
 ```
 Then set the ``TARGET_KERNEL_USE`` environment variable to the name that you
 gave to your kernel. For example, ``export TARGET_KERNEL_USE=mykernel``.
@@ -134,18 +113,25 @@ website](https://developer.arm.com/tools-and-software/simulation-models/fixed-vi
 
 From a lunched environment, first set the value of the ``MODEL_BIN`` environment
 variable to the path to the model executable (it should end with something like
-`FVP_Base_RevC-2xAEMv8A/models/Linux64_GCC-6.4/FVP_Base_RevC-2xAEMv8A`). Then
+`Base_RevC_AEMvA_pkg/models/Linux64_GCC-9.3/FVP_Base_RevC-2xAEMvA`). Then
 run the following command to launch the model:
 ```
 device/generic/goldfish/fvpbase/run_model
 ```
+
 Additional model parameters may be passed by appending them to the
-``run_model`` command. Add the following to enable MTE support in the model:
+``run_model`` command.
+
+Add the following to enable MTE support in the model:
 ```
 -C cluster0.has_arm_v8-5=1 \
 -C cluster0.memory_tagging_support_level=2 \
 -C bp.dram_metadata.is_enabled=1
 ```
+
+Another useful argument is ``-C bp.vis.disable_visualisation=0``, which disables
+the GUI, which may be useful when working with ``fvp_mini`` or if the GUI is not
+needed.
 
 To terminate the model, press ``Ctrl-] Ctrl-D`` to terminate the telnet
 connection.
