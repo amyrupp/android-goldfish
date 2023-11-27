@@ -19,9 +19,7 @@
 
 <resources>
     <bool name="def_lockscreen_disabled">true</bool>
-
-    <!-- maximize the timeout to INT_MAX about 500+ hours -->
-    <integer name="def_screen_off_timeout">2147483647</integer>
+    <bool name="def_stay_on_while_plugged_in">true</bool>
 
     <!-- Allow users to use both the on-screen keyboard, as well as a real
          keyboard -->
