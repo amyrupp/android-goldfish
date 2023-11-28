@@ -16,6 +16,24 @@
       "message": "@rkir@google.com\nI have a question about those lines related to the _minigbm in the TARGET_PRODUCT .\nWhy is it specific to x86_64 and not arm64?",
       "revId": "ed17fb13fbe2f82366adef5b06fe643297a73cb5",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "66e1355f_4d0efd10",
+        "filename": "board/emu64x/details.mk",
+        "patchSetId": 1
+      },
+      "lineNbr": 24,
+      "author": {
+        "id": 1278660
+      },
+      "writtenOn": "2023-11-28T00:23:47Z",
+      "side": 1,
+      "message": "I think Joshua decided that x86 minigbm is good enough to test.",
+      "parentUuid": "988b5d90_d568f4aa",
+      "revId": "ed17fb13fbe2f82366adef5b06fe643297a73cb5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
