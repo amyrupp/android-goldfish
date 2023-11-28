@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "988b5d90_d568f4aa",
+        "filename": "board/emu64x/details.mk",
+        "patchSetId": 1
+      },
+      "lineNbr": 24,
+      "author": {
+        "id": 1964400
+      },
+      "writtenOn": "2023-11-28T00:18:59Z",
+      "side": 1,
+      "message": "@rkir@google.com\nI have a question about those lines related to the _minigbm in the TARGET_PRODUCT .\nWhy is it specific to x86_64 and not arm64?",
+      "revId": "ed17fb13fbe2f82366adef5b06fe643297a73cb5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
