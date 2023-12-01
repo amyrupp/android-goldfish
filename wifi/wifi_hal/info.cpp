@@ -16,11 +16,24 @@
 
 #include "info.h"
 
-#include <sys/stat.h>
+#include "log.h"
+#include "utils.h"
 
+#include <poll.h>
 #include <string>
+#include <sys/stat.h>
+#include <unistd.h>
 
 static const char* const kInterfaceNames[] = {"wlan0", "wlan1"};
+
+static const size_t kControlRead = 0;
+static const size_t kControlWrite = 1;
+
+enum EventFd {
+    NetlinkFd,
+    ControlFd,
+    MaxEventFd,
+};
 
 Info::Info() {
     mInterfaces.reserve(sizeof(kInterfaceNames) / sizeof(kInterfaceNames[0]));
@@ -34,6 +47,14 @@ Info::Info() {
             mInterfaceHandles.emplace_back(handle);
         }
     }
+
+    mControlPipe[kControlRead] = -1;
+    mControlPipe[kControlWrite] = -1;
+}
+
+Info::~Info() {
+    utils::closeIfOpen(&mControlPipe[kControlRead]);
+    utils::closeIfOpen(&mControlPipe[kControlWrite]);
 }
 
 bool Info::init() {
@@ -45,15 +66,91 @@ bool Info::init() {
             return false;
         }
     }
+    int status = ::pipe2(mControlPipe, O_CLOEXEC);
+    if (status != 0) {
+        ALOGE("Failed to create control pipe: %s", strerror(errno));
+        return false;
+    }
     return true;
 }
 
-void Info::eventLoop() {
-    mNetlink.eventLoop();
+bool Info::eventLoop() {
+    struct pollfd fds[MaxEventFd];
+    memset(fds, 0, sizeof(fds));
+    fds[NetlinkFd].fd = mNetlink.getSocket();
+    fds[NetlinkFd].events = POLLIN;
+    fds[ControlFd].fd = mControlPipe[kControlRead];
+    fds[ControlFd].events = POLLIN;
+
+    for (;;) {
+        int status = ::poll(fds, MaxEventFd, -1);
+        if (status == 0) {
+            // Timeout, not really supposed to happen
+            ALOGW("poll encountered a timeout despite infinite timeout");
+            continue;
+        } else if (status < 0) {
+            if (errno == EINTR) {
+                continue;
+            }
+            ALOGE("poll encountered an error: %s", strerror(errno));
+            return false;
+        }
+        if (fds[NetlinkFd].revents & POLLIN) {
+            mNetlink.readMessage(fds[NetlinkFd].fd);
+        }
+        if (fds[ControlFd].revents & POLLIN) {
+            if (readControlMessage()) {
+                // Make a copy of the stop handler while holding the lock
+                // and then call it after releasing the lock. This prevents
+                // the potential deadlock of someone calling stop from the
+                // stop callback. The drawback of this is that if someone
+                // calls stop again with a new stop handler that new stop
+                // handler might not be called if the timing is wrong.
+                // Both of these scenarios indicate highly questionable
+                // behavior on the callers part but at least this way the
+                // event loop will terminate which seems better than a
+                // total deadlock.
+                StopHandler handler;
+                {
+                    std::unique_lock<std::mutex> lock(mStopHandlerMutex);
+                    handler = mStopHandler;
+                }
+                if (handler) {
+                    handler();
+                }
+                return true;
+            }
+        }
+    }
+}
+
+bool Info::readControlMessage() {
+    char buffer[32];
+
+    for (;;) {
+        int bytesReceived =
+                ::recv(mControlPipe[kControlRead], buffer, sizeof(buffer), 0);
+        if (bytesReceived < 0) {
+            if (errno == EINTR) {
+                continue;
+            }
+        } else if (bytesReceived == 0) {
+            return false;
+        }
+        return true;
+    }
 }
 
 void Info::stop(StopHandler stopHandler) {
-    mNetlink.stop(stopHandler);
+    char stop = 1;
+    // Set the handler before writing so that it's guaranteed to be available
+    // when the event loop reads from the control pipe.
+    {
+        // No need to keep the lock while writing so make it scoped
+        std::unique_lock<std::mutex> lock(mStopHandlerMutex);
+        mStopHandler = stopHandler;
+    }
+    ::write(mControlPipe[kControlWrite], &stop, sizeof(stop));
 }
 
 wifi_error Info::getInterfaces(int* num, wifi_interface_handle** interfaces) {

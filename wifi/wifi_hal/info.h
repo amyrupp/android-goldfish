@@ -26,15 +26,22 @@ class Info {
 public:
     using StopHandler = std::function<void ()>;
     Info();
+    ~Info();
 
     bool init();
-    void eventLoop();
+    bool eventLoop();
     void stop(StopHandler stopHandler);
     wifi_error getInterfaces(int* num, wifi_interface_handle** interfaces);
 
 private:
+    bool readControlMessage();
+
     Netlink mNetlink;
     std::vector<wifi_interface_handle> mInterfaceHandles;
     std::vector<Interface> mInterfaces;
+
+    int mControlPipe[2];
+    std::mutex mStopHandlerMutex;
+    StopHandler mStopHandler;
 };
 
