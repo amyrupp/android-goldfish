@@ -111,7 +111,7 @@ PRODUCT_DEFAULT_PROPERTY_OVERRIDES += \
 PRODUCT_REQUIRES_INSECURE_EXECMEM_FOR_SWIFTSHADER := true
 
 # It's almost always faster to dexopt on the host even in eng builds.
-WITH_DEXPREOPT_BOOT_IMG_AND_SYSTEM_SERVER_ONLY := false
+OVERRIDE_DISABLE_DEXOPT_ALL := false
 
 DEVICE_MANIFEST_FILE += device/generic/goldfish/fvpbase/manifest.xml
 
