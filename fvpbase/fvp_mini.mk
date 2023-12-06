@@ -32,8 +32,8 @@ PRODUCT_FULL_TREBLE_OVERRIDE := true
 PRODUCT_OTA_ENFORCE_VINTF_KERNEL_REQUIREMENTS := false
 PRODUCT_BUILD_BOOT_IMAGE := true
 
-# Use a multilib setup (see fvpbase/BoardConfig.mk).
-FVP_MULTILIB_BUILD ?= true
+# Use a 64-bit-only setup by default (see fvpbase/BoardConfig.mk).
+FVP_MULTILIB_BUILD ?= false
 
 # The check would fail because there are no boot jars.
 SKIP_BOOT_JARS_CHECK ?= true
