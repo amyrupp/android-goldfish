@@ -19,10 +19,17 @@ PRODUCT_USE_DYNAMIC_PARTITIONS := true
 PRODUCT_FULL_TREBLE_OVERRIDE := true
 PRODUCT_OTA_ENFORCE_VINTF_KERNEL_REQUIREMENTS := false
 
+# Use a 64-bit-only setup by default (see fvpbase/BoardConfig.mk).
+FVP_MULTILIB_BUILD ?= false
+ifeq ($(FVP_MULTILIB_BUILD),true)
+$(call inherit-product, $(SRC_TARGET_DIR)/product/core_64_bit.mk)
+else
+$(call inherit-product, $(SRC_TARGET_DIR)/product/core_64_bit_only.mk)
+endif
+
 #
 # All components inherited here go to system image
 #
-$(call inherit-product, $(SRC_TARGET_DIR)/product/core_64_bit.mk)
 $(call inherit-product, $(SRC_TARGET_DIR)/product/generic_system.mk)
 
 #
@@ -114,7 +121,4 @@ PRODUCT_REQUIRES_INSECURE_EXECMEM_FOR_SWIFTSHADER := true
 OVERRIDE_DISABLE_DEXOPT_ALL := false
 
 DEVICE_MANIFEST_FILE += device/generic/goldfish/fvpbase/manifest.xml
-
-# Use a multilib setup (see fvpbase/BoardConfig.mk).
-FVP_MULTILIB_BUILD := true
 
