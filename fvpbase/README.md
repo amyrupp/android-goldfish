@@ -116,8 +116,8 @@ Set any additional build environment variables.
   small subset) add `export SANITIZE_TARGET=memtag_heap` for Async mode, or
   `export SANITIZE_TARGET=memtag_heap SANITIZE_TARGET_DIAG=memtag_heap` for Sync
   mode.
-* To disable 32 bit support in fvp_mini-* targets use
-  `export FVP_MULTILIB_BUILD=false`.
+* To enable 64-bit + 32-bit multilib support, do `export FVP_MULTILIB_BUILD=true`.
+  The default is 64-bit only.
 
 Finally, build the userspace image with `m`.
 
