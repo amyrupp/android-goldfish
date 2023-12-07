@@ -114,6 +114,8 @@ PRODUCT_DEFAULT_PROPERTY_OVERRIDES += \
     debug.sf.nobootanimation=1 \
     ro.hardware.egl=angle \
     ro.hardware.vulkan=pastel \
+    dalvik.vm.disable-art-service-dexopt=true \
+    dalvik.vm.disable-odrefresh=true \
 
 PRODUCT_REQUIRES_INSECURE_EXECMEM_FOR_SWIFTSHADER := true
 
