@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "c271d1d5_5d6f32eb",
+        "filename": "board/BoardConfigCommon.mk",
+        "patchSetId": 1
+      },
+      "lineNbr": 61,
+      "author": {
+        "id": 1889140
+      },
+      "writtenOn": "2023-12-11T19:09:35Z",
+      "side": 1,
+      "message": "We could also set up the data partition to be ext4\n\n```\nTARGET_USERDATAIMAGE_FILE_SYSTEM_TYPE :\u003d ext4\n```",
+      "range": {
+        "startLine": 61,
+        "startChar": 43,
+        "endLine": 61,
+        "endChar": 47
+      },
+      "revId": "d285b64cfd9f45a4be2e82134b05c69eed8584c8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
