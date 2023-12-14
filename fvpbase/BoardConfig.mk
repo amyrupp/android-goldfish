@@ -30,7 +30,6 @@ include build/make/target/board/BoardConfigMainlineCommon.mk
 
 BOARD_USES_SYSTEM_OTHER_ODEX :=
 
-BUILD_QEMU_IMAGES := true
 TARGET_USERIMAGES_SPARSE_EXT_DISABLED := true
 
 BOARD_BUILD_SUPER_IMAGE_BY_DEFAULT := true
