@@ -1,6 +1,5 @@
 /data/vendor/var/run(/.*)?                       u:object_r:varrun_file:s0
-/dev/block/mmcblk0                               u:object_r:userdata_block_device:s0
-/dev/block/vda                                   u:object_r:userdata_block_device:s0
+/dev/block/by-name/userdata                      u:object_r:userdata_block_device:s0
 /dev/dri/card0                                   u:object_r:gpu_device:s0
 /dev/dri/renderD128                              u:object_r:gpu_device:s0
 /vendor/bin/hw/android\.hardware\.drm-service\.clearkey u:object_r:hal_drm_clearkey_exec:s0
