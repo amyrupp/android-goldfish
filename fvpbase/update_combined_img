@@ -1,0 +1,29 @@
+#!/bin/sh -eu
+#
+# Copyright 2024 The Android Open Source Project
+# Copyright 2024 Arm Ltd. All rights reserved.
+#
+# Licensed under the Apache License, Version 2.0 (the "License");
+# you may not use this file except in compliance with the License.
+# You may obtain a copy of the License at
+#
+#      http://www.apache.org/licenses/LICENSE-2.0
+#
+# Unless required by applicable law or agreed to in writing, software
+# distributed under the License is distributed on an "AS IS" BASIS,
+# WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+# See the License for the specific language governing permissions and
+# limitations under the License.
+#
+
+if [ ! -e "$OUT/combined.img" ]; then
+    # Create a clean combined.img.
+    echo "Creating a new combined.img with required partitions"
+    mk_combined_img --input $(dirname $0)/fvp-img-config.txt
+else
+    echo "Updating the vbmeta and super partitions of combined.img"
+    dd if="$OUT/vbmeta.img" of="$OUT/combined.img" conv=notrunc bs=1M seek=1
+    dd if="$OUT/super.img" of="$OUT/combined.img" conv=notrunc bs=1M seek=2
+    echo "combined.img updated"
+    echo "Tip: To discard saved userdata, delete \"$OUT/combined.img\""
+fi
