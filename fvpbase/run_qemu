@@ -20,10 +20,8 @@
   -initrd "$ANDROID_PRODUCT_OUT/combined-ramdisk.img" \
   -machine virt,mte=on \
   -cpu max \
-  -drive "driver=raw,file=$ANDROID_PRODUCT_OUT/system-qemu.img,if=none,id=system" \
+  -drive "driver=raw,file=$ANDROID_PRODUCT_OUT/full.img,if=none,id=system" \
   -device virtio-blk-device,drive=system \
-  -drive "driver=raw,file=$ANDROID_PRODUCT_OUT/userdata.img,if=none,id=userdata" \
-  -device virtio-blk-device,drive=userdata \
   -append "console=ttyAMA0 earlyprintk=ttyAMA0 androidboot.hardware=qemu androidboot.boot_devices=a003e00.virtio_mmio loglevel=9" \
   -m 4096 \
   -no-reboot \
