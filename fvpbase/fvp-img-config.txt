@@ -1,0 +1,3 @@
+$OUT/target/product/fvpbase/vbmeta.img vbmeta 1
+$OUT/target/product/fvpbase/super.img super 2
+$OUT/target/product/fvpbase/userdata.img userdata 3
