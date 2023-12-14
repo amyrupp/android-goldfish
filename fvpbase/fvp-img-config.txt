@@ -1,0 +1,3 @@
+$OUT/vbmeta.img vbmeta 1
+$OUT/super.img super 2
+$OUT/userdata.img userdata 3
