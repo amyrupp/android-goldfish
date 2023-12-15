@@ -40,4 +40,5 @@ exec "$MODEL_BIN" \
   -C cluster0.has_arm_v8-5=1 \
   -C cluster0.has_rndr=1 \
   -C cluster1.NUM_CORES=0 \
+  --fast-ram "$(dirname $0)/fastram.config" \
   "$@"
