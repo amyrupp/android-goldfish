@@ -38,5 +38,7 @@ exec "$MODEL_BIN" \
   -C cluster0.NUM_CORES=1 \
   -C cluster0.cpu0.clock_multiplier=20 \
   -C cluster0.cpu0.enable_crc32=1 \
+  -C cluster0.has_arm_v8-5=1 \
+  -C cluster0.has_rndr=1 \
   -C cluster1.NUM_CORES=0 \
   "$@"
