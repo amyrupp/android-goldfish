@@ -15,7 +15,7 @@
 # limitations under the License.
 #
 
-"$QEMU_BIN" \
+"$ANDROID_BUILD_TOP/device/google/cuttlefish_vmm/qemu/x86_64-linux-gnu/bin/qemu-system-aarch64" \
   -kernel "$ANDROID_PRODUCT_OUT/kernel" \
   -initrd "$ANDROID_PRODUCT_OUT/combined-ramdisk.img" \
   -machine virt,mte=on \
