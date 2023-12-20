@@ -157,36 +157,26 @@ QEMU is generally much faster than FVP, but its support for the
 latest ARM architectural features is relatively new compared to FVP,
 so it may have more bugs.
 
-As of the time of writing, no released version of QEMU can successfully
-boot the system to GUI due to bugs in its MTE support, so a development
-version with bug fixes must be used. The instructions below check out a
-commit that has been successfully tested.
+Run the following command in a lunched environment to start the emulator:
 
-Check [QEMU wiki](https://wiki.qemu.org/Hosts/Linux#Building_QEMU_for_Linux) for
-the list of build dependencies. Common missing packages include `ninja-build`,
-`libpixman-1-dev`, and `libgtk-3-dev` for GUI support.
-
-```
-git clone https://github.com/qemu/qemu
-cd qemu
-git checkout 5c6295a45b4fceac913c11abc62488c49c02b9fd
-mkdir build
-cd build
-../configure --target-list=aarch64-softmmu
-ninja
-export QEMU_BIN=$(pwd)/qemu-system-aarch64
-```
-
-Then run the following command in a lunched environment to start the emulator:
 ```
 device/generic/goldfish/fvpbase/run_qemu
 ```
-Additional QEMU arguments may be passed by appending them to the ``run_qemu``
-command. One useful argument is ``-nographic``, which disables the GUI, which
-may be useful when working with ``fvp_mini`` or if the GUI is not needed.
 
-To terminate the emulator, press ``Ctrl-A c q <Enter>`` or close the GUI
-window.
+The VNC display server address will be printed at the beginning of the output,
+for example (the address might differ on your machine):
+
+```
+VNC server running on 127.0.0.1:5900
+```
+
+To see the virtual display, you can connect a remote desktop client of your choice
+(for example, Ubuntu comes with Remmina) to the VNC server address.
+
+Additional QEMU arguments may be passed by appending them to the ``run_qemu``
+command.
+
+To terminate the emulator, press ``Ctrl-A c q <Enter>``.
 
 ### Accessing the model via adb
 
