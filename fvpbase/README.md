@@ -157,11 +157,6 @@ QEMU is generally much faster than FVP, but its support for the
 latest ARM architectural features is relatively new compared to FVP,
 so it may have more bugs.
 
-As of the time of writing, no released version of QEMU can successfully
-boot the system to GUI due to bugs in its MTE support, so a development
-version with bug fixes must be used. The instructions below check out a
-commit that has been successfully tested.
-
 Check [QEMU wiki](https://wiki.qemu.org/Hosts/Linux#Building_QEMU_for_Linux) for
 the list of build dependencies. Common missing packages include `ninja-build`,
 `libpixman-1-dev`, and `libgtk-3-dev` for GUI support.
@@ -169,18 +164,20 @@ the list of build dependencies. Common missing packages include `ninja-build`,
 ```
 git clone https://github.com/qemu/qemu
 cd qemu
-git checkout 5c6295a45b4fceac913c11abc62488c49c02b9fd
 mkdir build
 cd build
-../configure --target-list=aarch64-softmmu
+../configure --target-list=aarch64-softmmu --enable-slirp
 ninja
 export QEMU_BIN=$(pwd)/qemu-system-aarch64
 ```
 
-Then run the following command in a lunched environment to start the emulator:
+Then, navigate back to the top of the Android tree and run the following command
+in a lunched environment to start the emulator:
+
 ```
 device/generic/goldfish/fvpbase/run_qemu
 ```
+
 Additional QEMU arguments may be passed by appending them to the ``run_qemu``
 command. One useful argument is ``-nographic``, which disables the GUI, which
 may be useful when working with ``fvp_mini`` or if the GUI is not needed.
