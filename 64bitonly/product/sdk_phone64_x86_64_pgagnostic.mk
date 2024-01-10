@@ -61,3 +61,10 @@ PRODUCT_MODEL := Android Page-Agnostic SDK built for x86_64
 
 PRODUCT_MAX_PAGE_SIZE_SUPPORTED := 65536
 PRODUCT_NO_BIONIC_PAGE_SIZE_MACRO := true
+
+# Use 16K page size kernel
+TARGET_KERNEL_USE := 6.1
+TARGET_KERNEL_ARCH := x86_64
+KERNEL_ARTIFACTS_PATH := kernel/prebuilts/$(TARGET_KERNEL_USE)/x86_64/16k
+VIRTUAL_DEVICE_KERNEL_MODULES_PATH ?= \
+    kernel/prebuilts/common-modules/virtual-device/$(TARGET_KERNEL_USE)/$(subst _,-,$(TARGET_KERNEL_ARCH))/16k
