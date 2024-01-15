@@ -61,7 +61,7 @@ following in the source directory.
 
 ```
 . build/envsetup.sh
-lunch fvp-eng # or fvp-userdebug, fvp_mini-eng, fvp_mini-userdebug
+lunch fvp-trunk_staging-eng # or fvp-trunk_staging-userdebug, fvp_mini-trunk_staging-eng, fvp_mini-trunk_staging-userdebug
 ```
 
 The fvp-* lunch targets will build a full Android with UI support, while
