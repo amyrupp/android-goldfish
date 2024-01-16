@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "d6f12c29_b881a7e9",
+        "filename": "64bitonly/product/sdk_phone64_x86_64_pgagnostic.mk",
+        "patchSetId": 2
+      },
+      "lineNbr": 66,
+      "author": {
+        "id": 1278660
+      },
+      "writtenOn": "2024-01-16T19:25:25Z",
+      "side": 1,
+      "message": "This will not work because RAMDISK_KERNEL_MODULES is version specific.",
+      "range": {
+        "startLine": 66,
+        "startChar": 0,
+        "endLine": 66,
+        "endChar": 24
+      },
+      "revId": "ef8dacf6275110636db6f6d5d39cf8dec8a9a921",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
