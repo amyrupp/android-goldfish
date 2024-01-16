@@ -24,6 +24,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "8d8f2520_8dd4f59d",
+        "filename": "64bitonly/product/sdk_phone64_x86_64_pgagnostic.mk",
+        "patchSetId": 2
+      },
+      "lineNbr": 27,
+      "author": {
+        "id": 1499410
+      },
+      "writtenOn": "2024-01-16T22:37:58Z",
+      "side": 1,
+      "message": "Thanks Bo Hu, inherited from sdk_phone64_x86_64.mk now.",
+      "parentUuid": "2cabd463_df9b5477",
+      "range": {
+        "startLine": 2,
+        "startChar": 0,
+        "endLine": 27,
+        "endChar": 0
+      },
+      "revId": "ef8dacf6275110636db6f6d5d39cf8dec8a9a921",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "8af8d6ea_6de2e8b6",
@@ -47,6 +71,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "8bbae968_45cf8e4b",
+        "filename": "64bitonly/product/sdk_phone64_x86_64_pgagnostic.mk",
+        "patchSetId": 2
+      },
+      "lineNbr": 59,
+      "author": {
+        "id": 1499410
+      },
+      "writtenOn": "2024-01-16T22:37:58Z",
+      "side": 1,
+      "message": "I inherited from  inherited from sdk_phone64_x86_64.mk as Bo Hu suggested, since it\u0027s the same as that target expect for the kernel artifacts and platform ELF alignment.",
+      "parentUuid": "8af8d6ea_6de2e8b6",
+      "range": {
+        "startLine": 59,
+        "startChar": 18,
+        "endLine": 59,
+        "endChar": 24
+      },
+      "revId": "ef8dacf6275110636db6f6d5d39cf8dec8a9a921",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "d6f12c29_b881a7e9",
@@ -60,6 +108,30 @@
       "writtenOn": "2024-01-16T19:25:25Z",
       "side": 1,
       "message": "This will not work because RAMDISK_KERNEL_MODULES is version specific.",
+      "range": {
+        "startLine": 66,
+        "startChar": 0,
+        "endLine": 66,
+        "endChar": 24
+      },
+      "revId": "ef8dacf6275110636db6f6d5d39cf8dec8a9a921",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "07a91b9f_5517a8a2",
+        "filename": "64bitonly/product/sdk_phone64_x86_64_pgagnostic.mk",
+        "patchSetId": 2
+      },
+      "lineNbr": 66,
+      "author": {
+        "id": 1499410
+      },
+      "writtenOn": "2024-01-16T22:37:58Z",
+      "side": 1,
+      "message": "The ramdisk modules also have the 16k variants under the /16k path, it booted ok. Let me know if I misunderstood.",
+      "parentUuid": "d6f12c29_b881a7e9",
       "range": {
         "startLine": 66,
         "startChar": 0,
