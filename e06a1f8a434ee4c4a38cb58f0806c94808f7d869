@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "eea4a3a6_22e94311",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1046320
+      },
+      "writtenOn": "2024-01-18T18:09:56Z",
+      "side": 1,
+      "message": "do you need to have details.mk for 16k kernel ?",
+      "revId": "e06a1f8a434ee4c4a38cb58f0806c94808f7d869",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
