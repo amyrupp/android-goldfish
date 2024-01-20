@@ -11,6 +11,7 @@ hw.gps=yes
 hw.gpu.enabled=yes
 hw.keyboard=yes
 hw.lcd.density=320
+hw.cpu.ncore = 4
 hw.mainKeys=no
 hw.ramSize=2048
 hw.sensors.orientation=no

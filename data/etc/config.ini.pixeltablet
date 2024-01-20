@@ -26,6 +26,7 @@ hw.gpu.mode = auto
 hw.initialOrientation = landscape
 hw.keyboard = yes
 hw.lcd.density = 320
+hw.cpu.ncore = 4
 hw.lcd.height = 1600
 hw.lcd.width = 2560
 hw.mainKeys = no
