@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "296c2b24_74f28165",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1046320
+      },
+      "writtenOn": "2024-01-22T18:45:56Z",
+      "side": 1,
+      "message": "Jiakai, could you attach a bug on this cl that explains what is this breaking change ?",
+      "revId": "4d4a2905a819d01f7c288244006d36490bfcd78f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
