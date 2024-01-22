@@ -33,6 +33,42 @@
       "message": "\u003e which requires either the kernel version being available to the build system\n\njiakaiz, could you please elaborate what this means?",
       "revId": "4d4a2905a819d01f7c288244006d36490bfcd78f",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "e554faea_0b2a80ea",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1884045
+      },
+      "writtenOn": "2024-01-22T19:08:21Z",
+      "side": 1,
+      "message": "Done.",
+      "parentUuid": "296c2b24_74f28165",
+      "revId": "4d4a2905a819d01f7c288244006d36490bfcd78f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "8560a143_a12025be",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1884045
+      },
+      "writtenOn": "2024-01-22T19:08:21Z",
+      "side": 1,
+      "message": "This means the build system generates BUILT_KERNEL_VERSION_FILE for the device. It can be typically done by setting `PRODUCT_OTA_ENFORCE_VINTF_KERNEL_REQUIREMENTS` and `INSTALLED_KERNEL_TARGET`/`INSTALLED_BOOTIMAGE_TARGET`, but since Goldfish is an emulator, I\u0027m not sure if this setting makes sense.",
+      "parentUuid": "9337bcf7_0a938b29",
+      "revId": "4d4a2905a819d01f7c288244006d36490bfcd78f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
