@@ -69,6 +69,24 @@
       "parentUuid": "9337bcf7_0a938b29",
       "revId": "4d4a2905a819d01f7c288244006d36490bfcd78f",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "d9c103ee_86ed85b2",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1278660
+      },
+      "writtenOn": "2024-01-22T19:11:15Z",
+      "side": 1,
+      "message": "Please check out board/kernel files. They specify the kernel version.",
+      "parentUuid": "8560a143_a12025be",
+      "revId": "4d4a2905a819d01f7c288244006d36490bfcd78f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
