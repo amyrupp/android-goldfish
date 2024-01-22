@@ -87,6 +87,24 @@
       "parentUuid": "8560a143_a12025be",
       "revId": "4d4a2905a819d01f7c288244006d36490bfcd78f",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "742dcc09_6f8d3cdd",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1884045
+      },
+      "writtenOn": "2024-01-22T19:17:44Z",
+      "side": 1,
+      "message": "I saw them, but they have `PRODUCT_OTA_ENFORCE_VINTF_KERNEL_REQUIREMENTS :\u003d false`. That\u0027s what prevents the kernel version from being available to the build system. Looking at [the comment above it](https://cs.android.com/android/platform/superproject/main/+/main:device/generic/goldfish/board/kernel/x86_64.mk;l\u003d18;drc\u003dbed92e011e02c805cb4c10ee82066caa526eea08), it looks like this is intentional.",
+      "parentUuid": "d9c103ee_86ed85b2",
+      "revId": "4d4a2905a819d01f7c288244006d36490bfcd78f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
