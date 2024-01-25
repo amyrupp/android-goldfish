@@ -262,4 +262,14 @@
          mmsc="http://t-mobilemms"
          type="mms"
     />
+
+     <apn carrier="TelAlaska Cellular"
+          carrier_id = "2256"
+          mcc="311"
+          mnc="740"
+          apn="akcell.mobi"
+          type="default,ia"
+          protocol="IP"
+          roaming_protocol="IP"
+     />
 </apns>
