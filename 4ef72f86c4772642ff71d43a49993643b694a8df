@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "6128e3ba_1edd618e",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1046320
+      },
+      "writtenOn": "2024-01-26T21:22:55Z",
+      "side": 1,
+      "message": "I am not sure how adb remount works with erofs. if that still works, LGTM\notherwise, can we at least still use ext4 for userdebug build ?",
+      "revId": "4ef72f86c4772642ff71d43a49993643b694a8df",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
