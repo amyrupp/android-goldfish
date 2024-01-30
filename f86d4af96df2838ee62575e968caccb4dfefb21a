@@ -16,6 +16,24 @@
       "message": "should it be PARTITION?",
       "revId": "f86d4af96df2838ee62575e968caccb4dfefb21a",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "5bf82036_19008919",
+        "filename": "board/BoardConfigCommon.mk",
+        "patchSetId": 4
+      },
+      "lineNbr": 56,
+      "author": {
+        "id": 1278660
+      },
+      "writtenOn": "2024-01-30T02:41:34Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "9e7b945b_19d14ede",
+      "revId": "f86d4af96df2838ee62575e968caccb4dfefb21a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
