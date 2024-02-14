@@ -55,6 +55,7 @@ on init
     chmod 0664 /dev/cpuctl/rt/tasks
 
     start qemu-props
+    start adbd
 
 on post-fs-data
     mkdir /data/vendor/adb 0755 root root
