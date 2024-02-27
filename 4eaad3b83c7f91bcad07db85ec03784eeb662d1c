@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "d65e6990_5dffa8fa",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1067098
+      },
+      "writtenOn": "2024-02-27T19:23:07Z",
+      "side": 1,
+      "message": "There\u0027s a QEMU prebuilt in device/google/cuttlefish_vmm/qemu that I\u0027m told is a clean QEMU (no patches). Can we have the run_qemu script use that by default instead of asking users to build it themselves?",
+      "revId": "4eaad3b83c7f91bcad07db85ec03784eeb662d1c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
