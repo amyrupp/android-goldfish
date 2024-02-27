@@ -16,6 +16,24 @@
       "message": "I couldn\u0027t find any logic that implements this variable. Are you sure this is implemented in AOSP?",
       "revId": "7044e9b2612df5736365c75e2b10e685a85e00fe",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "341f43a1_1b4a1cba",
+        "filename": "fvpbase/BoardConfig.mk",
+        "patchSetId": 1
+      },
+      "lineNbr": 51,
+      "author": {
+        "id": 1278660
+      },
+      "writtenOn": "2024-02-27T19:11:57Z",
+      "side": 1,
+      "message": "rgrep HAS_USERDATA_PARTITION --include\u003d*.mk\n\ndoes not return anything. I don\u0027t know why it is added.",
+      "parentUuid": "ac71666b_02afc99a",
+      "revId": "7044e9b2612df5736365c75e2b10e685a85e00fe",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
