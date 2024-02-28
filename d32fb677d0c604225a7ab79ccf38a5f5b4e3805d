@@ -34,6 +34,24 @@
       "parentUuid": "53d0d89e_6dec7e2e",
       "revId": "d32fb677d0c604225a7ab79ccf38a5f5b4e3805d",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "afaa7c3b_7bb3da49",
+        "filename": "fvpbase/init.qemu.rc",
+        "patchSetId": 1
+      },
+      "lineNbr": 6,
+      "author": {
+        "id": 3273674
+      },
+      "writtenOn": "2024-02-28T17:04:10Z",
+      "side": 1,
+      "message": "Done. Thanks for the suggestion.",
+      "parentUuid": "e66505d7_bcaeb59c",
+      "revId": "d32fb677d0c604225a7ab79ccf38a5f5b4e3805d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
