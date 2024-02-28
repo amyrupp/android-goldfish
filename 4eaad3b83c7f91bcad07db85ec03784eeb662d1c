@@ -16,6 +16,24 @@
       "message": "There\u0027s a QEMU prebuilt in device/google/cuttlefish_vmm/qemu that I\u0027m told is a clean QEMU (no patches). Can we have the run_qemu script use that by default instead of asking users to build it themselves?",
       "revId": "4eaad3b83c7f91bcad07db85ec03784eeb662d1c",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "a2513c91_c167b63d",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 3273674
+      },
+      "writtenOn": "2024-02-28T17:01:11Z",
+      "side": 1,
+      "message": "Thanks a lot for the suggestion! I\u0027ve modified `run_qemu` to use the prebuilt QEMU.\n\nThe prebuilt QEMU does not have GTK support built-in, unlike the QEMU built manually or installed via package managers. So the user won\u0027t see any virtual display by default. I\u0027ve updated the `README.md` to explain how to enable a VNC display server and use a remote desktop client to connect to the VNC server.",
+      "parentUuid": "d65e6990_5dffa8fa",
+      "revId": "4eaad3b83c7f91bcad07db85ec03784eeb662d1c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
