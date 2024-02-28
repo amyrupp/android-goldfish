@@ -16,6 +16,24 @@
       "message": "Thanks for fixing up FVP! All of the changes except for those that I commented on look good. I\u0027ll CR+2 once everything is resolved.",
       "revId": "da7f5515c2089bf3a700a377db503952d1adb5c7",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "ebf73f48_aab1a59b",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 3273674
+      },
+      "writtenOn": "2024-02-28T17:12:23Z",
+      "side": 1,
+      "message": "Thank you very much for reviewing the FVP fixes - much appreciated!\n\nThe full fix also involves fixes in drm_hwcomposer, minigbm/gralloc and kernel modules. Though I believe patches in all those repos can be merged independently, since they don\u0027t have any impacts on targets other than the FVP. The topic is https://android-review.googlesource.com/q/topic:%22FVP-drm-display%22",
+      "parentUuid": "a422b934_9af3fa3f",
+      "revId": "da7f5515c2089bf3a700a377db503952d1adb5c7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
