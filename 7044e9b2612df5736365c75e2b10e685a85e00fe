@@ -34,6 +34,24 @@
       "parentUuid": "ac71666b_02afc99a",
       "revId": "7044e9b2612df5736365c75e2b10e685a85e00fe",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "38d0a421_333656ec",
+        "filename": "fvpbase/BoardConfig.mk",
+        "patchSetId": 1
+      },
+      "lineNbr": 51,
+      "author": {
+        "id": 3273674
+      },
+      "writtenOn": "2024-02-28T16:57:08Z",
+      "side": 1,
+      "message": "Well, I have another patch to add it to `build/make`: https://android-review.googlesource.com/c/platform/build/+/2926812\n\nI think introducing this variable is a simple solution. But if it\u0027s too intrusive to modify `build/make` just for the FVP\u0027s use, then another possible solution might be adding custom step or script in `device/generic/goldfish/fvpbase` to directly invoke `sgdisk` to manipulate the the combined image to add a userdata partition, though it\u0027ll probably be more complex.\n\nPlease let me know what you think, thanks!",
+      "parentUuid": "341f43a1_1b4a1cba",
+      "revId": "7044e9b2612df5736365c75e2b10e685a85e00fe",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
