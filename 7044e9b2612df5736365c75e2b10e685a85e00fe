@@ -52,6 +52,24 @@
       "parentUuid": "341f43a1_1b4a1cba",
       "revId": "7044e9b2612df5736365c75e2b10e685a85e00fe",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "e3fec619_d92120fa",
+        "filename": "fvpbase/BoardConfig.mk",
+        "patchSetId": 1
+      },
+      "lineNbr": 51,
+      "author": {
+        "id": 1067098
+      },
+      "writtenOn": "2024-02-29T01:51:18Z",
+      "side": 1,
+      "message": "Ah, I didn\u0027t see that CL.\n\nThat approach is okay but it\u0027s probably not what I would do because it means that the userdata partition will be wiped out after every rebuild. What do you think about this?\n\n- Have run_model_only and run_qemu call some script before starting FVP or QEMU. That script\u0027s job is to create gpt.img (or something), which is an image containing the GPT and the super and userdata partitions.\n- If gpt.img does not exist, it will be created from scratch using unsparsed super.img and userdata.img.\n- Otherwise, replace the contents of the super partition in gpt.img with unsparsed super.img and leave userdata partition unchanged.",
+      "parentUuid": "38d0a421_333656ec",
+      "revId": "7044e9b2612df5736365c75e2b10e685a85e00fe",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
