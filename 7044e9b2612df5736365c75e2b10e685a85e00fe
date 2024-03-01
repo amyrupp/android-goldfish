@@ -70,6 +70,24 @@
       "parentUuid": "38d0a421_333656ec",
       "revId": "7044e9b2612df5736365c75e2b10e685a85e00fe",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "dd515ee1_9d281fa5",
+        "filename": "fvpbase/BoardConfig.mk",
+        "patchSetId": 1
+      },
+      "lineNbr": 51,
+      "author": {
+        "id": 3273674
+      },
+      "writtenOn": "2024-03-01T10:57:49Z",
+      "side": 1,
+      "message": "Good point on preserving the userdata partition.\n\nI\u0027ve kind of implemented what you suggested, except that partition update happens during rebuild instead of in the run scripts because it takes a bit of time. Basically, the `dd` command (from the host toybox) is enough for overwriting a partition\u0027s content when the partition layout remains unchanged.\n\nAlso, I\u0027ve got rid of the magic variable `HAS_USERDATA_PARTITION` and abandoned my patch in `build/make`. I think it\u0027s neater to directly invoke `mk_combined_img` (in `build/tasks/generate_image_for_fvp.mk`) with our custom config (`fvpbase/fvp-img-config.txt`) when a combined image doesn\u0027t exist already.\n\nPlease let me know what you think?",
+      "parentUuid": "e3fec619_d92120fa",
+      "revId": "7044e9b2612df5736365c75e2b10e685a85e00fe",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
