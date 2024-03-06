@@ -88,6 +88,24 @@
       "parentUuid": "e3fec619_d92120fa",
       "revId": "7044e9b2612df5736365c75e2b10e685a85e00fe",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "e7affb69_5bf786a5",
+        "filename": "fvpbase/BoardConfig.mk",
+        "patchSetId": 1
+      },
+      "lineNbr": 51,
+      "author": {
+        "id": 1067098
+      },
+      "writtenOn": "2024-03-06T22:16:58Z",
+      "side": 1,
+      "message": "Some problems with your build system approach:\n- In the case where the file exists it\u0027s dd\u0027ing super.img straight into full.img. Are you sure this works? I think super.img is a sparse image so it needs to be unsparsed first.\n\n- You\u0027re testing for file existence at ckati time which means that the makefiles need to be parsed again after the initial build.\n\n- Technically the rule is wrong because full.img is a rule input as well as an output. I think we generally try to avoid these kinds of \"hidden inputs\" in makefile rules. That\u0027s one of the reasons why I suggested that this should be done outside the build system.\n\n- The dd command you\u0027re using is slow because you\u0027re passing a small block size. See the experiments below:\n\n\u003e dd if\u003dsuper.img of\u003dsuper2.img conv\u003dnotrunc seek\u003d2097152B bs\u003d512\n4264947+1 records in\n4264947+1 records out\n2183653216 bytes (2.2 GB, 2.0 GiB) copied, 12.7892 s, 171 MB/s\n\u003e dd if\u003dsuper.img of\u003dsuper2.img conv\u003dnotrunc seek\u003d2097152B bs\u003d1048576\n2082+1 records in\n2082+1 records out\n2183653216 bytes (2.2 GB, 2.0 GiB) copied, 1.26771 s, 1.7 GB/s\n\n~1 second seems fine to me for every startup because QEMU/FVP are going to take much longer than that to boot anyway.\n\nYou might need to combine that with unsparsing. You could have your script call simg2img first but another option would be to extend simg2img with a flag for unsparsing into an existing file (which would cause it to not pass O_TRUNC and to lseek first). That option could also be used to make mk_combined_img more efficient by not needing to create an unsparsed temporary file first.",
+      "parentUuid": "dd515ee1_9d281fa5",
+      "revId": "7044e9b2612df5736365c75e2b10e685a85e00fe",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
