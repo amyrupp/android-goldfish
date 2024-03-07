@@ -142,6 +142,24 @@
       "parentUuid": "5f660534_d868cd5b",
       "revId": "7044e9b2612df5736365c75e2b10e685a85e00fe",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "7787ffad_bdb85013",
+        "filename": "fvpbase/BoardConfig.mk",
+        "patchSetId": 1
+      },
+      "lineNbr": 51,
+      "author": {
+        "id": 3273674
+      },
+      "writtenOn": "2024-03-07T16:04:45Z",
+      "side": 1,
+      "message": "\u003e discards the existing full.img.saved if CLEAN_BOOT\u003dy is in the environment.\n\nWell, `CLEAN_RUN\u003dy`",
+      "parentUuid": "005dd29a_f31ef976",
+      "revId": "7044e9b2612df5736365c75e2b10e685a85e00fe",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
