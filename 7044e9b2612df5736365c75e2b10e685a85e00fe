@@ -106,6 +106,24 @@
       "parentUuid": "dd515ee1_9d281fa5",
       "revId": "7044e9b2612df5736365c75e2b10e685a85e00fe",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "5f660534_d868cd5b",
+        "filename": "fvpbase/BoardConfig.mk",
+        "patchSetId": 1
+      },
+      "lineNbr": 51,
+      "author": {
+        "id": 3273674
+      },
+      "writtenOn": "2024-03-07T11:56:05Z",
+      "side": 1,
+      "message": "Thanks for the suggestion of using a larger dd block size and avoiding hidden inputs in makefiles. Indeed making full.img depend on the existence of itself feels quite quirky. Also, if the existing full.img somehow gets corrupted on the user\u0027s disk, my current approach will not easily catch it and the updated image will remain corrupted - it will be hard to figure out what has happened.\n\nI\u0027ll implement the run script approach.\n\nAs for super.img, it\u0027s already unsparsed for the FVP target because of https://android-review.googlesource.com/c/platform/build/+/938698. The sparseness of super.img is consistent with userdata.img which is unsparsed for the FVP.",
+      "parentUuid": "e7affb69_5bf786a5",
+      "revId": "7044e9b2612df5736365c75e2b10e685a85e00fe",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
