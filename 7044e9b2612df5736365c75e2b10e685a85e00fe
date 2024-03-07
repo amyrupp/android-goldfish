@@ -124,6 +124,24 @@
       "parentUuid": "e7affb69_5bf786a5",
       "revId": "7044e9b2612df5736365c75e2b10e685a85e00fe",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "005dd29a_f31ef976",
+        "filename": "fvpbase/BoardConfig.mk",
+        "patchSetId": 1
+      },
+      "lineNbr": 51,
+      "author": {
+        "id": 3273674
+      },
+      "writtenOn": "2024-03-07T16:02:29Z",
+      "side": 1,
+      "message": "Done. Now,\n\n* The build system invokes `mk_combined_img` to produce a clean `full.img` with all partitions. This comes with a clean userdata partition, so we won\u0027t need to manipulate `sgdisk` later on.\n* The `run_model(_only)` and `run_qemu` scripts invoke `prepare_full_img_saved` which\n * creates a new `full.img.saved` if it doesn\u0027t exist, copied from `full.img`.\n * updates `full.img.saved` if `vbmeta.img` and `super.img` have been updated (i.e. have newer timestamps), using `dd` with `bs\u003d1M` which is also the partition alignment.\n * discards the existing `full.img.saved` if `CLEAN_BOOT\u003dy` is in the environment.\n\nPlease let me know if it\u0027s better now, thanks.",
+      "parentUuid": "5f660534_d868cd5b",
+      "revId": "7044e9b2612df5736365c75e2b10e685a85e00fe",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
