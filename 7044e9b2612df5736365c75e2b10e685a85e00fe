@@ -160,6 +160,24 @@
       "parentUuid": "005dd29a_f31ef976",
       "revId": "7044e9b2612df5736365c75e2b10e685a85e00fe",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "681fbb94_bc9ee780",
+        "filename": "fvpbase/BoardConfig.mk",
+        "patchSetId": 1
+      },
+      "lineNbr": 51,
+      "author": {
+        "id": 1067098
+      },
+      "writtenOn": "2024-03-07T18:17:41Z",
+      "side": 1,
+      "message": "Still don\u0027t get why you think anything needs to be done in the build system. Why don\u0027t you just move the mk_combined_img into the script. Then all the code for creating is in one place so it\u0027s easier to maintain and you avoid needing to have two files and copying the large file full of zeroes (which is probably slow and uses more disk space).",
+      "parentUuid": "7787ffad_bdb85013",
+      "revId": "7044e9b2612df5736365c75e2b10e685a85e00fe",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
