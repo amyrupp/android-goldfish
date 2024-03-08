@@ -74,6 +74,24 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "aa2c670c_b79cd6bc",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1003247
+      },
+      "writtenOn": "2024-03-08T20:24:47Z",
+      "side": 1,
+      "message": "Technically as APFv4 is a packet dropping wake-up prevention mechanism, it is more-or-less valid for the drops to actually not happen.\n\n(we explicitly allow APF filtering to not happen when high throughput or screen is on)",
+      "parentUuid": "8ad466a4_5a6fc7c2",
+      "revId": "3d7b6fe9b1c609e87810a08ce1f7ab71ffb75cb0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "ccedcb74_b9ca6920",
         "filename": "wifi/wifi_hal/interface.cpp",
         "patchSetId": 2
