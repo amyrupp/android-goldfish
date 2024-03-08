@@ -34,6 +34,23 @@
       "parentUuid": "f9c41735_323a02db",
       "revId": "3d7b6fe9b1c609e87810a08ce1f7ab71ffb75cb0",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "ccedcb74_b9ca6920",
+        "filename": "wifi/wifi_hal/interface.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 59,
+      "author": {
+        "id": 1121388
+      },
+      "writtenOn": "2024-03-08T19:45:08Z",
+      "side": 1,
+      "message": "magic number which appears several times.",
+      "revId": "3d7b6fe9b1c609e87810a08ce1f7ab71ffb75cb0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
