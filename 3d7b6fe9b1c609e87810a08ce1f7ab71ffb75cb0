@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "f9c41735_323a02db",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1278660
+      },
+      "writtenOn": "2024-03-08T19:43:04Z",
+      "side": 1,
+      "message": "Will this make things worse by adding API to support it while adding no implementation for actual filtering?",
+      "revId": "3d7b6fe9b1c609e87810a08ce1f7ab71ffb75cb0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
