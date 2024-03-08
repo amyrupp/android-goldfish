@@ -1,0 +1,38 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "b61d3f95_7116dd59",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 5
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1067098
+      },
+      "writtenOn": "2024-03-08T19:03:43Z",
+      "side": 1,
+      "message": "Thanks, this is much nicer.",
+      "revId": "e928b27b758c137a2ef2ebad84e68ec7f92d00de",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "5084480e_7f4bd40c",
+        "filename": "fvpbase/fvp-img-config.txt",
+        "patchSetId": 5
+      },
+      "lineNbr": 1,
+      "author": {
+        "id": 1067098
+      },
+      "writtenOn": "2024-03-08T19:03:43Z",
+      "side": 1,
+      "message": "This assumes that $OUT_DIR \u003d\u003d out. Can we avoid this somehow, e.g. generate this file from the script or cd $OUT first?",
+      "revId": "e928b27b758c137a2ef2ebad84e68ec7f92d00de",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
