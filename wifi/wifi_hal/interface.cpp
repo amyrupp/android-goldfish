@@ -22,6 +22,7 @@
 
 #include <linux/rtnetlink.h>
 
+#include <algorithm>
 #include <future>
 
 // Provide some arbitrary firmware and driver versions for now
@@ -54,13 +55,15 @@ constexpr size_t arraySize(const T (&)[N]) {
 Interface::Interface(Netlink& netlink, const char* name)
     : mNetlink(netlink)
     , mName(name)
-    , mInterfaceIndex(0) {
+    , mInterfaceIndex(0)
+    , mApfMemory(4096) {
 }
 
 Interface::Interface(Interface&& other) noexcept
     : mNetlink(other.mNetlink)
     , mName(std::move(other.mName))
-    , mInterfaceIndex(other.mInterfaceIndex) {
+    , mInterfaceIndex(other.mInterfaceIndex)
+    , mApfMemory(4096) {
 }
 
 bool Interface::init() {
@@ -259,6 +262,22 @@ wifi_error Interface::getPacketFilterCapabilities(u32* version,
     }
     *version = 4;
     *maxLength = 4096;
+    return WIFI_SUCCESS;
+}
+
+wifi_error Interface::readPacketFilter(u32 src_offset, u8 *host_dst, u32 length) {
+    if (src_offset >= mApfMemory.size() || host_dst == nullptr || src_offset + length > mApfMemory.size()) {
+        return WIFI_ERROR_INVALID_ARGS;
+    }
+    std::copy(mApfMemory.begin() + src_offset, mApfMemory.begin() + src_offset + length, host_dst);
+    return WIFI_SUCCESS;
+}
+
+wifi_error Interface::setPacketFilter(const u8 *program, u32 len) {
+    if (program == nullptr || len > mApfMemory.size()) {
+        return WIFI_ERROR_INVALID_ARGS;
+    }
+    std::copy(program, program + len, mApfMemory.begin());
     return WIFI_SUCCESS;
 }
 
