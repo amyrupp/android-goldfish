@@ -178,6 +178,24 @@
       "parentUuid": "7787ffad_bdb85013",
       "revId": "7044e9b2612df5736365c75e2b10e685a85e00fe",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "ec952b95_3e34b9e3",
+        "filename": "fvpbase/BoardConfig.mk",
+        "patchSetId": 1
+      },
+      "lineNbr": 51,
+      "author": {
+        "id": 3273674
+      },
+      "writtenOn": "2024-03-08T16:26:49Z",
+      "side": 1,
+      "message": "\u003e Why don\u0027t you just move the mk_combined_img into the script.\n\nAh I finally get it now. Indeed this makes a lot of sense, thanks. I\u0027m done change now.",
+      "parentUuid": "681fbb94_bc9ee780",
+      "revId": "7044e9b2612df5736365c75e2b10e685a85e00fe",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }

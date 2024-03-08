@@ -16,6 +16,24 @@
       "message": "This could lead to subtle bugs if the emulator is running while the image is being rebuilt (super.img could be newer than full.img). I would just copy unconditionally.",
       "revId": "1a70e61b4bd04aea0a9abb8279f5aa7a5c34b52b",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "698b9d27_fc264280",
+        "filename": "fvpbase/prepare_full_img_saved",
+        "patchSetId": 4
+      },
+      "lineNbr": 35,
+      "author": {
+        "id": 3273674
+      },
+      "writtenOn": "2024-03-08T16:26:49Z",
+      "side": 1,
+      "message": "Done, made it unconditional as it takes merely a second or so, and the logic is simpler.",
+      "parentUuid": "a3b7ff18_dde3bec5",
+      "revId": "1a70e61b4bd04aea0a9abb8279f5aa7a5c34b52b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
