@@ -87,6 +87,24 @@
       "message": "magic number which appears several times.",
       "revId": "3d7b6fe9b1c609e87810a08ce1f7ab71ffb75cb0",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "6998fbd8_c4da9b36",
+        "filename": "wifi/wifi_hal/interface.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 59,
+      "author": {
+        "id": 1003247
+      },
+      "writtenOn": "2024-03-08T20:21:53Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "ccedcb74_b9ca6920",
+      "revId": "3d7b6fe9b1c609e87810a08ce1f7ab71ffb75cb0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
