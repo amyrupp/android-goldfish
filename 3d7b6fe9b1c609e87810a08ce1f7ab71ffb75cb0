@@ -38,6 +38,24 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "0abc3513_201324e4",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1003247
+      },
+      "writtenOn": "2024-03-08T20:15:45Z",
+      "side": 1,
+      "message": "Not really, because the upper layer code doesn\u0027t actually check if these APIs actually succeed (the \u0027success boolean\u0027 gets lost approx half way up the call stack)... so the code already assumes they always work.\n\nWe plan on adding CTS tests to make sure this stuff does actually work (because we\u0027ve hit silent failures on real HW), and those CTS tests would fail CF before this change.\n\nYes we do need to add actual filtering too, but that\u0027s much more difficult, and can be done in phase 2.",
+      "parentUuid": "00e0260d_0b197fad",
+      "revId": "3d7b6fe9b1c609e87810a08ce1f7ab71ffb75cb0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "ccedcb74_b9ca6920",
         "filename": "wifi/wifi_hal/interface.cpp",
         "patchSetId": 2
