@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "67ce808c_d316c298",
+        "filename": "fvpbase/fvp.mk",
+        "patchSetId": 9
+      },
+      "lineNbr": 78,
+      "author": {
+        "id": 3273674
+      },
+      "writtenOn": "2024-03-11T17:24:42Z",
+      "side": 1,
+      "message": "Now that `mk_combined_img` is no longer a dependency of the build system for the FVP, we need to explicitly add it here to make sure the command is still available in `$ANDROID_HOST_OUT/bin` (part of the lunched `PATH`) for the user.",
+      "revId": "ac8c53f80cb2bb442ca7d9cea4eb7dcff96fcd96",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
