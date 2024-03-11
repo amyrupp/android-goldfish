@@ -32,9 +32,8 @@ def parse_input(input_file):
             continue
         params = line.split()
         if len(params) == 3:
-            for param in params:
-                # interprete file paths such as $OUT/system.img
-                param = os.path.expandvars(param)
+            # interprete file paths such as $OUT/system.img
+            params[0] = os.path.expandvars(params[0])
             parsed_lines.append(params)
 
     partitions = list()
