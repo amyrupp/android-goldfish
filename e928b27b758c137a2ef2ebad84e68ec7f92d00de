@@ -51,6 +51,24 @@
       "parentUuid": "5084480e_7f4bd40c",
       "revId": "e928b27b758c137a2ef2ebad84e68ec7f92d00de",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "35265db4_2eff83e2",
+        "filename": "fvpbase/fvp-img-config.txt",
+        "patchSetId": 5
+      },
+      "lineNbr": 1,
+      "author": {
+        "id": 3273674
+      },
+      "writtenOn": "2024-03-11T17:53:36Z",
+      "side": 1,
+      "message": "There turns of to be a bug in `mk_combined_img` that causes the `$OUT` expansion to be lost. Created this to fix it: https://android-review.googlesource.com/c/device/generic/goldfish/+/2998339",
+      "parentUuid": "8e8be61c_5accdec9",
+      "revId": "e928b27b758c137a2ef2ebad84e68ec7f92d00de",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
