@@ -33,6 +33,24 @@
       "message": "This assumes that $OUT_DIR \u003d\u003d out. Can we avoid this somehow, e.g. generate this file from the script or cd $OUT first?",
       "revId": "e928b27b758c137a2ef2ebad84e68ec7f92d00de",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "8e8be61c_5accdec9",
+        "filename": "fvpbase/fvp-img-config.txt",
+        "patchSetId": 5
+      },
+      "lineNbr": 1,
+      "author": {
+        "id": 3273674
+      },
+      "writtenOn": "2024-03-11T15:10:42Z",
+      "side": 1,
+      "message": "Very good catch - I completely missed it. I\u0027ve replaced it with `$OUT` because `mk_combined_img` expands variables: https://android.googlesource.com/device/generic/goldfish/+/refs/heads/main/tools/mk_combined_img.py#36",
+      "parentUuid": "5084480e_7f4bd40c",
+      "revId": "e928b27b758c137a2ef2ebad84e68ec7f92d00de",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
