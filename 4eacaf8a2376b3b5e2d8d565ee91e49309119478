@@ -22,6 +22,30 @@
       },
       "revId": "4eacaf8a2376b3b5e2d8d565ee91e49309119478",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "1c38bd2c_a855db85",
+        "filename": "wifi/wifi_hal/interface.cpp",
+        "patchSetId": 4
+      },
+      "lineNbr": 272,
+      "author": {
+        "id": 1758351
+      },
+      "writtenOn": "2024-03-29T04:31:12Z",
+      "side": 1,
+      "message": "Fixed in aosp/3019145.",
+      "parentUuid": "c74ffa78_1462b528",
+      "range": {
+        "startLine": 272,
+        "startChar": 11,
+        "endLine": 272,
+        "endChar": 30
+      },
+      "revId": "4eacaf8a2376b3b5e2d8d565ee91e49309119478",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ],
   "submitRequirementResults": [
