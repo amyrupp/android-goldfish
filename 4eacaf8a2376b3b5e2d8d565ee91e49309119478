@@ -1,5 +1,29 @@
 {
-  "comments": [],
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "c74ffa78_1462b528",
+        "filename": "wifi/wifi_hal/interface.cpp",
+        "patchSetId": 4
+      },
+      "lineNbr": 272,
+      "author": {
+        "id": 1003247
+      },
+      "writtenOn": "2024-03-29T00:17:11Z",
+      "side": 1,
+      "message": "this check can overflow:\n  src_offset \u003d 1\n  length \u003d 0xFFFFFFFF",
+      "range": {
+        "startLine": 272,
+        "startChar": 11,
+        "endLine": 272,
+        "endChar": 30
+      },
+      "revId": "4eacaf8a2376b3b5e2d8d565ee91e49309119478",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ],
   "submitRequirementResults": [
     {
       "submitRequirement": {
