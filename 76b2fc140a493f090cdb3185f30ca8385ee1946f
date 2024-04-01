@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "91ca22d9_9e7742db",
+        "filename": "tasks/emu_img_zip.mk",
+        "patchSetId": 2
+      },
+      "lineNbr": 79,
+      "author": {
+        "id": 1278660
+      },
+      "writtenOn": "2024-04-01T18:43:25Z",
+      "side": 1,
+      "message": "Does this still work? Makefiles are whitespace sensitive.",
+      "range": {
+        "startLine": 79,
+        "startChar": 0,
+        "endLine": 79,
+        "endChar": 4
+      },
+      "revId": "76b2fc140a493f090cdb3185f30ca8385ee1946f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
