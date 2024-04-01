@@ -46,6 +46,30 @@
       },
       "revId": "76b2fc140a493f090cdb3185f30ca8385ee1946f",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "2995f374_52f03976",
+        "filename": "tasks/emu_img_zip.mk",
+        "patchSetId": 2
+      },
+      "lineNbr": 79,
+      "author": {
+        "id": 3238728
+      },
+      "writtenOn": "2024-04-01T19:20:18Z",
+      "side": 1,
+      "message": "done",
+      "parentUuid": "c6335633_48eea661",
+      "range": {
+        "startLine": 79,
+        "startChar": 0,
+        "endLine": 79,
+        "endChar": 4
+      },
+      "revId": "76b2fc140a493f090cdb3185f30ca8385ee1946f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
