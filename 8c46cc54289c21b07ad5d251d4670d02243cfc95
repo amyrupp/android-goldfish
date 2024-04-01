@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "b0a7ccdc_2216b27e",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1278660
+      },
+      "writtenOn": "2024-04-01T18:35:03Z",
+      "side": 1,
+      "message": "Please remove Merged-In and \"cherrypicked from\", it was not merged there.",
+      "revId": "8c46cc54289c21b07ad5d251d4670d02243cfc95",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
