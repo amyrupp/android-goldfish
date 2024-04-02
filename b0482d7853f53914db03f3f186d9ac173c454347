@@ -34,6 +34,23 @@
       "parentUuid": "9b78ebc4_a7fb1966",
       "revId": "b0482d7853f53914db03f3f186d9ac173c454347",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "890bfcf9_e2604087",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1121388
+      },
+      "writtenOn": "2024-04-02T18:21:05Z",
+      "side": 1,
+      "message": "This is CL which introduced the config in the first place. I used modem nitz time update to make sure time is updated after snapshot loading. So physical devices don\u0027t have this kind of problems to deal with. https://source.corp.google.com/h/googleplex-android/device/generic/goldfish/+/1bb4f79746bee21768d502d2369b958b3161d8dc",
+      "revId": "b0482d7853f53914db03f3f186d9ac173c454347",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
