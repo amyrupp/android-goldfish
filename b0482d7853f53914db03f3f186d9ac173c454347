@@ -51,6 +51,23 @@
       "message": "This is CL which introduced the config in the first place. I used modem nitz time update to make sure time is updated after snapshot loading. So physical devices don\u0027t have this kind of problems to deal with. https://source.corp.google.com/h/googleplex-android/device/generic/goldfish/+/1bb4f79746bee21768d502d2369b958b3161d8dc",
       "revId": "b0482d7853f53914db03f3f186d9ac173c454347",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "7cb23eec_06d331d6",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1038039
+      },
+      "writtenOn": "2024-04-02T18:50:13Z",
+      "side": 1,
+      "message": "+ NITZ signals are passively received, at least as far as the Android telephony stack is concerned. AFAIK, the client device doesn\u0027t request them: they are just received \"at random\" (cell tower / network makes the decision to send, perhaps as a device crosses into a new time zone or when the device joins the network, etc.). If NITZ values -\u003e telephony suggestions aren\u0027t present, they can\u0027t be used by the time detector. So, if there\u0027s no simulated NITZ, the will just be using NTP anyway (assuming _they_ are available). The device always obtains NTP regardless - it\u0027s just that it won\u0027t always be available if the device doesn\u0027t have IP connectivity. When both are available (and are fresh enough), the one with highest priority will be used.\n\n+ This is changing the overlay config to be the same as the default in AOSP, so probably just remove the entries entirely. You\u0027ll have less to maintain. Not sure why it was added.\n\nAOSP defaults:\nhttps://cs.android.com/android/platform/superproject/main/+/main:frameworks/base/core/res/res/values/config.xml;l\u003d1975?q\u003dfile:core%2Fres%2Fres%2F%20file:config.xml\u0026ss\u003dandroid\n\nNTP behavior:\nhttps://source.android.com/docs/core/connect/time/network-time-detection",
+      "revId": "b0482d7853f53914db03f3f186d9ac173c454347",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
