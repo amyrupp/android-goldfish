@@ -16,6 +16,24 @@
       "message": "Hey Neil, we just need your advice on whether this is a good idea to change the priorities back to [network, telephony] for Tablet AVD since Tablet doesn\u0027t have mdoem.",
       "revId": "b0482d7853f53914db03f3f186d9ac173c454347",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "a24a89e1_9469193c",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1121388
+      },
+      "writtenOn": "2024-04-02T18:12:59Z",
+      "side": 1,
+      "message": "Another way to do it is to delete this vendor specific config since it is identical to framework\u0027s default value.",
+      "parentUuid": "9b78ebc4_a7fb1966",
+      "revId": "b0482d7853f53914db03f3f186d9ac173c454347",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
