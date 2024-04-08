@@ -16,6 +16,9 @@
 
 package com.android.sdksetup;
 
+import android.os.SystemProperties;
+import android.util.Log;
+
 /**
  * Entry point for SDK SetupWizard.
  *
@@ -23,4 +26,11 @@ package com.android.sdksetup;
 public class DefaultActivity extends com.android.emulatorprovisionlib.ProvisionActivity {
     @Override
     protected String TAG() { return "SdkSetup"; }
+
+    @Override
+    protected boolean provisionRequired() {
+        String autoEmulProvision = SystemProperties.get("ro.automotive_emulator.provisioning", "");
+        Log.i(TAG(), "ro.automotive_emulator.provisioning: " + autoEmulProvision);
+        return (super.provisionRequired() || autoEmulProvision.equals("SdkSetup"));
+    }
 }
