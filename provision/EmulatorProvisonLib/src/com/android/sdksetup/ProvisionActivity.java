@@ -46,7 +46,7 @@ public abstract class ProvisionActivity extends Activity {
     protected void onCreate(Bundle icicle) {
         super.onCreate(icicle);
 
-        if (Settings.Global.getInt(getContentResolver(), Settings.Global.DEVICE_PROVISIONED, 0) != 1) {
+        if (provisionRequired()) {
             preProvivion();
             doProvision();
             postProvision();
@@ -224,5 +224,16 @@ public abstract class ProvisionActivity extends Activity {
                 return;
             }
         }
+    }
+
+    private boolean provisionRequired() {
+        int deviceProvisioned =
+                Settings.Global.getInt(getContentResolver(), Settings.Global.DEVICE_PROVISIONED, 0);
+        String autoEmulProvision = SystemProperties.get("ro.automotive_emulator.provisioning", "");
+
+        Log.i(TAG(), "Settings.Global.DEVICE_PROVISIONED: " + deviceProvisioned
+                + ", ro.automotive_emulator.provisioning: " + autoEmulProvision);
+
+        return (deviceProvisioned != 1 || autoEmulProvision.equals("SDKSETUP"));
     }
 }
