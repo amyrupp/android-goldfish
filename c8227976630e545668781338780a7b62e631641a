@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "c69d9c10_715a2ffe",
+        "filename": "provision/EmulatorProvisonLib/src/com/android/sdksetup/ProvisionActivity.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 234,
+      "author": {
+        "id": 1278660
+      },
+      "writtenOn": "2024-04-09T03:26:32Z",
+      "side": 1,
+      "message": "```suggestion\n    protected boolean provisionRequired() {\n        return (Settings.Global.getInt(getContentResolver(),\n                Settings.Global.DEVICE_PROVISIONED, 0) !\u003d 1) || forceProvision();\n    }\n\n    protected boolean forceProvision() {\n        return check your new property here\n    }\n```",
+      "range": {
+        "startLine": 229,
+        "startChar": 0,
+        "endLine": 234,
+        "endChar": 5
+      },
+      "revId": "c8227976630e545668781338780a7b62e631641a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
