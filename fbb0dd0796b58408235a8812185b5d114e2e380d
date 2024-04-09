@@ -22,6 +22,30 @@
       },
       "revId": "fbb0dd0796b58408235a8812185b5d114e2e380d",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "3759ee21_984296bd",
+        "filename": "provision/EmulatorProvisonLib/src/com/android/sdksetup/ProvisionActivity.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 232,
+      "author": {
+        "id": 1553225
+      },
+      "writtenOn": "2024-04-09T01:50:37Z",
+      "side": 1,
+      "message": "Modified to implement the additional condition in the overridden method.",
+      "parentUuid": "06a1d45c_2d600456",
+      "range": {
+        "startLine": 232,
+        "startChar": 57,
+        "endLine": 232,
+        "endChar": 92
+      },
+      "revId": "fbb0dd0796b58408235a8812185b5d114e2e380d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
