@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "e8bd9f73_2f1fde2a",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1553225
+      },
+      "writtenOn": "2024-04-11T01:35:13Z",
+      "side": 1,
+      "message": "Hi Roman,\n\nI refined the code. Can I get your approval?\n\nThanks\nJusik",
+      "revId": "f55ce42cb8a4a75365efa7e1a51abba1955d18d0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}

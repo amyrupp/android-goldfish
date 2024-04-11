@@ -22,6 +22,30 @@
       },
       "revId": "c8227976630e545668781338780a7b62e631641a",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "7dc02503_6a94dc54",
+        "filename": "provision/EmulatorProvisonLib/src/com/android/sdksetup/ProvisionActivity.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 234,
+      "author": {
+        "id": 1553225
+      },
+      "writtenOn": "2024-04-11T01:35:13Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "c69d9c10_715a2ffe",
+      "range": {
+        "startLine": 229,
+        "startChar": 0,
+        "endLine": 234,
+        "endChar": 5
+      },
+      "revId": "c8227976630e545668781338780a7b62e631641a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
