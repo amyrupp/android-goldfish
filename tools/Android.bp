@@ -33,4 +33,8 @@ python_binary_host {
             embedded_launcher: true,
         },
     },
+    required: [
+        "sgdisk",
+        "simg2img",
+    ],
 }
