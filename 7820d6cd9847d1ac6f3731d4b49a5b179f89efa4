@@ -52,6 +52,24 @@
       "parentUuid": "ddec11d5_0dfd82df",
       "revId": "7820d6cd9847d1ac6f3731d4b49a5b179f89efa4",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "d0657ec1_0dc0baa2",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1278660
+      },
+      "writtenOn": "2024-04-22T19:58:22Z",
+      "side": 1,
+      "message": "I think this change relies on changes that are not merged to AOSP.",
+      "parentUuid": "a81b5b54_88e4b6f4",
+      "revId": "7820d6cd9847d1ac6f3731d4b49a5b179f89efa4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
