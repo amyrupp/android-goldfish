@@ -34,6 +34,24 @@
       "parentUuid": "707c4471_3766c475",
       "revId": "7820d6cd9847d1ac6f3731d4b49a5b179f89efa4",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "a81b5b54_88e4b6f4",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1958155
+      },
+      "writtenOn": "2024-04-22T19:55:16Z",
+      "side": 1,
+      "message": "Sorry for the confusion -- it was originally a chery-pick of an internal change that I\u0027ve now abandoned, due to a lint warning that this repo is AOSP-first.",
+      "parentUuid": "ddec11d5_0dfd82df",
+      "revId": "7820d6cd9847d1ac6f3731d4b49a5b179f89efa4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
