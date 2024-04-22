@@ -70,6 +70,24 @@
       "parentUuid": "a81b5b54_88e4b6f4",
       "revId": "7820d6cd9847d1ac6f3731d4b49a5b179f89efa4",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "133876aa_347ccb4b",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1958155
+      },
+      "writtenOn": "2024-04-22T20:13:11Z",
+      "side": 1,
+      "message": "I should\u0027ve posted http://b/327230380#comment9 before sending this out, but TL;DR is this CL is actually the logical prerequisite to the other CL.\n\nThe [comment on debug.renderengine.backend](https://cs.android.com/android/platform/superproject/main/+/main:frameworks/native/libs/renderengine/include/renderengine/RenderEngine.h;l\u003d38;drc\u003db9b5b706d449212094fd020dfd30509234a8c0b4) is very out of date -- I\u0027ll update that, but `skiaglthreaded` is actually the fully supported default in AOSP, this CL just makes it explicit and overrideable by server-side flags for Goldfish.",
+      "parentUuid": "d0657ec1_0dc0baa2",
+      "revId": "7820d6cd9847d1ac6f3731d4b49a5b179f89efa4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
