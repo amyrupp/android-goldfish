@@ -159,6 +159,23 @@
       "parentUuid": "19581d08_e816feb5",
       "revId": "7820d6cd9847d1ac6f3731d4b49a5b179f89efa4",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "6ee1897b_875e6d61",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1958155
+      },
+      "writtenOn": "2024-04-23T18:11:46Z",
+      "side": 1,
+      "message": "@rkir@google.com requesting OWNERS, if you\u0027re comfortable with this",
+      "revId": "7820d6cd9847d1ac6f3731d4b49a5b179f89efa4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
