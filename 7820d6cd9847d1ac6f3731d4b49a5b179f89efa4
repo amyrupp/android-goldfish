@@ -141,6 +141,24 @@
       "message": "What was the long-term plan? Do we plan to make skiavk work with swiftshader later, or just keep using the GL backend?",
       "revId": "7820d6cd9847d1ac6f3731d4b49a5b179f89efa4",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "2786c35a_a12791a1",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1012974
+      },
+      "writtenOn": "2024-04-23T15:22:48Z",
+      "side": 1,
+      "message": "That\u0027s tracked in b/327230380, currently assigned to @kocdemir@google.com. We should make them work together, though we don\u0027t know where the problem is, as I understand it. And the bug is currently P3, so other issues will be higher priority.",
+      "parentUuid": "19581d08_e816feb5",
+      "revId": "7820d6cd9847d1ac6f3731d4b49a5b179f89efa4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
