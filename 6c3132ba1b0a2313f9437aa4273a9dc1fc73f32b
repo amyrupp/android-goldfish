@@ -24,6 +24,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "c8f71ca7_4a7bbfae",
+        "filename": "64bitonly/product/sdk_phone64_x86_64.mk",
+        "patchSetId": 1
+      },
+      "lineNbr": 23,
+      "author": {
+        "id": 1014814
+      },
+      "writtenOn": "2024-05-22T20:10:44Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "f8e86976_0f992781",
+      "range": {
+        "startLine": 23,
+        "startChar": 31,
+        "endLine": 23,
+        "endChar": 41
+      },
+      "revId": "6c3132ba1b0a2313f9437aa4273a9dc1fc73f32b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "135f9d85_a92de5c7",
@@ -37,6 +61,30 @@
       "writtenOn": "2024-05-22T20:00:45Z",
       "side": 1,
       "message": "Is this correct?",
+      "range": {
+        "startLine": 23,
+        "startChar": 51,
+        "endLine": 23,
+        "endChar": 64
+      },
+      "revId": "6c3132ba1b0a2313f9437aa4273a9dc1fc73f32b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "33fbe7bd_4868876f",
+        "filename": "product/slim_handheld.mk",
+        "patchSetId": 1
+      },
+      "lineNbr": 23,
+      "author": {
+        "id": 1014814
+      },
+      "writtenOn": "2024-05-22T20:10:44Z",
+      "side": 1,
+      "message": "historically IIUC this was included in the slim build via emulator64_vendor\n\nI also looked at the config and it seemed like it has several relevant settings that are not phone specific \n\nI could try switching it to its own config  but I\u0027d prefer doing that in a separate change.",
+      "parentUuid": "135f9d85_a92de5c7",
       "range": {
         "startLine": 23,
         "startChar": 51,
