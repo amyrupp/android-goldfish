@@ -93,6 +93,30 @@
       },
       "revId": "6c3132ba1b0a2313f9437aa4273a9dc1fc73f32b",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "326b196f_a177176c",
+        "filename": "product/slim_handheld.mk",
+        "patchSetId": 1
+      },
+      "lineNbr": 23,
+      "author": {
+        "id": 1278660
+      },
+      "writtenOn": "2024-05-22T20:11:50Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "33fbe7bd_4868876f",
+      "range": {
+        "startLine": 23,
+        "startChar": 51,
+        "endLine": 23,
+        "endChar": 64
+      },
+      "revId": "6c3132ba1b0a2313f9437aa4273a9dc1fc73f32b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
