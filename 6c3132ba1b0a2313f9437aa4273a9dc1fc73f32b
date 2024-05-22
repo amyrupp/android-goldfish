@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "f8e86976_0f992781",
+        "filename": "64bitonly/product/sdk_phone64_x86_64.mk",
+        "patchSetId": 1
+      },
+      "lineNbr": 23,
+      "author": {
+        "id": 1278660
+      },
+      "writtenOn": "2024-05-22T20:00:45Z",
+      "side": 1,
+      "message": "Please move this to a separate change",
+      "range": {
+        "startLine": 23,
+        "startChar": 31,
+        "endLine": 23,
+        "endChar": 41
+      },
+      "revId": "6c3132ba1b0a2313f9437aa4273a9dc1fc73f32b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "135f9d85_a92de5c7",
+        "filename": "product/slim_handheld.mk",
+        "patchSetId": 1
+      },
+      "lineNbr": 23,
+      "author": {
+        "id": 1278660
+      },
+      "writtenOn": "2024-05-22T20:00:45Z",
+      "side": 1,
+      "message": "Is this correct?",
+      "range": {
+        "startLine": 23,
+        "startChar": 51,
+        "endLine": 23,
+        "endChar": 64
+      },
+      "revId": "6c3132ba1b0a2313f9437aa4273a9dc1fc73f32b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
