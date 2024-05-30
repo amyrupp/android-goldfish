@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "b5450fa3_ea825d55",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1966846
+      },
+      "writtenOn": "2024-05-30T20:32:57Z",
+      "side": 1,
+      "message": "Will submit aosp/3035313 before this CL.",
+      "revId": "8c9cb753f532caa47767b0eb15a8ca6ab6e12605",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
