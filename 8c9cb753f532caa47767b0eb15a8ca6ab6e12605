@@ -16,6 +16,24 @@
       "message": "Will submit aosp/3035313 before this CL.",
       "revId": "8c9cb753f532caa47767b0eb15a8ca6ab6e12605",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "c66013a9_e2d6b851",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1966846
+      },
+      "writtenOn": "2024-05-31T17:23:04Z",
+      "side": 1,
+      "message": "Marking it unresolved until the host side changes are checked in.",
+      "parentUuid": "b5450fa3_ea825d55",
+      "revId": "8c9cb753f532caa47767b0eb15a8ca6ab6e12605",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
