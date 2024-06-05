@@ -46,6 +46,30 @@
       },
       "revId": "b186123bb535f36a09176da6998a60e8ac4f5697",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "078a0ebe_2185b05a",
+        "filename": "product/generic.mk",
+        "patchSetId": 7
+      },
+      "lineNbr": 349,
+      "author": {
+        "id": 1966846
+      },
+      "writtenOn": "2024-06-05T23:29:05Z",
+      "side": 1,
+      "message": "Currently we have the following code block in `external/qemu/android-qemu2-glue/main.cpp`\n\n```\nif (feature_is_enabled(kFeature_Uwb)) {\n    D(\"Uwb feature is enabled\");\n    args.add2(\"-chardev\", \"netsim,id\u003duwb\");\n    args.add2(\"-device\", \"virtconsole,chardev\u003duwb,name\u003duwb\");\n}\n```\n\nIt seems that there is also `feature_is_enabled_by_guest`, which seems to be the feature control that tells emulator to enable the channel on the host? I can go ahead and add this to the host if necessary.\n\nThis relies on the pica library inside netsim daemon based on [this topic](https://android-review.git.corp.google.com/q/topic:%22pica_enable_presubmit%22)",
+      "parentUuid": "87285b80_1d0bc296",
+      "range": {
+        "startLine": 349,
+        "startChar": 3,
+        "endLine": 349,
+        "endChar": 122
+      },
+      "revId": "b186123bb535f36a09176da6998a60e8ac4f5697",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
