@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "7ce1321a_82242633",
+        "filename": "phone/overlay/frameworks/base/packages/overlays/DisplayCutoutEmulationEmu01/Android.bp",
+        "patchSetId": 3
+      },
+      "lineNbr": 27,
+      "author": {
+        "id": 1317851
+      },
+      "writtenOn": "2024-06-05T06:58:28Z",
+      "side": 1,
+      "message": "The default values is \"res\", could you double confirm do we neet this?",
+      "range": {
+        "startLine": 27,
+        "startChar": 4,
+        "endLine": 27,
+        "endChar": 27
+      },
+      "revId": "339fefcf21c397ddbe03fed0f7415a67796dd742",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "04cd0256_f95a743f",
+        "filename": "phone/overlay/frameworks/base/packages/overlays/DisplayCutoutEmulationEmu01/Android.bp",
+        "patchSetId": 3
+      },
+      "lineNbr": 28,
+      "author": {
+        "id": 1317851
+      },
+      "writtenOn": "2024-06-05T06:58:28Z",
+      "side": 1,
+      "message": "Do we need this? I don\u0027t see this settings from Android.mk.",
+      "range": {
+        "startLine": 28,
+        "startChar": 4,
+        "endLine": 28,
+        "endChar": 27
+      },
+      "revId": "339fefcf21c397ddbe03fed0f7415a67796dd742",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
