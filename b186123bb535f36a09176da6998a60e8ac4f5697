@@ -22,6 +22,30 @@
       },
       "revId": "b186123bb535f36a09176da6998a60e8ac4f5697",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "ff763879_bb13901b",
+        "filename": "product/generic.mk",
+        "patchSetId": 7
+      },
+      "lineNbr": 349,
+      "author": {
+        "id": 1046320
+      },
+      "writtenOn": "2024-06-05T23:27:06Z",
+      "side": 1,
+      "message": "you can following the ModemSimulator feature enablement on guest and host. we can turn on this feature if cts is ok for V; otherwise, we will have to wait a bit after V is done with cts.\n\nlet me know if you need help about the feature control in emulator",
+      "parentUuid": "87285b80_1d0bc296",
+      "range": {
+        "startLine": 349,
+        "startChar": 3,
+        "endLine": 349,
+        "endChar": 122
+      },
+      "revId": "b186123bb535f36a09176da6998a60e8ac4f5697",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
