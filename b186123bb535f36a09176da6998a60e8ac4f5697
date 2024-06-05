@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "87285b80_1d0bc296",
+        "filename": "product/generic.mk",
+        "patchSetId": 7
+      },
+      "lineNbr": 349,
+      "author": {
+        "id": 1046320
+      },
+      "writtenOn": "2024-06-05T21:46:26Z",
+      "side": 1,
+      "message": "this will turn on the feature, at least to the java framework;\nwe should add a feature control that tells emulator to enable the\ncommunication channel on the host.\n\ndoes this rely on netsim on the host ? if so, how ?",
+      "range": {
+        "startLine": 349,
+        "startChar": 3,
+        "endLine": 349,
+        "endChar": 122
+      },
+      "revId": "b186123bb535f36a09176da6998a60e8ac4f5697",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
