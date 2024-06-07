@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "befb6fab_6363ab7d",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 4
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1311067
+      },
+      "writtenOn": "2024-06-07T09:31:15Z",
+      "side": 1,
+      "message": "m libgoldfish-rild\n```\nong.environment.available --used_env out/soong/soong.environment.used.sdk_car_x86_64.build Android.bp\nerror: device/generic/goldfish/radio/rild/Android.bp: unknown variable \"sim_count\" in module type \"goldfish_sim_defaults\"\nerror: device/generic/goldfish/radio/rild/Android.bp:42:1: unrecognized module type \"goldfish_sim_defaults\"\nfatal errors encountered\n17:27:42 soong bootstrap failed with: exit status 1\n```",
+      "revId": "f17ec57f0ce56e373a3d96431ce0a54952caf00d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
