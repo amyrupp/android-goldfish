@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "69dc1af5_c3ef3439",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 10
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1966846
+      },
+      "writtenOn": "2024-06-07T21:51:50Z",
+      "side": 1,
+      "message": "Verified `sdk_phone64_x86_64_uwb` passes Cts Uwb Tests. And verified `sdk_phone_x86_64` does not start the Uwb HAL service 👍",
+      "revId": "81f72446f8bf92991591b67864d51a1239578e3e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
