@@ -16,6 +16,23 @@
       "message": "Hi Roman,\n\nI refined the code. Can I get your approval?\n\nThanks\nJusik",
       "revId": "f55ce42cb8a4a75365efa7e1a51abba1955d18d0",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "69903de3_44b9ba34",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1278660
+      },
+      "writtenOn": "2024-06-11T18:24:54Z",
+      "side": 1,
+      "message": "Revert this one?",
+      "revId": "f55ce42cb8a4a75365efa7e1a51abba1955d18d0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ],
   "submitRequirementResults": [
