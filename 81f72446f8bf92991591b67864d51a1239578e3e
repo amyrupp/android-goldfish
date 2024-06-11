@@ -16,6 +16,29 @@
       "message": "Verified `sdk_phone64_x86_64_uwb` passes Cts Uwb Tests. And verified `sdk_phone_x86_64` does not start the Uwb HAL service 👍",
       "revId": "81f72446f8bf92991591b67864d51a1239578e3e",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "71975a33_0eec3d1a",
+        "filename": "AndroidProducts.mk",
+        "patchSetId": 10
+      },
+      "lineNbr": 5,
+      "author": {
+        "id": 1046320
+      },
+      "writtenOn": "2024-06-11T16:37:47Z",
+      "side": 1,
+      "message": "please create a sdk_phone64_arm64_uwb.mk as well",
+      "range": {
+        "startLine": 5,
+        "startChar": 3,
+        "endLine": 5,
+        "endChar": 62
+      },
+      "revId": "81f72446f8bf92991591b67864d51a1239578e3e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
