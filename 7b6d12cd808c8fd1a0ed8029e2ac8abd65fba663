@@ -24,6 +24,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "1a4f3955_9278cb78",
+        "filename": "product/generic.mk",
+        "patchSetId": 12
+      },
+      "lineNbr": 165,
+      "author": {
+        "id": 1966846
+      },
+      "writtenOn": "2024-06-11T21:31:03Z",
+      "side": 1,
+      "message": "aosp/3125767",
+      "parentUuid": "85984e63_91913c9d",
+      "range": {
+        "startLine": 158,
+        "startChar": 0,
+        "endLine": 165,
+        "endChar": 5
+      },
+      "revId": "7b6d12cd808c8fd1a0ed8029e2ac8abd65fba663",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "91a91cf3_adf3b147",
@@ -37,6 +61,30 @@
       "writtenOn": "2024-06-11T18:16:37Z",
       "side": 1,
       "message": "Please move this to\n\ndevice/generic/goldfish/product/uwb.mk",
+      "range": {
+        "startLine": 371,
+        "startChar": 0,
+        "endLine": 375,
+        "endChar": 5
+      },
+      "revId": "7b6d12cd808c8fd1a0ed8029e2ac8abd65fba663",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "694f517a_356bc43b",
+        "filename": "product/generic.mk",
+        "patchSetId": 12
+      },
+      "lineNbr": 375,
+      "author": {
+        "id": 1966846
+      },
+      "writtenOn": "2024-06-11T21:31:03Z",
+      "side": 1,
+      "message": "aosp/3125767",
+      "parentUuid": "91a91cf3_adf3b147",
       "range": {
         "startLine": 371,
         "startChar": 0,
