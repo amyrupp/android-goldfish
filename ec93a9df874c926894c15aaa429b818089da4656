@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "f8cacf17_eac28906",
+        "filename": "product/uwb.mk",
+        "patchSetId": 4
+      },
+      "lineNbr": 17,
+      "author": {
+        "id": 1278660
+      },
+      "writtenOn": "2024-06-11T23:32:50Z",
+      "side": 1,
+      "message": "We don\u0027t need this condition here. This file should only be included if you want UWB.",
+      "range": {
+        "startLine": 17,
+        "startChar": 0,
+        "endLine": 17,
+        "endChar": 5
+      },
+      "revId": "ec93a9df874c926894c15aaa429b818089da4656",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
