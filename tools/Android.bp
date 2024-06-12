@@ -34,3 +34,7 @@ python_binary_host {
         },
     },
 }
+
+// The original Android.mk had been moved to build/core/tasks/goldfish.mk
+// because all dependencies are defined in build/core/Makefile, making converting
+// it to Android.bp infeasible.
