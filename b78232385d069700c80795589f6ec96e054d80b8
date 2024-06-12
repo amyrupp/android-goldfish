@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "2fc27edd_7d84cdf8",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1318142
+      },
+      "writtenOn": "2024-06-12T22:58:11Z",
+      "side": 1,
+      "message": "It might be better if it is moved to build/make/core/tasks.",
+      "revId": "b78232385d069700c80795589f6ec96e054d80b8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
