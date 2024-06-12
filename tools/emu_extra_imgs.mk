@@ -86,5 +86,4 @@ emu_extra_imgs: $(EMU_EXTRA_TARGET)
 
 $(call dist-for-goals-with-filenametag, emu_extra_imgs, $(EMU_EXTRA_TARGET))
 
-include $(call all-makefiles-under,$(LOCAL_PATH))
 endif
