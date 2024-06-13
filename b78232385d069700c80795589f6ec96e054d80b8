@@ -16,6 +16,23 @@
       "message": "It might be better if it is moved to build/make/core/tasks.",
       "revId": "b78232385d069700c80795589f6ec96e054d80b8",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "07cec3a3_b3b4a3a1",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1308044
+      },
+      "writtenOn": "2024-06-13T02:21:53Z",
+      "side": 1,
+      "message": "Move to build/core/tasks and maybe add a ReadMe to point this here?\n\nAll .mk will be include here.\nhttps://source.corp.google.com/h/android/platform/superproject/main/+/main:build/make/core/Makefile;l\u003d7744?q\u003dsdk_repo.mk\u0026sq\u003dgit:android%2F%2F%2Fmain@main",
+      "revId": "b78232385d069700c80795589f6ec96e054d80b8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
