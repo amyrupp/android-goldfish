@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "19d2ae13_8fe4ae14",
+        "filename": "radio/rild/Android.bp",
+        "patchSetId": 6
+      },
+      "lineNbr": 53,
+      "author": {
+        "id": 1311067
+      },
+      "writtenOn": "2024-06-13T01:17:50Z",
+      "side": 1,
+      "message": "try using select to accomplish this.",
+      "range": {
+        "startLine": 53,
+        "startChar": 12,
+        "endLine": 53,
+        "endChar": 14
+      },
+      "revId": "99c5273093ff08ffc3aebad92ae2acaeb22de19f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
