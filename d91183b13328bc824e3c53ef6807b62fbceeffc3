@@ -16,6 +16,24 @@
       "message": "This is a bad bpfmt result, I\u0027ll look into fixing it but you can override with lint+2 if it blocks submission.",
       "revId": "d91183b13328bc824e3c53ef6807b62fbceeffc3",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "40aa55de_7b5265df",
+        "filename": "radio/rild/Android.bp",
+        "patchSetId": 7
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1535516
+      },
+      "writtenOn": "2024-06-13T22:13:56Z",
+      "side": 1,
+      "message": "Should be fixed by aosp/3132292 but I\u0027ll need to update google3 as well.",
+      "parentUuid": "8fba3d91_85473fb4",
+      "revId": "d91183b13328bc824e3c53ef6807b62fbceeffc3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
