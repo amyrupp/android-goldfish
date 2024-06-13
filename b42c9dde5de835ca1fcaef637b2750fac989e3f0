@@ -22,6 +22,30 @@
       },
       "revId": "b42c9dde5de835ca1fcaef637b2750fac989e3f0",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "07edea1c_efe864dc",
+        "filename": "tools/Android.bp",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1311067
+      },
+      "writtenOn": "2024-06-13T04:33:01Z",
+      "side": 1,
+      "message": "Great advice! Thanks a lot!",
+      "parentUuid": "b4128c0f_fa84b9e4",
+      "range": {
+        "startLine": 0,
+        "startChar": 0,
+        "endLine": 0,
+        "endChar": 0
+      },
+      "revId": "b42c9dde5de835ca1fcaef637b2750fac989e3f0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
