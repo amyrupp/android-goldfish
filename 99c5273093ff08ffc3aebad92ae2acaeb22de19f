@@ -22,6 +22,29 @@
       },
       "revId": "99c5273093ff08ffc3aebad92ae2acaeb22de19f",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "bc54a6f4_da42c942",
+        "filename": "radio/rild/Android.bp",
+        "patchSetId": 6
+      },
+      "lineNbr": 64,
+      "author": {
+        "id": 1317851
+      },
+      "writtenOn": "2024-06-13T03:26:09Z",
+      "side": 1,
+      "message": "I don\u0027t aware your change is in AOSP. Suppose the internal git for sim_count should be merged before this CL. Such as ag/27680037",
+      "range": {
+        "startLine": 64,
+        "startChar": 4,
+        "endLine": 64,
+        "endChar": 29
+      },
+      "revId": "99c5273093ff08ffc3aebad92ae2acaeb22de19f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
