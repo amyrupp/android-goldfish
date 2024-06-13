@@ -33,6 +33,24 @@
       "message": "Move to build/core/tasks and maybe add a ReadMe to point this here?\n\nAll .mk will be include here.\nhttps://source.corp.google.com/h/android/platform/superproject/main/+/main:build/make/core/Makefile;l\u003d7744?q\u003dsdk_repo.mk\u0026sq\u003dgit:android%2F%2F%2Fmain@main",
       "revId": "b78232385d069700c80795589f6ec96e054d80b8",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "8f98106c_b584a948",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1311067
+      },
+      "writtenOn": "2024-06-13T04:05:03Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "2fc27edd_7d84cdf8",
+      "revId": "b78232385d069700c80795589f6ec96e054d80b8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
