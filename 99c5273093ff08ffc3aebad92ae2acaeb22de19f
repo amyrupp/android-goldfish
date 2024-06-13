@@ -24,6 +24,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "ab387770_1c1cb4a8",
+        "filename": "radio/rild/Android.bp",
+        "patchSetId": 6
+      },
+      "lineNbr": 53,
+      "author": {
+        "id": 1311067
+      },
+      "writtenOn": "2024-06-13T08:24:21Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "19d2ae13_8fe4ae14",
+      "range": {
+        "startLine": 53,
+        "startChar": 12,
+        "endLine": 53,
+        "endChar": 14
+      },
+      "revId": "99c5273093ff08ffc3aebad92ae2acaeb22de19f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "bc54a6f4_da42c942",
@@ -37,6 +61,30 @@
       "writtenOn": "2024-06-13T03:26:09Z",
       "side": 1,
       "message": "I don\u0027t aware your change is in AOSP. Suppose the internal git for sim_count should be merged before this CL. Such as ag/27680037",
+      "range": {
+        "startLine": 64,
+        "startChar": 4,
+        "endLine": 64,
+        "endChar": 29
+      },
+      "revId": "99c5273093ff08ffc3aebad92ae2acaeb22de19f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "4e665164_9fd0c86a",
+        "filename": "radio/rild/Android.bp",
+        "patchSetId": 6
+      },
+      "lineNbr": 64,
+      "author": {
+        "id": 1311067
+      },
+      "writtenOn": "2024-06-13T08:24:21Z",
+      "side": 1,
+      "message": "I am going to focus on AOSP in the first place, thanks for reminding!",
+      "parentUuid": "bc54a6f4_da42c942",
       "range": {
         "startLine": 64,
         "startChar": 4,
