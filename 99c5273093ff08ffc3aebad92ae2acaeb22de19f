@@ -93,6 +93,30 @@
       },
       "revId": "99c5273093ff08ffc3aebad92ae2acaeb22de19f",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "a1d144d7_30e2d017",
+        "filename": "radio/rild/Android.bp",
+        "patchSetId": 6
+      },
+      "lineNbr": 64,
+      "author": {
+        "id": 1307893
+      },
+      "writtenOn": "2024-06-14T01:16:36Z",
+      "side": 1,
+      "message": "AOSP configurations are always relative to the main branch.\n\nIf you believe that `libgoldfish-rild` is only used by `goldfish` and other products can disregard it, you can just `omit` the `SIM_COUNT` setting.(Remember to revert the previous `soong_config_set` `for sim_count`)\n\nThis is because `goldfish` only has one `SIM_COUNT` configuration, and you can simply set a `fixed` cflags value for `goldfish`.\n\nHowever, if your goal is to have different configurations based on `SIM_COUNT`, you must consider `all product` scenarios.",
+      "parentUuid": "4e665164_9fd0c86a",
+      "range": {
+        "startLine": 64,
+        "startChar": 4,
+        "endLine": 64,
+        "endChar": 29
+      },
+      "revId": "99c5273093ff08ffc3aebad92ae2acaeb22de19f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
