@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "9376a80d_b01eb836",
+        "filename": "radio/rild/Android.mk",
+        "patchSetId": 7
+      },
+      "lineNbr": 26,
+      "author": {
+        "id": 1307893
+      },
+      "writtenOn": "2024-06-14T03:21:07Z",
+      "side": 0,
+      "message": "In my view, `libgoldfish-rild` is only used in `goldfish` (https://source.corp.google.com/search?q\u003df:.mk%20libgoldfish-rild\u0026sq\u003dgit:android%2F%2F%2Fmain@main).\n\nAnd all the products in `device/generic/goldfish/product/generic.mk` (https://source.corp.google.com/search?q\u003ddevice%2Fgeneric%2Fgoldfish%2Fproduct%2Fgeneric.mk\u0026sq\u003dgit:android%2F%2F%2Fmain@main)\nare \n`sdk_phone64_arm64`, \n`sdk_tablet_arm64`, \n`sdk_slim_arm64`, and \n`sdk_car_arm64`.\n\n\nThese products are completely `unrelated` to `sim_count`.\nThis means that `libgoldfish-rild` actually has no opportunity to use `sim_count`.\nYou can simply set the `cflag` to a `fixed value`.",
+      "range": {
+        "startLine": 26,
+        "startChar": 8,
+        "endLine": 26,
+        "endChar": 17
+      },
+      "revId": "456750386e124f10bd8433e8a182b69b4c2c48e0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
