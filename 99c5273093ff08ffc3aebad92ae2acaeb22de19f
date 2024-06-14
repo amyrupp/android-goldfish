@@ -117,6 +117,30 @@
       },
       "revId": "99c5273093ff08ffc3aebad92ae2acaeb22de19f",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "bfaf44e5_3d67b0c2",
+        "filename": "radio/rild/Android.bp",
+        "patchSetId": 6
+      },
+      "lineNbr": 64,
+      "author": {
+        "id": 1311067
+      },
+      "writtenOn": "2024-06-14T02:19:15Z",
+      "side": 1,
+      "message": "Ah I got it. Yes my goal is have differenct configuration for SIM_COUNT, I will update the soong namespace before landing this change!",
+      "parentUuid": "a1d144d7_30e2d017",
+      "range": {
+        "startLine": 64,
+        "startChar": 4,
+        "endLine": 64,
+        "endChar": 29
+      },
+      "revId": "99c5273093ff08ffc3aebad92ae2acaeb22de19f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }

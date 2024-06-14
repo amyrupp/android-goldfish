@@ -34,6 +34,24 @@
       "parentUuid": "8fba3d91_85473fb4",
       "revId": "d91183b13328bc824e3c53ef6807b62fbceeffc3",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "11a7601f_a67385c2",
+        "filename": "radio/rild/Android.bp",
+        "patchSetId": 7
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1311067
+      },
+      "writtenOn": "2024-06-14T02:19:15Z",
+      "side": 1,
+      "message": "\u003e Should be fixed by aosp/3132292 but I\u0027ll need to update google3 as well.\n\nThanks for your great support!",
+      "parentUuid": "40aa55de_7b5265df",
+      "revId": "d91183b13328bc824e3c53ef6807b62fbceeffc3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
