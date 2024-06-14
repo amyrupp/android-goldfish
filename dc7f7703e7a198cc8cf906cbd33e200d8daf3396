@@ -16,6 +16,24 @@
       "message": "why is this file added?",
       "revId": "dc7f7703e7a198cc8cf906cbd33e200d8daf3396",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "e4a2d422_16887ed4",
+        "filename": "PREUPLOAD.cfg",
+        "patchSetId": 4
+      },
+      "lineNbr": 1,
+      "author": {
+        "id": 1307893
+      },
+      "writtenOn": "2024-06-14T01:38:59Z",
+      "side": 1,
+      "message": "It\u0027s a repo hook for checking bp format when running `repo upload`.\nBut I also think this is not related to this change.",
+      "parentUuid": "2a831456_2202112f",
+      "revId": "dc7f7703e7a198cc8cf906cbd33e200d8daf3396",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
