@@ -46,6 +46,30 @@
       },
       "revId": "a7bbf8884884bbb1a8528d0a8b958448a7c64991",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "ad88efcb_2a5388ce",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 12,
+      "author": {
+        "id": 1307893
+      },
+      "writtenOn": "2024-06-17T08:26:29Z",
+      "side": 1,
+      "message": "Modify the description to:\n\nThe `ifdef EMULATOR_DISABLE_RADIO` and `ifdef ENABLE_VENDOR_RIL_SERVICE` conditions should not exist in the module. \nInstead, the inclusion of the module in a product should be controlled by the PRODUCT_PACKAGES of each PRODUCT. \nTherefore, these ifdef conditions should be removed.",
+      "parentUuid": "1919279a_398d2be4",
+      "range": {
+        "startLine": 12,
+        "startChar": 2,
+        "endLine": 12,
+        "endChar": 24
+      },
+      "revId": "a7bbf8884884bbb1a8528d0a8b958448a7c64991",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
