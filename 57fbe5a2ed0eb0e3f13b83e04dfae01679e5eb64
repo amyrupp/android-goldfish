@@ -16,6 +16,23 @@
       "message": "can our team be owner of this file after it is moved?\nwe sometime need to make changes to this file and \nI believe only impact sdk targets.",
       "revId": "57fbe5a2ed0eb0e3f13b83e04dfae01679e5eb64",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "bc196591_041a4e29",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 6
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1278660
+      },
+      "writtenOn": "2024-06-17T17:44:49Z",
+      "side": 1,
+      "message": "See my comment in the other change on the topic.",
+      "revId": "57fbe5a2ed0eb0e3f13b83e04dfae01679e5eb64",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
