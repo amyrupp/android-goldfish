@@ -22,6 +22,30 @@
       },
       "revId": "456750386e124f10bd8433e8a182b69b4c2c48e0",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "f4d5ad17_88657ab8",
+        "filename": "radio/rild/Android.mk",
+        "patchSetId": 7
+      },
+      "lineNbr": 26,
+      "author": {
+        "id": 1307893
+      },
+      "writtenOn": "2024-06-17T01:04:39Z",
+      "side": 0,
+      "message": "weiwli@ already confirmed with bohu@, `SIM_COUNT` is 1 for `goldfish`. \nSo the next step is: \n1) clean up the android.mk by removing the `ifeq SIM_COUNT` check; \n2) convert the android.mk without `SIM_COUNT` to android.bp",
+      "parentUuid": "9376a80d_b01eb836",
+      "range": {
+        "startLine": 26,
+        "startChar": 8,
+        "endLine": 26,
+        "endChar": 17
+      },
+      "revId": "456750386e124f10bd8433e8a182b69b4c2c48e0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
