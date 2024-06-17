@@ -46,6 +46,30 @@
       },
       "revId": "456750386e124f10bd8433e8a182b69b4c2c48e0",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "51c558e6_fb653de7",
+        "filename": "radio/rild/Android.mk",
+        "patchSetId": 7
+      },
+      "lineNbr": 26,
+      "author": {
+        "id": 1317851
+      },
+      "writtenOn": "2024-06-17T02:51:58Z",
+      "side": 0,
+      "message": "Suggest to remove $(SIM_COUNT) check in Android.mk first. And wait it about 1 week to see if any issue feedback.",
+      "parentUuid": "f4d5ad17_88657ab8",
+      "range": {
+        "startLine": 26,
+        "startChar": 8,
+        "endLine": 26,
+        "endChar": 17
+      },
+      "revId": "456750386e124f10bd8433e8a182b69b4c2c48e0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
