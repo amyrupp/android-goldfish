@@ -17,7 +17,6 @@
 # create skin related configuration files and symlinks
 # 
 
-ifeq ($(EMULATOR_DEVICE_TYPE_FOLDABLE), true)
 LOCAL_PATH := $(call my-dir)
 
 include $(CLEAR_VARS)
@@ -49,5 +48,3 @@ $(LOCAL_BUILT_MODULE): $(LOCAL_PATH)/readme.txt
 # following is not needed, but keep a note here, as the framework already
 # take /data/system/devicestate/ before accessing /vendor/etc/devicestate
 # LOCAL_POST_INSTALL_CMD += ln -sf /data/system/devicestate $(PRODUCT_OUT)/vendor/etc/devicestate
-
-endif
