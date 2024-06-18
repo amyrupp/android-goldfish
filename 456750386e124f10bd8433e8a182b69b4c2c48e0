@@ -70,6 +70,30 @@
       },
       "revId": "456750386e124f10bd8433e8a182b69b4c2c48e0",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "93117653_79c8fc01",
+        "filename": "radio/rild/Android.mk",
+        "patchSetId": 7
+      },
+      "lineNbr": 26,
+      "author": {
+        "id": 1311067
+      },
+      "writtenOn": "2024-06-18T09:23:54Z",
+      "side": 0,
+      "message": "Done",
+      "parentUuid": "51c558e6_fb653de7",
+      "range": {
+        "startLine": 26,
+        "startChar": 8,
+        "endLine": 26,
+        "endChar": 17
+      },
+      "revId": "456750386e124f10bd8433e8a182b69b4c2c48e0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
