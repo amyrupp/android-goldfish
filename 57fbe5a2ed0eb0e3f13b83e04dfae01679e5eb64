@@ -33,6 +33,24 @@
       "message": "See my comment in the other change on the topic.",
       "revId": "57fbe5a2ed0eb0e3f13b83e04dfae01679e5eb64",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "b855189c_ceb102d5",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 6
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1278660
+      },
+      "writtenOn": "2024-06-18T02:09:45Z",
+      "side": 1,
+      "message": "+1. We don\u0027t want to go around and beg for approvals for this file especially once drno is enforced.",
+      "parentUuid": "a970da37_fbbed951",
+      "revId": "57fbe5a2ed0eb0e3f13b83e04dfae01679e5eb64",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
