@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "d18b6233_e515da92",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1307893
+      },
+      "writtenOn": "2024-06-26T09:00:56Z",
+      "side": 1,
+      "message": "I also see `vendor/qcom/sm7250/proprietary/qcril-hal/qcrild/libril/Android.mk` set `DISABLE_RILD_OEM_HOOK :\u003d true`",
+      "revId": "2144b7cfb90ad1097d2cc5696146d705b30fc50c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
