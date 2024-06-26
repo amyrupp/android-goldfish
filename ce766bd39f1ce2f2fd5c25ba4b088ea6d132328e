@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "f659cf36_3ea4f2eb",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1340579
+      },
+      "writtenOn": "2024-06-26T15:00:21Z",
+      "side": 1,
+      "message": "ABTD shows a green run for sdk_gphone64_x86_64-user for this revert: https://android-build.corp.google.com/build_explorer/branch_dashboard/git_trunk-release/build_id/P76764810/?activeTarget\u003dsdk_gphone64_x86_64-user",
+      "revId": "ce766bd39f1ce2f2fd5c25ba4b088ea6d132328e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
