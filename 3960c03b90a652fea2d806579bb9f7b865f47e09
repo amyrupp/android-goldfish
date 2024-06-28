@@ -22,6 +22,30 @@
       },
       "revId": "3960c03b90a652fea2d806579bb9f7b865f47e09",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "7ba33b5b_ef5ef796",
+        "filename": "phone/overlay/frameworks/base/packages/overlays/GoldfishSkinConfig/Android.mk",
+        "patchSetId": 1
+      },
+      "lineNbr": 33,
+      "author": {
+        "id": 1311067
+      },
+      "writtenOn": "2024-06-28T08:39:32Z",
+      "side": 0,
+      "message": "Done",
+      "parentUuid": "1d822ab4_ce32541f",
+      "range": {
+        "startLine": 33,
+        "startChar": 26,
+        "endLine": 33,
+        "endChar": 99
+      },
+      "revId": "3960c03b90a652fea2d806579bb9f7b865f47e09",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
