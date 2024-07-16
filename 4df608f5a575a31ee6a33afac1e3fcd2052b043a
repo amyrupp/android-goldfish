@@ -86,6 +86,24 @@
       "message": "And AS shows \"Unable to find a \u0027userdata.img\u0027 file for ABI x86_64 to copy into the AVD folder\" if I simply mask out data folder acp line to build sdk-repo-linux-system-images.zip for use.",
       "revId": "4df608f5a575a31ee6a33afac1e3fcd2052b043a",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "4f921754_4a6cf0e8",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1278660
+      },
+      "writtenOn": "2024-07-16T15:57:10Z",
+      "side": 1,
+      "message": "\u003e And AS shows \"Unable to find a \u0027userdata.img\u0027 file for ABI x86_64 to copy into the AVD folder\"\n\nI was told AS does not need it (as my CL says \"With ag/4399455, the AS no longer requires it\"). What is your AS version?",
+      "parentUuid": "77a3fc94_4cf89e9e",
+      "revId": "4df608f5a575a31ee6a33afac1e3fcd2052b043a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
