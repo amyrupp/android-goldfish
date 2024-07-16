@@ -122,6 +122,24 @@
       "parentUuid": "95b92528_998d3cfa",
       "revId": "4df608f5a575a31ee6a33afac1e3fcd2052b043a",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "1f267f80_84037231",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1278660
+      },
+      "writtenOn": "2024-07-16T20:50:54Z",
+      "side": 1,
+      "message": "AS complains because the system image has no `data` directory and AS needs `userdata.img` if `data` is missing because you removed the `acp data` line. Maybe ask the AAOS folks why `data` is missing?",
+      "parentUuid": "4f921754_4a6cf0e8",
+      "revId": "4df608f5a575a31ee6a33afac1e3fcd2052b043a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
