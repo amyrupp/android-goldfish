@@ -33,6 +33,59 @@
       "message": "BTW, any other details how the build is broken?",
       "revId": "4df608f5a575a31ee6a33afac1e3fcd2052b043a",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "a8de883a_935a9e78",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1070933
+      },
+      "writtenOn": "2024-07-16T15:41:39Z",
+      "side": 1,
+      "message": "Yes it does.",
+      "parentUuid": "b895f836_d2f89698",
+      "revId": "4df608f5a575a31ee6a33afac1e3fcd2052b043a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "95b92528_998d3cfa",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1070933
+      },
+      "writtenOn": "2024-07-16T15:41:39Z",
+      "side": 1,
+      "message": "FAILED: out/target/product/emulator_car64_x86_64/sdk-repo-linux-system-images.zip\n/bin/bash -c \"(mkdir -p out/target/product/emulator_car64_x86_64/emulator/x86_64 ) \u0026\u0026 (prebuilts/build-tools/linux-x86/bin/acp out/target/product/emulator_car64_x86_64/obj/NOTICE.txt out/target/product/emulator_car64_x86_64/emulator/x86_64/NOTICE.txt;  prebuilts/build-tools/linux-x86/bin/acp out/target/product/emulator_car64_x86_64/obj/source.properties out/target/product/emulator_car64_x86_64/emulator/x86_64/source.properties;  prebuilts/build-tools/linux-x86/bin/acp out/target/product/emulator_car64_x86_64/system/build.prop out/target/product/emulator_car64_x86_64/emulator/x86_64/build.prop;  prebuilts/build-tools/linux-x86/bin/acp out/target/product/emulator_car64_x86_64/VerifiedBootParams.textproto out/target/product/emulator_car64_x86_64/emulator/x86_64/VerifiedBootParams.textproto;  prebuilts/build-tools/linux-x86/bin/acp device/generic/goldfish/data/etc/encryptionkey.img out/target/product/emulator_car64_x86_64/emulator/x86_64/encryptionkey.img;  prebuilts/build-tools/linux-x86/bin/acp hardware/interfaces/automotive/vehicle/aidl/emu_metadata/android.hardware.automotive.vehicle-types-meta.json out/target/product/emulator_car64_x86_64/emulator/x86_64/android.hardware.automotive.vehicle-types-meta.json ) \u0026\u0026 (prebuilts/build-tools/linux-x86/bin/acp device/generic/goldfish/data/etc/google/userdebug/advancedFeatures.ini out/target/product/emulator_car64_x86_64/emulator/x86_64/advancedFeatures.ini ) \u0026\u0026 ((prebuilts/build-tools/linux-x86/bin/acp kernel/prebuilts/6.6/x86_64/kernel-6.6 out/target/product/emulator_car64_x86_64/emulator/x86_64/kernel-ranchu) ) \u0026\u0026 (prebuilts/build-tools/linux-x86/bin/acp -r out/target/product/emulator_car64_x86_64/data out/target/product/emulator_car64_x86_64/emulator/x86_64 ) \u0026\u0026 (out/host/linux-x86/bin/soong_zip -o out/target/product/emulator_car64_x86_64/sdk-repo-linux-system-images.zip -C out/target/product/emulator_car64_x86_64/emulator -D out/target/product/emulator_car64_x86_64/emulator/x86_64 )\"\nacp: file \u0027out/target/product/emulator_car64_x86_64/data\u0027 does not exist\nninja: build stopped: subcommand failed.\n23:39:01 ninja failed with: exit status 1",
+      "parentUuid": "70775180_f90cdf4a",
+      "revId": "4df608f5a575a31ee6a33afac1e3fcd2052b043a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "77a3fc94_4cf89e9e",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1070933
+      },
+      "writtenOn": "2024-07-16T15:41:39Z",
+      "side": 1,
+      "message": "And AS shows \"Unable to find a \u0027userdata.img\u0027 file for ABI x86_64 to copy into the AVD folder\" if I simply mask out data folder acp line to build sdk-repo-linux-system-images.zip for use.",
+      "revId": "4df608f5a575a31ee6a33afac1e3fcd2052b043a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
