@@ -16,6 +16,23 @@
       "message": "can you open the bug access to me and rkir ?",
       "revId": "616a724f4c40f1e9399c26a8ccf31dc90175283c",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "1c005038_b450263d",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1278660
+      },
+      "writtenOn": "2024-07-16T17:38:36Z",
+      "side": 1,
+      "message": "I think you should remove Merged-In and the \"cherry-picked from\" line.",
+      "revId": "616a724f4c40f1e9399c26a8ccf31dc90175283c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
