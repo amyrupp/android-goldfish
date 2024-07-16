@@ -16,6 +16,23 @@
       "message": "Does the revert fix the build? I think we should fix emu_img_zip instead.",
       "revId": "4df608f5a575a31ee6a33afac1e3fcd2052b043a",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "70775180_f90cdf4a",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1278660
+      },
+      "writtenOn": "2024-07-16T15:13:34Z",
+      "side": 1,
+      "message": "BTW, any other details how the build is broken?",
+      "revId": "4df608f5a575a31ee6a33afac1e3fcd2052b043a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
