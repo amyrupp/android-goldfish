@@ -68,6 +68,60 @@
       "parentUuid": "7c671226_21aabb74",
       "revId": "616a724f4c40f1e9399c26a8ccf31dc90175283c",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "a1ceae5c_471cff57",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1646785
+      },
+      "writtenOn": "2024-07-16T19:19:43Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "bb667e60_bc6dae46",
+      "revId": "616a724f4c40f1e9399c26a8ccf31dc90175283c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "07ce40a9_bff00360",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1646785
+      },
+      "writtenOn": "2024-07-16T19:19:43Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "1c005038_b450263d",
+      "revId": "616a724f4c40f1e9399c26a8ccf31dc90175283c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "1d7cf267_a3e933c9",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1646785
+      },
+      "writtenOn": "2024-07-16T19:19:43Z",
+      "side": 1,
+      "message": "I am unable to grant you access to this component so I CC\u0027ed you on the bug (which I believe should grant read access).",
+      "parentUuid": "7334223b_5da8f6f1",
+      "revId": "616a724f4c40f1e9399c26a8ccf31dc90175283c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
