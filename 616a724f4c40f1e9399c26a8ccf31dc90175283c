@@ -50,6 +50,24 @@
       "message": "Could you please elaborate why change is required (in the cl description)?",
       "revId": "616a724f4c40f1e9399c26a8ccf31dc90175283c",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "7334223b_5da8f6f1",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1278660
+      },
+      "writtenOn": "2024-07-16T17:40:26Z",
+      "side": 1,
+      "message": "+1",
+      "parentUuid": "7c671226_21aabb74",
+      "revId": "616a724f4c40f1e9399c26a8ccf31dc90175283c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
