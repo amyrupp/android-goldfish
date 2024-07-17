@@ -158,6 +158,42 @@
       "parentUuid": "cb526dd1_89d7f4b4",
       "revId": "4df608f5a575a31ee6a33afac1e3fcd2052b043a",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "01c6d482_c7b5ba61",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1070933
+      },
+      "writtenOn": "2024-07-17T08:44:23Z",
+      "side": 1,
+      "message": "I agree with you that problem here is $(PRODUCT_OUT)/data is missing here and it was created here https://cs.android.com/android/platform/superproject/main/+/main:build/make/core/Makefile;l\u003d3688?q\u003dTARGET_OUT_DATA\u0026ss\u003dandroid%2Fplatform%2Fsuperproject%2Fmain\nI\u0027m curious that goog_emu_imgs is working without userdata.img dependency.",
+      "parentUuid": "1f267f80_84037231",
+      "revId": "4df608f5a575a31ee6a33afac1e3fcd2052b043a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "cc0a90ae_f1ffbe54",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1070933
+      },
+      "writtenOn": "2024-07-17T08:44:23Z",
+      "side": 1,
+      "message": "source build/envsetup.sh\n lunch sdk_car_x86_64-trunk_staging-userdebug\n make -j24 emu_img_zip \u003e build.log 2\u003e\u00261 \u0026",
+      "parentUuid": "7a039787_50d2c915",
+      "revId": "4df608f5a575a31ee6a33afac1e3fcd2052b043a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
