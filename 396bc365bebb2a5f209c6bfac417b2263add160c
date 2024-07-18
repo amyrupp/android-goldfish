@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "ad0e1d6c_f38a52f1",
+        "filename": "64bitonly/product/sdk_phone64_arm64_minigbm.mk",
+        "patchSetId": 1
+      },
+      "lineNbr": 25,
+      "author": {
+        "id": 1046320
+      },
+      "writtenOn": "2024-07-18T17:28:27Z",
+      "side": 1,
+      "message": "this is wrong should be emu64a",
+      "range": {
+        "startLine": 25,
+        "startChar": 18,
+        "endLine": 25,
+        "endChar": 24
+      },
+      "revId": "396bc365bebb2a5f209c6bfac417b2263add160c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
