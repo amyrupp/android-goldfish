@@ -22,6 +22,30 @@
       },
       "revId": "396bc365bebb2a5f209c6bfac417b2263add160c",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "842e8dec_4696eb66",
+        "filename": "64bitonly/product/sdk_phone64_arm64_minigbm.mk",
+        "patchSetId": 1
+      },
+      "lineNbr": 25,
+      "author": {
+        "id": 1125918
+      },
+      "writtenOn": "2024-07-19T15:06:20Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "ad0e1d6c_f38a52f1",
+      "range": {
+        "startLine": 25,
+        "startChar": 18,
+        "endLine": 25,
+        "endChar": 24
+      },
+      "revId": "396bc365bebb2a5f209c6bfac417b2263add160c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
