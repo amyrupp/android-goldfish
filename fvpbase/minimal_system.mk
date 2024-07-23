@@ -18,6 +18,10 @@
 # Android build that boots to shell. The items here should be present in
 # build/make/target/product/base_system.mk.
 
+include build/make/target/product/selinux_policy_system.mk
+
+PRODUCT_HOST_PACKAGES += $(SEPOLICY_SYSTEM_MODULES_HOST)
+PRODUCT_PACKAGES += $(SEPOLICY_SYSTEM_MODULES)
 PRODUCT_PACKAGES += \
     adbd_system_api \
     apexd \
@@ -41,7 +45,6 @@ PRODUCT_PACKAGES += \
     odsign \
     remount \
     run-as \
-    selinux_policy_system \
     servicemanager \
     shell_and_utilities_system \
     task_profiles.json \
