@@ -64,6 +64,30 @@
       },
       "revId": "6e5b07a04d645d7d612bc97d67910cb91300a663",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "b60ff2a2_0ebece8c",
+        "filename": "provision/EmulatorProvisonLib/src/com/android/sdksetup/ProvisionActivity.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 84,
+      "author": {
+        "id": 1278660
+      },
+      "writtenOn": "2024-08-01T22:37:01Z",
+      "side": 1,
+      "message": "It is introduced to be overrided and there are overrides like `return true;`.",
+      "parentUuid": "85cd8956_c35d4cfa",
+      "range": {
+        "startLine": 84,
+        "startChar": 12,
+        "endLine": 84,
+        "endChar": 29
+      },
+      "revId": "6e5b07a04d645d7d612bc97d67910cb91300a663",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
