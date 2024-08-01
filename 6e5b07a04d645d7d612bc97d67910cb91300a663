@@ -1,0 +1,45 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "400aaa47_17f757dd",
+        "filename": "provision/EmulatorProvisonLib/src/com/android/sdksetup/ProvisionActivity.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 84,
+      "author": {
+        "id": 1278660
+      },
+      "writtenOn": "2024-08-01T22:24:14Z",
+      "side": 1,
+      "message": "I think you should check `Settings.Global.DEVICE_PROVISIONED` here instead. In some conditions `provisionRequired` always returns `true`.",
+      "range": {
+        "startLine": 84,
+        "startChar": 12,
+        "endLine": 84,
+        "endChar": 29
+      },
+      "fixSuggestions": [
+        {
+          "fixId": "785e238b_c0c7ea75",
+          "description": "prompt_to_edit API",
+          "replacements": [
+            {
+              "path": "provision/EmulatorProvisonLib/src/com/android/sdksetup/ProvisionActivity.java",
+              "range": {
+                "startLine": 84,
+                "startChar": 0,
+                "endLine": 85,
+                "endChar": 0
+              },
+              "replacement": "        if (Settings.Global.getInt(getContentResolver(), Settings.Global.DEVICE_PROVISIONED, 0) !\u003d 1) {\n"
+            }
+          ]
+        }
+      ],
+      "revId": "6e5b07a04d645d7d612bc97d67910cb91300a663",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
