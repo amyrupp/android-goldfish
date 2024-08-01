@@ -22,6 +22,30 @@
       },
       "revId": "41b74a17670a271271008252e6ef8de4239ffbe1",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "23e3d8bd_02bb1d0c",
+        "filename": "data/etc/advancedFeatures.ini",
+        "patchSetId": 1
+      },
+      "lineNbr": 32,
+      "author": {
+        "id": 1966846
+      },
+      "writtenOn": "2024-08-01T20:07:06Z",
+      "side": 1,
+      "message": "cl/658510520\n\nWill rollback the busytown branch addition of these targets first, but I will upload a new patch set to delete these *_uwb targets.",
+      "parentUuid": "05a47567_1559829f",
+      "range": {
+        "startLine": 32,
+        "startChar": 0,
+        "endLine": 32,
+        "endChar": 8
+      },
+      "revId": "41b74a17670a271271008252e6ef8de4239ffbe1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
