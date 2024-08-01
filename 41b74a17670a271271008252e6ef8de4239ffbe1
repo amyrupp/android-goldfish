@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "05a47567_1559829f",
+        "filename": "data/etc/advancedFeatures.ini",
+        "patchSetId": 1
+      },
+      "lineNbr": 32,
+      "author": {
+        "id": 1278660
+      },
+      "writtenOn": "2024-08-01T20:03:27Z",
+      "side": 1,
+      "message": "Delete\n\n./data/etc/advancedFeatures.ini.uwb\n./64bitonly/product/sdk_phone64_arm64_uwb.mk\n./64bitonly/product/sdk_phone64_x86_64_uwb.mk\n\n?",
+      "range": {
+        "startLine": 32,
+        "startChar": 0,
+        "endLine": 32,
+        "endChar": 8
+      },
+      "revId": "41b74a17670a271271008252e6ef8de4239ffbe1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
