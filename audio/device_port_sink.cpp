@@ -376,17 +376,19 @@ DevicePortSink::create(size_t readerBufferSizeHint,
     switch (xsd::stringToAudioDevice(address.deviceType)) {
     case xsd::AudioDevice::AUDIO_DEVICE_OUT_DEFAULT:
     case xsd::AudioDevice::AUDIO_DEVICE_OUT_SPEAKER:
-        {
-            auto sinkptr = TinyalsaSink::create(talsa::kPcmCard, talsa::kPcmDevice,
-                                                cfg, readerBufferSizeHint, initialFrames);
-            if (sinkptr != nullptr) {
-                return sinkptr;
-            } else {
-                ALOGW("%s:%d failed to create alsa sink for '%s'; creating NullSink instead.",
-                      __func__, __LINE__, address.deviceType.c_str());
-            }
-        }
-        break;
+    case xsd::AudioDevice::AUDIO_DEVICE_OUT_EARPIECE: {
+      auto sinkptr =
+          TinyalsaSink::create(talsa::kPcmCard, talsa::kPcmDevice, cfg,
+                               readerBufferSizeHint, initialFrames);
+      if (sinkptr != nullptr) {
+        return sinkptr;
+      } else {
+        ALOGW(
+            "%s:%d failed to create alsa sink for '%s'; creating NullSink "
+            "instead.",
+            __func__, __LINE__, address.deviceType.c_str());
+      }
+    } break;
 
     case xsd::AudioDevice::AUDIO_DEVICE_OUT_TELEPHONY_TX:
     case xsd::AudioDevice::AUDIO_DEVICE_OUT_BUS:
@@ -410,7 +412,8 @@ int DevicePortSink::getLatencyMs(const DeviceAddress &address, const AudioConfig
 
     case xsd::AudioDevice::AUDIO_DEVICE_OUT_DEFAULT:
     case xsd::AudioDevice::AUDIO_DEVICE_OUT_SPEAKER:
-        return TinyalsaSink::getLatencyMs(cfg);
+    case xsd::AudioDevice::AUDIO_DEVICE_OUT_EARPIECE:
+      return TinyalsaSink::getLatencyMs(cfg);
 
     case xsd::AudioDevice::AUDIO_DEVICE_OUT_TELEPHONY_TX:
     case xsd::AudioDevice::AUDIO_DEVICE_OUT_BUS:
@@ -426,6 +429,7 @@ bool DevicePortSink::validateDeviceAddress(const DeviceAddress& address) {
 
     case xsd::AudioDevice::AUDIO_DEVICE_OUT_DEFAULT:
     case xsd::AudioDevice::AUDIO_DEVICE_OUT_SPEAKER:
+    case xsd::AudioDevice::AUDIO_DEVICE_OUT_EARPIECE:
     case xsd::AudioDevice::AUDIO_DEVICE_OUT_TELEPHONY_TX:
     case xsd::AudioDevice::AUDIO_DEVICE_OUT_BUS:
         break;
