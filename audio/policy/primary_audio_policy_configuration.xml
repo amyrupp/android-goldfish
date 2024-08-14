@@ -3,6 +3,7 @@
 <module name="primary" halVersion="3.0">
     <attachedDevices>
         <item>Speaker</item>
+        <item>Earpiece</item>
         <item>Built-In Mic</item>
         <item>Telephony Tx</item>
         <item>Telephony Rx</item>
@@ -41,6 +42,8 @@
    <devicePorts>
         <devicePort tagName="Speaker" type="AUDIO_DEVICE_OUT_SPEAKER" role="sink">
         </devicePort>
+        <devicePort tagName="Earpiece" type="AUDIO_DEVICE_OUT_EARPIECE" role="sink">
+        </devicePort>
         <devicePort tagName="Telephony Tx" type="AUDIO_DEVICE_OUT_TELEPHONY_TX" role="sink">
         </devicePort>
 
@@ -54,6 +57,8 @@
     </devicePorts>
     <routes>
         <route type="mix" sink="Speaker"
+               sources="primary output"/>
+        <route type="mix" sink="Earpiece"
                sources="primary output"/>
         <route type="mix" sink="primary input"
                sources="Built-In Mic"/>
