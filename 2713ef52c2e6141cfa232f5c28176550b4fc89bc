@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "68f08cf9_c0263e9d",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1966846
+      },
+      "writtenOn": "2024-08-15T00:05:05Z",
+      "side": 1,
+      "message": "Removed the `*_uwb` targets. Will run some comprehensive Cts tests prior to submitting this CL.",
+      "revId": "2713ef52c2e6141cfa232f5c28176550b4fc89bc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}

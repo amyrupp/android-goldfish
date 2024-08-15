@@ -46,6 +46,30 @@
       },
       "revId": "41b74a17670a271271008252e6ef8de4239ffbe1",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "5658da0d_762d8ddd",
+        "filename": "data/etc/advancedFeatures.ini",
+        "patchSetId": 1
+      },
+      "lineNbr": 32,
+      "author": {
+        "id": 1966846
+      },
+      "writtenOn": "2024-08-15T00:05:05Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "23e3d8bd_02bb1d0c",
+      "range": {
+        "startLine": 32,
+        "startChar": 0,
+        "endLine": 32,
+        "endChar": 8
+      },
+      "revId": "41b74a17670a271271008252e6ef8de4239ffbe1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
