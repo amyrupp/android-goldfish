@@ -33,6 +33,24 @@
       "message": "nice",
       "revId": "2713ef52c2e6141cfa232f5c28176550b4fc89bc",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "8c5bcf37_c9ea2c6c",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1966846
+      },
+      "writtenOn": "2024-08-15T20:56:21Z",
+      "side": 1,
+      "message": "https://source.android.com/docs/compatibility/cts/downloads#android-14\n\nPerformed and passed UWB related Cts Tests specified in this specificiation:\n- `CtsUwbTestCases`\n- `CtsUwbMultiDeviceTestCase_UwbManagerTests`\n- `CtsUwbMultiDeviceTestCase_FiraRangingTests`",
+      "parentUuid": "68f08cf9_c0263e9d",
+      "revId": "2713ef52c2e6141cfa232f5c28176550b4fc89bc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
