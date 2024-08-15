@@ -1,0 +1,66 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "c6c7b877_28300758",
+        "filename": "gralloc/allocator.cpp",
+        "patchSetId": 4
+      },
+      "lineNbr": 308,
+      "author": {
+        "id": 1999272
+      },
+      "writtenOn": "2024-08-15T09:17:39Z",
+      "side": 1,
+      "message": "I might be completely wrong here, but I think RAW16 is not a recognized Pixel Format generally, so while it might be Android specific, I think we can get away with creating our own DRM_FORMAT by defining it here?\n\nYou can check here for more fourcc codes:\nhttps://fourcc.org/codecs.php#letter_r\n\n\nhttps://source.corp.google.com/piper///depot/google3/third_party/qemu/include/standard-headers/drm/drm_fourcc.h;bpv\u003d0;bpt\u003d1\n\nProbably just something like fourcc_code(\u0027R\u0027,\u0027A\u0027,\u0027W\u0027,\u00276\u0027) or whatever?\n\nAlso I am not sure if this is not just the same as R16G16B16A16_UNORM?",
+      "revId": "f41b39b71153267ad4f09ef0ef2eefff54f4a6fc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "1d4ecb70_6b3ae8ef",
+        "filename": "gralloc/allocator.cpp",
+        "patchSetId": 4
+      },
+      "lineNbr": 323,
+      "author": {
+        "id": 1999272
+      },
+      "writtenOn": "2024-08-15T09:17:39Z",
+      "side": 1,
+      "message": "Similarly here, I think we just need to have \n\nfourcc_code(\u0027Y\u0027,\u00271\u0027,\u00276\u0027,\u0027\u0027);",
+      "fixSuggestions": [
+        {
+          "fixId": "8c3cff97_ffb42444",
+          "description": "prompt_to_edit API",
+          "replacements": [
+            {
+              "path": "gralloc/allocator.cpp",
+              "range": {
+                "startLine": 308,
+                "startChar": 0,
+                "endLine": 309,
+                "endChar": 0
+              },
+              "replacement": "            req.drmFormat \u003d DRM_FORMAT_Y16;\n"
+            },
+            {
+              "path": "gralloc/allocator.cpp",
+              "range": {
+                "startLine": 323,
+                "startChar": 0,
+                "endLine": 324,
+                "endChar": 0
+              },
+              "replacement": "            req.drmFormat \u003d DRM_FORMAT_Y16;\n"
+            }
+          ]
+        }
+      ],
+      "revId": "f41b39b71153267ad4f09ef0ef2eefff54f4a6fc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
