@@ -54,6 +54,24 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "25849ad1_a8d9eef5",
+        "filename": "gralloc/allocator.cpp",
+        "patchSetId": 4
+      },
+      "lineNbr": 308,
+      "author": {
+        "id": 1278660
+      },
+      "writtenOn": "2024-08-16T22:46:42Z",
+      "side": 1,
+      "message": "Thank you. I am the goldfish camera team 😊 We just use the RGGB mosaic of 16bit values.",
+      "parentUuid": "78b564a0_ebc941cb",
+      "revId": "f41b39b71153267ad4f09ef0ef2eefff54f4a6fc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "1d4ecb70_6b3ae8ef",
@@ -135,6 +153,24 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "4bd767bf_09cd0ef5",
+        "filename": "gralloc/allocator.cpp",
+        "patchSetId": 4
+      },
+      "lineNbr": 323,
+      "author": {
+        "id": 1278660
+      },
+      "writtenOn": "2024-08-16T22:46:42Z",
+      "side": 1,
+      "message": "I think I\u0027ll put DRM_FORMAT_R16 here as well.",
+      "parentUuid": "8bb02d9f_f3ff8be2",
+      "revId": "f41b39b71153267ad4f09ef0ef2eefff54f4a6fc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "c28675e7_364a1bc2",
@@ -172,6 +208,30 @@
       "side": 1,
       "message": "the android platform doesn\u0027t really use them as far as I can tell. But I suppose this should be as correct as possible, for debuggability.\n\nIt looks like modifiers are vendor-specific: https://github.com/torvalds/linux/blob/master/include/uapi/drm/drm_fourcc.h#L413. It\u0027s valid to use DRM_FORMAT_MOD_LINEAR for your modifier for the most part, I think, which basically means you don\u0027t care about any vendor-specific layouts.",
       "parentUuid": "c28675e7_364a1bc2",
+      "range": {
+        "startLine": 835,
+        "startChar": 33,
+        "endLine": 835,
+        "endChar": 34
+      },
+      "revId": "f41b39b71153267ad4f09ef0ef2eefff54f4a6fc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "2d771464_37209c27",
+        "filename": "gralloc/mapper.cpp",
+        "patchSetId": 4
+      },
+      "lineNbr": 835,
+      "author": {
+        "id": 1278660
+      },
+      "writtenOn": "2024-08-16T22:46:42Z",
+      "side": 1,
+      "message": "Thank you.",
+      "parentUuid": "8ea81330_88880206",
       "range": {
         "startLine": 835,
         "startChar": 33,
