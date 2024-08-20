@@ -1,0 +1,119 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "b22cbe3e_adaa0f4e",
+        "filename": "gralloc/Android.bp",
+        "patchSetId": 9
+      },
+      "lineNbr": 2,
+      "author": {
+        "id": 1046320
+      },
+      "writtenOn": "2024-08-20T15:39:44Z",
+      "side": 1,
+      "message": "nit: 2024",
+      "range": {
+        "startLine": 2,
+        "startChar": 17,
+        "endLine": 2,
+        "endChar": 21
+      },
+      "revId": "22d8e41a5dde563f5b8f3fb1cef7058fd9063b1e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "a9a093e4_c02e9d63",
+        "filename": "gralloc/HostConnectionSession.h",
+        "patchSetId": 9
+      },
+      "lineNbr": 2,
+      "author": {
+        "id": 1046320
+      },
+      "writtenOn": "2024-08-20T15:39:44Z",
+      "side": 1,
+      "message": "nit: 2024",
+      "range": {
+        "startLine": 2,
+        "startChar": 16,
+        "endLine": 2,
+        "endChar": 20
+      },
+      "fixSuggestions": [
+        {
+          "fixId": "867100cb_c494623a",
+          "description": "prompt_to_edit API",
+          "replacements": [
+            {
+              "path": "gralloc/HostConnectionSession.h",
+              "range": {
+                "startLine": 2,
+                "startChar": 0,
+                "endLine": 3,
+                "endChar": 0
+              },
+              "replacement": "* Copyright (C) 2024 The Android Open Source Project\n"
+            }
+          ]
+        }
+      ],
+      "revId": "22d8e41a5dde563f5b8f3fb1cef7058fd9063b1e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "c7d0ffcf_59817fb3",
+        "filename": "gralloc/debugLevel.h",
+        "patchSetId": 9
+      },
+      "lineNbr": 26,
+      "author": {
+        "id": 1046320
+      },
+      "writtenOn": "2024-08-20T15:39:44Z",
+      "side": 1,
+      "message": "why the enums are lower cases ?",
+      "range": {
+        "startLine": 21,
+        "startChar": 2,
+        "endLine": 26,
+        "endChar": 17
+      },
+      "fixSuggestions": [
+        {
+          "fixId": "2d6c329c_d5a2734a",
+          "description": "prompt_to_edit API",
+          "replacements": [
+            {
+              "path": "gralloc/debugLevel.h",
+              "range": {
+                "startLine": 21,
+                "startChar": 0,
+                "endLine": 27,
+                "endChar": 0
+              },
+              "replacement": "    None \u003d 0,\n    Alloc \u003d 1,\n    Import \u003d 2,\n    Lock \u003d 3,\n    Flush \u003d 4,\n    Metadata \u003d 5,\n"
+            },
+            {
+              "path": "gralloc/debugLevel.h",
+              "range": {
+                "startLine": 32,
+                "startChar": 0,
+                "endLine": 33,
+                "endChar": 0
+              },
+              "replacement": "                                        static_cast\u003cint\u003e(DebugLevel::None)));\n"
+            }
+          ]
+        }
+      ],
+      "revId": "22d8e41a5dde563f5b8f3fb1cef7058fd9063b1e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
