@@ -24,6 +24,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "362950d3_b1ef3b3d",
+        "filename": "gralloc/Android.bp",
+        "patchSetId": 9
+      },
+      "lineNbr": 2,
+      "author": {
+        "id": 1278660
+      },
+      "writtenOn": "2024-08-20T16:24:45Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "b22cbe3e_adaa0f4e",
+      "range": {
+        "startLine": 2,
+        "startChar": 17,
+        "endLine": 2,
+        "endChar": 21
+      },
+      "revId": "22d8e41a5dde563f5b8f3fb1cef7058fd9063b1e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "a9a093e4_c02e9d63",
@@ -61,6 +85,30 @@
           ]
         }
       ],
+      "revId": "22d8e41a5dde563f5b8f3fb1cef7058fd9063b1e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "c427d381_23cf2dfa",
+        "filename": "gralloc/HostConnectionSession.h",
+        "patchSetId": 9
+      },
+      "lineNbr": 2,
+      "author": {
+        "id": 1278660
+      },
+      "writtenOn": "2024-08-20T16:24:45Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "a9a093e4_c02e9d63",
+      "range": {
+        "startLine": 2,
+        "startChar": 16,
+        "endLine": 2,
+        "endChar": 20
+      },
       "revId": "22d8e41a5dde563f5b8f3fb1cef7058fd9063b1e",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
@@ -112,6 +160,30 @@
           ]
         }
       ],
+      "revId": "22d8e41a5dde563f5b8f3fb1cef7058fd9063b1e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "b0031a74_a0350ecd",
+        "filename": "gralloc/debugLevel.h",
+        "patchSetId": 9
+      },
+      "lineNbr": 26,
+      "author": {
+        "id": 1278660
+      },
+      "writtenOn": "2024-08-20T16:24:45Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "c7d0ffcf_59817fb3",
+      "range": {
+        "startLine": 21,
+        "startChar": 2,
+        "endLine": 26,
+        "endChar": 17
+      },
       "revId": "22d8e41a5dde563f5b8f3fb1cef7058fd9063b1e",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
