@@ -22,6 +22,29 @@
       },
       "revId": "d4f345c0e933b446790ed2f0920b057ffa9426c7",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "a0db7ded_5d7c770a",
+        "filename": "board/emu64a16k/BoardConfig.mk",
+        "patchSetId": 1
+      },
+      "lineNbr": 25,
+      "author": {
+        "id": 1278660
+      },
+      "writtenOn": "2024-08-22T23:20:55Z",
+      "side": 1,
+      "message": "What does it do?",
+      "range": {
+        "startLine": 25,
+        "startChar": 0,
+        "endLine": 25,
+        "endChar": 16
+      },
+      "revId": "d4f345c0e933b446790ed2f0920b057ffa9426c7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
