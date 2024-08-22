@@ -45,6 +45,30 @@
       },
       "revId": "d4f345c0e933b446790ed2f0920b057ffa9426c7",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "877565d1_e0f807f8",
+        "filename": "board/emu64a16k/BoardConfig.mk",
+        "patchSetId": 1
+      },
+      "lineNbr": 25,
+      "author": {
+        "id": 1120458
+      },
+      "writtenOn": "2024-08-22T23:29:34Z",
+      "side": 1,
+      "message": "It declares that the device should boot in 16 KB, and it sets ro.product.page_size\u003d16384. Then, Vts16KPageSizeTest checks ro.product.page_size \u003d\u003d getpagesize(). That way, if there is a configuration error, we\u0027ll detect it.",
+      "parentUuid": "a0db7ded_5d7c770a",
+      "range": {
+        "startLine": 25,
+        "startChar": 0,
+        "endLine": 25,
+        "endChar": 16
+      },
+      "revId": "d4f345c0e933b446790ed2f0920b057ffa9426c7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
