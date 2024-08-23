@@ -24,6 +24,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "c2ce77ff_2c1a6100",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 12,
+      "author": {
+        "id": 1120458
+      },
+      "writtenOn": "2024-08-23T17:07:48Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "7bae07c6_647f816d",
+      "range": {
+        "startLine": 12,
+        "startChar": 0,
+        "endLine": 12,
+        "endChar": 9
+      },
+      "revId": "d4f345c0e933b446790ed2f0920b057ffa9426c7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "a0db7ded_5d7c770a",
@@ -61,6 +85,30 @@
       "side": 1,
       "message": "It declares that the device should boot in 16 KB, and it sets ro.product.page_size\u003d16384. Then, Vts16KPageSizeTest checks ro.product.page_size \u003d\u003d getpagesize(). That way, if there is a configuration error, we\u0027ll detect it.",
       "parentUuid": "a0db7ded_5d7c770a",
+      "range": {
+        "startLine": 25,
+        "startChar": 0,
+        "endLine": 25,
+        "endChar": 16
+      },
+      "revId": "d4f345c0e933b446790ed2f0920b057ffa9426c7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "83eb2d4a_24d0da6f",
+        "filename": "board/emu64a16k/BoardConfig.mk",
+        "patchSetId": 1
+      },
+      "lineNbr": 25,
+      "author": {
+        "id": 1120458
+      },
+      "writtenOn": "2024-08-23T17:07:48Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "877565d1_e0f807f8",
       "range": {
         "startLine": 25,
         "startChar": 0,
