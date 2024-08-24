@@ -46,6 +46,30 @@
       },
       "revId": "d66b37f410e7de0a7bcc37aa2f9ca1a179c18b7d",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "cedad803_18dcc163",
+        "filename": "product/generic.mk",
+        "patchSetId": 1
+      },
+      "lineNbr": 218,
+      "author": {
+        "id": 1278660
+      },
+      "writtenOn": "2024-08-24T04:20:39Z",
+      "side": 1,
+      "message": "then our camera/media/codecs.xml looks broken:\n\nhttps://android.googlesource.com/device/generic/goldfish/+/refs/heads/main/camera/media/codecs.xml#108\n\nbtw, this file mentions \"telephony\". Do you need it on TVs?",
+      "parentUuid": "04ae6686_587a7b0d",
+      "range": {
+        "startLine": 218,
+        "startChar": 4,
+        "endLine": 218,
+        "endChar": 126
+      },
+      "revId": "d66b37f410e7de0a7bcc37aa2f9ca1a179c18b7d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
