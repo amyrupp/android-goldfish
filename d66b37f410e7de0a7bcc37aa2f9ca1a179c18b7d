@@ -70,6 +70,30 @@
       },
       "revId": "d66b37f410e7de0a7bcc37aa2f9ca1a179c18b7d",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "abd35105_578e2eef",
+        "filename": "product/generic.mk",
+        "patchSetId": 1
+      },
+      "lineNbr": 218,
+      "author": {
+        "id": 1278660
+      },
+      "writtenOn": "2024-08-24T04:37:32Z",
+      "side": 1,
+      "message": "If think if you need MPEG2 we should add it here\n\nhttps://android.googlesource.com/device/generic/goldfish/+/refs/heads/main/camera/media/codecs_performance_c2.xml",
+      "parentUuid": "cedad803_18dcc163",
+      "range": {
+        "startLine": 218,
+        "startChar": 4,
+        "endLine": 218,
+        "endChar": 126
+      },
+      "revId": "d66b37f410e7de0a7bcc37aa2f9ca1a179c18b7d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
