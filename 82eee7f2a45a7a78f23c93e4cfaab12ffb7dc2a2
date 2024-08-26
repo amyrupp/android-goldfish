@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "69f77e3c_332345f5",
+        "filename": "board/kernel/arm64_16k_cmdline.txt",
+        "patchSetId": 3
+      },
+      "lineNbr": 1,
+      "author": {
+        "id": 1120458
+      },
+      "writtenOn": "2024-08-26T20:45:04Z",
+      "side": 1,
+      "message": "so the only change is that this should be `page_shift\u003d14`? or will you dump BOARD_KERNEL_CMDLINE here?",
+      "range": {
+        "startLine": 1,
+        "startChar": 0,
+        "endLine": 1,
+        "endChar": 21
+      },
+      "revId": "82eee7f2a45a7a78f23c93e4cfaab12ffb7dc2a2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
