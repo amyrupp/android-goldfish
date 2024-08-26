@@ -22,6 +22,30 @@
       },
       "revId": "82eee7f2a45a7a78f23c93e4cfaab12ffb7dc2a2",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "948443d5_721247a7",
+        "filename": "board/kernel/arm64_16k_cmdline.txt",
+        "patchSetId": 3
+      },
+      "lineNbr": 1,
+      "author": {
+        "id": 1278660
+      },
+      "writtenOn": "2024-08-26T20:48:04Z",
+      "side": 1,
+      "message": "I can\u0027t dump BOARD_KERNEL_CMDLINE here because this is not supported. I am not sure yet what I want to put here (in addition to `page_shift\u003d14`). We have some logic (arch and kernel version specific) around generating the kernel command line, I want to remove all those things from the host and move them into this file.",
+      "parentUuid": "69f77e3c_332345f5",
+      "range": {
+        "startLine": 1,
+        "startChar": 0,
+        "endLine": 1,
+        "endChar": 21
+      },
+      "revId": "82eee7f2a45a7a78f23c93e4cfaab12ffb7dc2a2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
