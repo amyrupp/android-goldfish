@@ -46,6 +46,30 @@
       },
       "revId": "82eee7f2a45a7a78f23c93e4cfaab12ffb7dc2a2",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "66a14de7_95505db0",
+        "filename": "board/kernel/arm64_16k_cmdline.txt",
+        "patchSetId": 3
+      },
+      "lineNbr": 1,
+      "author": {
+        "id": 1278660
+      },
+      "writtenOn": "2024-08-27T22:20:50Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "948443d5_721247a7",
+      "range": {
+        "startLine": 1,
+        "startChar": 0,
+        "endLine": 1,
+        "endChar": 21
+      },
+      "revId": "82eee7f2a45a7a78f23c93e4cfaab12ffb7dc2a2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
