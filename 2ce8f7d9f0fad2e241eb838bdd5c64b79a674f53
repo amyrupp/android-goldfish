@@ -46,6 +46,30 @@
       },
       "revId": "2ce8f7d9f0fad2e241eb838bdd5c64b79a674f53",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "7c81cf3d_11ba9242",
+        "filename": "board/kernel/x86_64_16k_cmdline.txt",
+        "patchSetId": 7
+      },
+      "lineNbr": 1,
+      "author": {
+        "id": 1046320
+      },
+      "writtenOn": "2024-08-28T15:51:20Z",
+      "side": 1,
+      "message": "Acknowledged",
+      "parentUuid": "1de99416_53fbef2e",
+      "range": {
+        "startLine": 1,
+        "startChar": 0,
+        "endLine": 1,
+        "endChar": 31
+      },
+      "revId": "2ce8f7d9f0fad2e241eb838bdd5c64b79a674f53",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
