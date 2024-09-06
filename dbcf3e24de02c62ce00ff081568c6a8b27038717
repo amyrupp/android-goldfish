@@ -16,6 +16,24 @@
       "message": "Please move it into tasks/emu_img_zip.mk",
       "revId": "dbcf3e24de02c62ce00ff081568c6a8b27038717",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "812eedfe_c33acde0",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1130827
+      },
+      "writtenOn": "2024-09-06T06:27:05Z",
+      "side": 1,
+      "message": "Do you mean merging the content into emu_img_zip.mk and not adding emu_extra_imgs.mk?",
+      "parentUuid": "10efaf93_fb239182",
+      "revId": "dbcf3e24de02c62ce00ff081568c6a8b27038717",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
