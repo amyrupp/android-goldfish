@@ -104,5 +104,5 @@ $(EMU_EXTRA_TARGET): $(EMU_EXTRA_TARGET_DEPENDENCIES) $(SOONG_ZIP)
 .PHONY: emu_extra_imgs
 emu_extra_imgs: $(EMU_EXTRA_TARGET)
 
-$(call dist-for-goals-with-filenametag, emu_extra_imgs, $(EMU_EXTRA_TARGET))
+$(call dist-for-goals-with-filenametag, droid, $(EMU_EXTRA_TARGET))
 endif
