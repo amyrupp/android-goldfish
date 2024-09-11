@@ -39,6 +39,23 @@
       "message": "I saw a previous bug: b/79699591, but I don\u0027t fully understand why vold can access ns/mnt in other non-goldfish devices.",
       "revId": "de5386e652d63865f4fc84408a35c39c0a747394",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "6d8b018c_bbb37405",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1219061
+      },
+      "writtenOn": "2024-09-11T01:38:16Z",
+      "side": 1,
+      "message": "Hi Bo Hu,\nCould you confirm if this CL is okay?",
+      "revId": "de5386e652d63865f4fc84408a35c39c0a747394",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
