@@ -80,6 +80,24 @@
       "message": "Hi Bo Hu,\nCould you confirm if this CL is okay?",
       "revId": "de5386e652d63865f4fc84408a35c39c0a747394",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "2027f4b0_987375cf",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1219061
+      },
+      "writtenOn": "2024-09-11T22:45:31Z",
+      "side": 1,
+      "message": "resolved",
+      "parentUuid": "6d8b018c_bbb37405",
+      "revId": "de5386e652d63865f4fc84408a35c39c0a747394",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
