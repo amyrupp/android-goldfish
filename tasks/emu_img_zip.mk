@@ -67,6 +67,8 @@ $(INTERNAL_EMULATOR_PACKAGE_TARGET): $(INTERNAL_EMULATOR_PACKAGE_TARGET_DEPENDEN
 .PHONY: emu_img_zip
 emu_img_zip: $(INTERNAL_EMULATOR_PACKAGE_TARGET)
 
+$(call dist-for-goals-with-filenametag, emu_img_zip, $(INTERNAL_EMULATOR_PACKAGE_TARGET))
+
 # TODO(b/361152997): replace goog_emu_imgs with emu_img_zip and retire this target
 .PHONY: goog_emu_imgs
 goog_emu_imgs: emu_img_zip
