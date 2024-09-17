@@ -16,6 +16,23 @@
       "message": "do we know why it was added ?",
       "revId": "1649999ed418926afec4926ea774e64327719fef",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "d0384ef4_ad9bb84f",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1046320
+      },
+      "writtenOn": "2024-09-17T18:19:26Z",
+      "side": 1,
+      "message": "please check this bug:\nhttps://b.corp.google.com/issues/189960236",
+      "revId": "1649999ed418926afec4926ea774e64327719fef",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ],
   "submitRequirementResults": [
