@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "37cf0dce_c5592f14",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 3633430
+      },
+      "writtenOn": "2024-09-18T03:05:33Z",
+      "side": 1,
+      "message": "git fetch https://android.googlesource.com/device/generic/goldfish refs/changes/54/2118054/1 \u0026\u0026 git checkout -b change-2118054 FETCH_HEAD",
+      "revId": "baccd32ef61e261991ca53247a9f07f7ecf1f6fd",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
