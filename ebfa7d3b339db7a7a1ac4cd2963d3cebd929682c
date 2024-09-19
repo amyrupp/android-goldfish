@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "c5c53aa0_02848001",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 4
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1046320
+      },
+      "writtenOn": "2024-09-19T01:08:34Z",
+      "side": 1,
+      "message": "thanks roman, will this get published on go/ab/ for download ?",
+      "revId": "ebfa7d3b339db7a7a1ac4cd2963d3cebd929682c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
