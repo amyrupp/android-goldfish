@@ -88,6 +88,24 @@
       "parentUuid": "9e428f86_096e5211",
       "revId": "ebfa7d3b339db7a7a1ac4cd2963d3cebd929682c",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "6385d823_c927912e",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 4
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1278660
+      },
+      "writtenOn": "2024-09-19T20:08:23Z",
+      "side": 1,
+      "message": "Yes, we need aosp/3188587 to merge before this one. Otherwise emu_img_zip will fail.",
+      "parentUuid": "a1aea771_fb8487c3",
+      "revId": "ebfa7d3b339db7a7a1ac4cd2963d3cebd929682c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
