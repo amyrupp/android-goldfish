@@ -16,6 +16,24 @@
       "message": "thanks roman, will this get published on go/ab/ for download ?",
       "revId": "ebfa7d3b339db7a7a1ac4cd2963d3cebd929682c",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "9f280308_a3a5b93d",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 4
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1278660
+      },
+      "writtenOn": "2024-09-19T01:12:08Z",
+      "side": 1,
+      "message": "I did not find the list of artifacts to save into go/ab, I assume it saves everything. We can merge and see if it will be there.",
+      "parentUuid": "c5c53aa0_02848001",
+      "revId": "ebfa7d3b339db7a7a1ac4cd2963d3cebd929682c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
