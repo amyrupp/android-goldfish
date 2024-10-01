@@ -1,3 +1,23 @@
+ifneq ($(filter $(LOCAL_PATH),$(PRODUCT_SOONG_NAMESPACES)),)
+
+  ifeq ($(BUILD_QEMU_IMAGES),true)
+    QEMU_CUSTOMIZATIONS := true
+  endif
+
+  ifeq ($(QEMU_CUSTOMIZATIONS),true)
+    INSTALLED_EMULATOR_INFO_TXT_TARGET := $(PRODUCT_OUT)/emulator-info.txt
+    emulator_info_txt := $(wildcard ${LOCAL_PATH}/emulator-info.txt)
+
+$(INSTALLED_EMULATOR_INFO_TXT_TARGET): $(emulator_info_txt)
+	$(call pretty,"Generated: ($@)")
+	$(hide) grep -v '#' $< > $@
+
+    $(call dist-for-goals, dist_files, $(INSTALLED_EMULATOR_INFO_TXT_TARGET))
+    $(call dist-for-goals, sdk, $(INSTALLED_EMULATOR_INFO_TXT_TARGET))
+
+    subdir_makefiles=$(call first-makefiles-under,$(LOCAL_PATH))
+    $(foreach mk,$(subdir_makefiles),$(info including $(mk) ...)$(eval include $(mk)))
+
 # Rules to generate a zip file that contains google emulator images
 # and other files for distribution
 
@@ -107,3 +127,5 @@ emu_extra_imgs: $(EMU_EXTRA_TARGET)
 
 $(call dist-for-goals-with-filenametag, emu_extra_imgs, $(EMU_EXTRA_TARGET))
 endif
+endif # QEMU_CUSTOMIZATIONS
+endif # PRODUCT_SOONG_NAMESPACES
