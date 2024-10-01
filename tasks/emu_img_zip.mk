@@ -1,6 +1,23 @@
 # Rules to generate a zip file that contains google emulator images
 # and other files for distribution
 
+ifneq ($(filter device/generic/goldfish,$(PRODUCT_SOONG_NAMESPACES)),)
+
+  ifeq ($(BUILD_QEMU_IMAGES),true)
+    QEMU_CUSTOMIZATIONS := true
+  endif
+
+  ifeq ($(QEMU_CUSTOMIZATIONS),true)
+    INSTALLED_EMULATOR_INFO_TXT_TARGET := $(PRODUCT_OUT)/emulator-info.txt
+    emulator_info_txt := $(wildcard device/generic/goldfish/emulator-info.txt)
+
+$(INSTALLED_EMULATOR_INFO_TXT_TARGET): $(emulator_info_txt)
+	$(call pretty,"Generated: ($@)")
+	$(hide) grep -v '#' $< > $@
+
+    $(call dist-for-goals, dist_files, $(INSTALLED_EMULATOR_INFO_TXT_TARGET))
+    $(call dist-for-goals, sdk, $(INSTALLED_EMULATOR_INFO_TXT_TARGET))
+
 ifneq ($(filter sdk_% gcar_%, $(TARGET_PRODUCT)),)
 target_notice_file_txt := $(TARGET_OUT_INTERMEDIATES)/NOTICE.txt
 
@@ -107,3 +124,5 @@ emu_extra_imgs: $(EMU_EXTRA_TARGET)
 
 $(call dist-for-goals-with-filenametag, emu_extra_imgs, $(EMU_EXTRA_TARGET))
 endif
+endif # QEMU_CUSTOMIZATIONS
+endif # PRODUCT_SOONG_NAMESPACES
