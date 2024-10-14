@@ -46,6 +46,30 @@
       },
       "revId": "04b8f753abbfe2fd5264751dbd7cc19216758724",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "409f3aa4_1896134d",
+        "filename": "init.ranchu.rc",
+        "patchSetId": 1
+      },
+      "lineNbr": 26,
+      "author": {
+        "id": 1278660
+      },
+      "writtenOn": "2024-10-14T16:06:07Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "7699ceb9_e32d610e",
+      "range": {
+        "startLine": 25,
+        "startChar": 0,
+        "endLine": 26,
+        "endChar": 103
+      },
+      "revId": "04b8f753abbfe2fd5264751dbd7cc19216758724",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
