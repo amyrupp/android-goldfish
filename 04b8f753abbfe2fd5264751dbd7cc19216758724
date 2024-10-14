@@ -22,6 +22,30 @@
       },
       "revId": "04b8f753abbfe2fd5264751dbd7cc19216758724",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "7699ceb9_e32d610e",
+        "filename": "init.ranchu.rc",
+        "patchSetId": 1
+      },
+      "lineNbr": 26,
+      "author": {
+        "id": 1967833
+      },
+      "writtenOn": "2024-10-14T16:05:34Z",
+      "side": 1,
+      "message": "It should be empty by default, and that\u0027d be fine. We\u0027ll make some changes on the host side to set them only when GuestAngle is used on certain GPUs.",
+      "parentUuid": "941af056_458dd54c",
+      "range": {
+        "startLine": 25,
+        "startChar": 0,
+        "endLine": 26,
+        "endChar": 103
+      },
+      "revId": "04b8f753abbfe2fd5264751dbd7cc19216758724",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
