@@ -24,6 +24,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "1bc649ce_6368068f",
+        "filename": "Android.bp",
+        "patchSetId": 2
+      },
+      "lineNbr": 38,
+      "author": {
+        "id": 1318142
+      },
+      "writtenOn": "2024-11-01T18:53:36Z",
+      "side": 1,
+      "message": "Its function is on the property \"dist\", we don\u0027t need to use/list the module in any product configuration. When \"m dist_files dist\" or \"m sdk dist\" is run, the output of this module will be put in out/dist/.",
+      "parentUuid": "2bfe9cad_55080302",
+      "range": {
+        "startLine": 38,
+        "startChar": 11,
+        "endLine": 38,
+        "endChar": 28
+      },
+      "revId": "8cb3f2c6861a8447a0a00712e7ac54f66bdf4d4b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "8556c3fa_a50356fb",
@@ -37,6 +61,30 @@
       "writtenOn": "2024-11-01T16:43:17Z",
       "side": 1,
       "message": "Could you please elaborate what this means?",
+      "range": {
+        "startLine": 41,
+        "startChar": 11,
+        "endLine": 41,
+        "endChar": 21
+      },
+      "revId": "8cb3f2c6861a8447a0a00712e7ac54f66bdf4d4b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "af0273ee_78b6873b",
+        "filename": "Android.bp",
+        "patchSetId": 2
+      },
+      "lineNbr": 41,
+      "author": {
+        "id": 1318142
+      },
+      "writtenOn": "2024-11-01T18:53:36Z",
+      "side": 1,
+      "message": "A better name for the output file could be \"emulator-info.txt\", but it is not feasible in this case because the input of this module is \"emulator-info.txt\" already and using the same name as output will cause error of duplicate labels. Labels, in the context of genrule, are filenames of inputs/outputs/tools that can be used with $(location) in property \"cmd\". See more details here: https://ci.android.com/builds/submitted/12592984/linux/latest/view/soong_build.html\n\nThe filename of output here is not used anywhere, so any valid filename is ok here. And when it\u0027s disted, the final filename in out/dist is defined by property \"dest\" as below.",
+      "parentUuid": "8556c3fa_a50356fb",
       "range": {
         "startLine": 41,
         "startChar": 11,
