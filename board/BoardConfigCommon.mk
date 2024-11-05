@@ -22,7 +22,7 @@ SYSTEM_EXT_PRIVATE_SEPOLICY_DIRS += device/generic/goldfish/sepolicy/system_ext/
 TARGET_BOOTLOADER_BOARD_NAME := goldfish_$(TARGET_ARCH)
 
 NUM_FRAMEBUFFER_SURFACE_BUFFERS := 3
-
+TARGET_USES_VULKAN := true
 # Build OpenGLES emulation guest and host libraries
 BUILD_EMULATOR_OPENGL := true
 BUILD_QEMU_IMAGES := true
