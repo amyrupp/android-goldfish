@@ -113,6 +113,9 @@ public abstract class ProvisionActivity extends Activity {
     protected void provisionWifi(final String ssid) {
         Settings.Global.putInt(getContentResolver(), Settings.Global.TETHER_OFFLOAD_DISABLED, 1);
 
+        if (isVisibleBackgroundUser(getApplicationContext())) {
+            return;
+        }
         final WifiManager mWifiManager = getApplicationContext().getSystemService(WifiManager.class);
         if (!mWifiManager.setWifiEnabled(true)) {
             Log.e(TAG(), "Unable to turn on Wi-Fi");
