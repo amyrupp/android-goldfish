@@ -16,6 +16,57 @@
       "message": "Please remove the cherry-pick related stuff.",
       "revId": "6a5c83af08e5cee3bf9d7732214a22850b245f3a",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "3a5ac8ab_681df636",
+        "filename": "provision/EmulatorProvisonLib/src/com/android/sdksetup/ProvisionActivity.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 116,
+      "author": {
+        "id": 1278660
+      },
+      "writtenOn": "2024-11-12T04:42:30Z",
+      "side": 1,
+      "message": "Maybe move it to the very beginning of the function?",
+      "range": {
+        "startLine": 116,
+        "startChar": 8,
+        "endLine": 116,
+        "endChar": 10
+      },
+      "fixSuggestions": [
+        {
+          "fixId": "57321f25_d29d7103",
+          "description": "prompt_to_edit API",
+          "replacements": [
+            {
+              "path": "provision/EmulatorProvisonLib/src/com/android/sdksetup/ProvisionActivity.java",
+              "range": {
+                "startLine": 103,
+                "startChar": 0,
+                "endLine": 103,
+                "endChar": 0
+              },
+              "replacement": "        if (isVisibleBackgroundUser(getApplicationContext())) {\n            return;\n        }\n"
+            },
+            {
+              "path": "provision/EmulatorProvisonLib/src/com/android/sdksetup/ProvisionActivity.java",
+              "range": {
+                "startLine": 116,
+                "startChar": 0,
+                "endLine": 119,
+                "endChar": 0
+              },
+              "replacement": ""
+            }
+          ]
+        }
+      ],
+      "revId": "6a5c83af08e5cee3bf9d7732214a22850b245f3a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
