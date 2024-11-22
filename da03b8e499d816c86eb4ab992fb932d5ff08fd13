@@ -16,6 +16,24 @@
       "message": "abtd run in progress: https://android-build.corp.google.com/abtd/run/L15200030007923116/",
       "revId": "da03b8e499d816c86eb4ab992fb932d5ff08fd13",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "9be31954_1fcf7cf3",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1986660
+      },
+      "writtenOn": "2024-11-22T17:15:07Z",
+      "side": 1,
+      "message": "The build passed!",
+      "parentUuid": "24782b4a_4bf42e10",
+      "revId": "da03b8e499d816c86eb4ab992fb932d5ff08fd13",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
