@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "24782b4a_4bf42e10",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1986660
+      },
+      "writtenOn": "2024-11-22T16:32:19Z",
+      "side": 1,
+      "message": "abtd run in progress: https://android-build.corp.google.com/abtd/run/L15200030007923116/",
+      "revId": "da03b8e499d816c86eb4ab992fb932d5ff08fd13",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
