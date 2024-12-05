@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "fae04322_dd9ed200",
+        "filename": "product/generic.mk",
+        "patchSetId": 1
+      },
+      "lineNbr": 41,
+      "author": {
+        "id": 1833664
+      },
+      "writtenOn": "2024-12-05T22:54:02Z",
+      "side": 0,
+      "message": "This is the last vestige of this old property in AOSP. Let\u0027s clean it up.",
+      "range": {
+        "startLine": 41,
+        "startChar": 24,
+        "endLine": 41,
+        "endChar": 35
+      },
+      "revId": "a60934f868b0e46ba50944c7c9507887b53c9b33",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
