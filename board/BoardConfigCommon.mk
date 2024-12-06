@@ -34,6 +34,9 @@ USE_OPENGL_RENDERER := true
 # Emulator doesn't support sparse image format.
 TARGET_USERIMAGES_SPARSE_EXT_DISABLED := true
 
+# Include namespaces for non-AB updater
+PRODUCT_SOONG_NAMESPACES += bootable/deprecated-ota
+
 # emulator is Non-A/B device
 AB_OTA_UPDATER := false
 AB_OTA_PARTITIONS :=
