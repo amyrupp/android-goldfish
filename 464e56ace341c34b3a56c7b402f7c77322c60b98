@@ -199,6 +199,24 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "202d12db_1d3560e7",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1278660
+      },
+      "writtenOn": "2024-12-10T19:27:28Z",
+      "side": 1,
+      "message": "There is no presubmit target for sdk_phone64_x86_64.",
+      "parentUuid": "1c43c9ec_97d256e8",
+      "revId": "464e56ace341c34b3a56c7b402f7c77322c60b98",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "fad2a5b3_c8d5e3e7",
         "filename": "board/BoardConfigCommon.mk",
         "patchSetId": 1
