@@ -212,6 +212,24 @@
       "message": "Leave a comment here on why we would want to keep a previous true value?\n\nOr if OTAs are never applied to emulators, would it make sense to always set it to true here?",
       "revId": "464e56ace341c34b3a56c7b402f7c77322c60b98",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "0da7ed30_ca5f4114",
+        "filename": "board/BoardConfigCommon.mk",
+        "patchSetId": 1
+      },
+      "lineNbr": 38,
+      "author": {
+        "id": 1278660
+      },
+      "writtenOn": "2024-12-10T19:26:51Z",
+      "side": 1,
+      "message": "\u003e would it make sense to always set it to true here?\n\n+1. As I understand setting this to `false` does not make sense anymore.",
+      "parentUuid": "fad2a5b3_c8d5e3e7",
+      "revId": "464e56ace341c34b3a56c7b402f7c77322c60b98",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ],
   "submitRequirementResults": [
