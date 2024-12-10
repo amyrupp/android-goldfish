@@ -52,6 +52,24 @@
       "parentUuid": "997c3e7f_a71f77fa",
       "revId": "464e56ace341c34b3a56c7b402f7c77322c60b98",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "1b323e87_4aa35dd3",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1710792
+      },
+      "writtenOn": "2024-12-10T18:29:05Z",
+      "side": 1,
+      "message": "All targets(on aosp or not) need to define an OTA mechanism they wish to use. We don\u0027t have the infra to support \"undefined OTA configuration\"",
+      "parentUuid": "1461bbed_a358ac0a",
+      "revId": "464e56ace341c34b3a56c7b402f7c77322c60b98",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ],
   "submitRequirementResults": [
