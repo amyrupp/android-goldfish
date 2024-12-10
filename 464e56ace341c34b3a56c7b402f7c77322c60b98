@@ -106,6 +106,24 @@
       "parentUuid": "16db33cb_5a112db7",
       "revId": "464e56ace341c34b3a56c7b402f7c77322c60b98",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "b812d950_0250d37b",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1710792
+      },
+      "writtenOn": "2024-12-10T18:51:48Z",
+      "side": 1,
+      "message": "Setting to `true` tells the build system this target is AB, and removes non-AB dependencies. The build failure we are seeing is due to missing non-AB dependency, so setting `AB_OTA_UPDATER` to `true` would fix the build failure. Now, since sdk targets aren\u0027t actually going to be OTA updated, we do not need to implement anything after setting `AB_OTA_UPDATER` to true.",
+      "parentUuid": "fec45061_d29e9900",
+      "revId": "464e56ace341c34b3a56c7b402f7c77322c60b98",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ],
   "submitRequirementResults": [
