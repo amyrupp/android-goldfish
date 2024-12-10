@@ -88,6 +88,24 @@
       "parentUuid": "1b323e87_4aa35dd3",
       "revId": "464e56ace341c34b3a56c7b402f7c77322c60b98",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "fec45061_d29e9900",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1278660
+      },
+      "writtenOn": "2024-12-10T18:47:59Z",
+      "side": 1,
+      "message": "\u003e I don\u0027t think SDK targets are actually updated via OTA\n\nWhy set AB_OTA_UPDATER to true then?",
+      "parentUuid": "16db33cb_5a112db7",
+      "revId": "464e56ace341c34b3a56c7b402f7c77322c60b98",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ],
   "submitRequirementResults": [
