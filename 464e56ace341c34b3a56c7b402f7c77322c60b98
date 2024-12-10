@@ -70,6 +70,24 @@
       "parentUuid": "1461bbed_a358ac0a",
       "revId": "464e56ace341c34b3a56c7b402f7c77322c60b98",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "16db33cb_5a112db7",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1710792
+      },
+      "writtenOn": "2024-12-10T18:30:15Z",
+      "side": 1,
+      "message": "For SDK targets, they\u0027ve used non-AB OTA for the past. But non-AB support is removed from AOSP now, so all targets still on non-AB need to migrate to AB updates. I don\u0027t think SDK targets are actually updated via OTA(sdk targets aren\u0027t flashed to devices anyway). So migration should be a trivial change.",
+      "parentUuid": "1b323e87_4aa35dd3",
+      "revId": "464e56ace341c34b3a56c7b402f7c77322c60b98",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ],
   "submitRequirementResults": [
