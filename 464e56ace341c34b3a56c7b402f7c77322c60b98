@@ -16,6 +16,24 @@
       "message": "\u003e sdk_car targets need to set AB_OTA_UPDATER as true\n\nDo sdk_car targets support OTA?",
       "revId": "464e56ace341c34b3a56c7b402f7c77322c60b98",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "997c3e7f_a71f77fa",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1710792
+      },
+      "writtenOn": "2024-12-10T18:25:26Z",
+      "side": 1,
+      "message": "sdk_car targets are enabled on aosp branches, so I would assume so? If sdk_car targets do not intend to support aosp builds, we should disable presubmit/postsubmit sdk_car targets on aosp branches.",
+      "parentUuid": "c96ed794_0d7ce01e",
+      "revId": "464e56ace341c34b3a56c7b402f7c77322c60b98",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ],
   "submitRequirementResults": [
