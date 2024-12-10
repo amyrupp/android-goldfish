@@ -142,6 +142,24 @@
       "parentUuid": "b812d950_0250d37b",
       "revId": "464e56ace341c34b3a56c7b402f7c77322c60b98",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "1c43c9ec_97d256e8",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1710792
+      },
+      "writtenOn": "2024-12-10T19:23:11Z",
+      "side": 1,
+      "message": "Do affected goldfish have presubmit targets? We would want to verify that affected targets builds fine if we are flipping `AB_OTA_UPDATER` to `true` . If not I can verify locally.",
+      "parentUuid": "cb13abe9_e43a869d",
+      "revId": "464e56ace341c34b3a56c7b402f7c77322c60b98",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ],
   "submitRequirementResults": [
