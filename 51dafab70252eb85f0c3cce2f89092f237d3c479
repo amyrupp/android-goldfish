@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "89fad37b_31423bb9",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1966846
+      },
+      "writtenOn": "2024-12-10T22:52:57Z",
+      "side": 1,
+      "message": "aosp/3370130\n\nSimilarly with CF, GF also has to be reverted to fix b/383387751",
+      "revId": "51dafab70252eb85f0c3cce2f89092f237d3c479",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
