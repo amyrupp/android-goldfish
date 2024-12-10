@@ -3,6 +3,23 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "13c03f48_b4e86d6f",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 9,
+      "author": {
+        "id": 1002751
+      },
+      "writtenOn": "2024-12-10T19:23:32Z",
+      "side": 1,
+      "message": "What makes this specific to sdk_car?  Wouldn\u0027t anything trying to build and dist emulator system images hit this?",
+      "revId": "464e56ace341c34b3a56c7b402f7c77322c60b98",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "c96ed794_0d7ce01e",
         "filename": "/PATCHSET_LEVEL",
         "patchSetId": 1
@@ -158,6 +175,23 @@
       "side": 1,
       "message": "Do affected goldfish have presubmit targets? We would want to verify that affected targets builds fine if we are flipping `AB_OTA_UPDATER` to `true` . If not I can verify locally.",
       "parentUuid": "cb13abe9_e43a869d",
+      "revId": "464e56ace341c34b3a56c7b402f7c77322c60b98",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "fad2a5b3_c8d5e3e7",
+        "filename": "board/BoardConfigCommon.mk",
+        "patchSetId": 1
+      },
+      "lineNbr": 38,
+      "author": {
+        "id": 1002751
+      },
+      "writtenOn": "2024-12-10T19:23:32Z",
+      "side": 1,
+      "message": "Leave a comment here on why we would want to keep a previous true value?\n\nOr if OTAs are never applied to emulators, would it make sense to always set it to true here?",
       "revId": "464e56ace341c34b3a56c7b402f7c77322c60b98",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
