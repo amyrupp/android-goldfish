@@ -20,6 +20,24 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "90620c94_31f852a5",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 9,
+      "author": {
+        "id": 1278660
+      },
+      "writtenOn": "2024-12-10T19:24:51Z",
+      "side": 1,
+      "message": "\u003e What makes this specific to sdk_car?\n\n+1",
+      "parentUuid": "13c03f48_b4e86d6f",
+      "revId": "464e56ace341c34b3a56c7b402f7c77322c60b98",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "c96ed794_0d7ce01e",
         "filename": "/PATCHSET_LEVEL",
         "patchSetId": 1
