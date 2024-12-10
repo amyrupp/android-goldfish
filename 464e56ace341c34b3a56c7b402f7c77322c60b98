@@ -38,6 +38,24 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "f2b50e9c_5207f6e7",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 9,
+      "author": {
+        "id": 1710792
+      },
+      "writtenOn": "2024-12-10T19:31:54Z",
+      "side": 1,
+      "message": "Anyone setting AB_OTA_UPDATER to false and trying to build on aosp would fail. In b/380352124 , only car_sdk targets on aosp-main-throttled are referencing goldfish makefiles, hence it is failing. If car_sdk targets do not intend to support aosp builds, then removing car_sdk targets from aosp-main-throttled is also an option.",
+      "parentUuid": "90620c94_31f852a5",
+      "revId": "464e56ace341c34b3a56c7b402f7c77322c60b98",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "c96ed794_0d7ce01e",
         "filename": "/PATCHSET_LEVEL",
         "patchSetId": 1
