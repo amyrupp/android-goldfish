@@ -34,8 +34,9 @@ USE_OPENGL_RENDERER := true
 # Emulator doesn't support sparse image format.
 TARGET_USERIMAGES_SPARSE_EXT_DISABLED := true
 
-# emulator is Non-A/B device
-AB_OTA_UPDATER := false
+# Non-AB is not supported. Setting AB_OTA_UPDATER as true by default to remove
+# the non-AB dependencies
+AB_OTA_UPDATER := true
 AB_OTA_PARTITIONS :=
 
 BOARD_USES_SYSTEM_OTHER_ODEX :=
