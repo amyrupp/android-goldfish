@@ -34,6 +34,24 @@
       "parentUuid": "c96ed794_0d7ce01e",
       "revId": "464e56ace341c34b3a56c7b402f7c77322c60b98",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "1461bbed_a358ac0a",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1278660
+      },
+      "writtenOn": "2024-12-10T18:27:24Z",
+      "side": 1,
+      "message": "I am not sure how OTA and AOSP are related. I think it is perfectly correct to be in AOSP without OTA.",
+      "parentUuid": "997c3e7f_a71f77fa",
+      "revId": "464e56ace341c34b3a56c7b402f7c77322c60b98",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ],
   "submitRequirementResults": [
