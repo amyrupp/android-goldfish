@@ -16,6 +16,24 @@
       "message": "No, you need to update the system image size, see go/aog/3405119",
       "revId": "f7ea347490da998b383e7fad79b0068a7cb60527",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "fa61af28_409cb617",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1219061
+      },
+      "writtenOn": "2024-12-11T22:37:42Z",
+      "side": 1,
+      "message": "As mentioned in the bug, after updating system image, the build is fine but the device still cannot boot.",
+      "parentUuid": "c4bdb3ff_79eeb292",
+      "revId": "f7ea347490da998b383e7fad79b0068a7cb60527",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
