@@ -16,6 +16,23 @@
       "message": "We call ioctl on a netwlink socket with SIOCGIFINDEX here:\n\nhttps://android.googlesource.com/device/generic/goldfish/+/refs/heads/main/dhcp/client/interface.cpp#98",
       "revId": "3dbda12e245654cdf0d84534c67d101e52dfc382",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "fff63242_c37b6223",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1278660
+      },
+      "writtenOn": "2024-12-11T18:55:59Z",
+      "side": 1,
+      "message": "abandon?",
+      "revId": "3dbda12e245654cdf0d84534c67d101e52dfc382",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
