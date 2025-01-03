@@ -31,10 +31,12 @@ RAMDISK_KERNEL_MODULES := \
 RAMDISK_SYSTEM_KERNEL_MODULES += \
     virtio_blk.ko \
     virtio_console.ko \
-    virtio_pci.ko \
     virtio_pci_legacy_dev.ko \
-    virtio_pci_modern_dev.ko \
     vmw_vsock_virtio_transport.ko \
+
+#    virtio_pci.ko \
+#    virtio_pci_modern_dev.ko \
+
 
 BOARD_SYSTEM_KERNEL_MODULES := $(wildcard $(KERNEL_ARTIFACTS_PATH)/*.ko)
 
