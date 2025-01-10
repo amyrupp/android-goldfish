@@ -39,6 +39,47 @@
       },
       "revId": "d6505862099295a48c5347eb099495250602d7cc",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "1a8d160a_c0b9b248",
+        "filename": "hals/audio/stream_in.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 242,
+      "author": {
+        "id": 1040213
+      },
+      "writtenOn": "2025-01-10T23:18:34Z",
+      "side": 1,
+      "message": "nit: GUARDED_BY?\n\n\nif mSource is a thread-safe object then a std::shared_ptr might be useful to access the object outside of the ptr mutex.",
+      "range": {
+        "startLine": 242,
+        "startChar": 36,
+        "endLine": 242,
+        "endChar": 46
+      },
+      "fixSuggestions": [
+        {
+          "fixId": "c25f45f8_f55af492",
+          "description": "prompt_to_edit API",
+          "replacements": [
+            {
+              "path": "hals/audio/stream_in.cpp",
+              "range": {
+                "startLine": 242,
+                "startChar": 0,
+                "endLine": 243,
+                "endChar": 0
+              },
+              "replacement": "    std::unique_ptr\u003cDevicePortSource\u003e mSource GUARDED_BY(mExternalSourceReadLock);\n"
+            }
+          ]
+        }
+      ],
+      "revId": "d6505862099295a48c5347eb099495250602d7cc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
