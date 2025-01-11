@@ -104,6 +104,30 @@
       ],
       "revId": "d6505862099295a48c5347eb099495250602d7cc",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "9c02ef98_af2f8425",
+        "filename": "hals/audio/stream_in.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 242,
+      "author": {
+        "id": 1042638
+      },
+      "writtenOn": "2025-01-11T00:31:48Z",
+      "side": 1,
+      "message": "We don\u0027t strictly always take the mutex when accessing `mSource` on from the `threadLoop`. You can see the instance that Roman has pointed out (line `140`), and also this happens inside `processCommand` and its child functions. The main purpose of the mutex is to make updates to `mSource` visible to Binder threads that call `getCapturePosition`, and also to make sure that the `threadLoop` does not delete the source while `getCapturePosition` is running. I believe, you had the same understanding when you were authoring your original patch ag/23103636.",
+      "parentUuid": "1a8d160a_c0b9b248",
+      "range": {
+        "startLine": 242,
+        "startChar": 36,
+        "endLine": 242,
+        "endChar": 46
+      },
+      "revId": "d6505862099295a48c5347eb099495250602d7cc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
