@@ -69,6 +69,24 @@
       "parentUuid": "f4991c12_4c3ae192",
       "revId": "f213e8d57a71c9bbead91b7346b054ea303f736c",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "acef31d6_d8d222d4",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1120458
+      },
+      "writtenOn": "2025-01-16T01:04:48Z",
+      "side": 1,
+      "message": "I don\u0027t. The reason is to save presubmit resources.",
+      "parentUuid": "af9dbaba_6e1fc4e5",
+      "revId": "f213e8d57a71c9bbead91b7346b054ea303f736c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
