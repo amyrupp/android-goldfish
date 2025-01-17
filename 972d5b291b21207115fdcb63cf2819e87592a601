@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "27d18dd3_3600396e",
+        "filename": "sepolicy/vendor/shell.te",
+        "patchSetId": 1
+      },
+      "lineNbr": 8,
+      "author": {
+        "id": 1120458
+      },
+      "writtenOn": "2025-01-17T22:31:13Z",
+      "side": 1,
+      "message": "missed this one before, but came up when testing with http://r.android.com/3451629. Thanks!",
+      "range": {
+        "startLine": 8,
+        "startChar": 41,
+        "endLine": 8,
+        "endChar": 65
+      },
+      "revId": "972d5b291b21207115fdcb63cf2819e87592a601",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
