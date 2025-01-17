@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "eeaf308f_3372d85c",
+        "filename": "hals/camera/utils.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 29,
+      "author": {
+        "id": 1930620
+      },
+      "writtenOn": "2025-01-17T20:46:17Z",
+      "side": 1,
+      "message": "FYI: `SetSchedulerPolicy` was recently added for exactly this use case of combining sched policy with priority: aosp/3303436",
+      "revId": "667538142287fc7bd0179171ae19965145f1fc8f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
