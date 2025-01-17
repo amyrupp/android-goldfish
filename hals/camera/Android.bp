@@ -62,7 +62,6 @@ cc_binary {
         "libgralloctypes",
         "libjpeg",
         "liblog",
-        "libprocessgroup",
         "libsync",
         "libui",
         "libutils",
