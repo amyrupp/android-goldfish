@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "a6f1fd1c_f473ea11",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1042638
+      },
+      "writtenOn": "2025-01-22T22:34:18Z",
+      "side": 1,
+      "message": "I have verified that this approach works on a CVD with a kernel driver modified to simulate a stall during I/O similar to what we are observing in CI testing. Will backport to android14-gsi.",
+      "revId": "370b9ac67e64adc1f80e60e1780528b9106c89a9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
