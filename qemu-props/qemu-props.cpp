@@ -168,7 +168,16 @@ int main(const int argc, const char* argv[])
     }
 
     while (s_QemuMiscPipe >= 0) {
-        usleep(30 * 1000000);
+        if (android::base::WaitForProperty(
+                    "debug.qemu.app_to_kill", "1",
+                    /*relative_timeout=*/std::chrono::seconds(30))) {
+
+               int apppid = android::base::GetIntProperty(
+                       "debug.qemu.app_pid", -1);
+               if (apppid >0) {
+                   ::kill(apppid, SIGKILL);
+               }
+        }
         sendHeartBeat();
     }
 

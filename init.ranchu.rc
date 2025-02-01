@@ -199,6 +199,12 @@ service vendor.uwb_hal /vendor/bin/hw/android.hardware.uwb-service /dev/hvc2
     user uwb
     disabled
 
+
+# probably only work on userdebug build
+# after adb root
+#on property:debug.qemu.app_to_kill=*
+#    exec -- /bin/sh -c "kill -9 ${debug.qemu.app_to_kill}"
+
 # Enable zram only once per boot. From:
 
 # We want one opportunity per boot to enable zram, so we

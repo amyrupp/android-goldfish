@@ -18,3 +18,7 @@ allow qemu_props sysfs:dir open;
 allow qemu_props sysfs:file getattr;
 allow qemu_props sysfs:file read;
 allow qemu_props sysfs:file open;
+
+#============= qemu_props ==============
+allow qemu_props self:capability kill;
+allow qemu_props untrusted_app_30:process sigkill;
