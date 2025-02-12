@@ -1,0 +1,38 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "77a98949_96e82117",
+        "filename": "hals/radio/AtResponse.cpp",
+        "patchSetId": 3
+      },
+      "lineNbr": 1223,
+      "author": {
+        "id": 1964400
+      },
+      "writtenOn": "2025-02-12T04:44:16Z",
+      "side": 1,
+      "message": "This is more a question.\n\nAs we combine multiple parser.skip calls but only checks matchSoFar() at the end, are there any scenario where we would have one of the skip being false, and  we reach the end of the string unintentionally?",
+      "revId": "fb1636a0d51583bd005bf2125bd8f03c03a5fbe0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "c0ebd4e6_12dbcb99",
+        "filename": "hals/radio/RadioNetwork.cpp",
+        "patchSetId": 3
+      },
+      "lineNbr": 1049,
+      "author": {
+        "id": 1964400
+      },
+      "writtenOn": "2025-02-12T04:44:16Z",
+      "side": 1,
+      "message": "I\u0027m not sure if I understand this case.\n\nWhy would it be setNetworkSelectionModeManualResponse?\n\nShouldn\u0027t it be setSuppServiceNotificationsResponse ?",
+      "revId": "fb1636a0d51583bd005bf2125bd8f03c03a5fbe0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
