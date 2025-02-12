@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "13a2bf74_4c7724cb",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1553225
+      },
+      "writtenOn": "2025-02-12T06:12:16Z",
+      "side": 1,
+      "message": "Hi Chris, can I get your DrNo approval?",
+      "revId": "4a24939659fc81aed1267f02491e735ea9874bb7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
