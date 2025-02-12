@@ -16,6 +16,24 @@
       "message": "Comment which could be dismissed:\n\nIn those parsing functions, there are a lot of cases of FAILURES, but none of them are logging things.\n\nWould it be a value to log (in error??) cases like \"failed to parse int at position counsumed() with error ec?)",
       "revId": "9874147e08a958fcf096214acc8c57568a03678d",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "20ce23ab_35dba629",
+        "filename": "hals/radio/Parser.cpp",
+        "patchSetId": 4
+      },
+      "lineNbr": 82,
+      "author": {
+        "id": 1278660
+      },
+      "writtenOn": "2025-02-12T18:47:09Z",
+      "side": 1,
+      "message": "The `FAILURE` macro does log. This is the whole purpose of this macro.",
+      "parentUuid": "8d5ba454_4763dd83",
+      "revId": "9874147e08a958fcf096214acc8c57568a03678d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
