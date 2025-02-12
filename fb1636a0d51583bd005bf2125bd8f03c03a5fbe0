@@ -18,6 +18,24 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "f1861f17_02a1cff6",
+        "filename": "hals/radio/AtResponse.cpp",
+        "patchSetId": 3
+      },
+      "lineNbr": 1223,
+      "author": {
+        "id": 1278660
+      },
+      "writtenOn": "2025-02-12T04:48:53Z",
+      "side": 1,
+      "message": "Once a mismatch is deteced the rest is ignored.",
+      "parentUuid": "77a98949_96e82117",
+      "revId": "fb1636a0d51583bd005bf2125bd8f03c03a5fbe0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "c0ebd4e6_12dbcb99",
@@ -31,6 +49,24 @@
       "writtenOn": "2025-02-12T04:44:16Z",
       "side": 1,
       "message": "I\u0027m not sure if I understand this case.\n\nWhy would it be setNetworkSelectionModeManualResponse?\n\nShouldn\u0027t it be setSuppServiceNotificationsResponse ?",
+      "revId": "fb1636a0d51583bd005bf2125bd8f03c03a5fbe0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "3926de84_d1ea8893",
+        "filename": "hals/radio/RadioNetwork.cpp",
+        "patchSetId": 3
+      },
+      "lineNbr": 1049,
+      "author": {
+        "id": 1278660
+      },
+      "writtenOn": "2025-02-12T04:48:53Z",
+      "side": 1,
+      "message": "Good catch.",
+      "parentUuid": "c0ebd4e6_12dbcb99",
       "revId": "fb1636a0d51583bd005bf2125bd8f03c03a5fbe0",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
