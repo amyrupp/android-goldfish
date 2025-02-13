@@ -1315,7 +1315,7 @@ void RadioNetwork::handleUnsolicited(const AtResponse::CTEC& ctec) {
         std::lock_guard<std::mutex> lock(mMtx);
         mCurrentRadio = std::make_pair(
             ctec.getCurrentModemTechnology(),
-            static_cast<RadioTechnology>(ctec.values[1]));
+            ctec.getSupportedModemTechs());
     }
 }
 
