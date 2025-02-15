@@ -16,6 +16,24 @@
       "message": "I\u0027d +2, but instead of this case switch , how about something like this? \n\n-----\nif (values.size() \u003d\u003d 1 \u0026\u0026 values[0] \u003d\u003d \"DONE\") {\n    return std::nullopt;\n}\n\nif (values.empty() || values.size() \u003e 2) {\n   return FAILURE(std::nullopt); // Assuming FAILURE handles error logging\n}\n\nint mtech;\n  std::from_chars_result r \u003d std::from_chars(values[0].data(), values[0].data() + values[0].size(), mtech, 10);\n  \n---\n\n\nThose 3 `if`  would avoid the use of `switch`, and would only put once the `std::from_chars`.\n\n\nBut the code is ok as-is",
       "revId": "e6aa3cf4451f181e7f6c39e42f1a780a0a8c4d00",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "c334b552_269a0e71",
+        "filename": "hals/radio/AtResponse.cpp",
+        "patchSetId": 3
+      },
+      "lineNbr": 608,
+      "author": {
+        "id": 1278660
+      },
+      "writtenOn": "2025-02-15T01:14:44Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "4a12abc1_2eaccf9f",
+      "revId": "e6aa3cf4451f181e7f6c39e42f1a780a0a8c4d00",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
