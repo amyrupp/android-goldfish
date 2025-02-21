@@ -178,10 +178,10 @@ struct AtResponse {
         }
         static AtResponsePtr parse(std::string_view str);
 
-        std::optional<ratUtils::ModemTechnology> getCurrentModemTechnology() const;
-        bool isDONE() const;
+        ratUtils::ModemTechnology getCurrentModemTechnology() const;
 
-        std::vector<std::string> values;
+        std::vector<int32_t> values;
+        bool done = false;
     };
 
     struct COPS {

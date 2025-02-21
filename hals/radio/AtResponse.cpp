@@ -248,6 +248,7 @@ AtResponse::ParseResult AtResponse::parse(const std::string_view str) {
     return { 0, nullptr };
 }
 
+
 #undef FAILURE_DEBUG_PREFIX
 #define FAILURE_DEBUG_PREFIX "CmeError"
 AtResponsePtr AtResponse::CmeError::parse(const std::string_view str) {
@@ -559,61 +560,63 @@ AtResponsePtr AtResponse::CEREG::parse(const std::string_view str) {
 
 #undef FAILURE_DEBUG_PREFIX
 #define FAILURE_DEBUG_PREFIX "CTEC"
-/*      +CTEC: current (decimal),preferred_bitmask (hex)
+/*      +CTEC: current,preferred
  *  OR
- *      +CTEC: comma_separated_list_of_supported (decimal)
+ *      +CTEC: comma_separated_list_of_supported
  *  OR
- *      +CTEC: current (decimal)
+ *      +CTEC: current
  *  OR
  *      +CTEC: DONE
 */
 AtResponsePtr AtResponse::CTEC::parse(const std::string_view str) {
     CTEC ctec;
+    if (str.compare("DONE"sv) == 0) {
+        ctec.done = true;
+        return make(std::move(ctec));
+    }
 
-    size_t i = 0;
-    while (true) {
-        const size_t comma = str.find(',', i);
-        if (comma != std::string_view::npos) {
-            ctec.values.push_back(std::string(str.substr(i, comma - i)));
-            i = comma + 1;
+    Parser parser(str);
+    int val;
+    if (parser(&val).matchSoFar()) {
+        ctec.values.push_back(val);
+    } else {
+        return FAILURE_V(makeParseErrorFor<CTEC>(),
+                         "Can't parse: '%*.*s'",
+                         int(str.size()), int(str.size()), str.data());
+    }
+
+    while (parser.hasMore()) {
+        if (parser.skip(',')(&val).matchSoFar()) {
+            ctec.values.push_back(val);
         } else {
-            ctec.values.push_back(std::string(str.substr(i)));
-            break;
+            return FAILURE_V(makeParseErrorFor<CTEC>(),
+                             "Can't parse: '%*.*s'",
+                             int(str.size()), int(str.size()), str.data());
         }
     }
 
     return make(std::move(ctec));
 }
 
-std::optional<ratUtils::ModemTechnology> AtResponse::CTEC::getCurrentModemTechnology() const {
+ratUtils::ModemTechnology AtResponse::CTEC::getCurrentModemTechnology() const {
     using ratUtils::ModemTechnology;
 
-    if ((values.size() == 0) || (values.size() > 2) ||
-            ((values.size() == 1) && (values[0] == "DONE"))) {
-        return FAILURE(std::nullopt);
-    }
-
-    int mtech;
-    std::from_chars_result r =
-        std::from_chars(&*values[0].begin(), &*values[0].end(), mtech, 10);
-
-    if ((r.ec != std::errc()) || (r.ptr != &*values[0].end())) {
-        return FAILURE(std::nullopt);
-    }
+    LOG_ALWAYS_FATAL_IF(values.size() != 2);
 
     for (unsigned i = static_cast<unsigned>(ModemTechnology::GSM);
                   i <= static_cast<unsigned>(ModemTechnology::NR); ++i) {
-        if (mtech & (1U << i)) {
+        if (values[0] & (1U << i)) {
             return static_cast<ratUtils::ModemTechnology>(i);
         }
     }
 
-    return FAILURE(std::nullopt);
+    return ModemTechnology::GSM;
 }
 
-bool AtResponse::CTEC::isDONE() const {
-    return (values.size() == 1) && (values[0] == "DONE");
-}
+/*uint32_t AtResponse::CTEC::getSupportedRadioTechMask() const {
+    return std::accumulate(values.begin(), values.end(), 0U,
+                           [](uint32_t z, int32_t t){ return z | (1U << t); });
+}*/
 
 #undef FAILURE_DEBUG_PREFIX
 #define FAILURE_DEBUG_PREFIX "COPS"
