@@ -31,7 +31,10 @@ namespace android {
 namespace hardware {
 namespace radio {
 namespace implementation {
+using network::AccessTechnologySpecificInfo;
 using network::EutranBands;
+using network::EutranRegistrationInfo;
+using network::Cdma2000RegistrationInfo;
 using network::CellConnectionStatus;
 using network::CellIdentity;
 using network::CellIdentityCdma;
@@ -571,6 +574,64 @@ ScopedAStatus RadioNetwork::getDataRegistrationState(const int32_t serial) {
             } else {
                 response->unexpected(FAILURE_DEBUG_PREFIX, kFunc);
             }
+        }
+
+        switch (regStateResult.rat) {
+        case RadioTechnology::LTE:
+        case RadioTechnology::LTE_CA: {
+                EutranRegistrationInfo eri = {
+                    .lteVopsInfo = {
+                        .isVopsSupported = false,
+                        .isEmcBearerSupported = false,
+                    },
+                };
+
+                regStateResult.accessTechnologySpecificInfo
+                    .set<AccessTechnologySpecificInfo::eutranInfo>(
+                        std::move(eri));
+            }
+            break;
+
+        case RadioTechnology::NR: {
+                EutranRegistrationInfo eri = {
+                    .nrIndicators = {
+                        .isNrAvailable = true,
+                        .isDcNrRestricted = false,
+                        .isEndcAvailable = false,
+                    },
+                };
+
+                regStateResult.accessTechnologySpecificInfo
+                    .set<AccessTechnologySpecificInfo::eutranInfo>(
+                        std::move(eri));
+            }
+            break;
+
+        case RadioTechnology::HSUPA:
+        case RadioTechnology::HSDPA:
+        case RadioTechnology::HSPA:
+        case RadioTechnology::HSPAP:
+        case RadioTechnology::UMTS:
+        case RadioTechnology::IS95A:
+        case RadioTechnology::IS95B:
+        case RadioTechnology::ONE_X_RTT:
+        case RadioTechnology::EVDO_0:
+        case RadioTechnology::EVDO_A:
+        case RadioTechnology::EVDO_B:
+        case RadioTechnology::EHRPD:
+        case RadioTechnology::TD_SCDMA: {
+                Cdma2000RegistrationInfo cri = {
+                    .systemIsInPrl = Cdma2000RegistrationInfo::PRL_INDICATOR_IN_PRL,
+                };
+
+                regStateResult.accessTechnologySpecificInfo
+                    .set<AccessTechnologySpecificInfo::cdmaInfo>(
+                        std::move(cri));
+            }
+            break;
+
+        default:
+            break;
         }
 
         if (status == RadioError::NONE) {
