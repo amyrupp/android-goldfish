@@ -33,6 +33,24 @@
       "message": "@rkir@google.com and @wgtdkp@google.com, can I get your additional approvals here? It\u0027s CP cl to V.Car.",
       "revId": "7b282095cc9843d26f71cc2e706de23a9eb4b592",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "6c506254_cf015ced",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1693933
+      },
+      "writtenOn": "2025-02-27T09:19:45Z",
+      "side": 1,
+      "message": "I did +2, but I don\u0027t think I am an owner in this project",
+      "parentUuid": "3de402c9_e2fdaa51",
+      "revId": "7b282095cc9843d26f71cc2e706de23a9eb4b592",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
