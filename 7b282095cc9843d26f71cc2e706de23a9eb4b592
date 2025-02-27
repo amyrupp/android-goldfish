@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "7c048f21_65919d8b",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1553225
+      },
+      "writtenOn": "2025-02-27T02:13:44Z",
+      "side": 1,
+      "message": "CP to V.Car",
+      "revId": "7b282095cc9843d26f71cc2e706de23a9eb4b592",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
