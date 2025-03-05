@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "361fe0fa_81762d01",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 7,
+      "author": {
+        "id": 1893074
+      },
+      "writtenOn": "2025-03-05T04:36:56Z",
+      "side": 1,
+      "message": "Goldfish is not our project, so we need to involve the owners if we want to make changes. However, I don\u0027t think the Goldfish multihal shared library should be draining because it adds complexity to shared code just to fix a Cuttlefish-specific issue. Wouldn\u0027t draining the console on the CF HAL side (see my comment in another CL) be enough to resolve the problem? Can we avoid this change?",
+      "revId": "b1d1ebf5b27186d13ed53d74d8d2eebb068fa248",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
