@@ -34,6 +34,7 @@ constexpr int64_t kMaxSamplingPeriodNs = 1000000000;
 struct SensorsTransportStub : public SensorsTransport {
     int Send(const void*, int) override { return -1; }
     int Receive(void*, int) override { return -1; }
+    int Drain() override { return 0; }
     bool Ok() const override { return false; }
     int Fd() const override { return -1; }
     const char* Name() const override { return "stub"; }
@@ -63,7 +64,11 @@ MultihalSensors::MultihalSensors(SensorsTransportFactory stf)
         LOG_ALWAYS_FATAL_IF(!st->Ok(), "%s:%d: sensors transport is not opened",
                             __func__, __LINE__);
 
-        using namespace std::literals;
+        if (st->Drain() < 0) {
+            ALOGE("Failed to clean up the sensors transport");
+        }
+
+	    using namespace std::literals;
         const std::string_view kListSensorsCmd = "list-sensors"sv;
 
         LOG_ALWAYS_FATAL_IF(st->Send(kListSensorsCmd.data(), kListSensorsCmd.size()) < 0,

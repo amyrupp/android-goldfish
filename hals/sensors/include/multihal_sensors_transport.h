@@ -22,6 +22,7 @@ class SensorsTransport {
  public:
     virtual int Send(const void* msg, int size) = 0;
     virtual int Receive(void* msg, int maxsize) = 0;
+    virtual int Drain() = 0;
     virtual bool Ok() const = 0;
     virtual int Fd() const = 0;
     virtual const char* Name() const = 0;

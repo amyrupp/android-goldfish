@@ -36,6 +36,8 @@ class QemudSensorsTransport : public goldfish::SensorsTransport {
         return qemud_channel_recv(m_qemuSensorsFd.get(), msg, maxsize);
     }
 
+    int Drain() override { return 0; }
+
     bool Ok() const override {
         return m_qemuSensorsFd.ok();
     }
