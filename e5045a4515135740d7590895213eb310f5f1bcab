@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "37b27f4f_293c90e2",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1553225
+      },
+      "writtenOn": "2025-03-06T04:16:14Z",
+      "side": 1,
+      "message": "Hi Bo, can I get your approval on this?",
+      "revId": "e5045a4515135740d7590895213eb310f5f1bcab",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
