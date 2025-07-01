@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "097be7fb_c9ccf2a6",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1268141
+      },
+      "writtenOn": "2025-07-01T08:54:26Z",
+      "side": 1,
+      "message": "Could you please assist in reviewing this change?\n\nThis tools change needs another +2. The folder has no OWNERS.md file, therefore picking names from the parent folder.",
+      "revId": "6927d1be1c1ef941e3db2bb7007d26d1c3f1c5c2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
