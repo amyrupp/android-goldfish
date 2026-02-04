@@ -16,6 +16,24 @@
       "message": "Hi Tomislav. AOSP is read-only, so we cannot merge your change here. I can move it to the internal side and and it will be publishes back to AOSP with the next push.",
       "revId": "9bfe7760f362e4d8d5f4e61623931b64b56f6b95",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "c791fe68_f845bd9d",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 2005646
+      },
+      "writtenOn": "2026-02-04T23:40:25Z",
+      "side": 1,
+      "message": "That\u0027d be great, thank you @rkir@google.com! Please feel free abandon this CL once it\u0027s merged to the internal branch (or if it\u0027s not needed).",
+      "parentUuid": "dc34e523_d185ce7e",
+      "revId": "9bfe7760f362e4d8d5f4e61623931b64b56f6b95",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
