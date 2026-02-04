@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "dc34e523_d185ce7e",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1278660
+      },
+      "writtenOn": "2026-02-04T23:29:37Z",
+      "side": 1,
+      "message": "Hi Tomislav. AOSP is read-only, so we cannot merge your change here. I can move it to the internal side and and it will be publishes back to AOSP with the next push.",
+      "revId": "9bfe7760f362e4d8d5f4e61623931b64b56f6b95",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
