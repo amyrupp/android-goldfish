@@ -338,3 +338,5 @@ PRODUCT_COPY_FILES += \
 
 # Goldfish uses 6.X kernels.
 PRODUCT_ENABLE_UFFD_GC := true
+
+PRODUCT_COMPRESSED_APEX := false
